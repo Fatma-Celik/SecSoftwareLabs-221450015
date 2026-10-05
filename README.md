@@ -1,16 +1,25 @@
-# SecSoftwareLabs-221450015
+# 🛡️ Secure Software Development Labs
 
-# Week 02 - Python Log Parser
+Bu repository, **Güvenli Yazılım Geliştirme (Secure Software Development)** laboratuvar dersi kapsamında hafta hafta geliştirilen projeleri, ödevleri ve laboratuvar çalışmalarını içermektedir. 
 
-## Amaç
-Verilen `auth.log` dosyasındaki kayıtları okuyarak verileri (timestamp, user, src_ip, status) ayrıştıran, toplam SUCCESS/FAILED durumlarını hesaplayan ve en fazla başarısız giriş yapan IP adresini bulan bir Python uygulamasıdır.
+Kapsam; veri ayrıştırma (parsing), düzenli ifadeler (regex), veri doğrulama, dosya/log işlemleri ve hata yönetimi gibi temel güvenli Python geliştirme pratikleri üzerine inşa edilmiştir ve dönem boyunca yeni haftalar eklendikçe güncellenmektedir.
 
-## Gereksinimler
-Python 3.11+
+## 📂 Haftalık Çalışmalar ve Klasör Yapısı
 
-## Çalıştırma
-python week02/week02_log_parser.py
+| Klasör / Hafta | Konu Başlığı | Kullanılan Teknolojiler | Durum |
+| :--- | :--- | :--- | :---: |
+| **`week01` & `week02`** | Ortam Kurulumu & Log Parser (HW-1) | Python, File I/O, Data Structures (Dict) | ✅ Tamamlandı |
+| **`homework2`** | JSON İşleme, Regex IP Doğrulama & CSV Dışa Aktarma | Python (`json`, `re`, `csv`), Exception Handling | ✅ Tamamlandı |
+| **`week04`** | Hafta 4 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
+| **`week05`** | Hafta 5 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
+| **`datasets`** | Projelerde kullanılan ortak veri setleri (`auth.log`, `events.jsonl` vb.) | - | 📦 Veri Deposu |
 
-## Örnek Çıktı
-Status counts: {'SUCCESS': 25, 'FAILED': 12}
-Top failed IP: ('192.168.1.25', 6)
+> *Not: Gelecek haftalara ait klasörler ve projeler, dersin ilerleyişine göre bu tabloya eklenecektir.*
+
+## 🛠️ Temel Teknolojiler ve Araçlar
+- **Dil:** Python 3.11+
+- **Kütüphaneler:** `json`, `re`, `csv`, `pathlib`
+- **Versiyon Kontrol:** Git & GitHub
+
+---
+*Geliştirici: Fatma Çelik | Öğrenci No: 221450015*
