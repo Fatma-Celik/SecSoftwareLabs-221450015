@@ -33,3 +33,5 @@
 {"timestamp": "2026-09-21T10:04:00", "event_id": 33, "source": "auth", "src_ip": "10.10.1.12", "user": "mehmet", "status": "FAILED"}
 {"timestamp": "2026-09-21T10:06:00", "event_id": 34, "source": "auth", "src_ip": "10.10.1.12", "user": "ali", "status": "FAILED"}
 {"timestamp": "2026-09-21T10:08:00", "event_id": 35, "source": "auth", "src_ip": "172.16.5.20", "user": "mehmet", "status": "FAILED"}
+Oppss! bir kedicik gordum sanki
+{"timestamp": "2026-09-21T10:00:00", "event_id": 100, "source": "auth", "src_ip": "Selaaam", "user": "admin", "status": "FAILED"}
