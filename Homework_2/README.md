@@ -1,4 +1,4 @@
-# Week 03 - JSON, Regex, CSV ve Veri Doğrulama (Homework 2)
+# Homework 2 - JSON, Regex, CSV ve Veri Doğrulama
 
 ## 🎯 Ödevin Amacı
 JSONL formatındaki yapılandırılmış verileri okumak, hatalı satırlara karşı hata yönetimi (Exception Handling) uygulamak, belirli koşulları sağlayan olayları filtrelemek, Düzenli İfadeler (Regex) ile veri doğrulama yapmak ve temizlenmiş veriyi CSV formatında dışa aktarmaktır.
