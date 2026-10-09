@@ -8,10 +8,10 @@ Kapsam; veri ayrıştırma (parsing), düzenli ifadeler (regex), veri doğrulama
 
 | Klasör / Hafta | Konu Başlığı | Kullanılan Teknolojiler | Durum |
 | :--- | :--- | :--- | :---: |
-| **`week01` & `week02`** | Ortam Kurulumu & Log Parser (HW-1) | Python, File I/O, Data Structures (Dict) | ✅ Tamamlandı |
-| **`homework2`** | JSON İşleme, Regex IP Doğrulama & CSV Dışa Aktarma | Python (`json`, `re`, `csv`), Exception Handling | ✅ Tamamlandı |
-| **`week04`** | Hafta 4 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
-| **`week05`** | Hafta 5 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
+| **`Homework_1.1` & `Homework_1.2`** | Ortam Kurulumu & Log Parser (HW-1) | Python, File I/O, Data Structures (Dict) | ✅ Tamamlandı |
+| **`Homework_2`** | JSON İşleme, Regex IP Doğrulama & CSV Dışa Aktarma | Python (`json`, `re`, `csv`), Exception Handling | ✅ Tamamlandı |
+| **`Homework_3`** | Mini Security Event API (Client-Server Haberleşmesi) | Python (`flask`, `requests`, `csv`), REST API, HTTP Status Codes | ✅ Tamamlandı |
+| **`Homework_4`** | Hafta 5 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
 | **`datasets`** | Projelerde kullanılan ortak veri setleri (`auth.log`, `events.jsonl` vb.) | - | 📦 Veri Deposu |
 
 > *Not: Gelecek haftalara ait klasörler ve projeler, dersin ilerleyişine göre bu tabloya eklenecektir.*

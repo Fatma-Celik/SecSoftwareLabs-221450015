@@ -1,4 +1,4 @@
-# Week 01 - Python Setup Check
+# Homework 1.1 - Python Setup Check
 
 ## 🎯 Çalışmanın Amacı
 Bu haftanın amacı, Güvenli Yazılım Geliştirme laboratuvarı için gerekli olan Python çalışma ortamının (environment) doğru kurulduğundan emin olmak ve temel dosya/klasör yapılandırmalarını test etmektir.
