@@ -11,7 +11,7 @@ Kapsam; veri ayrıştırma (parsing), düzenli ifadeler (regex), veri doğrulama
 | **`Homework_1.1` & `Homework_1.2`** | Ortam Kurulumu & Log Parser (HW-1) | Python, File I/O, Data Structures (Dict) | ✅ Tamamlandı |
 | **`Homework_2`** | JSON İşleme, Regex IP Doğrulama & CSV Dışa Aktarma | Python (`json`, `re`, `csv`), Exception Handling | ✅ Tamamlandı |
 | **`Homework_3`** | Mini Security Event API (Client-Server Haberleşmesi) | Python (`flask`, `requests`, `csv`), REST API, HTTP Status Codes | ✅ Tamamlandı |
-| **`Homework_4`** | Hafta 5 Çalışmaları | Belirlenecek | ⏳ Bekleniyor |
+| **`Homework_4`** | Mini Web Application Firewall (WAF) & Saldırı Tespiti | Python (`urllib`, `json`, `csv`), Normalization, Signature Engine | ✅ Tamamlandı |
 | **`datasets`** | Projelerde kullanılan ortak veri setleri (`auth.log`, `events.jsonl` vb.) | - | 📦 Veri Deposu |
 
 > *Not: Gelecek haftalara ait klasörler ve projeler, dersin ilerleyişine göre bu tabloya eklenecektir.*
