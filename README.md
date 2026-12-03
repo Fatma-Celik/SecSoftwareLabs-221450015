@@ -1,1 +1,5 @@
-# FinalProjectSoftwareLabs-221450015-221450053-251482037
+# Final Project Software Labs
+
+## Proje Açıklaması
+
+Bu proje final projesi kapsamında geliştirilmektedir.
