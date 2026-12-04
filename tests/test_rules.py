@@ -8,6 +8,10 @@ from src.rules import (
     passes_luhn,
     scan_document,
     detect_secret_keywords,
+    mask_email,
+    mask_card_number,
+    mask_phone_number,
+    mask_sensitive_text,
 )
 
 
@@ -233,3 +237,39 @@ def test_dort_kural_ayni_dokumanda_calisir():
     }
 
     assert all(f.finding_count == 1 for f in findings)
+
+def test_email_maskeleme():
+    assert mask_email("ali@example.com") == "a***@example.com"
+    assert mask_email("bozuk") == "***"
+
+
+def test_kart_numarasi_maskeleme():
+    result = mask_card_number("9999 1234 0000 0000")
+
+    assert result == "**** **** **** 0000"
+    assert mask_card_number("123") == "****"
+
+
+def test_telefon_numarasi_maskeleme():
+    result = mask_phone_number("0532 123 45 67")
+
+    assert result == "*** *** 4567"
+
+
+def test_hassas_verilerin_metinde_maskelenmesi():
+    text = (
+        "E-posta: ali@example.com "
+        "Telefon: 0532 123 45 67 "
+        "Kart: 9999123400000000"
+    )
+
+    result = mask_sensitive_text(text)
+
+    assert "ali@example.com" not in result
+    assert "0532 123 45 67" not in result
+    assert "9999123400000000" not in result
+
+    assert "a***@example.com" in result
+    assert "*** *** 4567" in result
+    assert "**** **** **** 0000" in result
+

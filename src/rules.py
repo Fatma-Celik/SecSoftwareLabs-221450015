@@ -142,6 +142,57 @@ def detect_secret_keywords(text: str) -> list[Finding]:
             ),
         )
     ]
+
+def mask_email(email: str) -> str:
+    """E-posta adresinin kullanici kismini gizler."""
+    local, separator, domain = email.partition("@")
+
+    if not separator or not local or not domain:
+        return "***"
+
+    return f"{local[0]}***@{domain}"
+
+
+def mask_card_number(value: str) -> str:
+    """Kart benzeri sayinin yalnizca son 4 hanesini gosterir."""
+    digits = re.sub(r"[ -]", "", value)
+
+    if not (
+        13 <= len(digits) <= 19
+        and digits.isascii()
+        and digits.isdigit()
+    ):
+        return "****"
+
+    return f"**** **** **** {digits[-4:]}"
+
+
+def mask_phone_number(value: str) -> str:
+    """Telefon numarasinin yalnizca son 4 hanesini gosterir."""
+    digits = re.sub(r"\D", "", value)
+
+    if len(digits) < 4:
+        return "***"
+
+    return f"*** *** {digits[-4:]}"
+
+
+def mask_sensitive_text(text: str) -> str:
+    """Gosterim amaciyla hassas veri kaliplarini maskeler."""
+    text = EMAIL_PATTERN.sub(
+        lambda match: mask_email(match.group()), text
+    )
+
+    text = PHONE_PATTERN.sub(
+        lambda match: mask_phone_number(match.group()), text
+    )
+
+    text = CARD_CANDIDATE_PATTERN.sub(
+        lambda match: mask_card_number(match.group()), text
+    )
+
+    return text
+
 def scan_document(document: Document) -> list[Finding]:
     """Dokumandaki hassas veri turlerini tespit eder."""
 
