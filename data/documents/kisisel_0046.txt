@@ -1,0 +1,8 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Şeyda Hayrioğlu | sehir: Aliseydiland | eposta: seyda.hayrioglu10@sirket.com.tr | telefon: 0549 506 99 41
+ad_soyad: Müfit Tarhan | sehir: Port Talibeview | eposta: mufit.tarhan@kurum.org.tr | telefon: 0528-484-55-23

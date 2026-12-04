@@ -1,0 +1,7 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Şafii Ülker | sehir: Rasulborough | telefon: 0559 777 25 54
+ad_soyad: Süner Demirel | sehir: Nevsalview | eposta: suner.demirel@sirket.com.tr
+ad_soyad: Özinal Yaman | sehir: Ağbegimmouth | eposta: ozinal.yaman40@sirket.com.tr | telefon: 0534-816-51-34

@@ -1,0 +1,30 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "8633839288619576",
+      "kargo_takip": "122868528975",
+      "dahili_hat": "6163",
+      "aciklama": "Reviewed confidentiality-free by Korutürk Ltd.",
+      "tarih": "2026-06-14"
+    },
+    {
+      "siparis_no": "5566593983684579",
+      "kargo_takip": "600490824043",
+      "dahili_hat": "4519",
+      "aciklama": "Reviewed internally by GAP İnşaat",
+      "tarih": "2026-11-22"
+    },
+    {
+      "siparis_no": "0488899210752244",
+      "kargo_takip": "933441969315",
+      "dahili_hat": "8905",
+      "aciklama": "Reviewed secretariat by RC Rönesans İnşaat",
+      "tarih": "2026-03-14"
+    }
+  ]
+}

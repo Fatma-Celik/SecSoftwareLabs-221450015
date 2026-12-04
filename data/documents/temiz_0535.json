@@ -1,0 +1,38 @@
+{
+  "baslik": "Yılmaz San. ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Doloremque Seti",
+      "sehir": "South Gabelville",
+      "stok": "336",
+      "fiyat": "4781.79",
+      "tarih": "2026-10-15"
+    },
+    {
+      "urun": "Itaque Paketi",
+      "sehir": "Kezbanborough",
+      "stok": "345",
+      "fiyat": "19703.37",
+      "tarih": "2026-08-02"
+    },
+    {
+      "urun": "Eos Paketi",
+      "sehir": "Akçachester",
+      "stok": "92",
+      "fiyat": "7332.10",
+      "tarih": "2026-01-18"
+    },
+    {
+      "urun": "Eveniet Paketi",
+      "sehir": "North Yayak",
+      "stok": "327",
+      "fiyat": "17673.17",
+      "tarih": "2026-04-07"
+    }
+  ]
+}

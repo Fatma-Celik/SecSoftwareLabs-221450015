@@ -1,0 +1,44 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "3095055605712192",
+      "kargo_takip": "819277885190",
+      "dahili_hat": "6194",
+      "aciklama": "Reviewed secretariat by GAP İnşaat",
+      "tarih": "2026-03-02"
+    },
+    {
+      "siparis_no": "4864010424624565",
+      "kargo_takip": "851744600452",
+      "dahili_hat": "2524",
+      "aciklama": "Reviewed secretariat by Zorlu Demirel A.Ş.",
+      "tarih": "2026-11-19"
+    },
+    {
+      "siparis_no": "8991511455129397",
+      "kargo_takip": "304488189848",
+      "dahili_hat": "5874",
+      "aciklama": "Reviewed secretariat by Soylu Bilge Şti.",
+      "tarih": "2026-06-27"
+    },
+    {
+      "siparis_no": "6046154021190177",
+      "kargo_takip": "756814298315",
+      "dahili_hat": "3758",
+      "aciklama": "Reviewed secretariat by Akçay Ltd.",
+      "tarih": "2026-06-15"
+    },
+    {
+      "siparis_no": "9107322836084938",
+      "kargo_takip": "830639638452",
+      "dahili_hat": "7627",
+      "aciklama": "Reviewed confidentiality-free by Durmuş İhsanoğlu A.Ş.",
+      "tarih": "2025-12-18"
+    }
+  ]
+}

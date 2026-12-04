@@ -1,0 +1,7 @@
+Demir Türk Ltd. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Quos Paketi | sehir: Erdoğanhaven | stok: 380 | fiyat: 22515.18 | tarih: 2026-10-24
+urun: Reprehenderit Modeli | sehir: Port Kıvılcımville | stok: 48 | fiyat: 2735.69 | tarih: 2026-02-11
+urun: Sapiente Paketi | sehir: North Hürmet | stok: 87 | fiyat: 4253.65 | tarih: 2026-05-25

@@ -1,0 +1,8 @@
+Sipariş takip listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 4951935001154612 | kargo_takip: 580803889044 | dahili_hat: 2116 | aciklama: Reviewed secretariat by Arslan Kısakürek Şti. | tarih: 2026-07-26
+siparis_no: 4043156685135389 | kargo_takip: 483747558030 | dahili_hat: 1196 | aciklama: Reviewed secretariat by Erdoğan Şama Ltd. | tarih: 2026-09-06
+siparis_no: 6856471778401909 | kargo_takip: 716988371611 | dahili_hat: 6993 | aciklama: Reviewed confidentiality-free by Akar Manço Ltd. | tarih: 2025-12-04

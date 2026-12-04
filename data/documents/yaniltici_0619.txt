@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 8548330958723835 | kargo_takip: 806014579232 | dahili_hat: 7575 | aciklama: Reviewed internally by Gül Ergül Ltd. | tarih: 2026-09-01
+siparis_no: 1485819701501960 | kargo_takip: 972092519201 | dahili_hat: 3535 | aciklama: Reviewed confidentiality-free by Turkcell | tarih: 2026-04-10
+siparis_no: 5233297049379582 | kargo_takip: 915855116397 | dahili_hat: 2364 | aciklama: Reviewed internally by Akçay Korutürk Şti. | tarih: 2026-01-11
+siparis_no: 9207574142487399 | kargo_takip: 262591883124 | dahili_hat: 8697 | aciklama: Reviewed confidentiality-free by Enerjisa Enerji | tarih: 2025-12-12
+siparis_no: 7367724434354979 | kargo_takip: 729657156438 | dahili_hat: 1704 | aciklama: Reviewed secretariat by TUSAŞ-Türk Havacılık ve Uzay | tarih: 2026-06-06

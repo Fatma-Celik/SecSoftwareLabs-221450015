@@ -1,0 +1,32 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Bayan Acarkan Sezen Karadeniz Mansız",
+      "kart_no": "4646 9333 5623 0395",
+      "tutar": "9879.33",
+      "tarih": "2026-03-25"
+    },
+    {
+      "musteri": "Bay Altuğ İhsanoğlu",
+      "kart_no": "4880-6708-9870-9206",
+      "tutar": "23500.15",
+      "tarih": "2026-11-25"
+    },
+    {
+      "musteri": "Çev. Şahnuray Eraslan Karadeniz",
+      "kart_no": "5491 8431 1326 6116",
+      "tutar": "17650.35",
+      "tarih": "2026-08-24"
+    },
+    {
+      "musteri": "Necva Karadeniz Şener",
+      "kart_no": "5458 0526 3211 9605",
+      "tutar": "14953.87",
+      "tarih": "2026-02-23"
+    }
+  ]
+}

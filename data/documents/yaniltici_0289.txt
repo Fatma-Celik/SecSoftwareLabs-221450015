@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+
+siparis_no: 1815899886834528 | kargo_takip: 346666170715 | dahili_hat: 8931 | aciklama: Reviewed confidentiality-free by Tarhan San. | tarih: 2026-07-29
+siparis_no: 6474080314998250 | kargo_takip: 800463580688 | dahili_hat: 3921 | aciklama: Reviewed confidentiality-free by İnönü Şti. | tarih: 2025-12-19
+siparis_no: 5031723513739904 | kargo_takip: 631403526356 | dahili_hat: 1733 | aciklama: Reviewed secretariat by Arsoy Mansız Tic. | tarih: 2026-06-12
+siparis_no: 2939469434606665 | kargo_takip: 374906072311 | dahili_hat: 2888 | aciklama: Reviewed secretariat by İçtaş İnşaat | tarih: 2026-06-11
+siparis_no: 7128524648449414 | kargo_takip: 631873280771 | dahili_hat: 2825 | aciklama: Reviewed secretariat by İnönü Şti. | tarih: 2026-03-21
+siparis_no: 0621136957279081 | kargo_takip: 350902542573 | dahili_hat: 1924 | aciklama: Reviewed internally by Bilgin İnönü Şti. | tarih: 2026-01-21

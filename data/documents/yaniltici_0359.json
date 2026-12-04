@@ -1,0 +1,50 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "6559428249116508",
+      "kargo_takip": "000245393132",
+      "dahili_hat": "2896",
+      "aciklama": "Reviewed internally by Yüksel Mansız Ltd.",
+      "tarih": "2026-07-03"
+    },
+    {
+      "siparis_no": "5130557083682142",
+      "kargo_takip": "488966997273",
+      "dahili_hat": "7931",
+      "aciklama": "Reviewed internally by Güçlü San.",
+      "tarih": "2025-12-28"
+    },
+    {
+      "siparis_no": "7462025825431832",
+      "kargo_takip": "812312392049",
+      "dahili_hat": "2517",
+      "aciklama": "Reviewed secretariat by Bilir Alemdar Şti.",
+      "tarih": "2026-05-19"
+    },
+    {
+      "siparis_no": "6018364723875084",
+      "kargo_takip": "768172257754",
+      "dahili_hat": "6950",
+      "aciklama": "Reviewed confidentiality-free by Durdu Çetin Tic.",
+      "tarih": "2026-07-02"
+    },
+    {
+      "siparis_no": "4726290529187680",
+      "kargo_takip": "160827172173",
+      "dahili_hat": "4249",
+      "aciklama": "Reviewed internally by Hyundai Assan Otomotiv",
+      "tarih": "2026-02-08"
+    },
+    {
+      "siparis_no": "3992052229993628",
+      "kargo_takip": "659143882325",
+      "dahili_hat": "6958",
+      "aciklama": "Reviewed confidentiality-free by İzmir Demir Çelik",
+      "tarih": "2026-01-02"
+    }
+  ]
+}

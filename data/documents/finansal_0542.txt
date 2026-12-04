@@ -1,0 +1,6 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Prof. Ferahdiba Sümerya Yıldırım | kart_no: 4848 4264 8333 6793 | tutar: 801.65 | tarih: 2026-09-24
+musteri: Salimet Akdeniz Çorlu | kart_no: 5189-6713-6054-9463 | tutar: 4410.03 | tarih: 2026-09-23

@@ -1,0 +1,30 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "2216107051843907",
+      "kargo_takip": "529580660138",
+      "dahili_hat": "3416",
+      "aciklama": "Reviewed confidentiality-free by Tiryaki Agro Gıda",
+      "tarih": "2026-10-26"
+    },
+    {
+      "siparis_no": "4127049386204484",
+      "kargo_takip": "157919711121",
+      "dahili_hat": "4041",
+      "aciklama": "Reviewed internally by Otokoç",
+      "tarih": "2026-06-11"
+    },
+    {
+      "siparis_no": "9020357134324066",
+      "kargo_takip": "242956334324",
+      "dahili_hat": "5249",
+      "aciklama": "Reviewed confidentiality-free by TP Petrol Dağıtım",
+      "tarih": "2026-04-21"
+    }
+  ]
+}

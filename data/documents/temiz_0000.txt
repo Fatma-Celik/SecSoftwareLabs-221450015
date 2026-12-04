@@ -1,0 +1,14 @@
+Tevetoğlu Eraslan A.Ş. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Tempore Seti | sehir: North Satrettinbury | stok: 12 | fiyat: 24349.35 | tarih: 2026-02-27
+urun: Deserunt Seti | sehir: Lake Hasgülland | stok: 114 | fiyat: 4622.94 | tarih: 2026-07-20
+urun: Nisi Seti | sehir: North Cindorukborough | stok: 346 | fiyat: 24320.69 | tarih: 2026-03-03
+urun: Quae Seti | sehir: New Korkmazalpside | stok: 302 | fiyat: 13875.04 | tarih: 2026-05-14
+urun: Est Seti | sehir: Zenginview | stok: 47 | fiyat: 7214.29 | tarih: 2026-10-13
+urun: Ab Modeli | sehir: Lake Şefi | stok: 308 | fiyat: 919.71 | tarih: 2026-04-14
+urun: Hic Seti | sehir: East Ulu | stok: 366 | fiyat: 21345.89 | tarih: 2026-01-11
+urun: Consectetur Modeli | sehir: Sakaryastad | stok: 214 | fiyat: 7273.57 | tarih: 2026-10-28

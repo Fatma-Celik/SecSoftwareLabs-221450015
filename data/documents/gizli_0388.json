@@ -1,0 +1,32 @@
+{
+  "baslik": "Şafak Tic. iç yazışma",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Şüküfe Sezgin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-11-13"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Bayan Cuheyna Ayülker İhsanoğlu Duran",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-02-09"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Prof. Akcivan Soylu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-06-20"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Arkut Elöve Gül Dumanlı",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-07-21"
+    }
+  ]
+}

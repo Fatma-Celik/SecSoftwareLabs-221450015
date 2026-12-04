@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+musteri: Alışık Demir Alemdar | kart_no: 5341354741685570 | tutar: 20352.85 | tarih: 2025-12-08
+musteri: Bekbay Erdursun Öcalan | kart_no: 5223 2855 5809 5797 | tutar: 16034.46 | tarih: 2026-01-04
+musteri: Evde Akça | kart_no: 5416-6028-4136-2338 | tutar: 24169.83 | tarih: 2026-08-03
+musteri: Özkent Yılmaz | kart_no: 5547-0407-1469-7146 | tutar: 16194.85 | tarih: 2026-10-06

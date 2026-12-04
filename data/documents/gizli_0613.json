@@ -1,0 +1,34 @@
+{
+  "baslik": "Yıldırım Ltd. iç yazışma",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Esmanperi Beste Yüksel Erdoğan",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2025-12-07"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Uz. Gülbeyan Sirap Korutürk",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-26"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Sirap Rezin Gül",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-04-13"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Prof. Alabezek Mahigül Demir Manço",
+      "siniflandirma": "SECRET",
+      "tarih": "2025-12-26"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "baslik": "Güçlü Dumanlı Tic. ürün listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Accusantium Modeli",
+      "sehir": "West Aydinç",
+      "stok": "214",
+      "fiyat": "20199.98",
+      "tarih": "2025-12-24"
+    },
+    {
+      "urun": "Quod Seti",
+      "sehir": "Zemzemberg",
+      "stok": "123",
+      "fiyat": "6802.08",
+      "tarih": "2026-08-07"
+    },
+    {
+      "urun": "Porro Seti",
+      "sehir": "Port Akarshire",
+      "stok": "304",
+      "fiyat": "1150.57",
+      "tarih": "2026-03-23"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "baslik": "Tevetoğlu Demirel San. ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Quas Modeli",
+      "sehir": "Burçchester",
+      "stok": "111",
+      "fiyat": "3750.30",
+      "tarih": "2026-01-02"
+    },
+    {
+      "urun": "Non Modeli",
+      "sehir": "New Soydaner",
+      "stok": "222",
+      "fiyat": "10683.01",
+      "tarih": "2026-04-06"
+    },
+    {
+      "urun": "Corporis Seti",
+      "sehir": "West Seçgülport",
+      "stok": "406",
+      "fiyat": "9097.74",
+      "tarih": "2026-04-01"
+    }
+  ]
+}

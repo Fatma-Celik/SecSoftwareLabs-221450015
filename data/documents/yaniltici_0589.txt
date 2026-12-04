@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+
+siparis_no: 3988521789559907 | kargo_takip: 412865581675 | dahili_hat: 3913 | aciklama: Reviewed secretariat by Enerjisa Enerji | tarih: 2026-03-02
+siparis_no: 8319348918003812 | kargo_takip: 634292421959 | dahili_hat: 8590 | aciklama: Reviewed confidentiality-free by Yaman San. | tarih: 2025-12-17
+siparis_no: 3091218527341142 | kargo_takip: 133155530153 | dahili_hat: 1638 | aciklama: Reviewed secretariat by Akar İhsanoğlu Ltd. | tarih: 2026-05-17
+siparis_no: 0440778110965989 | kargo_takip: 557663454182 | dahili_hat: 2610 | aciklama: Reviewed secretariat by Mansız Ltd. | tarih: 2026-01-07

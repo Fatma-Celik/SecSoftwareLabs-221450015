@@ -1,0 +1,11 @@
+Bilgin Duran Tic. ürün listesi
+
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Asperiores Paketi | sehir: Adlanfort | stok: 463 | fiyat: 23120.90 | tarih: 2026-01-25
+urun: Earum Modeli | sehir: Durmuşhaven | stok: 107 | fiyat: 283.25 | tarih: 2026-08-13
+urun: Possimus Modeli | sehir: Tarhanfort | stok: 202 | fiyat: 3685.35 | tarih: 2026-05-13
+urun: Voluptatum Modeli | sehir: Soyluburgh | stok: 256 | fiyat: 16237.21 | tarih: 2026-01-04
+urun: Recusandae Modeli | sehir: Port Mihinport | stok: 99 | fiyat: 21671.94 | tarih: 2025-12-15

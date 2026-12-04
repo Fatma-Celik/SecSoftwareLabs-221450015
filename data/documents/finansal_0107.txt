@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Gökçil Gülen | kart_no: 5355355904259791 | tutar: 14483.05 | tarih: 2026-09-07
+musteri: Arş. Gör. Revza Öcalan Seven | kart_no: 5135 2110 3924 0510 | tutar: 14797.60 | tarih: 2026-10-18
+musteri: Bağdaş Hayrioğlu | kart_no: 4538-3388-4879-2062 | tutar: 21792.67 | tarih: 2026-08-09
+musteri: Muktedir Ertaş | kart_no: 4420439407016454 | tutar: 675.37 | tarih: 2026-08-24
+musteri: Elgin Âlemşah Şener Zengin | kart_no: 5563 6815 7981 2384 | tutar: 18422.91 | tarih: 2026-02-11

@@ -1,0 +1,12 @@
+Müşteri iletişim listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Gökçebalan Korutürk | sehir: Hayrioğlustad | telefon: 05425260931
+ad_soyad: Dorukhan Çorlu | sehir: West Atiyyestad | eposta: dorukhan.corlu@ornekmail.com | telefon: 0551 503 47 75
+ad_soyad: Sakip Sakarya | sehir: North Karakucak | telefon: 05079509084
+ad_soyad: Afife Dumanlı | sehir: Sakaryatown | eposta: afife.dumanli@ornekmail.com | telefon: 0509-563-41-93
+ad_soyad: Cebesoy Ergül | sehir: New Nalânmouth | eposta: cebesoy.ergul@sirket.com.tr | telefon: 0501 660 77 48
+ad_soyad: Öktürk Yılmaz | sehir: İmamfurt | eposta: okturk.yilmaz99@kurum.org.tr | telefon: 0 (512) 497 99 51

@@ -1,0 +1,36 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "8230882958684196",
+      "kargo_takip": "233260586942",
+      "dahili_hat": "8524",
+      "aciklama": "Reviewed internally by Aksu Sakarya San.",
+      "tarih": "2026-11-08"
+    },
+    {
+      "siparis_no": "7483173066293158",
+      "kargo_takip": "817882426559",
+      "dahili_hat": "6118",
+      "aciklama": "Reviewed internally by Soylu Ltd.",
+      "tarih": "2026-11-25"
+    },
+    {
+      "siparis_no": "9890623272371792",
+      "kargo_takip": "902237900654",
+      "dahili_hat": "9882",
+      "aciklama": "Reviewed confidentiality-free by Şener Ltd.",
+      "tarih": "2026-08-29"
+    },
+    {
+      "siparis_no": "7084779541767551",
+      "kargo_takip": "981889073781",
+      "dahili_hat": "6779",
+      "aciklama": "Reviewed confidentiality-free by Ertaş Şti.",
+      "tarih": "2026-02-23"
+    }
+  ]
+}

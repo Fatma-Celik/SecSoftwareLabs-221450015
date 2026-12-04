@@ -1,0 +1,34 @@
+{
+  "baslik": "Akça Şti. iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Abuzar Yekda Fırat Şafak",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-09-29"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Av. Taçnur Durgadin Bilgin Demirel",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-02-19"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Üstün Çetin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-03-16"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Taçnur Nursim Yaman",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-05-19"
+    }
+  ]
+}

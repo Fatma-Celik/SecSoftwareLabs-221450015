@@ -1,0 +1,11 @@
+Durmuş San. ürün listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Animi Modeli | sehir: Port Tanakland | stok: 175 | fiyat: 10603.02 | tarih: 2026-02-24
+urun: Quas Paketi | sehir: North İçimbikebury | stok: 259 | fiyat: 20223.49 | tarih: 2026-06-27
+urun: Molestiae Paketi | sehir: East Gülinaz | stok: 310 | fiyat: 6782.47 | tarih: 2026-08-15
+urun: Expedita Seti | sehir: New Jaruthip | stok: 360 | fiyat: 2584.76 | tarih: 2026-05-13
+urun: Corrupti Modeli | sehir: Tasvirmouth | stok: 349 | fiyat: 12425.21 | tarih: 2026-09-01
+urun: Vel Paketi | sehir: Akgündüzville | stok: 106 | fiyat: 7191.40 | tarih: 2026-02-05

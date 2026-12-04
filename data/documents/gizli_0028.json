@@ -1,0 +1,28 @@
+{
+  "baslik": "İçtaş İnşaat iç yazışma",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Dr. Hayel Aslan Dumanlı",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-01-02"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Hasret Kumral Şama",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-04-06"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Berkal Manço",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-03-02"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+musteri: Çev. Tahir Borataş Çetin | kart_no: 5595-0740-7173-2791 | tutar: 1672.45 | tarih: 2026-10-07
+musteri: Yrd. Doç. Saydam Akdeniz | kart_no: 5595031006493402 | tutar: 22660.74 | tarih: 2026-03-02
+musteri: Kınel Akdeniz | kart_no: 4045 2036 0894 1182 | tutar: 20590.78 | tarih: 2026-06-23
+musteri: Av. Güngören Zengin Güçlü | kart_no: 4359 9285 5359 5209 | tutar: 12761.09 | tarih: 2026-10-24
+musteri: Çev. Alaz Samahat Korutürk Bilge | kart_no: 4067 9900 6968 0183 | tutar: 23548.56 | tarih: 2026-03-08

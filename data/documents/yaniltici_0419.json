@@ -1,0 +1,45 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "2224050764871775",
+      "kargo_takip": "461992406583",
+      "dahili_hat": "9795",
+      "aciklama": "Reviewed internally by İpragaz",
+      "tarih": "2026-07-21"
+    },
+    {
+      "siparis_no": "2725812259095666",
+      "kargo_takip": "448237337912",
+      "dahili_hat": "2633",
+      "aciklama": "Reviewed secretariat by Güçlü A.Ş.",
+      "tarih": "2026-11-20"
+    },
+    {
+      "siparis_no": "1101878035869018",
+      "kargo_takip": "074039251999",
+      "dahili_hat": "5125",
+      "aciklama": "Reviewed confidentiality-free by Türk Erdoğan Tic.",
+      "tarih": "2026-08-19"
+    },
+    {
+      "siparis_no": "5295171222764335",
+      "kargo_takip": "722054221626",
+      "dahili_hat": "6251",
+      "aciklama": "Reviewed confidentiality-free by İnönü A.Ş.",
+      "tarih": "2026-10-02"
+    },
+    {
+      "siparis_no": "4963308334447045",
+      "kargo_takip": "878995047020",
+      "dahili_hat": "7130",
+      "aciklama": "Reviewed confidentiality-free by Çamurcuoğlu Şti.",
+      "tarih": "2026-02-20"
+    }
+  ]
+}

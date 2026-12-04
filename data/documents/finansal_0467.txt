@@ -1,0 +1,10 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+
+musteri: Maksur Durdu | kart_no: 5133202351025557 | tutar: 3769.79 | tarih: 2026-04-04
+musteri: Ertün Akçay | kart_no: 5535-4503-6988-8433 | tutar: 6395.96 | tarih: 2026-08-11
+musteri: Öğr. Doğannur Taçnur Mansız | kart_no: 5132-4362-9620-8057 | tutar: 24515.94 | tarih: 2026-12-02
+musteri: Seniha Seblâ Yıldırım Aksu | kart_no: 5431 2441 2907 5968 | tutar: 20095.76 | tarih: 2026-03-24

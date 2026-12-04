@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Karanbay Öcalan | kart_no: 4219 8041 8472 4262 | tutar: 6145.29 | tarih: 2026-07-04
+musteri: Nevgin Dumanlı | kart_no: 5342 8131 9092 4870 | tutar: 5552.30 | tarih: 2026-05-25
+musteri: Abiye Gül Türk | kart_no: 4391-1142-8178-5228 | tutar: 6171.31 | tarih: 2026-03-23

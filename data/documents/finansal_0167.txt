@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Arş. Gör. Günver Sahil Sakarya Korutürk | kart_no: 4877 5803 0468 7505 | tutar: 6426.42 | tarih: 2026-10-21
+musteri: Çev. Akif Muktedir Eraslan | kart_no: 4903 6133 2541 1072 | tutar: 837.75 | tarih: 2026-04-17
+musteri: Mevlüt Bilge | kart_no: 5554-3173-5058-3198 | tutar: 14419.97 | tarih: 2026-01-17
+musteri: Öğr. Ürfettin Zekayi Zengin | kart_no: 4791-1006-5120-7048 | tutar: 20568.55 | tarih: 2026-08-27

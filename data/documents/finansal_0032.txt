@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Enes Yaman | kart_no: 5273-9473-1217-2712 | tutar: 10522.85 | tarih: 2026-06-04
+musteri: Seler Durdali Ertaş Sezer | kart_no: 5218844225831328 | tutar: 16238.03 | tarih: 2026-03-12
+musteri: Fügen Şelâle Tevetoğlu Korutürk | kart_no: 5289 5782 9114 6781 | tutar: 13466.73 | tarih: 2026-09-07
+musteri: Över İlalmış Aksu Hançer | kart_no: 4251778528922684 | tutar: 4118.66 | tarih: 2026-01-13

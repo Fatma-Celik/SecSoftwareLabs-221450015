@@ -1,0 +1,12 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Çev. Ümmühan Ülker Manço | kart_no: 5189 9204 5735 3234 | tutar: 14036.11 | tarih: 2026-10-09
+musteri: Okt. Dilhuş Söyler Akçay Türk | kart_no: 5450 7610 8708 2690 | tutar: 4008.97 | tarih: 2026-01-26
+musteri: Gökçebalan Akar Gülen Mansız | kart_no: 5423601071261583 | tutar: 18343.86 | tarih: 2026-10-25
+musteri: Öğr. Hüsmen Aydınbey Hayrioğlu | kart_no: 5421764846735745 | tutar: 4806.26 | tarih: 2025-12-24
+musteri: Siper Fırat | kart_no: 5122280194425898 | tutar: 23556.85 | tarih: 2026-02-27
+musteri: Gülinaz Yıldırım | kart_no: 5522560629535064 | tutar: 20871.92 | tarih: 2026-01-04

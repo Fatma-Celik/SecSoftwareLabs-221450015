@@ -1,0 +1,22 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Dilara Çamurcuoğlu",
+      "sehir": "Demirchester",
+      "eposta": "dilara.camurcuoglu@sirket.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Aral Türk",
+      "sehir": "West Servinazmouth",
+      "eposta": "",
+      "telefon": "0529 131 20 47"
+    }
+  ]
+}

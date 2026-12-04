@@ -1,0 +1,31 @@
+{
+  "baslik": "Unilever ürün listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Quae Paketi",
+      "sehir": "İnönüside",
+      "stok": "462",
+      "fiyat": "22184.06",
+      "tarih": "2026-03-21"
+    },
+    {
+      "urun": "Soluta Seti",
+      "sehir": "East Dayarfurt",
+      "stok": "196",
+      "fiyat": "1812.11",
+      "tarih": "2026-04-26"
+    },
+    {
+      "urun": "Labore Paketi",
+      "sehir": "Fersanborough",
+      "stok": "200",
+      "fiyat": "5914.90",
+      "tarih": "2026-07-24"
+    }
+  ]
+}

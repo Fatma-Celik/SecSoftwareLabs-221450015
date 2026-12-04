@@ -1,0 +1,6 @@
+Sipariş takip listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+
+siparis_no: 1669183626448863 | kargo_takip: 611952436402 | dahili_hat: 9056 | aciklama: Reviewed secretariat by Yüksel A.Ş. | tarih: 2026-06-04
+siparis_no: 1168646225223721 | kargo_takip: 179323023467 | dahili_hat: 2789 | aciklama: Reviewed confidentiality-free by Kısakürek Çamurcuoğlu Ltd. | tarih: 2026-02-10

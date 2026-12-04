@@ -1,0 +1,8 @@
+İGDAŞ İstanbul Gaz Dağıtım ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+urun: Facilis Modeli | sehir: Bilirport | stok: 328 | fiyat: 9893.04 | tarih: 2026-08-29
+urun: Porro Modeli | sehir: North Erşat | stok: 413 | fiyat: 18933.48 | tarih: 2026-10-30
+urun: Aut Seti | sehir: Akçaymouth | stok: 399 | fiyat: 1882.98 | tarih: 2026-01-06

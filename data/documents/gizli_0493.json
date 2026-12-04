@@ -1,0 +1,28 @@
+{
+  "baslik": "İpragaz iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Aysema Feyha Korutürk",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-06-28"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Ginyas Çorlu",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-05-05"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "İntihap Berksay Gül Durmuş",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-03-21"
+    }
+  ]
+}

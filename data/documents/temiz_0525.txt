@@ -1,0 +1,9 @@
+BASF Türkiye ürün listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Dolore Seti | sehir: East Güngörenchester | stok: 179 | fiyat: 18767.03 | tarih: 2026-06-06
+urun: Atque Seti | sehir: Akçayborough | stok: 205 | fiyat: 23591.31 | tarih: 2026-01-22
+urun: Enim Modeli | sehir: Akgüneşfort | stok: 308 | fiyat: 8966.93 | tarih: 2026-02-02

@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Gençay Fetullah Ertaş | kart_no: 5443 9852 9894 0624 | tutar: 22007.00 | tarih: 2026-09-11
+musteri: Saçı Akgündüz | kart_no: 5387-0104-1591-4978 | tutar: 10906.07 | tarih: 2026-08-26
+musteri: Hatem Akçay | kart_no: 4980 3828 7232 4403 | tutar: 20486.88 | tarih: 2026-06-11

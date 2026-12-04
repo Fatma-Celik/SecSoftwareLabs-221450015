@@ -1,0 +1,52 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "1241904966319316",
+      "kargo_takip": "919058651850",
+      "dahili_hat": "7882",
+      "aciklama": "Reviewed internally by Akçay Yorulmaz Ltd.",
+      "tarih": "2026-04-29"
+    },
+    {
+      "siparis_no": "1657262849877696",
+      "kargo_takip": "531473799650",
+      "dahili_hat": "9098",
+      "aciklama": "Reviewed internally by Kısakürek Tic.",
+      "tarih": "2026-11-27"
+    },
+    {
+      "siparis_no": "2735454948083138",
+      "kargo_takip": "783777014363",
+      "dahili_hat": "6016",
+      "aciklama": "Reviewed confidentiality-free by Arslan Şafak Şti.",
+      "tarih": "2026-08-17"
+    },
+    {
+      "siparis_no": "9578856855744439",
+      "kargo_takip": "351823374989",
+      "dahili_hat": "5636",
+      "aciklama": "Reviewed secretariat by Türk Traktör",
+      "tarih": "2026-02-01"
+    },
+    {
+      "siparis_no": "3435240824008428",
+      "kargo_takip": "109477752047",
+      "dahili_hat": "2869",
+      "aciklama": "Reviewed secretariat by Arslan Ltd.",
+      "tarih": "2025-12-25"
+    },
+    {
+      "siparis_no": "6719022941318690",
+      "kargo_takip": "867749649909",
+      "dahili_hat": "2625",
+      "aciklama": "Reviewed secretariat by Kastamonu Entegre",
+      "tarih": "2026-07-01"
+    }
+  ]
+}

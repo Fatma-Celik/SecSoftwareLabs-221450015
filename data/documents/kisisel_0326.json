@@ -1,0 +1,32 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Akboğa Şama",
+      "sehir": "West Aynilhayatfort",
+      "eposta": "akboga.sama33@kurum.org.tr",
+      "telefon": "0533 846 20 46"
+    },
+    {
+      "ad_soyad": "Alanalp Şama",
+      "sehir": "Lake Gürcüye",
+      "eposta": "alanalp.sama70@ornekmail.com",
+      "telefon": "0511 973 00 30"
+    },
+    {
+      "ad_soyad": "Mansurali Bilir",
+      "sehir": "Hazinefort",
+      "eposta": "mansurali.bilir@sirket.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Oluş Gül",
+      "sehir": "Lake Zevlüde",
+      "eposta": "olus.gul@ornekmail.com",
+      "telefon": "0547-623-15-61"
+    }
+  ]
+}

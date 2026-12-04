@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+siparis_no: 8043416518275537 | kargo_takip: 237333433339 | dahili_hat: 6833 | aciklama: Reviewed secretariat by Yüksel San. | tarih: 2026-08-08
+siparis_no: 1117908075957944 | kargo_takip: 284639208678 | dahili_hat: 1533 | aciklama: Reviewed confidentiality-free by CarrefourSA | tarih: 2025-12-27
+siparis_no: 5627187500369155 | kargo_takip: 942843479552 | dahili_hat: 9171 | aciklama: Reviewed internally by Karadeniz San. | tarih: 2026-07-22
+siparis_no: 3655647292931432 | kargo_takip: 663227026728 | dahili_hat: 9748 | aciklama: Reviewed confidentiality-free by Petrol Ofisi | tarih: 2026-08-05
+siparis_no: 5744890612034712 | kargo_takip: 545588450615 | dahili_hat: 4259 | aciklama: Reviewed confidentiality-free by BASF Türkiye | tarih: 2026-03-06
+siparis_no: 9824558771694721 | kargo_takip: 569961125355 | dahili_hat: 5773 | aciklama: Reviewed confidentiality-free by LC Waikiki Mağazacılık | tarih: 2026-03-26

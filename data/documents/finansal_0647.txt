@@ -1,0 +1,11 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Dr. Sebigül Muarra Alemdar | kart_no: 5155 4592 0559 6752 | tutar: 16300.76 | tarih: 2026-04-06
+musteri: Demirbüken Yorulmaz | kart_no: 5411 3798 3045 7628 | tutar: 8245.41 | tarih: 2026-10-10
+musteri: Öğr. Aysevim Aslan Seven | kart_no: 5511-6089-5897-0155 | tutar: 5551.23 | tarih: 2026-01-18
+musteri: Mutasım Canal Tevetoğlu Hayrioğlu | kart_no: 4336896008347617 | tutar: 22057.64 | tarih: 2026-07-20
+musteri: Havali Durdu Yıldırım | kart_no: 5598-9930-7461-1396 | tutar: 24793.81 | tarih: 2026-03-23
+musteri: Toköz Çetin | kart_no: 5399-2715-6033-8787 | tutar: 22221.45 | tarih: 2026-10-31

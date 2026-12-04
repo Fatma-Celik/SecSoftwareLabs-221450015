@@ -1,0 +1,21 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Yazganalp Seven",
+      "sehir": "Barakbury",
+      "eposta": "",
+      "telefon": "+90 557 342 99 81"
+    },
+    {
+      "ad_soyad": "Okyalaz Yüksel",
+      "sehir": "Mükrümeland",
+      "eposta": "okyalaz.yuksel@posta.com.tr",
+      "telefon": "+90 528 757 69 93"
+    }
+  ]
+}

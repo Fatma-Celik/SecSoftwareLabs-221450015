@@ -1,0 +1,39 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Yadigar Korutürk",
+      "kart_no": "4621 8563 5200 7617",
+      "tutar": "1411.37",
+      "tarih": "2026-06-05"
+    },
+    {
+      "musteri": "Eşref Muvaffak Türk Duran",
+      "kart_no": "5105986856977148",
+      "tutar": "22523.27",
+      "tarih": "2026-02-01"
+    },
+    {
+      "musteri": "Uz. Gülşeref Hayrioğlu Durdu",
+      "kart_no": "5560-8090-1014-6103",
+      "tutar": "7145.76",
+      "tarih": "2025-12-15"
+    },
+    {
+      "musteri": "Balca İhsanoğlu Sezgin",
+      "kart_no": "5178 8881 8930 4614",
+      "tutar": "8015.71",
+      "tarih": "2026-04-22"
+    },
+    {
+      "musteri": "Öğr. Gülşeref Ayşenur Bilir",
+      "kart_no": "5416-8785-1856-9054",
+      "tutar": "1202.84",
+      "tarih": "2026-11-05"
+    }
+  ]
+}

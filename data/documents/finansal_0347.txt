@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Naide İhsanoğlu | kart_no: 5431-1395-0016-8095 | tutar: 9200.10 | tarih: 2026-08-21
+musteri: Öğr. Aybet Şensoy Yaman | kart_no: 5291507628397623 | tutar: 23969.47 | tarih: 2026-06-07
+musteri: Tekbay Ertaş | kart_no: 5144-0777-9462-0728 | tutar: 13262.97 | tarih: 2026-11-14
+musteri: Seyhan Çetin | kart_no: 5329-2508-1776-0295 | tutar: 19769.08 | tarih: 2026-10-15
+musteri: Doç. Azize Yahşi Hançer | kart_no: 5206 8841 3337 3124 | tutar: 11776.91 | tarih: 2026-07-10

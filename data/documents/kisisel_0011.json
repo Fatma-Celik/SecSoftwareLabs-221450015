@@ -1,0 +1,20 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Müfit Erdoğan",
+      "sehir": "Port Tuğrulhanland",
+      "eposta": "",
+      "telefon": "0506-324-22-89"
+    },
+    {
+      "ad_soyad": "Gilman Yüksel",
+      "sehir": "Sümeryafort",
+      "eposta": "gilman.yuksel@ornekmail.com",
+      "telefon": "05386727640"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Sakip Yaman",
+      "kart_no": "5327743487347148",
+      "tutar": "8953.42",
+      "tarih": "2026-09-09"
+    },
+    {
+      "musteri": "Öğr. Sonnur Sezgin Seven",
+      "kart_no": "5281 2236 2316 6581",
+      "tutar": "13674.07",
+      "tarih": "2026-02-14"
+    },
+    {
+      "musteri": "Aytek Tuyuğ Şafak Ergül",
+      "kart_no": "5166-9096-7054-6689",
+      "tutar": "24122.69",
+      "tarih": "2026-05-16"
+    },
+    {
+      "musteri": "Öğr. Ayşenur Canur Yorulmaz",
+      "kart_no": "5437-3467-0656-2724",
+      "tutar": "17552.03",
+      "tarih": "2026-05-08"
+    },
+    {
+      "musteri": "Değer Yüksel",
+      "kart_no": "5399 0162 7204 6537",
+      "tutar": "10760.43",
+      "tarih": "2026-02-15"
+    },
+    {
+      "musteri": "Sadittin Dumanlı",
+      "kart_no": "5346417080531005",
+      "tutar": "6582.02",
+      "tarih": "2026-01-26"
+    }
+  ]
+}

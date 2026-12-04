@@ -1,0 +1,33 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Derkay Yüksel",
+      "sehir": "West Lerze",
+      "eposta": "derkay.yuksel2@sirket.com.tr",
+      "telefon": "+90 521 652 35 02"
+    },
+    {
+      "ad_soyad": "Üzer Dumanlı",
+      "sehir": "Port Ruhugülhaven",
+      "eposta": "uzer.dumanli@posta.com.tr",
+      "telefon": "05407972675"
+    },
+    {
+      "ad_soyad": "Köker Çetin",
+      "sehir": "West Hacile",
+      "eposta": "koker.cetin95@ornekmail.com",
+      "telefon": "0 (528) 667 51 87"
+    },
+    {
+      "ad_soyad": "Halidun Çetin",
+      "sehir": "New Şekim",
+      "eposta": "halidun.cetin@ornekmail.com",
+      "telefon": "0 (548) 112 19 50"
+    }
+  ]
+}

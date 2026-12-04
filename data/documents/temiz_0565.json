@@ -1,0 +1,52 @@
+{
+  "baslik": "Limak Yatırım ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Ullam Seti",
+      "sehir": "New Evcimen",
+      "stok": "51",
+      "fiyat": "17924.39",
+      "tarih": "2026-05-23"
+    },
+    {
+      "urun": "Voluptatem Seti",
+      "sehir": "Arslanberg",
+      "stok": "76",
+      "fiyat": "145.12",
+      "tarih": "2026-02-22"
+    },
+    {
+      "urun": "Esse Seti",
+      "sehir": "Lake Semat",
+      "stok": "274",
+      "fiyat": "21596.70",
+      "tarih": "2025-12-06"
+    },
+    {
+      "urun": "Magni Seti",
+      "sehir": "Lake Galipfurt",
+      "stok": "185",
+      "fiyat": "7784.22",
+      "tarih": "2026-05-17"
+    },
+    {
+      "urun": "Veritatis Seti",
+      "sehir": "North Dalkılıç",
+      "stok": "394",
+      "fiyat": "18078.94",
+      "tarih": "2026-04-20"
+    },
+    {
+      "urun": "Pariatur Seti",
+      "sehir": "North Elöve",
+      "stok": "350",
+      "fiyat": "24010.09",
+      "tarih": "2026-06-21"
+    }
+  ]
+}

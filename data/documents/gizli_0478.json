@@ -1,0 +1,28 @@
+{
+  "baslik": "Yıldırım A.Ş. iç yazışma",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Hekime Karadeniz",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-09-29"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Sadiye Tülin Demir",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-09-13"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Şahmettin Karaca Eraslan",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-08-03"
+    }
+  ]
+}

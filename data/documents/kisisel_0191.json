@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Tarancı Ertaş",
+      "sehir": "Enginizland",
+      "eposta": "taranci.ertas@posta.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Gülağa Sezgin",
+      "sehir": "Çağlarton",
+      "eposta": "gulaga.sezgin@posta.com.tr",
+      "telefon": "05029776293"
+    },
+    {
+      "ad_soyad": "Melihcan Karadeniz",
+      "sehir": "Gazelland",
+      "eposta": "melihcan.karadeniz@posta.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Özgün Yüksel",
+      "sehir": "Özkenthaven",
+      "eposta": "ozgun.yuksel87@kurum.org.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Aytuna Tarhan",
+      "sehir": "Rahmetburgh",
+      "eposta": "aytuna.tarhan68@sirket.com.tr",
+      "telefon": "0 (518) 503 12 16"
+    }
+  ]
+}

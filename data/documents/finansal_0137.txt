@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Nurgil Gülcegün İnönü | kart_no: 5183389888167116 | tutar: 619.61 | tarih: 2026-06-29
+musteri: Öğr. Hadrey Hançer Akdeniz | kart_no: 5245-2798-5240-1326 | tutar: 4714.88 | tarih: 2026-09-03
+musteri: Ümmet Ertaş | kart_no: 5142321611076033 | tutar: 1124.84 | tarih: 2026-11-23

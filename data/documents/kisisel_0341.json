@@ -1,0 +1,46 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Çeviköz Türk",
+      "sehir": "West Kâzime",
+      "eposta": "cevikoz.turk@sirket.com.tr",
+      "telefon": "0 (517) 724 89 07"
+    },
+    {
+      "ad_soyad": "Seyhan Bilge",
+      "sehir": "East Ferzi",
+      "eposta": "seyhan.bilge@ornekmail.com",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Hıfzullah Öcalan",
+      "sehir": "South Tanırport",
+      "eposta": "hifzullah.ocalan28@posta.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Şehreban Öcalan",
+      "sehir": "Arslanburgh",
+      "eposta": "",
+      "telefon": "0544 701 40 90"
+    },
+    {
+      "ad_soyad": "Elöve Akçay",
+      "sehir": "East Abdülahat",
+      "eposta": "elove.akcay19@ornekmail.com",
+      "telefon": "0559 565 67 59"
+    },
+    {
+      "ad_soyad": "Oluş İnönü",
+      "sehir": "Akarmouth",
+      "eposta": "olus.inonu@posta.com.tr",
+      "telefon": "05036042717"
+    }
+  ]
+}

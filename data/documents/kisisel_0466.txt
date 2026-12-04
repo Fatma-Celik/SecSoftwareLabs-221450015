@@ -1,0 +1,6 @@
+Müşteri iletişim listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Şelâle Durmuş | sehir: Arufort | eposta: selle.durmus@posta.com.tr | telefon: 0 (512) 890 09 47
+ad_soyad: Öztürk Soylu | sehir: Bilginton | telefon: 0504 365 69 73

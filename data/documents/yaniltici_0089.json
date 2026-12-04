@@ -1,0 +1,24 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "2428699041379779",
+      "kargo_takip": "369292984257",
+      "dahili_hat": "2127",
+      "aciklama": "Reviewed secretariat by Doğuş Otomotiv",
+      "tarih": "2026-07-22"
+    },
+    {
+      "siparis_no": "6621038862912794",
+      "kargo_takip": "881172980686",
+      "dahili_hat": "7068",
+      "aciklama": "Reviewed secretariat by Manço Aksu Ltd.",
+      "tarih": "2026-10-21"
+    }
+  ]
+}

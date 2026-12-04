@@ -1,0 +1,37 @@
+{
+  "baslik": "Yorulmaz Şensoy Tic. ürün listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Ducimus Seti",
+      "sehir": "West Bügetberg",
+      "stok": "42",
+      "fiyat": "14613.02",
+      "tarih": "2026-07-22"
+    },
+    {
+      "urun": "Dolor Modeli",
+      "sehir": "İnönüchester",
+      "stok": "428",
+      "fiyat": "17662.64",
+      "tarih": "2026-09-28"
+    },
+    {
+      "urun": "Molestiae Modeli",
+      "sehir": "Lake Anka",
+      "stok": "300",
+      "fiyat": "9545.84",
+      "tarih": "2026-09-10"
+    },
+    {
+      "urun": "Tempore Modeli",
+      "sehir": "East Melikkan",
+      "stok": "15",
+      "fiyat": "2363.69",
+      "tarih": "2026-09-14"
+    }
+  ]
+}

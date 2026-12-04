@@ -1,0 +1,8 @@
+Sipariş takip listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 5856154731566391 | kargo_takip: 925511643690 | dahili_hat: 3195 | aciklama: Reviewed confidentiality-free by Akçay San. | tarih: 2026-11-16
+siparis_no: 3772702896660533 | kargo_takip: 281644161019 | dahili_hat: 8566 | aciklama: Reviewed internally by Ülker Ülker A.Ş. | tarih: 2026-05-06

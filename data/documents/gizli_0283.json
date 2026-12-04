@@ -1,0 +1,33 @@
+{
+  "baslik": "Zorlu Enerji iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Yrd. Doç. Bünyamün Uludağ Türk",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-04-21"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Dr. Abdiş Boynak Çorlu",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-03-20"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Nefiye Ülker Gülen",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-05-09"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Rabih Yılmaz",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-09-15"
+    }
+  ]
+}

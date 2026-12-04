@@ -1,0 +1,50 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "5652715598354116",
+      "kargo_takip": "597263475575",
+      "dahili_hat": "3608",
+      "aciklama": "Reviewed secretariat by Ereğli Demir Çelik",
+      "tarih": "2026-11-24"
+    },
+    {
+      "siparis_no": "5013948848826911",
+      "kargo_takip": "119642585626",
+      "dahili_hat": "2697",
+      "aciklama": "Reviewed confidentiality-free by Durmuş Tic.",
+      "tarih": "2026-09-11"
+    },
+    {
+      "siparis_no": "4991537038240733",
+      "kargo_takip": "337320430977",
+      "dahili_hat": "7791",
+      "aciklama": "Reviewed confidentiality-free by Er-Bakır Elektrolitik Bakır",
+      "tarih": "2026-04-17"
+    },
+    {
+      "siparis_no": "8936289696454658",
+      "kargo_takip": "358512538921",
+      "dahili_hat": "9314",
+      "aciklama": "Reviewed confidentiality-free by Alemdar Aslan Ltd.",
+      "tarih": "2026-07-26"
+    },
+    {
+      "siparis_no": "7851935837490796",
+      "kargo_takip": "796120878057",
+      "dahili_hat": "3422",
+      "aciklama": "Reviewed secretariat by Ertaş San.",
+      "tarih": "2026-07-14"
+    },
+    {
+      "siparis_no": "5149409762637485",
+      "kargo_takip": "539862895090",
+      "dahili_hat": "6871",
+      "aciklama": "Reviewed confidentiality-free by Eraslan Ltd.",
+      "tarih": "2026-05-10"
+    }
+  ]
+}

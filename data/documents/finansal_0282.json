@@ -1,0 +1,39 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Rabbiye Mansız Şensoy",
+      "kart_no": "5238 1199 5376 6012",
+      "tutar": "23775.93",
+      "tarih": "2026-06-23"
+    },
+    {
+      "musteri": "Şahinder Açılay Akça",
+      "kart_no": "5248564510173970",
+      "tutar": "19418.55",
+      "tarih": "2026-09-29"
+    },
+    {
+      "musteri": "Dr. Oktüremiş Dumanlı",
+      "kart_no": "5541-7899-6986-0918",
+      "tutar": "21109.12",
+      "tarih": "2025-12-07"
+    },
+    {
+      "musteri": "Şenkal Ülker",
+      "kart_no": "5411-3599-6605-7798",
+      "tutar": "1271.51",
+      "tarih": "2026-11-29"
+    },
+    {
+      "musteri": "Gülhisar Avunç Çetin",
+      "kart_no": "5560 3920 5146 0741",
+      "tutar": "22430.44",
+      "tarih": "2026-07-23"
+    }
+  ]
+}

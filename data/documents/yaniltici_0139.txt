@@ -1,0 +1,7 @@
+Sipariş takip listesi
+
+Stok durumu her hafta güncellenmektedir.
+Raporun güncel hali ekip klasörüne eklendi.
+
+siparis_no: 4011939325012494 | kargo_takip: 528938911908 | dahili_hat: 4555 | aciklama: Reviewed confidentiality-free by Bilir Şama A.Ş. | tarih: 2026-11-26
+siparis_no: 3428013875927128 | kargo_takip: 663836151718 | dahili_hat: 3226 | aciklama: Reviewed internally by Akdeniz Arsoy A.Ş. | tarih: 2026-06-29

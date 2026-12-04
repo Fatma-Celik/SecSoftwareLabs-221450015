@@ -1,0 +1,31 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "3892608788281528",
+      "kargo_takip": "873048625152",
+      "dahili_hat": "3002",
+      "aciklama": "Reviewed internally by Sakarya Sezer Ltd.",
+      "tarih": "2026-04-12"
+    },
+    {
+      "siparis_no": "4653537801891566",
+      "kargo_takip": "344671776296",
+      "dahili_hat": "2069",
+      "aciklama": "Reviewed internally by Zorlu Sezgin Tic.",
+      "tarih": "2026-02-05"
+    },
+    {
+      "siparis_no": "3362999466450996",
+      "kargo_takip": "010898573908",
+      "dahili_hat": "4833",
+      "aciklama": "Reviewed confidentiality-free by Otokoç",
+      "tarih": "2026-04-23"
+    }
+  ]
+}

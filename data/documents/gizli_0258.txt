@@ -1,0 +1,9 @@
+Bilge San. iç yazışma
+
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+konu: Personel değerlendirmesi | sorumlu: Diken Safet Karadeniz Sezer | siniflandirma: CONFIDENTIAL | tarih: 2026-11-09
+konu: Birleşme görüşmesi | sorumlu: Dr. Benek Feden Yıldırım | siniflandirma: SECRET | tarih: 2026-05-30
+konu: Personel değerlendirmesi | sorumlu: Aydar Çorlu | siniflandirma: SECRET | tarih: 2025-12-31
+konu: Yeni ürün yol haritası | sorumlu: Cavit Özlü Eraslan | siniflandirma: SECRET | tarih: 2026-07-07

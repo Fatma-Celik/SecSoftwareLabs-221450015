@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Münezzer Şafak",
+      "sehir": "Lake İncifir",
+      "eposta": "",
+      "telefon": "+90 541 764 89 61"
+    },
+    {
+      "ad_soyad": "Ünlen Yüksel",
+      "sehir": "North Nuralfurt",
+      "eposta": "unlen.yuksel@kurum.org.tr",
+      "telefon": "05447636254"
+    },
+    {
+      "ad_soyad": "Duyguhan Hançer",
+      "sehir": "Lake Çapkan",
+      "eposta": "duyguhan.hancer46@posta.com.tr",
+      "telefon": "0551 899 06 60"
+    },
+    {
+      "ad_soyad": "Yepelek Çetin",
+      "sehir": "Port Belkizefurt",
+      "eposta": "yepelek.cetin@sirket.com.tr",
+      "telefon": "0508 958 77 41"
+    },
+    {
+      "ad_soyad": "Satrettin Şener",
+      "sehir": "Arsoytown",
+      "eposta": "satrettin.sener@sirket.com.tr",
+      "telefon": "0 (509) 871 10 79"
+    }
+  ]
+}

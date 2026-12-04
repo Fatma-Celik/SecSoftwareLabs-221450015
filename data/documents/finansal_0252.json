@@ -1,0 +1,33 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Dr. Arıel Akçay",
+      "kart_no": "5419 3242 6877 4187",
+      "tutar": "21417.44",
+      "tarih": "2026-02-08"
+    },
+    {
+      "musteri": "Karcan Akçasu Şafak Aslan",
+      "kart_no": "5105756398365205",
+      "tutar": "14536.46",
+      "tarih": "2026-07-07"
+    },
+    {
+      "musteri": "Elvan Aksu",
+      "kart_no": "5430-9451-5480-9409",
+      "tutar": "9059.82",
+      "tarih": "2026-07-17"
+    },
+    {
+      "musteri": "Afife Şama",
+      "kart_no": "5360-4409-0797-7277",
+      "tutar": "21268.96",
+      "tarih": "2026-06-02"
+    }
+  ]
+}

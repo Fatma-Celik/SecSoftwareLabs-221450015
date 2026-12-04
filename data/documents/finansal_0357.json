@@ -1,0 +1,33 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Uz. Tarancı Erkinel Çamurcuoğlu",
+      "kart_no": "5315531325936782",
+      "tutar": "7853.54",
+      "tarih": "2026-04-23"
+    },
+    {
+      "musteri": "Gülbiye Sezer Çamurcuoğlu",
+      "kart_no": "5350 0942 1410 5270",
+      "tutar": "20225.67",
+      "tarih": "2026-08-18"
+    },
+    {
+      "musteri": "Mübetcel Ertaş",
+      "kart_no": "4987-8092-7045-2389",
+      "tutar": "18328.98",
+      "tarih": "2026-06-10"
+    },
+    {
+      "musteri": "Annak Güçlü",
+      "kart_no": "5262-2586-6059-8679",
+      "tutar": "14540.35",
+      "tarih": "2026-01-15"
+    }
+  ]
+}

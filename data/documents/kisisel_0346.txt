@@ -1,0 +1,10 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Beray Şener | sehir: Lake Kıvılcımchester | eposta: beray.sener71@posta.com.tr | telefon: 0 (528) 792 18 55
+ad_soyad: İmam Türk | sehir: Verimside | eposta: imam.turk@kurum.org.tr | telefon: 0551-949-27-01
+ad_soyad: Rıfkıye Bilir | sehir: Lake Koşukhanport | eposta: rifkiye.bilir@posta.com.tr | telefon: 0545 685 43 96
+ad_soyad: Otay Çetin | sehir: West Süvarihaven | eposta: otay.cetin35@kurum.org.tr | telefon: 0519-915-98-39
+ad_soyad: Heva Hayrioğlu | sehir: North Varlıkmouth | eposta: heva.hayrioglu@ornekmail.com
+ad_soyad: Ushan Gülen | sehir: Port Hudaventborough | eposta: ushan.gulen@ornekmail.com | telefon: 0546 714 50 49

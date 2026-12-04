@@ -1,0 +1,45 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "4192676492151828",
+      "kargo_takip": "068887189813",
+      "dahili_hat": "2922",
+      "aciklama": "Reviewed secretariat by Yıldırım A.Ş.",
+      "tarih": "2026-02-17"
+    },
+    {
+      "siparis_no": "9208751029321841",
+      "kargo_takip": "118458260340",
+      "dahili_hat": "9510",
+      "aciklama": "Reviewed internally by Güneş Ekspres Havacılık",
+      "tarih": "2026-10-13"
+    },
+    {
+      "siparis_no": "8729758598831037",
+      "kargo_takip": "324329839542",
+      "dahili_hat": "7914",
+      "aciklama": "Reviewed secretariat by Çorlu Tic.",
+      "tarih": "2026-01-19"
+    },
+    {
+      "siparis_no": "8446267146283142",
+      "kargo_takip": "598926256609",
+      "dahili_hat": "5055",
+      "aciklama": "Reviewed secretariat by Akça San.",
+      "tarih": "2025-12-22"
+    },
+    {
+      "siparis_no": "4181861515542347",
+      "kargo_takip": "163611284971",
+      "dahili_hat": "9666",
+      "aciklama": "Reviewed internally by İhsanoğlu Şti.",
+      "tarih": "2026-05-20"
+    }
+  ]
+}

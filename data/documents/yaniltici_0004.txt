@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 6916697848018458 | kargo_takip: 462704828148 | dahili_hat: 4258 | aciklama: Reviewed secretariat by Kısakürek Aslan Şti. | tarih: 2026-02-26
+siparis_no: 5288095701543039 | kargo_takip: 171822782489 | dahili_hat: 7932 | aciklama: Reviewed secretariat by Limak İnşaat | tarih: 2026-10-26
+siparis_no: 8346578713315091 | kargo_takip: 393010310518 | dahili_hat: 4899 | aciklama: Reviewed internally by Bilgin A.Ş. | tarih: 2026-10-11

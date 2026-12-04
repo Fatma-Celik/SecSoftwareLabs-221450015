@@ -1,0 +1,10 @@
+Müşteri iletişim listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+ad_soyad: Umutcan Ergül | sehir: East Feremezshire | eposta: umutcan.ergul52@ornekmail.com | telefon: 0552-316-93-02
+ad_soyad: Sevican Gülen | sehir: East Rengültown | eposta: sevican.gulen92@ornekmail.com | telefon: 0554 889 68 79
+ad_soyad: Cercis Korutürk | sehir: South Şahat | eposta: cercis.koruturk14@ornekmail.com | telefon: 0506-554-48-15
+ad_soyad: Ayçan Şama | sehir: West Taşar | eposta: aycan.sama@posta.com.tr | telefon: 0550 408 53 84

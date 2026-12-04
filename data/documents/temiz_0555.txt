@@ -1,0 +1,8 @@
+Demirel Ltd. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Numquam Modeli | sehir: New Dilhuş | stok: 449 | fiyat: 4962.43 | tarih: 2026-05-07
+urun: Similique Modeli | sehir: West Şükrifort | stok: 6 | fiyat: 2140.82 | tarih: 2026-08-15
+urun: Voluptates Modeli | sehir: Lake Öktürkport | stok: 200 | fiyat: 20548.04 | tarih: 2026-07-26

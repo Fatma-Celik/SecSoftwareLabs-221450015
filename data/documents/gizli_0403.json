@@ -1,0 +1,20 @@
+{
+  "baslik": "Vestel Beyaz Eşya iç yazışma",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Öğr. Merim Özlem Yaman Akçay",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-10-05"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Gilman Jaruthip Bilgin",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-06-09"
+    }
+  ]
+}

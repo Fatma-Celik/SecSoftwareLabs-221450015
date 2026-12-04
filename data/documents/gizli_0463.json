@@ -1,0 +1,21 @@
+{
+  "baslik": "Sezer Gülen Şti. iç yazışma",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Çev. Şüküfe Arsoy Sezer",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-08-21"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Menişan Çorlu Yaman",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-01-24"
+    }
+  ]
+}

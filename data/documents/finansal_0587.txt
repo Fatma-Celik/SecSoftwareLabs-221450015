@@ -1,0 +1,7 @@
+Ödeme kayıtları
+
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Sırriye Bilay İnönü | kart_no: 5159-4410-2387-3510 | tutar: 24551.87 | tarih: 2026-05-18
+musteri: Yrd. Doç. Birgit Yurtgüven Zorlu | kart_no: 5566-4774-1313-5182 | tutar: 6207.01 | tarih: 2026-02-13

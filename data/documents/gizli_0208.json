@@ -1,0 +1,32 @@
+{
+  "baslik": "Eraslan Bilgin Tic. iç yazışma",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Binbaşar Çağa Sezer",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-08-19"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Atilhan Türkmen Ergül Sezgin",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-07-01"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Prof. İnsaf Halenur Durmuş",
+      "siniflandirma": "SECRET",
+      "tarih": "2025-12-26"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Yasemen Seven Duran",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-08-26"
+    }
+  ]
+}

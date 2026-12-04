@@ -1,0 +1,43 @@
+{
+  "baslik": "RC Rönesans İnşaat ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Facilis Seti",
+      "sehir": "Durdustad",
+      "stok": "38",
+      "fiyat": "8285.90",
+      "tarih": "2026-07-28"
+    },
+    {
+      "urun": "Harum Modeli",
+      "sehir": "İnönüborough",
+      "stok": "342",
+      "fiyat": "10260.26",
+      "tarih": "2026-05-12"
+    },
+    {
+      "urun": "Quod Modeli",
+      "sehir": "Akçaystad",
+      "stok": "313",
+      "fiyat": "19513.08",
+      "tarih": "2026-07-08"
+    },
+    {
+      "urun": "Quos Seti",
+      "sehir": "Eraslanport",
+      "stok": "386",
+      "fiyat": "13497.17",
+      "tarih": "2026-07-15"
+    },
+    {
+      "urun": "Laborum Seti",
+      "sehir": "Korutürkberg",
+      "stok": "246",
+      "fiyat": "5301.97",
+      "tarih": "2026-10-31"
+    }
+  ]
+}

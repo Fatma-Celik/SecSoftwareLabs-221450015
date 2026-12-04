@@ -1,0 +1,20 @@
+{
+  "baslik": "Akçay Tic. iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Dincer Zengin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-27"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Berrin Hançer Aksu",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-07-10"
+    }
+  ]
+}

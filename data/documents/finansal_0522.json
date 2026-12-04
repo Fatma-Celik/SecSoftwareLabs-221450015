@@ -1,0 +1,33 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Sencar Çetin",
+      "kart_no": "5134-2864-4976-0241",
+      "tutar": "16827.55",
+      "tarih": "2025-12-15"
+    },
+    {
+      "musteri": "Birsen Akça",
+      "kart_no": "5334-2095-3677-3495",
+      "tutar": "20922.80",
+      "tarih": "2026-04-10"
+    },
+    {
+      "musteri": "Nurser Bilir Akça",
+      "kart_no": "5229-7356-1526-6553",
+      "tutar": "2223.34",
+      "tarih": "2026-05-03"
+    },
+    {
+      "musteri": "Sabih Kısakürek",
+      "kart_no": "5362 5380 9664 1477",
+      "tutar": "7231.31",
+      "tarih": "2026-02-14"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "8567285021553835",
+      "kargo_takip": "775582126264",
+      "dahili_hat": "4564",
+      "aciklama": "Reviewed confidentiality-free by Netlog Lojistik Hizmetleri",
+      "tarih": "2026-11-05"
+    },
+    {
+      "siparis_no": "5678446078907513",
+      "kargo_takip": "981775512944",
+      "dahili_hat": "2572",
+      "aciklama": "Reviewed internally by Oyak Renault",
+      "tarih": "2026-09-09"
+    },
+    {
+      "siparis_no": "9253164982838598",
+      "kargo_takip": "477656590705",
+      "dahili_hat": "6343",
+      "aciklama": "Reviewed internally by Honda Türkiye",
+      "tarih": "2026-04-30"
+    }
+  ]
+}

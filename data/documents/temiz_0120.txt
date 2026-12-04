@@ -1,0 +1,12 @@
+Bilir Akar Şti. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Perspiciatis Seti | sehir: East Sağıt | stok: 336 | fiyat: 9610.94 | tarih: 2026-07-07
+urun: In Modeli | sehir: West Seyfullah | stok: 13 | fiyat: 9448.62 | tarih: 2026-09-02
+urun: Eos Seti | sehir: Hayrioğlufort | stok: 64 | fiyat: 16617.09 | tarih: 2026-04-17
+urun: Ratione Paketi | sehir: Sevindikville | stok: 129 | fiyat: 4393.78 | tarih: 2026-07-13
+urun: Veritatis Paketi | sehir: Akçayfurt | stok: 140 | fiyat: 8469.01 | tarih: 2026-10-16
+urun: Laborum Modeli | sehir: West Atgun | stok: 57 | fiyat: 19836.22 | tarih: 2026-03-24
+urun: Beatae Modeli | sehir: Arıpınarview | stok: 378 | fiyat: 5002.84 | tarih: 2026-09-19

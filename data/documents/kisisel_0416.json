@@ -1,0 +1,34 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Karataş Çetin",
+      "sehir": "South Basriyeland",
+      "eposta": "karatas.cetin5@sirket.com.tr",
+      "telefon": "0 (520) 258 29 68"
+    },
+    {
+      "ad_soyad": "Elhan Alemdar",
+      "sehir": "North Cihan",
+      "eposta": "",
+      "telefon": "0 (549) 387 54 50"
+    },
+    {
+      "ad_soyad": "Vedat Hançer",
+      "sehir": "Ezgütekinmouth",
+      "eposta": "vedat.hancer@posta.com.tr",
+      "telefon": "0518 256 79 29"
+    },
+    {
+      "ad_soyad": "Naide Fırat",
+      "sehir": "Hayretport",
+      "eposta": "naide.firat52@ornekmail.com",
+      "telefon": "0 (503) 122 28 25"
+    }
+  ]
+}

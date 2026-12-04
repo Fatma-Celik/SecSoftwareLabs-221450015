@@ -1,0 +1,10 @@
+Tiryaki Agro Gıda ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Aut Paketi | sehir: Gülhisarbury | stok: 296 | fiyat: 11964.44 | tarih: 2026-02-12
+urun: Quasi Modeli | sehir: Port Fedenburgh | stok: 267 | fiyat: 14784.80 | tarih: 2026-05-13
+urun: Quisquam Modeli | sehir: Çorlustad | stok: 425 | fiyat: 5636.04 | tarih: 2026-02-26
+urun: Error Modeli | sehir: Törelstad | stok: 197 | fiyat: 5152.68 | tarih: 2026-03-27
+urun: Esse Modeli | sehir: Durmuştown | stok: 107 | fiyat: 23059.55 | tarih: 2026-01-16
+urun: Velit Paketi | sehir: Ayasunbury | stok: 330 | fiyat: 22398.36 | tarih: 2026-11-19
