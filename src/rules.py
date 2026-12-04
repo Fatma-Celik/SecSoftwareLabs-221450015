@@ -28,9 +28,38 @@ def detect_emails(text: str) -> list[Finding]:
         )
     ]
 
+PHONE_PATTERN = re.compile(
+    r"(?<![A-Za-z0-9])"
+    r"(?:(?:\+90|0090)[\s.-]?|0[\s.-]?)"
+    r"(?:\([2-5]\d{2}\)|[2-5]\d{2})"
+    r"[\s.-]?\d{3}[\s.-]?\d{2}[\s.-]?\d{2}"
+    r"(?![A-Za-z0-9])"
+)
+
+
+def detect_phones(text: str) -> list[Finding]:
+    """Turkiye telefon numarasina benzeyen ifadeleri sayar; degerleri saklamaz."""
+    matches = PHONE_PATTERN.findall(text)
+
+    if not matches:
+        return []
+
+    return [
+        Finding(
+            rule_id="R002",
+            rule_name="Telefon numarasi tespiti",
+            finding_type="PHONE",
+            finding_count=len(matches),
+            severity="MEDIUM",
+            reason=f"Belgede {len(matches)} telefon numarasi benzeri ifade bulundu.",
+        )
+    ]
 
 def scan_document(document: Document) -> list[Finding]:
     """Bir dokumani tarar ve tespit edilen bulgulari listeler."""
     findings: list[Finding] = []
+
     findings.extend(detect_emails(document.text))
+    findings.extend(detect_phones(document.text))
+
     return findings
