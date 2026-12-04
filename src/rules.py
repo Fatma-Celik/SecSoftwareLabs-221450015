@@ -115,7 +115,33 @@ def detect_card_like(text: str) -> list[Finding]:
         )
     ]
 
+SECRET_KEYWORD_PATTERN = re.compile(
+    r"\b(?:SECRET|CONFIDENTIAL|INTERNAL)\b",
+    re.IGNORECASE
+)
 
+
+def detect_secret_keywords(text: str) -> list[Finding]:
+    """Dokumandaki gizlilik anahtar kelimelerini tespit eder."""
+
+    matches = SECRET_KEYWORD_PATTERN.findall(text)
+
+    if not matches:
+        return []
+
+    return [
+        Finding(
+            rule_id="R004",
+            rule_name="Gizlilik anahtar kelimesi tespiti",
+            finding_type="SECRET_KEYWORD",
+            finding_count=len(matches),
+            severity="MEDIUM",
+            reason=(
+                f"Belgede {len(matches)} gizlilik "
+                "anahtar kelimesi bulundu."
+            ),
+        )
+    ]
 def scan_document(document: Document) -> list[Finding]:
     """Dokumandaki hassas veri turlerini tespit eder."""
 
@@ -124,5 +150,6 @@ def scan_document(document: Document) -> list[Finding]:
     findings.extend(detect_emails(document.text))
     findings.extend(detect_phones(document.text))
     findings.extend(detect_card_like(document.text))
+    findings.extend(detect_secret_keywords(document.text))
 
     return findings

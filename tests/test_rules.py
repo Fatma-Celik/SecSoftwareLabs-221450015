@@ -7,6 +7,7 @@ from src.rules import (
     detect_card_like,
     passes_luhn,
     scan_document,
+    detect_secret_keywords,
 )
 
 
@@ -180,6 +181,55 @@ def test_dokumanda_email_telefon_ve_kart_ayri_bulunur():
 
     assert {f.finding_type for f in findings} == {
         "EMAIL", "PHONE", "CARD_LIKE"
+    }
+
+    assert all(f.finding_count == 1 for f in findings)
+def test_gizlilik_kelimeleri_buyuk_kucuk_harf_farketmez():
+    text = "SECRET confidential Internal"
+
+    findings = detect_secret_keywords(text)
+
+    assert len(findings) == 1
+    assert findings[0].rule_id == "R004"
+    assert findings[0].finding_type == "SECRET_KEYWORD"
+    assert findings[0].finding_count == 3
+    assert findings[0].severity == "MEDIUM"
+
+
+def test_kelime_icindeki_ifadeler_yanlis_eslesmez():
+    text = "secretary confidentially internalization"
+
+    assert detect_secret_keywords(text) == []
+
+
+def test_gizlilik_kelimesi_olmayan_belge():
+    text = "Bu belge normal bir bilgilendirme metnidir."
+
+    assert detect_secret_keywords(text) == []
+
+
+def test_dort_kural_ayni_dokumanda_calisir():
+    text = (
+        "E-posta: test@example.com\n"
+        "Telefon: 0532 123 45 67\n"
+        "Sentetik kart benzeri sayi: 9999123400000000\n"
+        "Belge: CONFIDENTIAL"
+    )
+
+    document = Document(
+        filename="ornek.txt",
+        file_type=".txt",
+        text=text,
+        size=len(text.encode("utf-8")),
+    )
+
+    findings = scan_document(document)
+
+    assert {f.finding_type for f in findings} == {
+        "EMAIL",
+        "PHONE",
+        "CARD_LIKE",
+        "SECRET_KEYWORD",
     }
 
     assert all(f.finding_count == 1 for f in findings)
