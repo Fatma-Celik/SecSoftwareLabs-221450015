@@ -90,6 +90,25 @@ def passes_luhn(digits: str) -> bool:
     return total % 10 == 0
 
 
+def analyze_card_candidates(text: str) -> dict[str, int]:
+    """Luhn kontrolu oncesi ve sonrasi aday sayilarini hesaplar.
+
+    Ham kart benzeri numaralari dondurmez.
+    """
+    candidates = list(CARD_CANDIDATE_PATTERN.finditer(text))
+
+    accepted = sum(
+        passes_luhn(re.sub(r"[ -]", "", match.group()))
+        for match in candidates
+    )
+
+    return {
+        "candidate_count": len(candidates),
+        "accepted_count": accepted,
+        "rejected_count": len(candidates) - accepted,
+    }
+
+
 def detect_card_like(text: str) -> list[Finding]:
     """Kart benzeri sayilari sayar; tam numaralari saklamaz."""
 

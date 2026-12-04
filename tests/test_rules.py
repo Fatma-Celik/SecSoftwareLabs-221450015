@@ -12,6 +12,7 @@ from src.rules import (
     mask_card_number,
     mask_phone_number,
     mask_sensitive_text,
+    analyze_card_candidates,
 )
 
 
@@ -272,4 +273,59 @@ def test_hassas_verilerin_metinde_maskelenmesi():
     assert "a***@example.com" in result
     assert "*** *** 4567" in result
     assert "**** **** **** 0000" in result
+
+
+def test_siparis_numarasinda_luhn_once_sonra_farki():
+    result = analyze_card_candidates(
+        "Siparis no: 1234567890123456"
+    )
+
+    assert result == {
+        "candidate_count": 1,
+        "accepted_count": 0,
+        "rejected_count": 1,
+    }
+
+    assert detect_card_like(
+        "Siparis no: 1234567890123456"
+    ) == []
+
+
+def test_iyilestirme_kart_benzeri_sentetik_ornegi_korur():
+    text = f"Sentetik kart adayi: {SYNTHETIC_CARD_LIKE}"
+
+    assert analyze_card_candidates(text) == {
+        "candidate_count": 1,
+        "accepted_count": 1,
+        "rejected_count": 0,
+    }
+
+    assert detect_card_like(text)[0].finding_count == 1
+
+
+def test_birden_cok_aday_icin_oncesi_sonrasi_sayilari():
+    text = (
+        f"Siparis: 1234567890123456; "
+        f"Sentetik: {SYNTHETIC_CARD_LIKE}"
+    )
+
+    assert analyze_card_candidates(text) == {
+        "candidate_count": 2,
+        "accepted_count": 1,
+        "rejected_count": 1,
+    }
+
+    assert detect_card_like(text)[0].finding_count == 1
+
+
+def test_luhn_gecmeyen_aday_bulgu_degil_ama_maskelenir():
+    text = "Siparis: 1234567890123456"
+
+    assert detect_card_like(text) == []
+
+    masked = mask_sensitive_text(text)
+
+    assert "1234567890123456" not in masked
+    assert "**** **** **** 3456" in masked
+
 
