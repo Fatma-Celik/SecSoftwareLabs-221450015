@@ -1,7 +1,13 @@
 """Hassas veri tespit motorunun birim testleri."""
 
 from src.models import Document
-from src.rules import detect_emails, detect_phones, scan_document
+from src.rules import (
+    detect_emails,
+    detect_phones,
+    detect_card_like,
+    passes_luhn,
+    scan_document,
+)
 
 
 def test_email_kurali_iki_adresi_bulur_ve_ham_degeri_saklamaz():
@@ -86,3 +92,94 @@ def test_dokumanda_email_ve_telefon_ayri_bulgu_olur():
         "EMAIL", "PHONE"
     }
     assert all(finding.finding_count == 1 for finding in findings)
+
+
+# Yalnizca test icin uretilmis sentetik sayidir.
+SYNTHETIC_CARD_LIKE = "9999123400000000"
+
+
+def test_luhn_dogrulama():
+    assert passes_luhn(SYNTHETIC_CARD_LIKE)
+    assert not passes_luhn("1234567890123456")
+    assert not passes_luhn("0000000000000000")
+    assert not passes_luhn("123456789012")
+
+
+def test_kart_benzeri_sayiyi_bulur_ve_ham_degeri_dondurmez():
+    result = detect_card_like(
+        f"Sentetik numara: {SYNTHETIC_CARD_LIKE}"
+    )
+
+    assert len(result) == 1
+    finding = result[0]
+
+    assert finding.rule_id == "R003"
+    assert finding.finding_type == "CARD_LIKE"
+    assert finding.finding_count == 1
+    assert finding.severity == "HIGH"
+    assert SYNTHETIC_CARD_LIKE not in finding.reason
+
+
+def test_kart_benzeri_sayinin_bosluklu_ve_tireli_bicimleri():
+    number = SYNTHETIC_CARD_LIKE
+
+    spaced = " ".join(
+        number[i:i+4] for i in range(0, 16, 4)
+    )
+    dashed = "-".join(
+        number[i:i+4] for i in range(0, 16, 4)
+    )
+
+    result = detect_card_like(
+        f"Ilk: {spaced}; ikinci: {dashed}"
+    )
+
+    assert len(result) == 1
+    assert result[0].finding_count == 2
+
+
+def test_siparis_numarasi_icin_yanlis_pozitif_azalir():
+    import re
+
+    text = "Siparis numarasi: 1234567890123456"
+
+    # Ilkel kural yanlis pozitif olusturur.
+    assert len(re.findall(
+        r"(?<![0-9])[0-9]{16}(?![0-9])", text
+    )) == 1
+
+    # Iyilestirilmis kural bunu eler.
+    assert detect_card_like(text) == []
+
+
+def test_uzun_numaranin_alt_parcasi_eslesmez():
+    assert detect_card_like(
+        "Ornek: 99991234000000001234"
+    ) == []
+
+    assert detect_card_like(
+        "Ornek: 9999 1234 0000 0000 0000"
+    ) == []
+
+
+def test_dokumanda_email_telefon_ve_kart_ayri_bulunur():
+    text = (
+        "E-posta: kisi@example.com; "
+        "Telefon: 0532 123 45 67; "
+        f"Sentetik numara: {SYNTHETIC_CARD_LIKE}"
+    )
+
+    document = Document(
+        filename="uc_bulgu.txt",
+        file_type=".txt",
+        text=text,
+        size=len(text.encode("utf-8")),
+    )
+
+    findings = scan_document(document)
+
+    assert {f.finding_type for f in findings} == {
+        "EMAIL", "PHONE", "CARD_LIKE"
+    }
+
+    assert all(f.finding_count == 1 for f in findings)

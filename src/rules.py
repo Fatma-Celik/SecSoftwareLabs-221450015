@@ -55,11 +55,74 @@ def detect_phones(text: str) -> list[Finding]:
         )
     ]
 
+# Kart benzeri sayilari bulan regex.
+# 13-19 haneli sayilari ve 16 haneli bosluklu/tireli bicimleri arar.
+CARD_CANDIDATE_PATTERN = re.compile(
+    r"(?<![A-Za-z0-9_-])(?<![0-9][ -])"
+    r"(?:[0-9]{13,19}|[0-9]{4}(?:[ -][0-9]{4}){3})"
+    r"(?![A-Za-z0-9_-]|[ -][0-9])"
+)
+
+
+def passes_luhn(digits: str) -> bool:
+    """Sayinin Luhn kontrolunu gecip gecmedigini belirler."""
+
+    if not (13 <= len(digits) <= 19
+            and digits.isascii() and digits.isdigit()):
+        return False
+
+    # Tum basamaklari ayni olan anlamsiz sayilari ele.
+    if len(set(digits)) == 1:
+        return False
+
+    total = 0
+
+    for index, char in enumerate(reversed(digits)):
+        digit = int(char)
+
+        if index % 2 == 1:
+            digit *= 2
+            if digit > 9:
+                digit -= 9
+
+        total += digit
+
+    return total % 10 == 0
+
+
+def detect_card_like(text: str) -> list[Finding]:
+    """Kart benzeri sayilari sayar; tam numaralari saklamaz."""
+
+    count = 0
+
+    for match in CARD_CANDIDATE_PATTERN.finditer(text):
+        digits = re.sub(r"[ -]", "", match.group())
+
+        if passes_luhn(digits):
+            count += 1
+
+    if count == 0:
+        return []
+
+    return [
+        Finding(
+            rule_id="R003",
+            rule_name="Kart benzeri sayi tespiti",
+            finding_type="CARD_LIKE",
+            finding_count=count,
+            severity="HIGH",
+            reason=f"Belgede {count} kart numarasi benzeri sayi bulundu.",
+        )
+    ]
+
+
 def scan_document(document: Document) -> list[Finding]:
-    """Bir dokumani tarar ve tespit edilen bulgulari listeler."""
+    """Dokumandaki hassas veri turlerini tespit eder."""
+
     findings: list[Finding] = []
 
     findings.extend(detect_emails(document.text))
     findings.extend(detect_phones(document.text))
+    findings.extend(detect_card_like(document.text))
 
     return findings
