@@ -1,0 +1,12 @@
+Kastamonu Entegre ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Tempore Paketi | sehir: Vargınfort | stok: 330 | fiyat: 10663.50 | tarih: 2026-06-30
+urun: Eum Seti | sehir: South Tanırstad | stok: 167 | fiyat: 20139.97 | tarih: 2026-05-12
+urun: Facilis Seti | sehir: West Afer | stok: 329 | fiyat: 9320.41 | tarih: 2025-12-03
+urun: Quasi Modeli | sehir: West Server | stok: 387 | fiyat: 18679.05 | tarih: 2026-06-03
+urun: Quibusdam Modeli | sehir: Lake Elamiyefort | stok: 28 | fiyat: 23733.91 | tarih: 2026-03-29
+urun: Accusamus Modeli | sehir: Sezginport | stok: 67 | fiyat: 16325.08 | tarih: 2026-07-22
+urun: Eveniet Seti | sehir: New Çakırcaborough | stok: 71 | fiyat: 5016.13 | tarih: 2026-05-11
+urun: Ratione Modeli | sehir: Gülenbury | stok: 83 | fiyat: 23441.30 | tarih: 2026-02-04

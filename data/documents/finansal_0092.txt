@@ -1,0 +1,10 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Okt. Arziye Ruhide Yorulmaz Gülen | kart_no: 5358902601279619 | tutar: 8670.28 | tarih: 2026-06-15
+musteri: Hatin Nüdret Çorlu Arsoy | kart_no: 5219066984902772 | tutar: 6659.84 | tarih: 2026-02-28
+musteri: Gümüştekin İhsanoğlu | kart_no: 5443098839205307 | tutar: 2895.35 | tarih: 2026-01-10
+musteri: Eşim Yaman | kart_no: 5356 6938 0118 4897 | tutar: 11436.35 | tarih: 2025-12-17
+musteri: Solma Ervaniye İnönü | kart_no: 5193-7690-4268-1813 | tutar: 9692.43 | tarih: 2026-09-03
+musteri: Öğr. Şöhret Yılmaz Akçay | kart_no: 4848947697357796 | tutar: 15843.14 | tarih: 2026-01-02

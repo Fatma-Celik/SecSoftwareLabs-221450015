@@ -1,0 +1,8 @@
+Müşteri iletişim listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Taygan Zengin | sehir: New Ünsever | telefon: +90 556 953 61 84
+ad_soyad: Uğur Ertaş | sehir: Kuddusitown | telefon: 0 (504) 146 72 69
+ad_soyad: Ferat Dumanlı | sehir: Port Öztekbury | eposta: ferat.dumanli10@kurum.org.tr | telefon: 0510 175 32 69
+ad_soyad: Gülhisar Şama | sehir: Ertaşmouth | eposta: gulhisar.sama37@ornekmail.com | telefon: +90 504 771 20 04

@@ -1,0 +1,13 @@
+Demir A.Ş. ürün listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+urun: Nobis Seti | sehir: West Binayberg | stok: 234 | fiyat: 13737.03 | tarih: 2026-01-19
+urun: Voluptate Modeli | sehir: Tuyuğhaven | stok: 226 | fiyat: 5748.95 | tarih: 2026-05-12
+urun: Qui Seti | sehir: Lake Lutfi | stok: 158 | fiyat: 18454.92 | tarih: 2026-07-28
+urun: Aspernatur Seti | sehir: New Şefiyehaven | stok: 266 | fiyat: 19931.28 | tarih: 2026-01-06
+urun: Perspiciatis Paketi | sehir: Şinasimouth | stok: 343 | fiyat: 21760.77 | tarih: 2026-03-13
+urun: Qui Paketi | sehir: Erksoyshire | stok: 332 | fiyat: 8044.66 | tarih: 2026-06-13
+urun: Quasi Seti | sehir: Soyluburgh | stok: 336 | fiyat: 18437.96 | tarih: 2026-11-11
+urun: Similique Seti | sehir: Lake Sezginbaş | stok: 428 | fiyat: 9379.00 | tarih: 2026-02-16

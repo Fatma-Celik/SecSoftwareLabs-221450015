@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+siparis_no: 4649111109617981 | kargo_takip: 789046337861 | dahili_hat: 4204 | aciklama: Reviewed internally by Gediz Elektrik Perakende Satış | tarih: 2025-12-14
+siparis_no: 1576605384444633 | kargo_takip: 600025895529 | dahili_hat: 8045 | aciklama: Reviewed secretariat by Akar Ltd. | tarih: 2026-10-24
+siparis_no: 8639609626265828 | kargo_takip: 312819648253 | dahili_hat: 2527 | aciklama: Reviewed secretariat by Yüksel A.Ş. | tarih: 2026-05-29
+siparis_no: 0609209819602751 | kargo_takip: 334383640412 | dahili_hat: 1379 | aciklama: Reviewed confidentiality-free by Çamurcuoğlu Tic. | tarih: 2026-09-02
+siparis_no: 9117911244211754 | kargo_takip: 617061713665 | dahili_hat: 8387 | aciklama: Reviewed secretariat by Aslan Tic. | tarih: 2026-10-18

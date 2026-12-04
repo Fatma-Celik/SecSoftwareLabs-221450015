@@ -1,0 +1,66 @@
+{
+  "baslik": "Ereğli Demir Çelik ürün listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Minus Paketi",
+      "sehir": "İsraberg",
+      "stok": "5",
+      "fiyat": "12235.07",
+      "tarih": "2026-03-10"
+    },
+    {
+      "urun": "Animi Modeli",
+      "sehir": "Demirelmouth",
+      "stok": "403",
+      "fiyat": "448.14",
+      "tarih": "2026-07-08"
+    },
+    {
+      "urun": "Impedit Modeli",
+      "sehir": "Akarshire",
+      "stok": "340",
+      "fiyat": "8762.74",
+      "tarih": "2026-02-13"
+    },
+    {
+      "urun": "Quisquam Modeli",
+      "sehir": "Topuzmouth",
+      "stok": "4",
+      "fiyat": "9989.17",
+      "tarih": "2026-03-19"
+    },
+    {
+      "urun": "Sapiente Paketi",
+      "sehir": "North Gülsiye",
+      "stok": "471",
+      "fiyat": "8034.61",
+      "tarih": "2026-02-01"
+    },
+    {
+      "urun": "Odio Seti",
+      "sehir": "Resulcanside",
+      "stok": "96",
+      "fiyat": "21809.60",
+      "tarih": "2026-04-24"
+    },
+    {
+      "urun": "Odit Paketi",
+      "sehir": "Port Sabihehaven",
+      "stok": "245",
+      "fiyat": "7066.12",
+      "tarih": "2026-04-29"
+    },
+    {
+      "urun": "Ea Seti",
+      "sehir": "New Yurdanurbury",
+      "stok": "198",
+      "fiyat": "18171.81",
+      "tarih": "2026-04-06"
+    }
+  ]
+}

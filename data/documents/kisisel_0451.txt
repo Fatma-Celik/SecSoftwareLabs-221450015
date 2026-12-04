@@ -1,0 +1,10 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Nayil Güçlü | sehir: Neribanton | eposta: nayil.guclu34@sirket.com.tr | telefon: 0 (544) 253 02 24
+ad_soyad: Abdülkerim Eraslan | sehir: Hançerfurt | telefon: +90 505 308 41 97
+ad_soyad: Sırriye Arsoy | sehir: New Atasagun | eposta: sirriye.arsoy@kurum.org.tr | telefon: 0549-711-32-36
+ad_soyad: Merim Akçay | sehir: Hanedanhaven | telefon: 0536 552 18 91
+ad_soyad: Elifnur İhsanoğlu | sehir: Beyhatunberg | eposta: elifnur.ihsanoglu@sirket.com.tr
+ad_soyad: Cebesoy Hayrioğlu | sehir: Mançoview | eposta: cebesoy.hayrioglu@ornekmail.com | telefon: 05127682865

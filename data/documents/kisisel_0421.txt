@@ -1,0 +1,8 @@
+Müşteri iletişim listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Nuretdin Zorlu | sehir: North Melûltown | eposta: nuretdin.zorlu58@kurum.org.tr | telefon: 0512 467 72 19
+ad_soyad: Gülsalın Bilir | sehir: West Hayali | eposta: gulsalin.bilir@sirket.com.tr | telefon: 0 (519) 237 03 83
+ad_soyad: Günver Yılmaz | sehir: East Fatmanurfort | eposta: gunver.yilmaz@posta.com.tr | telefon: +90 501 430 98 52
+ad_soyad: Yümun Sezer | sehir: South Tanses | eposta: yumun.sezer@sirket.com.tr | telefon: +90 559 511 29 55

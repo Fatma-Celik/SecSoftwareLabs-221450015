@@ -1,0 +1,43 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "8154185899002777",
+      "kargo_takip": "910845078604",
+      "dahili_hat": "4869",
+      "aciklama": "Reviewed internally by Aytemiz Akaryakıt Dağıtım",
+      "tarih": "2026-01-20"
+    },
+    {
+      "siparis_no": "6605033746983307",
+      "kargo_takip": "773067182226",
+      "dahili_hat": "7722",
+      "aciklama": "Reviewed internally by İnönü A.Ş.",
+      "tarih": "2026-05-26"
+    },
+    {
+      "siparis_no": "9419087886538598",
+      "kargo_takip": "673963428987",
+      "dahili_hat": "7550",
+      "aciklama": "Reviewed secretariat by Durdu Korutürk A.Ş.",
+      "tarih": "2026-05-27"
+    },
+    {
+      "siparis_no": "5504922170486189",
+      "kargo_takip": "706632016290",
+      "dahili_hat": "8775",
+      "aciklama": "Reviewed secretariat by Yüksel Sezgin Şti.",
+      "tarih": "2026-07-10"
+    },
+    {
+      "siparis_no": "9928919827182655",
+      "kargo_takip": "371708649426",
+      "dahili_hat": "5783",
+      "aciklama": "Reviewed secretariat by Yücel Boru ve Profil",
+      "tarih": "2026-08-18"
+    }
+  ]
+}

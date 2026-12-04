@@ -1,0 +1,37 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "4329876989365295",
+      "kargo_takip": "471619827348",
+      "dahili_hat": "2354",
+      "aciklama": "Reviewed secretariat by Limak İnşaat",
+      "tarih": "2026-05-14"
+    },
+    {
+      "siparis_no": "1045025896321748",
+      "kargo_takip": "574835268064",
+      "dahili_hat": "9940",
+      "aciklama": "Reviewed internally by Korutürk Tic.",
+      "tarih": "2026-03-02"
+    },
+    {
+      "siparis_no": "0673983448838424",
+      "kargo_takip": "364628055077",
+      "dahili_hat": "5533",
+      "aciklama": "Reviewed confidentiality-free by Hayrioğlu Ltd.",
+      "tarih": "2026-01-10"
+    },
+    {
+      "siparis_no": "0657955156239206",
+      "kargo_takip": "855107409131",
+      "dahili_hat": "2365",
+      "aciklama": "Reviewed secretariat by Korutürk San.",
+      "tarih": "2026-11-05"
+    }
+  ]
+}

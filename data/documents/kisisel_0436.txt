@@ -1,0 +1,11 @@
+Müşteri iletişim listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Karaer Durdu | sehir: Bilirmouth | eposta: karaer.durdu@ornekmail.com | telefon: 0507-863-74-59
+ad_soyad: Sadat İhsanoğlu | sehir: İhsanoğlushire | eposta: sadat.ihsanoglu@ornekmail.com
+ad_soyad: Şahinder Şener | sehir: New Koçakstad | eposta: sahinder.sener@kurum.org.tr
+ad_soyad: Behiza Manço | sehir: East Vacibe | eposta: behiza.manco@sirket.com.tr
+ad_soyad: Süvari Akdeniz | sehir: Sevenmouth | eposta: suvari.akdeniz13@sirket.com.tr | telefon: 0516-608-97-20
+ad_soyad: Başok Şener | sehir: Port İlmafer | telefon: 0501 286 92 27

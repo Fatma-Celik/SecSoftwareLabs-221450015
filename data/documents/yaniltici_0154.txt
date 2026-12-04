@@ -1,0 +1,8 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+
+siparis_no: 6016459779452324 | kargo_takip: 941680061027 | dahili_hat: 8539 | aciklama: Reviewed confidentiality-free by Tiryaki Agro Gıda | tarih: 2026-02-16
+siparis_no: 6974995641220315 | kargo_takip: 303723683147 | dahili_hat: 3427 | aciklama: Reviewed internally by Sakarya Yaman Tic. | tarih: 2025-12-05
+siparis_no: 6012277707933499 | kargo_takip: 050166799840 | dahili_hat: 8987 | aciklama: Reviewed internally by Şama Karadeniz Şti. | tarih: 2026-04-29

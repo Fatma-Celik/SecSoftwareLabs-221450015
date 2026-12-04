@@ -1,0 +1,45 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Sevim Eraslan",
+      "kart_no": "4043-0068-4866-6184",
+      "tutar": "20236.19",
+      "tarih": "2026-08-18"
+    },
+    {
+      "musteri": "Ülfet Ertaş",
+      "kart_no": "5214-1832-8569-1460",
+      "tutar": "7869.07",
+      "tarih": "2026-11-17"
+    },
+    {
+      "musteri": "Zöhrehan Ferhan Erdoğan",
+      "kart_no": "5116179904210202",
+      "tutar": "16316.44",
+      "tarih": "2026-05-23"
+    },
+    {
+      "musteri": "İmrihan Melikkan Şener Şafak",
+      "kart_no": "5484 2524 1056 4810",
+      "tutar": "23391.73",
+      "tarih": "2026-08-28"
+    },
+    {
+      "musteri": "Sevgen Akdeniz",
+      "kart_no": "5517-7850-7925-2418",
+      "tutar": "22139.92",
+      "tarih": "2026-03-30"
+    },
+    {
+      "musteri": "Kayıt Akdeniz",
+      "kart_no": "4380-0030-7562-2080",
+      "tutar": "24320.83",
+      "tarih": "2026-06-08"
+    }
+  ]
+}

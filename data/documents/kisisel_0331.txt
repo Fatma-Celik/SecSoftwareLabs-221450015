@@ -1,0 +1,6 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Şefiye Kısakürek | sehir: South Noman | eposta: sefiye.kisakurek6@ornekmail.com | telefon: 0513 383 14 73
+ad_soyad: Maksüde Manço | sehir: Hançermouth | eposta: maksude.manco@ornekmail.com | telefon: 0523 557 18 18

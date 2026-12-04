@@ -1,0 +1,20 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Öğr. Göli Aksu Ülker",
+      "kart_no": "4580119509271159",
+      "tutar": "14055.10",
+      "tarih": "2026-11-26"
+    },
+    {
+      "musteri": "Alparslan Tolonbay Arsoy",
+      "kart_no": "5505-3709-2300-7161",
+      "tutar": "10336.87",
+      "tarih": "2026-03-23"
+    }
+  ]
+}

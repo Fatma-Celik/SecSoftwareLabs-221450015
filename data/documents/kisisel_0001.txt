@@ -1,0 +1,9 @@
+Müşteri iletişim listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Şefiye Ertaş | sehir: South Boynakside | eposta: sefiye.ertas@ornekmail.com | telefon: 0 (505) 967 44 77
+ad_soyad: Songurkan Karadeniz | sehir: Meleknurborough | telefon: 0 (541) 487 10 70
+ad_soyad: Çalım Erdoğan | sehir: Lake Möhsimport | telefon: 0529 296 90 08

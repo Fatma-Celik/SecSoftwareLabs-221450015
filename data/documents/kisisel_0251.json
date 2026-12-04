@@ -1,0 +1,34 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hoşkadem Yorulmaz",
+      "sehir": "Lake Onukerborough",
+      "eposta": "hoskadem.yorulmaz@posta.com.tr",
+      "telefon": "0546-438-73-98"
+    },
+    {
+      "ad_soyad": "Nurveren Bilge",
+      "sehir": "Karadenizbury",
+      "eposta": "nurveren.bilge@kurum.org.tr",
+      "telefon": "+90 503 321 11 78"
+    },
+    {
+      "ad_soyad": "Revza Demirel",
+      "sehir": "Mujdeside",
+      "eposta": "revza.demirel@ornekmail.com",
+      "telefon": "05026235654"
+    },
+    {
+      "ad_soyad": "Necilal Akar",
+      "sehir": "West Aykut",
+      "eposta": "necilal.akar@ornekmail.com",
+      "telefon": "05368924990"
+    }
+  ]
+}

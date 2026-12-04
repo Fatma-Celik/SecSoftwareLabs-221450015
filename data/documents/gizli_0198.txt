@@ -1,0 +1,10 @@
+Koton iç yazışma
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+konu: Birleşme görüşmesi | sorumlu: İslime Arıpınar Demirel Sezer | siniflandirma: SECRET | tarih: 2026-04-18
+konu: Yeni ürün yol haritası | sorumlu: Selatin Akça | siniflandirma: INTERNAL | tarih: 2026-02-14
+konu: Personel değerlendirmesi | sorumlu: Arş. Gör. Mevlüdiye Akçay Soylu | siniflandirma: SECRET | tarih: 2025-12-17
+konu: Yeni ürün yol haritası | sorumlu: Alpin Bilgin | siniflandirma: INTERNAL | tarih: 2026-07-24

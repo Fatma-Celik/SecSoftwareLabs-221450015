@@ -1,0 +1,9 @@
+Müşteri iletişim listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Mevlüdiye İnönü | sehir: North Kifayeville | eposta: mevludiye.inonu61@posta.com.tr | telefon: 05291327699
+ad_soyad: Serhatmehmet Bilge | sehir: İlgiview | eposta: serhatmehmet.bilge@kurum.org.tr
+ad_soyad: Çıdal Şensoy | sehir: Durdufort | eposta: cidal.sensoy3@kurum.org.tr | telefon: 0 (552) 185 18 08
+ad_soyad: Arıel Akçay | sehir: Ümmetberg | eposta: ariel.akcay92@kurum.org.tr
+ad_soyad: Nurseda Tevetoğlu | sehir: Türkfurt | eposta: nurseda.tevetoglu@sirket.com.tr | telefon: 0 (501) 538 43 96

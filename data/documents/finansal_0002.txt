@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Şuayp Bilgin | kart_no: 4647525534192833 | tutar: 15197.48 | tarih: 2026-11-04
+musteri: Kavurt Ezgütekin Ertaş Şener | kart_no: 5283503056413958 | tutar: 21527.63 | tarih: 2026-10-22
+musteri: Feyzin Niğmet Ergül Bilir | kart_no: 5372423884969653 | tutar: 4582.65 | tarih: 2026-08-20

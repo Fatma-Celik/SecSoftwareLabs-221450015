@@ -1,0 +1,44 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "4688623924075814",
+      "kargo_takip": "141247826137",
+      "dahili_hat": "6727",
+      "aciklama": "Reviewed secretariat by Sezer Manço Ltd.",
+      "tarih": "2025-12-27"
+    },
+    {
+      "siparis_no": "6068536153051521",
+      "kargo_takip": "047277901043",
+      "dahili_hat": "3449",
+      "aciklama": "Reviewed confidentiality-free by Seven Şama Şti.",
+      "tarih": "2026-06-01"
+    },
+    {
+      "siparis_no": "9861434103697114",
+      "kargo_takip": "980893246095",
+      "dahili_hat": "4941",
+      "aciklama": "Reviewed confidentiality-free by Yorulmaz Bilir San.",
+      "tarih": "2026-05-03"
+    },
+    {
+      "siparis_no": "6218518888806703",
+      "kargo_takip": "540515319520",
+      "dahili_hat": "6772",
+      "aciklama": "Reviewed confidentiality-free by Koton",
+      "tarih": "2025-12-10"
+    },
+    {
+      "siparis_no": "5277221704303058",
+      "kargo_takip": "868740345054",
+      "dahili_hat": "3039",
+      "aciklama": "Reviewed internally by TUSAŞ-Türk Havacılık ve Uzay",
+      "tarih": "2026-06-06"
+    }
+  ]
+}

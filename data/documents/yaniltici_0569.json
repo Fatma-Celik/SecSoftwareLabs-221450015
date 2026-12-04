@@ -1,0 +1,22 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "4215248319686369",
+      "kargo_takip": "704656896987",
+      "dahili_hat": "1357",
+      "aciklama": "Reviewed secretariat by Şişecam",
+      "tarih": "2026-05-09"
+    },
+    {
+      "siparis_no": "6883004837936316",
+      "kargo_takip": "922912706593",
+      "dahili_hat": "5590",
+      "aciklama": "Reviewed secretariat by Petrol Ofisi",
+      "tarih": "2026-05-04"
+    }
+  ]
+}

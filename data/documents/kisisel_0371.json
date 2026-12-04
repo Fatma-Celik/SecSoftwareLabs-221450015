@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Ekmel Yorulmaz",
+      "sehir": "South Özsözlü",
+      "eposta": "",
+      "telefon": "05488552973"
+    },
+    {
+      "ad_soyad": "Cannur Hançer",
+      "sehir": "Korutürkside",
+      "eposta": "",
+      "telefon": "0 (508) 276 07 03"
+    },
+    {
+      "ad_soyad": "Nas Kısakürek",
+      "sehir": "Güçlüview",
+      "eposta": "nas.kisakurek@sirket.com.tr",
+      "telefon": "0502-962-24-48"
+    },
+    {
+      "ad_soyad": "Fetullah Fırat",
+      "sehir": "Yılmazport",
+      "eposta": "fetullah.firat@ornekmail.com",
+      "telefon": "0551-261-65-63"
+    },
+    {
+      "ad_soyad": "Aykut Kısakürek",
+      "sehir": "Gülserenton",
+      "eposta": "aykut.kisakurek86@kurum.org.tr",
+      "telefon": "05425749296"
+    }
+  ]
+}

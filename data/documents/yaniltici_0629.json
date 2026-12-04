@@ -1,0 +1,22 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "0727208147237356",
+      "kargo_takip": "407830830697",
+      "dahili_hat": "9526",
+      "aciklama": "Reviewed confidentiality-free by Çorlu Hançer San.",
+      "tarih": "2026-11-06"
+    },
+    {
+      "siparis_no": "9951454983671469",
+      "kargo_takip": "490668867518",
+      "dahili_hat": "6531",
+      "aciklama": "Reviewed internally by Fırat Bilir Tic.",
+      "tarih": "2026-02-12"
+    }
+  ]
+}

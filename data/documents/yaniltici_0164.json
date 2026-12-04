@@ -1,0 +1,37 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "7861706304891383",
+      "kargo_takip": "496718325823",
+      "dahili_hat": "9806",
+      "aciklama": "Reviewed internally by Soylu Şti.",
+      "tarih": "2026-08-29"
+    },
+    {
+      "siparis_no": "8700794200749463",
+      "kargo_takip": "398402891416",
+      "dahili_hat": "3014",
+      "aciklama": "Reviewed secretariat by Mercedes-Benz Türk",
+      "tarih": "2026-07-06"
+    },
+    {
+      "siparis_no": "8463985547435530",
+      "kargo_takip": "950209700268",
+      "dahili_hat": "9011",
+      "aciklama": "Reviewed internally by Soylu Tic.",
+      "tarih": "2026-01-26"
+    },
+    {
+      "siparis_no": "8118071569562011",
+      "kargo_takip": "537030453194",
+      "dahili_hat": "4623",
+      "aciklama": "Reviewed secretariat by Hayrioğlu San.",
+      "tarih": "2026-07-31"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 6346019153057342 | kargo_takip: 243586176822 | dahili_hat: 6207 | aciklama: Reviewed secretariat by Gübre Fabrikaları | tarih: 2026-06-09
+siparis_no: 2726708666562243 | kargo_takip: 976878494771 | dahili_hat: 3615 | aciklama: Reviewed confidentiality-free by Soylu Demir Ltd. | tarih: 2026-01-20
+siparis_no: 0350061848974228 | kargo_takip: 543404668212 | dahili_hat: 2423 | aciklama: Reviewed internally by Çorlu Bilir Tic. | tarih: 2026-02-11
+siparis_no: 6495254920644113 | kargo_takip: 973881827306 | dahili_hat: 4825 | aciklama: Reviewed internally by Korutürk Şti. | tarih: 2026-10-18
+siparis_no: 3594882188496800 | kargo_takip: 640511021254 | dahili_hat: 4212 | aciklama: Reviewed confidentiality-free by Durdu Akçay Şti. | tarih: 2026-02-23

@@ -1,0 +1,7 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+musteri: Dilcan Bilge Aslan | kart_no: 5418986646936562 | tutar: 18194.30 | tarih: 2026-07-12
+musteri: Uz. Çalım Akar Ülker | kart_no: 5159748768057020 | tutar: 24497.88 | tarih: 2026-09-15

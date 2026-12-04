@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Yelesen Gül | kart_no: 5110890285155339 | tutar: 9976.20 | tarih: 2026-08-16
+musteri: Binay Güngören Dumanlı | kart_no: 5343350271607362 | tutar: 14691.56 | tarih: 2026-07-26
+musteri: Av. Sümerya Aksu Bilgin | kart_no: 5333691128981233 | tutar: 16077.94 | tarih: 2026-10-21
+musteri: Yrd. Doç. Evde İldeş Alemdar | kart_no: 5455633185748172 | tutar: 287.48 | tarih: 2026-09-27

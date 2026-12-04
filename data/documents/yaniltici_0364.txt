@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 6209355610399521 | kargo_takip: 013712436585 | dahili_hat: 9841 | aciklama: Reviewed internally by Kısakürek Ergül Ltd. | tarih: 2026-02-13
+siparis_no: 6423041202706159 | kargo_takip: 738740299071 | dahili_hat: 8065 | aciklama: Reviewed internally by Tevetoğlu Yılmaz Şti. | tarih: 2026-06-14
+siparis_no: 9063224815542036 | kargo_takip: 030109567975 | dahili_hat: 7933 | aciklama: Reviewed internally by Hyundai Assan Otomotiv | tarih: 2026-09-05
+siparis_no: 9157955462347123 | kargo_takip: 760108018103 | dahili_hat: 1436 | aciklama: Reviewed confidentiality-free by Aygaz | tarih: 2026-05-11

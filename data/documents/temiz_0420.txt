@@ -1,0 +1,8 @@
+Tiryaki Agro Gıda ürün listesi
+
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Repudiandae Modeli | sehir: East Süzer | stok: 392 | fiyat: 10313.24 | tarih: 2026-04-18
+urun: Aliquam Modeli | sehir: East Sayrakshire | stok: 229 | fiyat: 16330.32 | tarih: 2026-04-17
+urun: Libero Modeli | sehir: Port Ezgin | stok: 359 | fiyat: 6002.50 | tarih: 2026-10-02

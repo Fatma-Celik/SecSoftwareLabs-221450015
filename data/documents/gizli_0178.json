@@ -1,0 +1,34 @@
+{
+  "baslik": "Türk Telekom iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Ismık İhsanoğlu",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-04-04"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Kenter Bilge",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-10-24"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Okt. Zöhrehan Goncafer İnönü",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-06-03"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Adak Zengin",
+      "siniflandirma": "SECRET",
+      "tarih": "2025-12-29"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Kutay Akdeniz",
+      "kart_no": "5427 7423 3305 9120",
+      "tutar": "14045.86",
+      "tarih": "2026-05-27"
+    },
+    {
+      "musteri": "Dr. Müslum Açıkel Sezgin",
+      "kart_no": "5101572018596267",
+      "tutar": "1163.15",
+      "tarih": "2026-10-07"
+    },
+    {
+      "musteri": "Bayman Yılmaz",
+      "kart_no": "5167492617647505",
+      "tutar": "3871.10",
+      "tarih": "2025-12-26"
+    }
+  ]
+}

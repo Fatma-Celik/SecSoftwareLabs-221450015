@@ -1,0 +1,10 @@
+Sipariş takip listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 5469681579039237 | kargo_takip: 558099613273 | dahili_hat: 1724 | aciklama: Reviewed secretariat by Durdu Ltd. | tarih: 2026-11-21
+siparis_no: 4615626244670463 | kargo_takip: 268171516025 | dahili_hat: 3109 | aciklama: Reviewed confidentiality-free by Seven Kısakürek San. | tarih: 2026-08-04
+siparis_no: 8670766046419788 | kargo_takip: 758512686120 | dahili_hat: 6523 | aciklama: Reviewed confidentiality-free by Şafak Hayrioğlu A.Ş. | tarih: 2026-05-03
+siparis_no: 9438976074017752 | kargo_takip: 954654084245 | dahili_hat: 7833 | aciklama: Reviewed secretariat by RC Rönesans İnşaat | tarih: 2026-06-28
+siparis_no: 7540915086321811 | kargo_takip: 276457938970 | dahili_hat: 2253 | aciklama: Reviewed internally by Şensoy Şti. | tarih: 2025-12-27

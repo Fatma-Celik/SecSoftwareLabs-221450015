@@ -1,0 +1,12 @@
+Bilir Tic. ürün listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+urun: Rem Seti | sehir: Demirshire | stok: 163 | fiyat: 18267.39 | tarih: 2026-07-22
+urun: Officiis Paketi | sehir: Hürmetville | stok: 213 | fiyat: 4052.62 | tarih: 2026-10-18
+urun: Numquam Modeli | sehir: West Üsame | stok: 330 | fiyat: 15222.94 | tarih: 2025-12-30
+urun: Sapiente Modeli | sehir: Lake Nadesfurt | stok: 451 | fiyat: 16207.28 | tarih: 2026-04-09
+urun: Possimus Seti | sehir: North Mertelberg | stok: 413 | fiyat: 12930.37 | tarih: 2026-11-12
+urun: Repellendus Seti | sehir: Port Filitberg | stok: 482 | fiyat: 690.73 | tarih: 2026-05-27
+urun: Quibusdam Paketi | sehir: Özalpsanshire | stok: 133 | fiyat: 8369.73 | tarih: 2026-05-25

@@ -1,0 +1,44 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "1859212684856373",
+      "kargo_takip": "142943000375",
+      "dahili_hat": "5024",
+      "aciklama": "Reviewed confidentiality-free by Şama Yüksel Ltd.",
+      "tarih": "2026-06-30"
+    },
+    {
+      "siparis_no": "8923132465986695",
+      "kargo_takip": "278417837659",
+      "dahili_hat": "2172",
+      "aciklama": "Reviewed internally by Çamurcuoğlu Ltd.",
+      "tarih": "2026-10-10"
+    },
+    {
+      "siparis_no": "3820114065266429",
+      "kargo_takip": "735127245533",
+      "dahili_hat": "9011",
+      "aciklama": "Reviewed internally by Koton",
+      "tarih": "2026-09-08"
+    },
+    {
+      "siparis_no": "6569764878496229",
+      "kargo_takip": "945104625069",
+      "dahili_hat": "3123",
+      "aciklama": "Reviewed confidentiality-free by Tevetoğlu San.",
+      "tarih": "2026-06-23"
+    },
+    {
+      "siparis_no": "6568512062767297",
+      "kargo_takip": "509793442129",
+      "dahili_hat": "2806",
+      "aciklama": "Reviewed internally by Akçay Dumanlı A.Ş.",
+      "tarih": "2025-12-28"
+    }
+  ]
+}

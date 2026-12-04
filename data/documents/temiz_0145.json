@@ -1,0 +1,65 @@
+{
+  "baslik": "Çorlu Arsoy San. ürün listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Suscipit Seti",
+      "sehir": "North Ömriye",
+      "stok": "433",
+      "fiyat": "13564.34",
+      "tarih": "2026-01-30"
+    },
+    {
+      "urun": "Accusamus Paketi",
+      "sehir": "New Azade",
+      "stok": "330",
+      "fiyat": "5312.32",
+      "tarih": "2026-04-26"
+    },
+    {
+      "urun": "Assumenda Modeli",
+      "sehir": "Ülkerfort",
+      "stok": "307",
+      "fiyat": "7787.51",
+      "tarih": "2025-12-09"
+    },
+    {
+      "urun": "Ab Seti",
+      "sehir": "Yılmaztown",
+      "stok": "58",
+      "fiyat": "4963.24",
+      "tarih": "2026-06-26"
+    },
+    {
+      "urun": "Harum Seti",
+      "sehir": "Akmanerhaven",
+      "stok": "125",
+      "fiyat": "10225.59",
+      "tarih": "2026-10-14"
+    },
+    {
+      "urun": "Voluptatem Paketi",
+      "sehir": "Sezginburgh",
+      "stok": "286",
+      "fiyat": "14341.54",
+      "tarih": "2026-01-13"
+    },
+    {
+      "urun": "Consequatur Modeli",
+      "sehir": "East Kayıt",
+      "stok": "463",
+      "fiyat": "1262.25",
+      "tarih": "2026-07-31"
+    },
+    {
+      "urun": "Qui Seti",
+      "sehir": "Yaminview",
+      "stok": "139",
+      "fiyat": "4520.03",
+      "tarih": "2026-10-07"
+    }
+  ]
+}

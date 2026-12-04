@@ -1,0 +1,22 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "2372055033000083",
+      "kargo_takip": "634673919008",
+      "dahili_hat": "9537",
+      "aciklama": "Reviewed confidentiality-free by Tevetoğlu Ltd.",
+      "tarih": "2026-10-19"
+    },
+    {
+      "siparis_no": "9114160091692321",
+      "kargo_takip": "379897906085",
+      "dahili_hat": "5918",
+      "aciklama": "Reviewed confidentiality-free by Gül Tarhan Ltd.",
+      "tarih": "2026-05-14"
+    }
+  ]
+}

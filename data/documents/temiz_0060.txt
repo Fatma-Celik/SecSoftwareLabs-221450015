@@ -1,0 +1,13 @@
+Karadeniz Aksu Tic. ürün listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+urun: Illo Seti | sehir: New Yalazabay | stok: 326 | fiyat: 12972.09 | tarih: 2026-02-26
+urun: Tempora Modeli | sehir: New Ongay | stok: 290 | fiyat: 2090.55 | tarih: 2026-08-23
+urun: Unde Modeli | sehir: Lake Dayar | stok: 493 | fiyat: 4333.30 | tarih: 2026-11-18
+urun: Sunt Paketi | sehir: West Aralton | stok: 133 | fiyat: 10372.50 | tarih: 2026-07-16
+urun: Maiores Modeli | sehir: North Suat | stok: 425 | fiyat: 24146.41 | tarih: 2026-04-08
+urun: Nesciunt Paketi | sehir: East Erseç | stok: 231 | fiyat: 8961.29 | tarih: 2026-10-04
+urun: Quis Seti | sehir: Gülsiyehaven | stok: 483 | fiyat: 6692.17 | tarih: 2026-11-22

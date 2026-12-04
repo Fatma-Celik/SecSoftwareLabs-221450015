@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Baydu Çamurcuoğlu",
+      "sehir": "Yetişalberg",
+      "eposta": "",
+      "telefon": "0521-898-00-38"
+    },
+    {
+      "ad_soyad": "Soyselçuk Ertaş",
+      "sehir": "Port Hinet",
+      "eposta": "soyselcuk.ertas@ornekmail.com",
+      "telefon": "0557-842-27-14"
+    },
+    {
+      "ad_soyad": "Şali Yüksel",
+      "sehir": "Port Muhyettin",
+      "eposta": "sali.yuksel3@sirket.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Baltaş Korutürk",
+      "sehir": "North Zaliha",
+      "eposta": "baltas.koruturk77@sirket.com.tr",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Âlemşah Manço",
+      "sehir": "Gültown",
+      "eposta": "lemsah.manco62@kurum.org.tr",
+      "telefon": ""
+    }
+  ]
+}

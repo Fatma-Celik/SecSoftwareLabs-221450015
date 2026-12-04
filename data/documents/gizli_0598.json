@@ -1,0 +1,26 @@
+{
+  "baslik": "Petkim iç yazışma",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Açılay Şener",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-10-15"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "İlkim Ergül",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-02-26"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Göli Eraslan",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2025-12-09"
+    }
+  ]
+}

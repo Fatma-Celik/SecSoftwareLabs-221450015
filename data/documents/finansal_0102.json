@@ -1,0 +1,45 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Açılay Erdoğan",
+      "kart_no": "5557-3065-2407-7846",
+      "tutar": "22890.62",
+      "tarih": "2026-08-20"
+    },
+    {
+      "musteri": "Nezengül Zorlu Sezgin",
+      "kart_no": "5192 8557 4982 1827",
+      "tutar": "9738.33",
+      "tarih": "2026-09-20"
+    },
+    {
+      "musteri": "Bay Beyda Akdeniz",
+      "kart_no": "5457-0862-0959-3512",
+      "tutar": "17710.49",
+      "tarih": "2026-07-26"
+    },
+    {
+      "musteri": "Bayan Egenur Bediriye Yüksel Öcalan",
+      "kart_no": "5187829456511811",
+      "tutar": "4302.22",
+      "tarih": "2026-08-10"
+    },
+    {
+      "musteri": "Nevsale Nurtaç Akça Durdu",
+      "kart_no": "4317 3109 6789 9405",
+      "tutar": "7282.77",
+      "tarih": "2025-12-15"
+    },
+    {
+      "musteri": "Umutcan Dumanlı",
+      "kart_no": "5510 3717 0586 5092",
+      "tutar": "17384.05",
+      "tarih": "2026-04-26"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Bilender Güçlü",
+      "kart_no": "5184 1356 9480 4502",
+      "tutar": "6755.45",
+      "tarih": "2026-04-01"
+    },
+    {
+      "musteri": "Maynur Arsoy",
+      "kart_no": "5374-8095-7394-0591",
+      "tutar": "24995.70",
+      "tarih": "2025-12-06"
+    },
+    {
+      "musteri": "Alpsü Yüksel",
+      "kart_no": "4260294420315893",
+      "tutar": "10933.66",
+      "tarih": "2026-06-17"
+    },
+    {
+      "musteri": "Maksur Hayret Akar",
+      "kart_no": "5290 7342 0319 7779",
+      "tutar": "17501.55",
+      "tarih": "2026-02-18"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "baslik": "Erdoğan Çorlu A.Ş. iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Mengi Sakarya",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-09-18"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Elvan Çisem Yorulmaz Zengin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-07-09"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Dürrüşehvar Seven",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-04-19"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Av. Ayçan Mahnaz Tevetoğlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-04-03"
+    }
+  ]
+}

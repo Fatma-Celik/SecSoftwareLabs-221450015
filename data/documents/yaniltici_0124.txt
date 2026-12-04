@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 1286391741011948 | kargo_takip: 072006425690 | dahili_hat: 9444 | aciklama: Reviewed confidentiality-free by Durdu Tevetoğlu A.Ş. | tarih: 2026-11-28
+siparis_no: 7766183067198554 | kargo_takip: 601585174328 | dahili_hat: 1644 | aciklama: Reviewed internally by Arslan Ertaş Şti. | tarih: 2026-06-24
+siparis_no: 3461571732030931 | kargo_takip: 618478700505 | dahili_hat: 1701 | aciklama: Reviewed internally by Akgündüz Akça Ltd. | tarih: 2026-10-29
+siparis_no: 1387829310270792 | kargo_takip: 320204179291 | dahili_hat: 2742 | aciklama: Reviewed secretariat by Borçelik Çelik Sanayi | tarih: 2026-03-18
+siparis_no: 7993136565198256 | kargo_takip: 092511426258 | dahili_hat: 3703 | aciklama: Reviewed internally by Sezgin A.Ş. | tarih: 2026-04-10

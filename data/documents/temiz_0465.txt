@@ -1,0 +1,13 @@
+Kroman Çelik ürün listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Dignissimos Paketi | sehir: South Perinur | stok: 421 | fiyat: 5674.58 | tarih: 2026-11-01
+urun: Quidem Seti | sehir: North Sıylıhan | stok: 283 | fiyat: 21169.38 | tarih: 2026-09-27
+urun: Officiis Paketi | sehir: South Şavki | stok: 500 | fiyat: 6780.75 | tarih: 2025-12-11
+urun: Cum Paketi | sehir: East Zülbiye | stok: 135 | fiyat: 20478.95 | tarih: 2026-05-24
+urun: Placeat Modeli | sehir: Yıldırımmouth | stok: 300 | fiyat: 12293.02 | tarih: 2026-07-18
+urun: Exercitationem Paketi | sehir: West Limon | stok: 370 | fiyat: 68.64 | tarih: 2026-10-21
+urun: Mollitia Modeli | sehir: West Aclanville | stok: 222 | fiyat: 9924.00 | tarih: 2026-08-04
+urun: Non Paketi | sehir: Akdenizfort | stok: 383 | fiyat: 16275.46 | tarih: 2026-09-15

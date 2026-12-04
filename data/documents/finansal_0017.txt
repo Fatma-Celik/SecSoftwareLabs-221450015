@@ -1,0 +1,12 @@
+Ödeme kayıtları
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: Abdülhadi Ertaş | kart_no: 4659 4013 9904 9028 | tutar: 17055.83 | tarih: 2026-08-01
+musteri: Aru Safet Bilir Zorlu | kart_no: 5342 9671 7565 5121 | tutar: 13538.88 | tarih: 2026-03-15
+musteri: Hindal Akgündüz | kart_no: 5346-8071-5451-6801 | tutar: 17829.59 | tarih: 2025-12-29
+musteri: Okt. Fenni Boynak Dumanlı | kart_no: 5303 8597 7034 8243 | tutar: 22930.62 | tarih: 2026-10-22
+musteri: Şevketfeza Yosma Yılmaz | kart_no: 4093-2480-8613-1716 | tutar: 5095.63 | tarih: 2026-08-19
+musteri: Cuheyna Enfes Eraslan | kart_no: 5548-4677-3782-6395 | tutar: 24504.17 | tarih: 2026-01-16

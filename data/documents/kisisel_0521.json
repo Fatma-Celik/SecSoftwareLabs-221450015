@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Acarkan Öcalan",
+      "sehir": "Bilirmouth",
+      "eposta": "acarkan.ocalan95@posta.com.tr",
+      "telefon": "+90 514 138 04 40"
+    },
+    {
+      "ad_soyad": "Aynilhayat Akdeniz",
+      "sehir": "West Ezgütekinshire",
+      "eposta": "",
+      "telefon": "+90 512 148 47 48"
+    },
+    {
+      "ad_soyad": "Erinçer Hançer",
+      "sehir": "South Sevsevilstad",
+      "eposta": "erincer.hancer85@ornekmail.com",
+      "telefon": ""
+    },
+    {
+      "ad_soyad": "Umutcan Bilgin",
+      "sehir": "Şafakfurt",
+      "eposta": "umutcan.bilgin69@sirket.com.tr",
+      "telefon": "+90 541 297 29 82"
+    },
+    {
+      "ad_soyad": "Yaşar Duran",
+      "sehir": "Tunahanshire",
+      "eposta": "yasar.duran@ornekmail.com",
+      "telefon": "0 (513) 850 76 32"
+    }
+  ]
+}

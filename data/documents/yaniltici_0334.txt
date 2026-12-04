@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 5073214644936993 | kargo_takip: 167933505573 | dahili_hat: 9724 | aciklama: Reviewed internally by Seven Hançer San. | tarih: 2026-09-18
+siparis_no: 7368011923603762 | kargo_takip: 118723335104 | dahili_hat: 1191 | aciklama: Reviewed confidentiality-free by Kastamonu Entegre | tarih: 2026-03-19
+siparis_no: 6149731539114986 | kargo_takip: 074820736511 | dahili_hat: 9252 | aciklama: Reviewed confidentiality-free by Öcalan Ltd. | tarih: 2026-01-13
+siparis_no: 3940655782019048 | kargo_takip: 223023332470 | dahili_hat: 8364 | aciklama: Reviewed secretariat by Akçay A.Ş. | tarih: 2026-09-25
+siparis_no: 9201354621276026 | kargo_takip: 082611231261 | dahili_hat: 8120 | aciklama: Reviewed secretariat by Tiryaki Agro Gıda | tarih: 2026-03-16
+siparis_no: 2488899572989373 | kargo_takip: 297454930364 | dahili_hat: 7152 | aciklama: Reviewed confidentiality-free by Gediz Elektrik Perakende Satış | tarih: 2026-07-28

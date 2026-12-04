@@ -1,0 +1,21 @@
+{
+  "baslik": "Sakarya Şama Şti. iç yazışma",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Dr. Merim Büşranur Aksu Sakarya",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-08-22"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Bay İlteriş Sezer",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-07-25"
+    }
+  ]
+}

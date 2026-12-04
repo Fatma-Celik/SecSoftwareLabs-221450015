@@ -1,0 +1,40 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Aybora Şafak",
+      "sehir": "Zinnureland",
+      "eposta": "aybora.safak@ornekmail.com",
+      "telefon": "0 (531) 182 50 22"
+    },
+    {
+      "ad_soyad": "Hafıza Yorulmaz",
+      "sehir": "South Amaçport",
+      "eposta": "",
+      "telefon": "05142148918"
+    },
+    {
+      "ad_soyad": "İkiz Akçay",
+      "sehir": "Port Saire",
+      "eposta": "ikiz.akcay81@ornekmail.com",
+      "telefon": "05582356044"
+    },
+    {
+      "ad_soyad": "Şazime Şensoy",
+      "sehir": "Arsoyfurt",
+      "eposta": "sazime.sensoy@sirket.com.tr",
+      "telefon": "0 (503) 954 66 82"
+    },
+    {
+      "ad_soyad": "Ayhan Bilge",
+      "sehir": "Kısakürekland",
+      "eposta": "ayhan.bilge83@sirket.com.tr",
+      "telefon": "05589627056"
+    }
+  ]
+}

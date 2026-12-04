@@ -1,0 +1,10 @@
+Müşteri iletişim listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Gürarda Gül | sehir: East Şemsettin | telefon: 0508 398 89 83
+ad_soyad: Huzuri Tevetoğlu | sehir: West Serezli | eposta: huzuri.tevetoglu84@posta.com.tr | telefon: +90 538 796 18 99
+ad_soyad: Mehrigül Dumanlı | sehir: West Deha | eposta: mehrigul.dumanli@posta.com.tr | telefon: 05444240891
+ad_soyad: Bozerk Akça | sehir: Özpınarfurt | eposta: bozerk.akca@kurum.org.tr | telefon: +90 516 745 28 85
+ad_soyad: Hakikat Güçlü | sehir: Şafakhaven | telefon: 0546 305 00 14

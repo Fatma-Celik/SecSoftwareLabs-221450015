@@ -1,0 +1,11 @@
+Ödeme kayıtları
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+musteri: Gözel Alaeddin Yaman Soylu | kart_no: 5108 5817 4527 3531 | tutar: 10259.20 | tarih: 2026-11-06
+musteri: Nevise İhsanoğlu | kart_no: 5157004129182855 | tutar: 18038.14 | tarih: 2026-05-19
+musteri: Kandef Şeyda Karadeniz | kart_no: 5561-2559-0461-0078 | tutar: 5715.28 | tarih: 2026-09-24
+musteri: Vefia Hayrioğlu | kart_no: 4466001283827100 | tutar: 23754.95 | tarih: 2026-05-21
+musteri: Okt. Zamir Soylu | kart_no: 5132 9615 1204 8508 | tutar: 24148.54 | tarih: 2026-09-25

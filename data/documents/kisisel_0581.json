@@ -1,0 +1,44 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hüda İhsanoğlu",
+      "sehir": "Sezgintown",
+      "eposta": "huda.ihsanoglu66@kurum.org.tr",
+      "telefon": "05248579378"
+    },
+    {
+      "ad_soyad": "Şemsettin Tarhan",
+      "sehir": "South Ervaniye",
+      "eposta": "semsettin.tarhan@kurum.org.tr",
+      "telefon": "05487257433"
+    },
+    {
+      "ad_soyad": "Gök Tarhan",
+      "sehir": "South Akboğaborough",
+      "eposta": "gok.tarhan@kurum.org.tr",
+      "telefon": "0550 993 55 74"
+    },
+    {
+      "ad_soyad": "Abuzar Demirel",
+      "sehir": "Sezerside",
+      "eposta": "abuzar.demirel57@ornekmail.com",
+      "telefon": "0518 366 91 57"
+    },
+    {
+      "ad_soyad": "Uğan Yüksel",
+      "sehir": "New Ayhanburgh",
+      "eposta": "ugan.yuksel@sirket.com.tr",
+      "telefon": "0555 100 83 43"
+    },
+    {
+      "ad_soyad": "Tasvir İhsanoğlu",
+      "sehir": "East Biltaş",
+      "eposta": "tasvir.ihsanoglu@ornekmail.com",
+      "telefon": "0537-778-37-33"
+    }
+  ]
+}

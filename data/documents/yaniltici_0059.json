@@ -1,0 +1,24 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "9518023806174454",
+      "kargo_takip": "870534949375",
+      "dahili_hat": "9083",
+      "aciklama": "Reviewed secretariat by Sepaş Enerji Sakarya Elektrik",
+      "tarih": "2025-12-22"
+    },
+    {
+      "siparis_no": "8320603850506412",
+      "kargo_takip": "836702410386",
+      "dahili_hat": "7102",
+      "aciklama": "Reviewed internally by Sepaş Enerji Sakarya Elektrik",
+      "tarih": "2026-06-13"
+    }
+  ]
+}

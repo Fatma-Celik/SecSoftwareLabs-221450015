@@ -1,0 +1,22 @@
+{
+  "baslik": "Dumanlı İnönü A.Ş. iç yazışma",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Rohat Arsoy",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-05-06"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Laze Yüksel",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-16"
+    }
+  ]
+}

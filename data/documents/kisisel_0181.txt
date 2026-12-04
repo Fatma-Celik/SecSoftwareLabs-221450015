@@ -1,0 +1,8 @@
+Müşteri iletişim listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Şefiye Akdeniz | sehir: North Odkanlı | eposta: sefiye.akdeniz7@posta.com.tr
+ad_soyad: Canberk İhsanoğlu | sehir: Demirmouth | eposta: canberk.ihsanoglu49@sirket.com.tr | telefon: +90 550 166 62 08
+ad_soyad: Nilcan Tevetoğlu | sehir: West Sultaneburgh | eposta: nilcan.tevetoglu@posta.com.tr | telefon: 0519-662-26-30
+ad_soyad: Enes Yılmaz | sehir: Lake Ahsen | eposta: enes.yilmaz@sirket.com.tr | telefon: +90 513 534 22 77

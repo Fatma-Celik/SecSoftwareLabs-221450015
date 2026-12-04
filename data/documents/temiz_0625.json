@@ -1,0 +1,36 @@
+{
+  "baslik": "Oyak Renault ürün listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Dolor Modeli",
+      "sehir": "West Çavuldurburgh",
+      "stok": "410",
+      "fiyat": "1216.62",
+      "tarih": "2026-07-12"
+    },
+    {
+      "urun": "Natus Modeli",
+      "sehir": "East Öryürekmouth",
+      "stok": "38",
+      "fiyat": "19264.11",
+      "tarih": "2026-08-19"
+    },
+    {
+      "urun": "Consectetur Seti",
+      "sehir": "Beriyemouth",
+      "stok": "421",
+      "fiyat": "24061.44",
+      "tarih": "2026-08-09"
+    },
+    {
+      "urun": "Quibusdam Seti",
+      "sehir": "Sakaryaland",
+      "stok": "178",
+      "fiyat": "23495.95",
+      "tarih": "2026-02-11"
+    }
+  ]
+}

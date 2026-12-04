@@ -1,0 +1,9 @@
+Aslan Tic. ürün listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+urun: Corrupti Paketi | sehir: Ildızstad | stok: 257 | fiyat: 19339.39 | tarih: 2026-01-16
+urun: Hic Seti | sehir: Port Acarkan | stok: 33 | fiyat: 1548.38 | tarih: 2026-10-27
+urun: Ratione Paketi | sehir: New Sevimview | stok: 233 | fiyat: 23899.66 | tarih: 2025-12-14

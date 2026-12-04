@@ -1,0 +1,8 @@
+BASF Türkiye ürün listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+urun: Consequuntur Modeli | sehir: South Nalânton | stok: 340 | fiyat: 9476.53 | tarih: 2026-03-08
+urun: Aperiam Seti | sehir: Dumanlıbury | stok: 251 | fiyat: 22589.82 | tarih: 2026-06-30
+urun: Esse Seti | sehir: East Fatinurport | stok: 14 | fiyat: 3961.97 | tarih: 2026-03-03

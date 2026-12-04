@@ -1,0 +1,10 @@
+Ödeme kayıtları
+
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+musteri: Öğr. Heyvetullah Fırat | kart_no: 5534-7156-6277-6894 | tutar: 14252.97 | tarih: 2026-06-21
+musteri: Fitnat Arsoy | kart_no: 5170 6614 9828 2468 | tutar: 10072.58 | tarih: 2026-01-21
+musteri: Duha Öcalan | kart_no: 5268-9715-2732-3008 | tutar: 23982.92 | tarih: 2026-11-17
+musteri: Hakikat Sezgin | kart_no: 5276 6656 7491 6016 | tutar: 18583.20 | tarih: 2026-05-18
+musteri: Yazgül Erdoğan | kart_no: 5164 5875 0663 3707 | tutar: 20725.90 | tarih: 2026-03-15

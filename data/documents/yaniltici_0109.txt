@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+siparis_no: 2055543840460847 | kargo_takip: 256216893639 | dahili_hat: 3502 | aciklama: Reviewed internally by Enka İnşaat | tarih: 2026-04-16
+siparis_no: 4957823298324820 | kargo_takip: 292518812520 | dahili_hat: 6221 | aciklama: Reviewed internally by BSH Ev Aletleri | tarih: 2026-10-27
+siparis_no: 6474231220994999 | kargo_takip: 933051728975 | dahili_hat: 4014 | aciklama: Reviewed internally by Eraslan Ltd. | tarih: 2026-08-06
+siparis_no: 7722330604633319 | kargo_takip: 797573660965 | dahili_hat: 7457 | aciklama: Reviewed confidentiality-free by İçtaş İnşaat | tarih: 2026-01-20
+siparis_no: 9988081770388607 | kargo_takip: 680347644726 | dahili_hat: 5823 | aciklama: Reviewed confidentiality-free by Otokoç | tarih: 2026-07-29

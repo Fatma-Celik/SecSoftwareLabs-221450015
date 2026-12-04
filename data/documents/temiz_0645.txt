@@ -1,0 +1,10 @@
+Demir Yılmaz Tic. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+
+urun: Explicabo Paketi | sehir: Arslanhaven | stok: 471 | fiyat: 8930.94 | tarih: 2026-04-18
+urun: Nam Seti | sehir: North Ilgımouth | stok: 488 | fiyat: 22969.91 | tarih: 2026-05-18
+urun: Ea Paketi | sehir: Okanayland | stok: 254 | fiyat: 13307.22 | tarih: 2026-02-24
+urun: Unde Paketi | sehir: Züferberg | stok: 382 | fiyat: 22213.25 | tarih: 2026-10-01

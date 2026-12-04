@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Gülbiye Akça | kart_no: 4208005640995123 | tutar: 20906.79 | tarih: 2026-09-18
+musteri: Oliver Korutürk | kart_no: 5328351295927280 | tutar: 14635.03 | tarih: 2026-02-18
+musteri: Doç. Eral Ertan Bilir | kart_no: 5408144152982172 | tutar: 19825.19 | tarih: 2026-03-02
+musteri: İyiyürek Yüksel | kart_no: 5457 8671 8153 5237 | tutar: 6221.51 | tarih: 2026-10-23

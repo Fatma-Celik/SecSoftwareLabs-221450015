@@ -1,0 +1,38 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Uzsoy Bilgin",
+      "sehir": "Temizkalport",
+      "eposta": "uzsoy.bilgin86@ornekmail.com",
+      "telefon": "+90 502 304 95 10"
+    },
+    {
+      "ad_soyad": "Özdeş Aslan",
+      "sehir": "Aslanmouth",
+      "eposta": "ozdes.aslan@ornekmail.com",
+      "telefon": "0553 315 06 91"
+    },
+    {
+      "ad_soyad": "Yoruç Korutürk",
+      "sehir": "Sevenburgh",
+      "eposta": "yoruc.koruturk@posta.com.tr",
+      "telefon": "05177199023"
+    },
+    {
+      "ad_soyad": "Kamar Akdeniz",
+      "sehir": "East Şahıgülbury",
+      "eposta": "kamar.akdeniz@ornekmail.com",
+      "telefon": "0 (540) 181 22 25"
+    },
+    {
+      "ad_soyad": "Silanur Eraslan",
+      "sehir": "East Güçyeterfurt",
+      "eposta": "silanur.eraslan@posta.com.tr",
+      "telefon": "+90 551 292 23 41"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Gül Ertaş Tic. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Porro Seti | sehir: East Ağmurberg | stok: 75 | fiyat: 6468.37 | tarih: 2026-12-02
+urun: Enim Paketi | sehir: North Heyvetullah | stok: 236 | fiyat: 18075.88 | tarih: 2026-07-21
+urun: Quo Modeli | sehir: East Ferinaz | stok: 342 | fiyat: 23968.89 | tarih: 2026-01-02

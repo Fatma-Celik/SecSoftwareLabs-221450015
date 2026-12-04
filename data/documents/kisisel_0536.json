@@ -1,0 +1,45 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Serma Hayrioğlu",
+      "sehir": "South Mazlummouth",
+      "eposta": "serma.hayrioglu89@ornekmail.com",
+      "telefon": "+90 507 402 20 76"
+    },
+    {
+      "ad_soyad": "Meşhur Erdoğan",
+      "sehir": "Selvistad",
+      "eposta": "",
+      "telefon": "+90 506 575 69 98"
+    },
+    {
+      "ad_soyad": "Atılgan Erdoğan",
+      "sehir": "South Taciddin",
+      "eposta": "",
+      "telefon": "0519-280-51-48"
+    },
+    {
+      "ad_soyad": "Nasiba Soylu",
+      "sehir": "Lake Güngörenshire",
+      "eposta": "nasiba.soylu@ornekmail.com",
+      "telefon": "0515 869 04 27"
+    },
+    {
+      "ad_soyad": "Hayali Eraslan",
+      "sehir": "New Toyfurt",
+      "eposta": "",
+      "telefon": "0 (540) 409 68 99"
+    },
+    {
+      "ad_soyad": "Ticen İhsanoğlu",
+      "sehir": "West Hudavent",
+      "eposta": "ticen.ihsanoglu54@ornekmail.com",
+      "telefon": "+90 501 690 30 82"
+    }
+  ]
+}

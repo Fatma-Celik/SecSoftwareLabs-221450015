@@ -1,0 +1,10 @@
+Gül Akçay Tic. ürün listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Excepturi Modeli | sehir: Korutürkmouth | stok: 29 | fiyat: 18328.74 | tarih: 2026-10-12
+urun: Minus Paketi | sehir: South Kanak | stok: 189 | fiyat: 16759.77 | tarih: 2026-10-19
+urun: Ab Modeli | sehir: Adıgünland | stok: 321 | fiyat: 12849.21 | tarih: 2026-04-20
+urun: Aliquam Paketi | sehir: East Seçmemouth | stok: 423 | fiyat: 18070.26 | tarih: 2026-02-16
+urun: Suscipit Modeli | sehir: Atılgantown | stok: 134 | fiyat: 18088.65 | tarih: 2026-02-18
+urun: Eius Paketi | sehir: Hidirbury | stok: 210 | fiyat: 6779.67 | tarih: 2026-11-11

@@ -1,0 +1,44 @@
+{
+  "baslik": "Assan Alüminyum ürün listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Eligendi Modeli",
+      "sehir": "Port Nafile",
+      "stok": "379",
+      "fiyat": "2640.93",
+      "tarih": "2026-07-18"
+    },
+    {
+      "urun": "Ex Modeli",
+      "sehir": "Zorluhaven",
+      "stok": "413",
+      "fiyat": "3177.41",
+      "tarih": "2026-05-01"
+    },
+    {
+      "urun": "Cum Paketi",
+      "sehir": "Baymanmouth",
+      "stok": "133",
+      "fiyat": "8938.91",
+      "tarih": "2026-06-01"
+    },
+    {
+      "urun": "Quod Modeli",
+      "sehir": "Erdoğanfort",
+      "stok": "200",
+      "fiyat": "21974.46",
+      "tarih": "2025-12-14"
+    },
+    {
+      "urun": "Nemo Seti",
+      "sehir": "North Sahir",
+      "stok": "308",
+      "fiyat": "21886.14",
+      "tarih": "2026-07-06"
+    }
+  ]
+}

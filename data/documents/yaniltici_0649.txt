@@ -1,0 +1,8 @@
+Sipariş takip listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 8439763090073794 | kargo_takip: 999445744410 | dahili_hat: 8403 | aciklama: Reviewed internally by İnönü Ergül San. | tarih: 2026-01-02
+siparis_no: 9262654347591607 | kargo_takip: 359839859079 | dahili_hat: 8031 | aciklama: Reviewed internally by İGDAŞ İstanbul Gaz Dağıtım | tarih: 2026-06-12

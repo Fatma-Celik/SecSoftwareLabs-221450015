@@ -1,0 +1,13 @@
+Akgündüz San. ürün listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Id Paketi | sehir: Erdoğanbury | stok: 138 | fiyat: 1575.09 | tarih: 2026-11-26
+urun: Fuga Modeli | sehir: South Efser | stok: 473 | fiyat: 9237.69 | tarih: 2026-07-02
+urun: Et Modeli | sehir: West Fenni | stok: 336 | fiyat: 1128.22 | tarih: 2025-12-30
+urun: Assumenda Paketi | sehir: Port Tanyolaç | stok: 8 | fiyat: 6838.75 | tarih: 2026-07-22
+urun: Reiciendis Seti | sehir: Amreville | stok: 385 | fiyat: 23404.50 | tarih: 2026-06-03
+urun: Voluptas Seti | sehir: Zilfafurt | stok: 153 | fiyat: 5373.72 | tarih: 2026-03-18
+urun: Provident Seti | sehir: Dumanlıland | stok: 290 | fiyat: 12801.86 | tarih: 2026-07-23

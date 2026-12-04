@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 1940247028814110 | kargo_takip: 874527193678 | dahili_hat: 7037 | aciklama: Reviewed internally by Aslan Şti. | tarih: 2026-03-26
+siparis_no: 6463913810749161 | kargo_takip: 942321540131 | dahili_hat: 6497 | aciklama: Reviewed secretariat by Ereğli Demir Çelik | tarih: 2026-08-31
+siparis_no: 5069626168455253 | kargo_takip: 741025471798 | dahili_hat: 5520 | aciklama: Reviewed confidentiality-free by Aksa Doğalgaz | tarih: 2026-11-18

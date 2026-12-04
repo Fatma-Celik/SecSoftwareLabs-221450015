@@ -1,0 +1,38 @@
+{
+  "baslik": "Şafak Tic. ürün listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Rerum Modeli",
+      "sehir": "Mansızstad",
+      "stok": "115",
+      "fiyat": "10291.00",
+      "tarih": "2026-09-26"
+    },
+    {
+      "urun": "Id Paketi",
+      "sehir": "Bayruhantown",
+      "stok": "425",
+      "fiyat": "2731.17",
+      "tarih": "2026-07-20"
+    },
+    {
+      "urun": "Aperiam Paketi",
+      "sehir": "Port Yümun",
+      "stok": "170",
+      "fiyat": "23926.44",
+      "tarih": "2026-04-17"
+    },
+    {
+      "urun": "Reprehenderit Seti",
+      "sehir": "Port Pembesinmouth",
+      "stok": "52",
+      "fiyat": "5496.89",
+      "tarih": "2026-04-29"
+    }
+  ]
+}

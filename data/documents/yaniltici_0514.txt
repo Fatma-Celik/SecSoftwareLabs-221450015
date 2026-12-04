@@ -1,0 +1,8 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+
+siparis_no: 4568446794036642 | kargo_takip: 163295737831 | dahili_hat: 6817 | aciklama: Reviewed confidentiality-free by TAV Tepe Akfen | tarih: 2026-06-18
+siparis_no: 7572927318683025 | kargo_takip: 585423324165 | dahili_hat: 2130 | aciklama: Reviewed confidentiality-free by Soylu Fırat San. | tarih: 2026-02-10
+siparis_no: 5483966073446746 | kargo_takip: 215958417491 | dahili_hat: 7958 | aciklama: Reviewed secretariat by Demirel Arsoy Şti. | tarih: 2026-08-29
+siparis_no: 7050221816981419 | kargo_takip: 447609483774 | dahili_hat: 1423 | aciklama: Reviewed confidentiality-free by Demirel Soylu San. | tarih: 2026-03-17

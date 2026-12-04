@@ -1,0 +1,22 @@
+{
+  "baslik": "Akça San. iç yazışma",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Hümeyra Şener",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-02-09"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Besin Erdoğan",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-03-19"
+    }
+  ]
+}

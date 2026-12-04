@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Ekip içi geri bildirimler olumlu yönde.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Zamir Aydinç Arslan | kart_no: 5380-1990-3421-3487 | tutar: 10834.38 | tarih: 2026-08-10
+musteri: Okt. Melaha Paksu Mansız Alemdar | kart_no: 5442-0353-1607-9178 | tutar: 3316.26 | tarih: 2026-10-13

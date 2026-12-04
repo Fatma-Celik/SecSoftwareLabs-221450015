@@ -1,0 +1,11 @@
+Müşteri iletişim listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Türknur Demirel | sehir: West Öztürk | eposta: turknur.demirel@sirket.com.tr | telefon: +90 559 169 35 91
+ad_soyad: Fadile Gül | sehir: Yamanville | eposta: fadile.gul@ornekmail.com | telefon: 0542 608 54 36
+ad_soyad: Doğanşah Çetin | sehir: East Görgünaystad | eposta: dogansah.cetin@posta.com.tr | telefon: 0532 259 08 32
+ad_soyad: Evrim Yılmaz | sehir: North Tomurcuk | eposta: evrim.yilmaz12@kurum.org.tr | telefon: +90 527 414 57 31
+ad_soyad: Utkucan Şafak | sehir: South Cuheynaport | eposta: utkucan.safak@sirket.com.tr | telefon: 05584472133

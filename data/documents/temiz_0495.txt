@@ -1,0 +1,12 @@
+İnönü Tic. ürün listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Ad Paketi | sehir: Lake Abdulmenaf | stok: 26 | fiyat: 10368.89 | tarih: 2026-07-27
+urun: Pariatur Paketi | sehir: North Tanburgh | stok: 194 | fiyat: 445.30 | tarih: 2026-05-12
+urun: Quos Paketi | sehir: İnönüfurt | stok: 52 | fiyat: 13812.17 | tarih: 2026-06-29
+urun: Beatae Paketi | sehir: New Altınışınmouth | stok: 277 | fiyat: 13912.03 | tarih: 2026-08-21
+urun: Cupiditate Paketi | sehir: Çağastad | stok: 5 | fiyat: 9760.57 | tarih: 2026-05-02
+urun: Dolorum Modeli | sehir: North Behizastad | stok: 78 | fiyat: 24880.53 | tarih: 2026-12-01
+urun: Earum Paketi | sehir: Yılmazbury | stok: 8 | fiyat: 4345.25 | tarih: 2026-09-17

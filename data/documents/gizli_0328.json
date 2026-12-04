@@ -1,0 +1,34 @@
+{
+  "baslik": "Çetin Şti. iç yazışma",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Ayşeana Ertaş",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-08-14"
+    },
+    {
+      "konu": "Personel değerlendirmesi",
+      "sorumlu": "Aran Kısakürek",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-08-16"
+    },
+    {
+      "konu": "Yeni ürün yol haritası",
+      "sorumlu": "Nevgin Bilge",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-01-13"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Feza Bilge",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-11-11"
+    }
+  ]
+}

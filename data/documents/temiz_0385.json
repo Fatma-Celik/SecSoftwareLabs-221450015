@@ -1,0 +1,66 @@
+{
+  "baslik": "Şener Tic. ürün listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Doloremque Paketi",
+      "sehir": "Yükselshire",
+      "stok": "369",
+      "fiyat": "24016.46",
+      "tarih": "2025-12-18"
+    },
+    {
+      "urun": "Deleniti Paketi",
+      "sehir": "Port Refetfurt",
+      "stok": "469",
+      "fiyat": "4371.13",
+      "tarih": "2026-10-01"
+    },
+    {
+      "urun": "Dolore Modeli",
+      "sehir": "South Boğatimurtown",
+      "stok": "177",
+      "fiyat": "22365.37",
+      "tarih": "2025-12-05"
+    },
+    {
+      "urun": "Dolorum Paketi",
+      "sehir": "Lake Semineshire",
+      "stok": "248",
+      "fiyat": "1536.40",
+      "tarih": "2026-11-12"
+    },
+    {
+      "urun": "Id Paketi",
+      "sehir": "Sezerfort",
+      "stok": "399",
+      "fiyat": "16623.16",
+      "tarih": "2026-08-28"
+    },
+    {
+      "urun": "Debitis Seti",
+      "sehir": "East Safinaz",
+      "stok": "432",
+      "fiyat": "18989.18",
+      "tarih": "2026-03-18"
+    },
+    {
+      "urun": "Quasi Seti",
+      "sehir": "Sevenbury",
+      "stok": "432",
+      "fiyat": "12081.63",
+      "tarih": "2026-12-02"
+    },
+    {
+      "urun": "Doloribus Seti",
+      "sehir": "New Ilgıfort",
+      "stok": "363",
+      "fiyat": "18875.02",
+      "tarih": "2026-07-28"
+    }
+  ]
+}

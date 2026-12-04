@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+siparis_no: 7014508993588910 | kargo_takip: 375628900287 | dahili_hat: 9123 | aciklama: Reviewed secretariat by Demir Yılmaz San. | tarih: 2026-09-19
+siparis_no: 1753540838663177 | kargo_takip: 971775170166 | dahili_hat: 1587 | aciklama: Reviewed confidentiality-free by Akçay Yaman San. | tarih: 2026-06-27
+siparis_no: 8019948837550373 | kargo_takip: 899757113055 | dahili_hat: 5783 | aciklama: Reviewed confidentiality-free by Kibar Dış Ticaret | tarih: 2026-06-15
+siparis_no: 8510272614933161 | kargo_takip: 735160917798 | dahili_hat: 3205 | aciklama: Reviewed internally by İzmir Demir Çelik | tarih: 2026-10-12
+siparis_no: 0808697829221699 | kargo_takip: 866934654722 | dahili_hat: 7762 | aciklama: Reviewed confidentiality-free by Erdoğan Gülen A.Ş. | tarih: 2026-05-21

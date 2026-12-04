@@ -1,0 +1,37 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "7469660606527400",
+      "kargo_takip": "344505665883",
+      "dahili_hat": "4522",
+      "aciklama": "Reviewed confidentiality-free by Mercedes-Benz Türk",
+      "tarih": "2026-04-28"
+    },
+    {
+      "siparis_no": "8741132579706733",
+      "kargo_takip": "996010548574",
+      "dahili_hat": "2819",
+      "aciklama": "Reviewed internally by TUSAŞ-Türk Havacılık ve Uzay",
+      "tarih": "2026-04-23"
+    },
+    {
+      "siparis_no": "2156229493817359",
+      "kargo_takip": "488402155732",
+      "dahili_hat": "6263",
+      "aciklama": "Reviewed internally by Philsa Philip Morris Sabancı Sigara",
+      "tarih": "2026-11-16"
+    },
+    {
+      "siparis_no": "3755344902166671",
+      "kargo_takip": "808509608587",
+      "dahili_hat": "5630",
+      "aciklama": "Reviewed confidentiality-free by Fırat Tic.",
+      "tarih": "2026-04-28"
+    }
+  ]
+}

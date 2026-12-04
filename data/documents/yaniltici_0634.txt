@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+siparis_no: 3074179965466282 | kargo_takip: 351896225275 | dahili_hat: 7622 | aciklama: Reviewed secretariat by Akça Ltd. | tarih: 2026-08-23
+siparis_no: 0223023405677120 | kargo_takip: 158904182805 | dahili_hat: 2137 | aciklama: Reviewed internally by Türk Hava Yolları | tarih: 2026-04-25
+siparis_no: 6608123927884472 | kargo_takip: 986361527695 | dahili_hat: 5617 | aciklama: Reviewed internally by Yıldırım Hançer Tic. | tarih: 2026-06-15
+siparis_no: 4202248248863137 | kargo_takip: 371450311802 | dahili_hat: 7230 | aciklama: Reviewed confidentiality-free by Sezer San. | tarih: 2026-08-12
+siparis_no: 6914193960610472 | kargo_takip: 891199256924 | dahili_hat: 8965 | aciklama: Reviewed internally by Seven Seven Tic. | tarih: 2026-04-18
+siparis_no: 8834103414131812 | kargo_takip: 814051325179 | dahili_hat: 1036 | aciklama: Reviewed internally by Çalık Enerji | tarih: 2026-06-24

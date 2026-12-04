@@ -1,0 +1,43 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "5772429543165263",
+      "kargo_takip": "930089317342",
+      "dahili_hat": "1815",
+      "aciklama": "Reviewed internally by Durdu San.",
+      "tarih": "2026-08-22"
+    },
+    {
+      "siparis_no": "9694215291086773",
+      "kargo_takip": "333447626393",
+      "dahili_hat": "5636",
+      "aciklama": "Reviewed confidentiality-free by Hayat Kimya",
+      "tarih": "2026-05-01"
+    },
+    {
+      "siparis_no": "3626204439735976",
+      "kargo_takip": "072563669411",
+      "dahili_hat": "1962",
+      "aciklama": "Reviewed secretariat by Anadolu Efes Biracılık",
+      "tarih": "2026-10-05"
+    },
+    {
+      "siparis_no": "5375990048964655",
+      "kargo_takip": "809242875721",
+      "dahili_hat": "6198",
+      "aciklama": "Reviewed confidentiality-free by Aksa Doğalgaz",
+      "tarih": "2026-01-02"
+    },
+    {
+      "siparis_no": "8624150274564498",
+      "kargo_takip": "856257287032",
+      "dahili_hat": "1894",
+      "aciklama": "Reviewed secretariat by Sepaş Enerji Sakarya Elektrik",
+      "tarih": "2026-04-16"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Paksu Durdu | kart_no: 4241158488600807 | tutar: 15601.75 | tarih: 2025-12-04
+musteri: Öğr. Seblâ Gülen Akdeniz | kart_no: 5467 7823 1299 5705 | tutar: 14668.17 | tarih: 2026-09-11

@@ -1,0 +1,11 @@
+Durdu Şti. ürün listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+urun: Doloremque Paketi | sehir: Port Kaşif | stok: 342 | fiyat: 3113.44 | tarih: 2026-01-21
+urun: Animi Paketi | sehir: Çorluchester | stok: 239 | fiyat: 21102.68 | tarih: 2026-02-19
+urun: Sunt Paketi | sehir: Port Müveddet | stok: 55 | fiyat: 2862.23 | tarih: 2026-03-13
+urun: Ipsum Modeli | sehir: North Örikside | stok: 55 | fiyat: 13057.98 | tarih: 2026-05-06
+urun: Quod Paketi | sehir: Savnihaven | stok: 102 | fiyat: 13207.42 | tarih: 2026-05-29
+urun: Accusantium Seti | sehir: Demirchester | stok: 162 | fiyat: 11270.77 | tarih: 2026-01-30

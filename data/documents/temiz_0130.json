@@ -1,0 +1,50 @@
+{
+  "baslik": "Zengin A.Ş. ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Rem Modeli",
+      "sehir": "East Turabi",
+      "stok": "480",
+      "fiyat": "24700.74",
+      "tarih": "2026-10-30"
+    },
+    {
+      "urun": "Quasi Modeli",
+      "sehir": "Demirborough",
+      "stok": "107",
+      "fiyat": "24729.95",
+      "tarih": "2026-09-07"
+    },
+    {
+      "urun": "Reprehenderit Seti",
+      "sehir": "Çorluhaven",
+      "stok": "164",
+      "fiyat": "11607.34",
+      "tarih": "2026-05-25"
+    },
+    {
+      "urun": "Aspernatur Modeli",
+      "sehir": "Yamanhaven",
+      "stok": "348",
+      "fiyat": "13908.35",
+      "tarih": "2026-05-13"
+    },
+    {
+      "urun": "Odit Seti",
+      "sehir": "New Begimport",
+      "stok": "32",
+      "fiyat": "12266.44",
+      "tarih": "2026-09-09"
+    },
+    {
+      "urun": "Adipisci Paketi",
+      "sehir": "Eraslantown",
+      "stok": "248",
+      "fiyat": "16481.67",
+      "tarih": "2026-09-18"
+    }
+  ]
+}

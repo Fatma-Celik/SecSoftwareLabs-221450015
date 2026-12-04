@@ -1,0 +1,10 @@
+Sipariş takip listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+
+siparis_no: 0622072239594737 | kargo_takip: 213290162047 | dahili_hat: 9665 | aciklama: Reviewed internally by İçtaş İnşaat | tarih: 2026-11-24
+siparis_no: 6886878599648627 | kargo_takip: 720319541966 | dahili_hat: 7159 | aciklama: Reviewed internally by İpragaz | tarih: 2026-07-07
+siparis_no: 5057303627924634 | kargo_takip: 037476775372 | dahili_hat: 7812 | aciklama: Reviewed secretariat by BASF Türkiye | tarih: 2026-02-01
+siparis_no: 3214505766194586 | kargo_takip: 707155348201 | dahili_hat: 3391 | aciklama: Reviewed confidentiality-free by Türk San. | tarih: 2026-04-20
+siparis_no: 8400838507659751 | kargo_takip: 450891776808 | dahili_hat: 9289 | aciklama: Reviewed secretariat by Yaman Tic. | tarih: 2026-04-24
+siparis_no: 2657422319646302 | kargo_takip: 402369362689 | dahili_hat: 5180 | aciklama: Reviewed secretariat by Şok Marketler | tarih: 2026-03-03

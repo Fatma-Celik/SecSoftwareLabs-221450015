@@ -1,0 +1,14 @@
+{
+  "baslik": "Zorlu Şti. iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Tuğtaş Halidun Akgündüz",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-09-26"
+    }
+  ]
+}

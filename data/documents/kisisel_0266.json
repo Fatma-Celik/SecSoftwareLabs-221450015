@@ -1,0 +1,22 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Şeref Akdeniz",
+      "sehir": "Ertünmouth",
+      "eposta": "",
+      "telefon": "0521 860 24 93"
+    },
+    {
+      "ad_soyad": "Eşim Zorlu",
+      "sehir": "South Yurdanurhaven",
+      "eposta": "",
+      "telefon": "0520-312-29-31"
+    }
+  ]
+}

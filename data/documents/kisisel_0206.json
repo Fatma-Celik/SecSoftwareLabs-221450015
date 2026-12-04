@@ -1,0 +1,33 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Abdülahat Şafak",
+      "sehir": "West Silanurfort",
+      "eposta": "abdulahat.safak@kurum.org.tr",
+      "telefon": "+90 510 864 17 15"
+    },
+    {
+      "ad_soyad": "Korugan Sakarya",
+      "sehir": "East Hasbekport",
+      "eposta": "korugan.sakarya55@sirket.com.tr",
+      "telefon": "+90 509 175 61 76"
+    },
+    {
+      "ad_soyad": "Bulunç Güçlü",
+      "sehir": "West Özokçufort",
+      "eposta": "bulunc.guclu11@posta.com.tr",
+      "telefon": "05462539723"
+    },
+    {
+      "ad_soyad": "Döner Akçay",
+      "sehir": "Cenanside",
+      "eposta": "doner.akcay@sirket.com.tr",
+      "telefon": "0555 554 82 88"
+    }
+  ]
+}
