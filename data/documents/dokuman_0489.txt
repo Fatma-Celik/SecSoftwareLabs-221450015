@@ -1,0 +1,11 @@
+Etkinlik takvimi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+etkinlik: Atölye | sehir: Güçlüshire | kontenjan: 291 | tarih: 2026-11-06
+etkinlik: Fuar | sehir: West Güneriberg | kontenjan: 118 | tarih: 2026-08-26
+etkinlik: Panel | sehir: Çorluland | kontenjan: 155 | tarih: 2026-09-09
+etkinlik: Fuar | sehir: East Türcan | kontenjan: 203 | tarih: 2026-08-15
+etkinlik: Fuar | sehir: Port İhsan | kontenjan: 230 | tarih: 2026-02-04

@@ -1,0 +1,11 @@
+Abonelik ödemeleri
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+musteri: Ruhugül Yılmaz | eposta: ruhugul.yilmaz@ornekmail.com | kart_no: 5279-1971-1121-2590 | tutar: 708.98
+musteri: Cenan Alemdar | eposta: cenan.alemdar2@posta.com.tr | kart_no: 5557134324064248 | tutar: 18565.40
+musteri: Fetullah Güçlü | eposta: fetullah.guclu@posta.com.tr | kart_no: 5232 4474 1759 5586 | tutar: 20727.87
+musteri: Nazende Şafak | eposta: nazende.safak@ornekmail.com | kart_no: 5462893654358843 | tutar: 16868.98

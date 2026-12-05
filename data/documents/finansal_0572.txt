@@ -1,8 +1,0 @@
-Ödeme kayıtları
-
-Toplantıda haftalık hedefler gözden geçirildi.
-
-musteri: Erdursun Hançer | kart_no: 5465 6581 8981 0619 | tutar: 6972.80 | tarih: 2025-12-20
-musteri: Zahfer Selçuk Yaman | kart_no: 5556316312975573 | tutar: 24457.96 | tarih: 2026-07-15
-musteri: Doç. Mihriye Fırat Çamurcuoğlu | kart_no: 5316949637881190 | tutar: 17271.88 | tarih: 2026-04-18
-musteri: Uçan Sakarya | kart_no: 5599 9068 2013 0718 | tutar: 16229.44 | tarih: 2026-08-17

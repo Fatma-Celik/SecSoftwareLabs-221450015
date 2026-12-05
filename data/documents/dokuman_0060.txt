@@ -1,0 +1,9 @@
+Abonelik ödemeleri
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+musteri: Ozansü Arslan | eposta: ozansu.arslan40@kurum.org.tr | kart_no: 5254947170999175 | tutar: 16449.15
+musteri: Turabi Demir | eposta: turabi.demir@kurum.org.tr | kart_no: 5446022356972526 | tutar: 16027.42
+musteri: Acar Soylu | eposta: acar.soylu@posta.com.tr | kart_no: 5200-7432-9271-2967 | tutar: 14120.51
+musteri: Adviye Akçay | eposta: adviye.akcay@kurum.org.tr | kart_no: 5300-8350-5830-0331 | tutar: 11333.39

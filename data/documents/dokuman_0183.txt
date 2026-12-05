@@ -1,0 +1,9 @@
+Cihaz envanteri
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
+
+cihaz: Kamera | ip: 192.168.26.170 | surum: v5.1.8 | referans_kodu: 0813 723 96 43 | seri_no: 9192433568
+cihaz: Sunucu | ip: 192.168.14.88 | surum: v7.13.0 | referans_kodu: 0680 497 92 86 | seri_no: 7591749938
+cihaz: Kamera | ip: 192.168.133.42 | surum: v7.14.3 | referans_kodu: 0711 387 87 35 | seri_no: 7626295106
+cihaz: Modem | ip: 192.168.202.10 | surum: v5.11.4 | referans_kodu: 0893 929 98 77 | seri_no: 1052996109

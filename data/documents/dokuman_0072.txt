@@ -1,0 +1,13 @@
+Ödeme kayıtları
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+musteri: Nesfe Aysuna Bilge | kart_no: 4583281826886155 | tutar: 7041.84 | tarih: 2026-08-15
+musteri: Kutgün Demir | kart_no: 5255-4398-7801-5735 | tutar: 20159.79 | tarih: 2026-10-10
+musteri: Sedife Pürçek Korutürk Dumanlı | kart_no: 5105 6164 8408 5887 | tutar: 16001.05 | tarih: 2026-11-16
+musteri: Nalân Akçay Soylu | kart_no: 5235811288013366 | tutar: 6786.68 | tarih: 2026-08-29
+musteri: Okt. Vezrife Aslan Sezgin | kart_no: 5561207501102488 | tutar: 18890.29 | tarih: 2026-01-05
+musteri: Dr. Sanur Şazime Alemdar | kart_no: 5266-7665-0618-0912 | tutar: 19239.05 | tarih: 2026-02-12

@@ -1,0 +1,12 @@
+Proje görev listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+gorev: Dokümantasyon | sorumlu: Okseven Bilir | durum: Tamamlandı | bitis: 2026-04-15
+gorev: Dokümantasyon | sorumlu: Çev. Teybet Nura Ertaş | durum: Tamamlandı | bitis: 2026-08-31
+gorev: Rapor hazırlama | sorumlu: Gürsal Atagün Karadeniz | durum: Tamamlandı | bitis: 2026-09-21
+gorev: Rapor hazırlama | sorumlu: Alpin Aslan | durum: Açık | bitis: 2026-10-01
+gorev: Rapor hazırlama | sorumlu: Benek Duran Güçlü | durum: Açık | bitis: 2026-02-12
+gorev: Rapor hazırlama | sorumlu: Şahmettin Eraslan | durum: Açık | bitis: 2026-10-17
+gorev: Tasarım | sorumlu: Akyıldız Demir Öcalan | durum: Açık | bitis: 2026-09-07
+gorev: Tasarım | sorumlu: Öğr. Ömür Mirbadin Yüksel | durum: Devam ediyor | bitis: 2026-09-16

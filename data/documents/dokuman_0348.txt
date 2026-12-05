@@ -1,0 +1,15 @@
+Birim yazışma özeti
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-09-02
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-10-30
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-02-07
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2025-12-23
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-05-08
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-08-01
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-05-19
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-07-25
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-03-15

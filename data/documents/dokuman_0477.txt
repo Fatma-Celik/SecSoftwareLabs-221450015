@@ -1,0 +1,11 @@
+Abonelik ödemeleri
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Rahiye Sezgin | eposta: rahiye.sezgin59@kurum.org.tr | kart_no: 5310-5298-7707-4593 | tutar: 20325.93
+musteri: Özgür Manço | eposta: ozgur.manco26@ornekmail.com | kart_no: 5245-0020-2683-8789 | tutar: 1171.27
+musteri: Aybet Bilgin | eposta: aybet.bilgin@sirket.com.tr | kart_no: 5550295867603044 | tutar: 19861.99
+musteri: Şefiye Gül | eposta: sefiye.gul@posta.com.tr | kart_no: 5267541823688106 | tutar: 8031.70
+musteri: Aksoy Arsoy | eposta: aksoy.arsoy@kurum.org.tr | kart_no: 5110513346018425 | tutar: 145.12

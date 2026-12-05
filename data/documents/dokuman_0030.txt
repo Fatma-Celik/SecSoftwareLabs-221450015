@@ -1,0 +1,13 @@
+Toplantı notları
+
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+
+konu: Satın alma | katilimci: Tandoğdu Zeynelabidin Sakarya | karar: İncelenecek | tarih: 2026-09-26
+konu: Eğitim | katilimci: Teber Bilir | karar: İncelenecek | tarih: 2026-03-16
+konu: Bütçe | katilimci: Borataş Yüksel | karar: Onaylandı | tarih: 2026-02-09
+konu: Bütçe | katilimci: Borataş Yılmaz | karar: Onaylandı | tarih: 2026-05-11
+konu: Pazarlama | katilimci: Doç. İçimbike Sirap Arslan Türk | karar: Ertelendi | tarih: 2026-03-03

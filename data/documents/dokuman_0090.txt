@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+siparis_no: 8498302205020990 | kargo_takip: 510162249998 | tutar: 5863.58 | tarih: 2026-05-29
+siparis_no: 9501455616814722 | kargo_takip: 458683390198 | tutar: 2922.61 | tarih: 2026-09-20
+siparis_no: 9469548995299782 | kargo_takip: 729343010713 | tutar: 20212.53 | tarih: 2026-07-27
+siparis_no: 6055830344144883 | kargo_takip: 015569902355 | tutar: 22085.61 | tarih: 2026-04-28
+siparis_no: 7027278576084953 | kargo_takip: 803955124056 | tutar: 20579.68 | tarih: 2026-05-14

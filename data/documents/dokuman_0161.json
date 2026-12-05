@@ -1,0 +1,27 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Prof. Kuddusi Yıldırım",
+      "kart_no": "5108340242403384",
+      "tutar": "95.83",
+      "tarih": "2026-03-02"
+    },
+    {
+      "musteri": "Doç. Behrem Dirlik Gül",
+      "kart_no": "5295 5184 2694 5006",
+      "tutar": "7235.93",
+      "tarih": "2025-12-12"
+    },
+    {
+      "musteri": "Dr. Kalgay Demirel",
+      "kart_no": "5224 0891 6498 3738",
+      "tutar": "8857.26",
+      "tarih": "2026-08-13"
+    }
+  ]
+}

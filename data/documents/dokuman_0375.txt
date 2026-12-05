@@ -1,0 +1,11 @@
+Müşteri iletişim listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Mahter Korutürk | eposta: mahter.koruturk28@sirket.com.tr | telefon: +90 555 182 74 50
+ad_soyad: Abdülkerim Ertaş | eposta: abdulkerim.ertas@posta.com.tr | telefon: 05151089613
+ad_soyad: Umman Yüksel | eposta: umman.yuksel94@kurum.org.tr | telefon: 0514-557-22-70
+ad_soyad: Mesude Durdu | eposta: mesude.durdu98@sirket.com.tr | telefon: +90 510 192 21 20

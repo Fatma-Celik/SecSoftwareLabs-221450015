@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-Ekip içi geri bildirimler olumlu yönde.
-
-ad_soyad: Mecide Bilir | sehir: North Kezban | eposta: mecide.bilir@kurum.org.tr | telefon: 05309686142
-ad_soyad: Oğurata Akdeniz | sehir: North Erenalphaven | eposta: ogurata.akdeniz@sirket.com.tr
-ad_soyad: Sücaettin Arsoy | sehir: South Sevim | eposta: sucaettin.arsoy79@kurum.org.tr | telefon: 05052651713

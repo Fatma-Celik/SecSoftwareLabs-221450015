@@ -1,7 +1,0 @@
-Müşteri iletişim listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-
-ad_soyad: Halidun Öcalan | sehir: Durdufort | eposta: halidun.ocalan73@posta.com.tr
-ad_soyad: Henife Zorlu | sehir: New Efeview | eposta: henife.zorlu87@ornekmail.com
-ad_soyad: Hanbiken Alemdar | sehir: Haliyeton | eposta: hanbiken.alemdar@sirket.com.tr | telefon: 0530 537 82 86

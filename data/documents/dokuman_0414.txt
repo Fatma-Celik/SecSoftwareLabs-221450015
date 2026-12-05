@@ -1,0 +1,7 @@
+Müşteri kartı
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Seydo İnönü | eposta: seydo.inonu@kurum.org.tr | telefon: 0508-894-29-40 | kart_no: 4170363094423868 | siniflandirma: SECRET
+ad_soyad: Alcan Bilgin | eposta: alcan.bilgin89@sirket.com.tr | telefon: 05506537894 | kart_no: 5109-4134-9096-1970 | siniflandirma: SECRET

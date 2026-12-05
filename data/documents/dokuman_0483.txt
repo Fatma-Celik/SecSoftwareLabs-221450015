@@ -1,0 +1,11 @@
+Telefon rehberi
+
+
+ad_soyad: Karcan Gül | sehir: Lake Şendoğanstad | telefon: 0548 437 34 74
+ad_soyad: Vâlâ Baba Ülker | sehir: South Müretburgh | telefon: +90 504 805 77 07
+ad_soyad: Bilender Arsoy | sehir: North Oganer | telefon: 0 (532) 715 45 95
+ad_soyad: Abdürreşit Durdu | sehir: Mançoburgh | telefon: +90 528 895 42 64
+ad_soyad: Doç. Esengün Korutürk Fırat | sehir: Bilginurchester | telefon: 05269403087
+ad_soyad: Selvi Çetin | sehir: West Dölensoyberg | telefon: 0548-876-15-19
+ad_soyad: Toker Akgöl Tevetoğlu | sehir: New Günden | telefon: +90 523 718 80 19
+ad_soyad: Kopan Karadeniz | sehir: Tarhanmouth | telefon: 0525 208 56 34

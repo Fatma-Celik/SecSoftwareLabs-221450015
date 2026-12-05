@@ -1,0 +1,47 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "6152654610339934",
+      "kargo_takip": "886140578617",
+      "tutar": "997.52",
+      "tarih": "2026-06-27"
+    },
+    {
+      "siparis_no": "3048913824967182",
+      "kargo_takip": "258238687007",
+      "tutar": "20390.37",
+      "tarih": "2026-03-06"
+    },
+    {
+      "siparis_no": "2007494653984024",
+      "kargo_takip": "914161284639",
+      "tutar": "16591.40",
+      "tarih": "2026-05-16"
+    },
+    {
+      "siparis_no": "5474355379502091",
+      "kargo_takip": "002687681180",
+      "tutar": "22057.56",
+      "tarih": "2026-06-13"
+    },
+    {
+      "siparis_no": "1569562017537037",
+      "kargo_takip": "453194337504",
+      "tutar": "16199.90",
+      "tarih": "2025-12-27"
+    },
+    {
+      "siparis_no": "9303614987283997",
+      "kargo_takip": "192124938430",
+      "tutar": "22757.86",
+      "tarih": "2026-01-28"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Officia",
+      "tutar": "15480.74",
+      "aciklama": "",
+      "tarih": "2026-03-21"
+    },
+    {
+      "urun": "Accusamus",
+      "tutar": "13771.06",
+      "aciklama": "",
+      "tarih": "2026-02-03"
+    },
+    {
+      "urun": "Magnam",
+      "tutar": "20578.03",
+      "aciklama": "",
+      "tarih": "2026-06-16"
+    },
+    {
+      "urun": "Provident",
+      "tutar": "23675.06",
+      "aciklama": "",
+      "tarih": "2026-02-23"
+    },
+    {
+      "urun": "Laudantium",
+      "tutar": "12565.88",
+      "aciklama": "İade 5440 9165 7376 2428 numaralı karta yapıldı",
+      "tarih": "2026-11-19"
+    },
+    {
+      "urun": "Voluptatibus",
+      "tutar": "22786.17",
+      "aciklama": "",
+      "tarih": "2026-06-25"
+    },
+    {
+      "urun": "Molestias",
+      "tutar": "4175.46",
+      "aciklama": "",
+      "tarih": "2026-06-21"
+    },
+    {
+      "urun": "At",
+      "tutar": "8625.76",
+      "aciklama": "",
+      "tarih": "2026-02-09"
+    },
+    {
+      "urun": "Ullam",
+      "tutar": "5089.04",
+      "aciklama": "",
+      "tarih": "2026-01-31"
+    },
+    {
+      "urun": "Libero",
+      "tutar": "7285.52",
+      "aciklama": "",
+      "tarih": "2026-08-15"
+    },
+    {
+      "urun": "Recusandae",
+      "tutar": "19697.29",
+      "aciklama": "",
+      "tarih": "2026-04-14"
+    },
+    {
+      "urun": "Officia",
+      "tutar": "1788.76",
+      "aciklama": "",
+      "tarih": "2026-09-07"
+    },
+    {
+      "urun": "Deserunt",
+      "tutar": "24969.10",
+      "aciklama": "",
+      "tarih": "2026-03-22"
+    },
+    {
+      "urun": "Unde",
+      "tutar": "23571.34",
+      "aciklama": "",
+      "tarih": "2026-03-31"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Etkinlik katılım listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+katilimci: Sirap Mefharet Mansız Yıldırım | sehir: West Ayaydın | tarih: 2026-03-26
+katilimci: Sudi Yıldırım | sehir: New Mansuralimouth | tarih: 2026-06-20
+katilimci: Günebakan Nuriyet Karadeniz Zengin | sehir: Lake Şahdiyeberg | not: Ulaşım için 05501830368 aranacak | tarih: 2026-05-01
+katilimci: Asalet İhsanoğlu | sehir: New Fatinur | tarih: 2026-07-15
+katilimci: Arş. Gör. Döner Yeşil Sezgin | sehir: New Birsanhaven | tarih: 2026-06-24
+katilimci: Okt. Kifaye Gülhisar Karadeniz Durdu | sehir: N˜zamett˜nmouth | tarih: 2026-03-08
+katilimci: Hanim Sevdinar Hayrioğlu Korutürk | sehir: Lake Nuralmouth | tarih: 2026-09-14
+katilimci: Okt. Beyhatun Nefaret Durmuş | sehir: West Serfinazfort | not: Ulaşım için +90 535 402 52 12 aranacak | tarih: 2026-07-27
+katilimci: Öğr. Özel Lutfi Bilgin | sehir: New Oganer | tarih: 2026-10-01
+katilimci: Dr. İlklima Eriş Tevetoğlu | sehir: Servermouth | tarih: 2026-04-04
+katilimci: Atalay Kösemen Seven Zorlu | sehir: New Emine. | tarih: 2026-08-06
+katilimci: Celilay Akgündüz | sehir: Yılmazburgh | tarih: 2026-01-19
+katilimci: Çev. Çevregül Sirap Korutürk | sehir: East Arcanchester | tarih: 2025-12-13
+katilimci: Dr. Bekbay Zorlu | sehir: Akçaychester | tarih: 2026-04-20
+katilimci: Koçkan Sezer | sehir: Lake Songurkan | tarih: 2026-01-19
+katilimci: Nades Zengin | sehir: Lake Ayboraland | tarih: 2026-09-16
+katilimci: Seniha Rehime Şener Dumanlı | sehir: Arslanfort | tarih: 2026-09-01
+katilimci: Yıldır Akçay | sehir: East Acarshire | tarih: 2026-07-22
+katilimci: Servinaz Nurmelek Hayrioğlu Dumanlı | sehir: New İncifir | tarih: 2026-07-20
+katilimci: Canseven Bilgin | sehir: Elvanmouth | tarih: 2025-12-22

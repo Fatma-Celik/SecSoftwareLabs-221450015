@@ -1,0 +1,51 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "İmge Sakarya Şama",
+      "sehir": "Tolonbayberg",
+      "not": "",
+      "tarih": "2026-02-03"
+    },
+    {
+      "katilimci": "Prof. Tagangül Miyesser Akçay",
+      "sehir": "Muhammetshire",
+      "not": "Ulaşım için 0514-775-67-08 aranacak",
+      "tarih": "2026-10-16"
+    },
+    {
+      "katilimci": "Öğr. Gökten Gül",
+      "sehir": "Ergünburgh",
+      "not": "Ulaşım için 0 (505) 630 01 21 aranacak",
+      "tarih": "2026-09-13"
+    },
+    {
+      "katilimci": "Vâlâ Akça",
+      "sehir": "Akdenizshire",
+      "not": "",
+      "tarih": "2025-12-16"
+    },
+    {
+      "katilimci": "Yrd. Doç. Gülşahin Çamurcuoğlu",
+      "sehir": "Lake Kâzime",
+      "not": "",
+      "tarih": "2026-01-13"
+    },
+    {
+      "katilimci": "Uz. Müret Korutürk Erdoğan",
+      "sehir": "West Tezol",
+      "not": "",
+      "tarih": "2026-02-07"
+    },
+    {
+      "katilimci": "İlgi Demirel",
+      "sehir": "Aycagültown",
+      "not": "",
+      "tarih": "2026-03-16"
+    }
+  ]
+}

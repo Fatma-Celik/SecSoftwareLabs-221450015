@@ -1,0 +1,38 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Turabi Soylu",
+      "telefon": "0530 622 54 82",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Işın Rıfkıye Gülen",
+      "telefon": "0504-472-35-44",
+      "departman": "Finans",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Aybet Zengin Demirel",
+      "telefon": "0520 286 05 00",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Hayali Gül",
+      "telefon": "0514 583 35 77",
+      "departman": "BT",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Dr. Sabih Tezcan Çetin",
+      "telefon": "0 (514) 603 46 42",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

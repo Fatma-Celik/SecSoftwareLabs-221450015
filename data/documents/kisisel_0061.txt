@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-
-ad_soyad: Deniz Sezgin | sehir: Uluğbeyville | eposta: deniz.sezgin46@posta.com.tr | telefon: +90 534 972 15 11
-ad_soyad: Bezek Erdoğan | sehir: Port Musafet | telefon: +90 559 141 27 41
-ad_soyad: Temime Gül | sehir: Akdenizside | eposta: temime.gul46@kurum.org.tr | telefon: 05543662203
-ad_soyad: Yücelen Çorlu | sehir: Yılmazview | telefon: +90 543 196 59 13
-ad_soyad: Güngören Demir | sehir: Arsoyview | eposta: gungoren.demir29@posta.com.tr | telefon: 0535 802 80 82

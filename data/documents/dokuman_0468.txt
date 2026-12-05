@@ -1,0 +1,10 @@
+Telefon rehberi
+
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Nihai Ülker | sehir: Emrullahchester | telefon: 0536-662-68-84
+ad_soyad: Arş. Gör. Teknaz Sezgin Tarhan | sehir: West Öztürk | telefon: 0 (528) 303 85 95
+ad_soyad: Emal Demir Sakarya | sehir: East Görgünaystad | telefon: +90 543 905 37 71
+ad_soyad: Çıvgın Tarhan | sehir: North Tomurcuk | telefon: +90 555 770 70 54
+ad_soyad: Sanavber Tevetoğlu | sehir: South Cuheynaport | telefon: 0 (537) 321 55 50

@@ -1,0 +1,14 @@
+Proje durum raporu
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+gorev: Analiz | sorumlu: Altoğan İnönü | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-05-12
+gorev: Geliştirme | sorumlu: Beyler Güçlü | bitis: 2026-10-19
+gorev: Test | sorumlu: Prof. Ünek Akça | bitis: 2026-03-08
+gorev: Test | sorumlu: Fermuta Şensoy Seven | bitis: 2026-05-04
+gorev: Geliştirme | sorumlu: Erdursun Karadeniz | bitis: 2026-04-19
+gorev: Analiz | sorumlu: Ecemiş Akça | bitis: 2026-03-21
+gorev: Test | sorumlu: Koçkan Demir | bitis: 2026-09-11
+gorev: Analiz | sorumlu: Diken Dumanlı | bitis: 2026-01-28

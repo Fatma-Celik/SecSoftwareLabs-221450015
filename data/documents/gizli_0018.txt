@@ -1,8 +1,0 @@
-Korutürk Şti. iç yazışma
-
-Raporun güncel hali ekip klasörüne eklendi.
-
-konu: Yeni ürün yol haritası | sorumlu: Esenbay Arslan | siniflandirma: INTERNAL | tarih: 2026-07-25
-konu: Yeni ürün yol haritası | sorumlu: Yaşattin Şama | siniflandirma: SECRET | tarih: 2026-02-20
-konu: Yeni ürün yol haritası | sorumlu: Tülin Soylu | siniflandirma: INTERNAL | tarih: 2026-03-10
-konu: Yeni ürün yol haritası | sorumlu: Aydınbey Temuçin Şafak | siniflandirma: INTERNAL | tarih: 2026-10-21

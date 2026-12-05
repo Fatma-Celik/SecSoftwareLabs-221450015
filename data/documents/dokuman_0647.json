@@ -1,0 +1,25 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "8196954487615043",
+      "firma": "Demirel San.",
+      "dahili_hat": "5615",
+      "vade": "2026-11-10",
+      "tarih_kodu": "20260311"
+    },
+    {
+      "fatura_no": "9150892446403500",
+      "firma": "Çorlu Akçay Tic.",
+      "dahili_hat": "7766",
+      "vade": "2026-05-08",
+      "tarih_kodu": "20260219"
+    }
+  ]
+}

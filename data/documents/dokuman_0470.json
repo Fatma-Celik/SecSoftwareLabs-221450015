@@ -1,0 +1,23 @@
+{
+  "baslik": "Akar Güçlü A.Ş. iç yazışma",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Öğr. Şuayp Zengin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-08-05"
+    },
+    {
+      "konu": "Yol haritası",
+      "sorumlu": "Eflâtun Demir",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-24"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Lüfen Bilgin",
+      "eposta": "lufen.bilgin@kurum.org.tr",
+      "kart_no": "4534-2816-4416-1013",
+      "tutar": "22875.59"
+    },
+    {
+      "musteri": "Aköz Akça",
+      "eposta": "akoz.akca@sirket.com.tr",
+      "kart_no": "5535846405103887",
+      "tutar": "4485.62"
+    },
+    {
+      "musteri": "Alattin İhsanoğlu",
+      "eposta": "alattin.ihsanoglu@ornekmail.com",
+      "kart_no": "5227-6362-8144-4718",
+      "tutar": "24789.74"
+    },
+    {
+      "musteri": "Jaruthip Şensoy",
+      "eposta": "jaruthip.sensoy41@posta.com.tr",
+      "kart_no": "4969-0676-4909-2285",
+      "tutar": "9166.78"
+    },
+    {
+      "musteri": "Nilcan Şener",
+      "eposta": "nilcan.sener@sirket.com.tr",
+      "kart_no": "5251-3587-2717-4309",
+      "tutar": "13970.70"
+    },
+    {
+      "musteri": "Müfit Çamurcuoğlu",
+      "eposta": "mufit.camurcuoglu@ornekmail.com",
+      "kart_no": "4640 3439 8818 7383",
+      "tutar": "14572.83"
+    },
+    {
+      "musteri": "Cavit Ertaş",
+      "eposta": "cavit.ertas@posta.com.tr",
+      "kart_no": "5533-6477-0413-0908",
+      "tutar": "3743.44"
+    },
+    {
+      "musteri": "Koray Eraslan",
+      "eposta": "koray.eraslan82@kurum.org.tr",
+      "kart_no": "4282-6254-2041-2319",
+      "tutar": "1191.92"
+    }
+  ]
+}

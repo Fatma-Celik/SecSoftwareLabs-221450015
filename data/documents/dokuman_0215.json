@@ -1,0 +1,133 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Voluptas",
+      "tutar": "13276.80",
+      "aciklama": "",
+      "tarih": "2026-02-05"
+    },
+    {
+      "urun": "Assumenda",
+      "tutar": "12278.33",
+      "aciklama": "",
+      "tarih": "2026-02-25"
+    },
+    {
+      "urun": "Facere",
+      "tutar": "20428.41",
+      "aciklama": "",
+      "tarih": "2026-06-07"
+    },
+    {
+      "urun": "Suscipit",
+      "tutar": "983.03",
+      "aciklama": "",
+      "tarih": "2026-01-10"
+    },
+    {
+      "urun": "Odio",
+      "tutar": "10915.03",
+      "aciklama": "",
+      "tarih": "2026-09-19"
+    },
+    {
+      "urun": "Iusto",
+      "tutar": "15467.04",
+      "aciklama": "",
+      "tarih": "2026-03-14"
+    },
+    {
+      "urun": "Magni",
+      "tutar": "24132.18",
+      "aciklama": "",
+      "tarih": "2026-04-22"
+    },
+    {
+      "urun": "Ratione",
+      "tutar": "13408.05",
+      "aciklama": "",
+      "tarih": "2026-07-08"
+    },
+    {
+      "urun": "Facere",
+      "tutar": "17727.48",
+      "aciklama": "",
+      "tarih": "2026-04-16"
+    },
+    {
+      "urun": "Adipisci",
+      "tutar": "17637.56",
+      "aciklama": "İade 5482 2105 3161 1771 numaralı karta yapıldı",
+      "tarih": "2026-05-12"
+    },
+    {
+      "urun": "Cupiditate",
+      "tutar": "4454.77",
+      "aciklama": "",
+      "tarih": "2026-04-19"
+    },
+    {
+      "urun": "Veritatis",
+      "tutar": "20918.00",
+      "aciklama": "",
+      "tarih": "2026-07-27"
+    },
+    {
+      "urun": "Eius",
+      "tutar": "10254.60",
+      "aciklama": "",
+      "tarih": "2026-07-16"
+    },
+    {
+      "urun": "Repellat",
+      "tutar": "15434.32",
+      "aciklama": "",
+      "tarih": "2026-08-13"
+    },
+    {
+      "urun": "Totam",
+      "tutar": "4250.41",
+      "aciklama": "",
+      "tarih": "2026-07-01"
+    },
+    {
+      "urun": "Doloribus",
+      "tutar": "21558.69",
+      "aciklama": "",
+      "tarih": "2026-10-03"
+    },
+    {
+      "urun": "Id",
+      "tutar": "12029.78",
+      "aciklama": "",
+      "tarih": "2026-04-20"
+    },
+    {
+      "urun": "Itaque",
+      "tutar": "21953.91",
+      "aciklama": "",
+      "tarih": "2026-08-22"
+    },
+    {
+      "urun": "Quaerat",
+      "tutar": "3208.61",
+      "aciklama": "",
+      "tarih": "2026-06-11"
+    },
+    {
+      "urun": "Occaecati",
+      "tutar": "16198.95",
+      "aciklama": "",
+      "tarih": "2026-11-14"
+    }
+  ]
+}

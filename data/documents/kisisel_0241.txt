@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-Stok durumu her hafta güncellenmektedir.
-
-ad_soyad: Cansin Akdeniz | sehir: Dumanlımouth | eposta: cansin.akdeniz@ornekmail.com | telefon: 05097074786
-ad_soyad: Emrullah Soylu | sehir: North Ünekchester | eposta: emrullah.soylu@sirket.com.tr
-ad_soyad: Arpağ Durmuş | sehir: Port Cenanport | eposta: arpag.durmus44@ornekmail.com | telefon: 0 (549) 620 54 36

@@ -1,0 +1,76 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "5977790147546924",
+      "firma": "Şama Ltd.",
+      "dahili_hat": "5081",
+      "vade": "2026-02-15",
+      "tarih_kodu": "20260511"
+    },
+    {
+      "fatura_no": "2967629160324849",
+      "firma": "TP Petrol Dağıtım",
+      "dahili_hat": "4559",
+      "vade": "2026-09-10",
+      "tarih_kodu": "20261128"
+    },
+    {
+      "fatura_no": "7681511856724388",
+      "firma": "TGS Dış Ticaret",
+      "dahili_hat": "8572",
+      "vade": "2026-03-17",
+      "tarih_kodu": "20260817"
+    },
+    {
+      "fatura_no": "0176563600412574",
+      "firma": "Hançer Yüksel A.Ş.",
+      "dahili_hat": "8558",
+      "vade": "2025-12-23",
+      "tarih_kodu": "20260505"
+    },
+    {
+      "fatura_no": "1183727422091246",
+      "firma": "TP Petrol Dağıtım",
+      "dahili_hat": "9759",
+      "vade": "2026-10-26",
+      "tarih_kodu": "20260612"
+    },
+    {
+      "fatura_no": "6210427523083704",
+      "firma": "Yorulmaz Tic.",
+      "dahili_hat": "2684",
+      "vade": "2025-12-05",
+      "tarih_kodu": "20260519"
+    },
+    {
+      "fatura_no": "6470900633533100",
+      "firma": "Arslan Şti.",
+      "dahili_hat": "1457",
+      "vade": "2026-06-08",
+      "tarih_kodu": "20260219"
+    },
+    {
+      "fatura_no": "0531312206815582",
+      "firma": "Yıldırım Ltd.",
+      "dahili_hat": "4393",
+      "vade": "2026-02-08",
+      "tarih_kodu": "20260808"
+    },
+    {
+      "fatura_no": "8661331552065068",
+      "firma": "Çorlu Güçlü A.Ş.",
+      "dahili_hat": "8516",
+      "vade": "2026-04-02",
+      "tarih_kodu": "20261004"
+    },
+    {
+      "fatura_no": "3149501364971891",
+      "firma": "Güçlü Soylu Tic.",
+      "dahili_hat": "5127",
+      "vade": "2026-01-08",
+      "tarih_kodu": "20260810"
+    }
+  ]
+}

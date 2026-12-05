@@ -1,9 +1,0 @@
-Ülker Şafak Ltd. iç yazışma
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-konu: Bütçe planı | sorumlu: Beren Şensoy | siniflandirma: INTERNAL | tarih: 2026-10-11
-konu: Yeni ürün yol haritası | sorumlu: Av. Sevdinar Şehreban İhsanoğlu | siniflandirma: SECRET | tarih: 2026-05-17
-konu: Birleşme görüşmesi | sorumlu: Öğr. Otay Şafak | siniflandirma: INTERNAL | tarih: 2026-07-05

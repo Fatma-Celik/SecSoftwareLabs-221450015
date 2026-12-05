@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-Stok durumu her hafta güncellenmektedir.
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Nüdret Yüksel | sehir: Lake Tokerfurt | eposta: nudret.yuksel28@kurum.org.tr | telefon: 05087748023
-ad_soyad: Edgübay Kısakürek | sehir: Hacileport | eposta: edgubay.kisakurek@sirket.com.tr | telefon: 0559 134 41 89

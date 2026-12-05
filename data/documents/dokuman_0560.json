@@ -1,0 +1,69 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "1866925529050920",
+      "firma": "Kastamonu Entegre",
+      "dahili_hat": "1878",
+      "vade": "2026-06-21",
+      "tarih_kodu": "20260822"
+    },
+    {
+      "fatura_no": "0011015616197380",
+      "firma": "Demirel Tic.",
+      "dahili_hat": "5134",
+      "vade": "2026-11-15",
+      "tarih_kodu": "20261128"
+    },
+    {
+      "fatura_no": "9812130088238469",
+      "firma": "Şafak A.Ş.",
+      "dahili_hat": "7633",
+      "vade": "2026-12-01",
+      "tarih_kodu": "20260903"
+    },
+    {
+      "fatura_no": "7233104481773653",
+      "firma": "İGDAŞ İstanbul Gaz Dağıtım",
+      "dahili_hat": "7864",
+      "vade": "2026-02-15",
+      "tarih_kodu": "20261026"
+    },
+    {
+      "fatura_no": "1922188220631866",
+      "firma": "Netlog Lojistik Hizmetleri",
+      "dahili_hat": "2991",
+      "vade": "2026-10-25",
+      "tarih_kodu": "20261109"
+    },
+    {
+      "fatura_no": "7613023641693684",
+      "firma": "Ford Otosan",
+      "dahili_hat": "6191",
+      "vade": "2026-08-07",
+      "tarih_kodu": "20260804"
+    },
+    {
+      "fatura_no": "9916764032391938",
+      "firma": "Yüksel Ltd.",
+      "dahili_hat": "6624",
+      "vade": "2026-07-19",
+      "tarih_kodu": "20260429"
+    },
+    {
+      "fatura_no": "2826712693794996",
+      "firma": "Tarhan Ltd.",
+      "dahili_hat": "3710",
+      "vade": "2026-03-17",
+      "tarih_kodu": "20260604"
+    },
+    {
+      "fatura_no": "2529644484368688",
+      "firma": "Soylu Ltd.",
+      "dahili_hat": "2902",
+      "vade": "2026-09-14",
+      "tarih_kodu": "20260614"
+    }
+  ]
+}

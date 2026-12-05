@@ -1,0 +1,121 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Dr. Gönen Ebuakil Sezgin",
+      "sehir": "East Aliabbas",
+      "not": "",
+      "tarih": "2025-12-21"
+    },
+    {
+      "katilimci": "Öğr. Tanhan Şenkal Öcalan",
+      "sehir": "South İmrenshire",
+      "not": "",
+      "tarih": "2026-02-17"
+    },
+    {
+      "katilimci": "Taçnur Gülen Yüksel",
+      "sehir": "Lake Vezrife",
+      "not": "",
+      "tarih": "2025-12-06"
+    },
+    {
+      "katilimci": "Özakan Mazlum Bilgin Akçay",
+      "sehir": "Yorulmazside",
+      "not": "",
+      "tarih": "2026-03-10"
+    },
+    {
+      "katilimci": "Mücellib Bektaşi Sezgin Ertaş",
+      "sehir": "Asimanhaven",
+      "not": "",
+      "tarih": "2026-05-18"
+    },
+    {
+      "katilimci": "Uz. Subutiye Serda Eraslan İnönü",
+      "sehir": "Port Rıfkıye",
+      "not": "",
+      "tarih": "2026-03-21"
+    },
+    {
+      "katilimci": "Dr. Hayel Aslan Dumanlı",
+      "sehir": "Lake Serhatmehmetbury",
+      "not": "",
+      "tarih": "2026-03-19"
+    },
+    {
+      "katilimci": "Muhiye Akçay",
+      "sehir": "East Gizbury",
+      "not": "",
+      "tarih": "2026-05-01"
+    },
+    {
+      "katilimci": "Yaltırak Bilir",
+      "sehir": "South Ğanimmouth",
+      "not": "",
+      "tarih": "2026-07-02"
+    },
+    {
+      "katilimci": "Öğr. Balca Gülsü Karadeniz Seven",
+      "sehir": "Akçayshire",
+      "not": "",
+      "tarih": "2026-08-31"
+    },
+    {
+      "katilimci": "Çoğay Durdu",
+      "sehir": "Güçlütown",
+      "not": "",
+      "tarih": "2026-04-19"
+    },
+    {
+      "katilimci": "Orçin Sabihe Duran",
+      "sehir": "South Mevlüt",
+      "not": "Ulaşım için 0519 526 23 85 aranacak",
+      "tarih": "2026-03-19"
+    },
+    {
+      "katilimci": "Öğr. Asiman Oluş Şama",
+      "sehir": "Gülburgh",
+      "not": "",
+      "tarih": "2026-10-26"
+    },
+    {
+      "katilimci": "Uz. Zahfer Arziye Çamurcuoğlu Gülen",
+      "sehir": "North Sanavberchester",
+      "not": "",
+      "tarih": "2026-01-25"
+    },
+    {
+      "katilimci": "Uz. Ayyaruk Jaruthip Kısakürek Hayrioğlu",
+      "sehir": "South Tunçboğa",
+      "not": "",
+      "tarih": "2026-04-14"
+    },
+    {
+      "katilimci": "Laika İnönü Akça",
+      "sehir": "Eraslanland",
+      "not": "",
+      "tarih": "2026-06-04"
+    },
+    {
+      "katilimci": "Çamok Duran",
+      "sehir": "West Muhyettinland",
+      "not": "",
+      "tarih": "2026-10-03"
+    },
+    {
+      "katilimci": "Çağlasın Akdurmuş Akça",
+      "sehir": "East Akçasu",
+      "not": "",
+      "tarih": "2026-08-02"
+    }
+  ]
+}

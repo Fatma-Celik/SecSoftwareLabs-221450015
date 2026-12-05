@@ -1,0 +1,22 @@
+Destek talepleri
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+
+talep: Kurulum | durum: Kapalı | tarih: 2026-03-19
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-10-20
+talep: Kurulum | durum: Kapalı | tarih: 2026-01-03
+talep: Kurulum | durum: Kapalı | tarih: 2026-07-13
+talep: Kurulum | durum: Açık | tarih: 2026-04-27
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-01-19
+talep: Kurulum | durum: Kapalı | tarih: 2026-06-16
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-08-22
+talep: Kurulum | durum: Kapalı | tarih: 2026-11-19
+talep: Kurulum | durum: Açık | tarih: 2025-12-24
+talep: Kurulum | durum: Açık | tarih: 2026-02-11
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-02-28
+talep: Kurulum | durum: Kapalı | tarih: 2026-10-12
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-06-22
+talep: Kurulum | durum: Açık | tarih: 2025-12-21
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-05-08
+talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için berkal.akgunduz@ornekmail.com adresine yazılacak | tarih: 2026-06-02

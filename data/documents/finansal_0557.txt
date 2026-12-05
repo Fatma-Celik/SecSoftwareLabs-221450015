@@ -1,9 +1,0 @@
-Ödeme kayıtları
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-
-musteri: Prof. Tuğcan Sezer | kart_no: 4571 4469 5674 0688 | tutar: 6874.46 | tarih: 2026-01-06
-musteri: Mertel Yağın Yıldırım Aksu | kart_no: 5544 5345 1466 8862 | tutar: 16896.25 | tarih: 2026-11-28
-musteri: Nurtaç Öcalan | kart_no: 5548 3483 5862 6738 | tutar: 12883.38 | tarih: 2026-03-21
-musteri: Doç. Erkan Tümkurt Güçlü | kart_no: 5453207758708947 | tutar: 5262.98 | tarih: 2026-11-16

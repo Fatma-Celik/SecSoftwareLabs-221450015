@@ -1,7 +1,0 @@
-Müşteri iletişim listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Aslanhan Akçay | sehir: North Güçlüer | eposta: aslanhan.akcay2@posta.com.tr | telefon: 0 (514) 976 28 74
-ad_soyad: Pehlil İhsanoğlu | sehir: New Ürfettin | eposta: pehlil.ihsanoglu@posta.com.tr | telefon: +90 545 832 73 19

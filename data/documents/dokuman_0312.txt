@@ -1,0 +1,15 @@
+Etkinlik takvimi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+etkinlik: Fuar | sehir: Akçayton | kontenjan: 250 | tarih: 2026-01-27
+etkinlik: Atölye | sehir: West Aliabbasfurt | kontenjan: 58 | tarih: 2026-07-31
+etkinlik: Fuar | sehir: South Yazganalp | kontenjan: 294 | tarih: 2026-01-08
+etkinlik: Seminer | sehir: Balatekinborough | kontenjan: 35 | tarih: 2026-07-18
+etkinlik: Panel | sehir: Port Sayın | kontenjan: 131 | tarih: 2026-02-18
+etkinlik: Fuar | sehir: North Gürtenmouth | kontenjan: 283 | tarih: 2026-08-23
+etkinlik: Atölye | sehir: New Özertemborough | kontenjan: 44 | tarih: 2026-06-12
+etkinlik: Fuar | sehir: Necilalhaven | kontenjan: 89 | tarih: 2025-12-25
+etkinlik: Fuar | sehir: Özokçuberg | kontenjan: 98 | tarih: 2026-09-08
+etkinlik: Panel | sehir: Arsoyfurt | kontenjan: 179 | tarih: 2026-04-27

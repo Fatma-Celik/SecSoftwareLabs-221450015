@@ -1,0 +1,120 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-09"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-12"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-30"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-12"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için mihin.ulker21@sirket.com.tr adresine yazılacak",
+      "tarih": "2026-01-28"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-21"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-06-15"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-16"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-03-08"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-16"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-17"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-31"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-20"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-22"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-22"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-19"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-07"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-17"
+    }
+  ]
+}

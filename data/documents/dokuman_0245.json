@@ -1,0 +1,130 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Rem",
+      "tutar": "15920.91",
+      "aciklama": "",
+      "tarih": "2026-09-19"
+    },
+    {
+      "urun": "Architecto",
+      "tutar": "8921.72",
+      "aciklama": "",
+      "tarih": "2026-07-04"
+    },
+    {
+      "urun": "Natus",
+      "tutar": "15093.68",
+      "aciklama": "",
+      "tarih": "2026-03-15"
+    },
+    {
+      "urun": "Blanditiis",
+      "tutar": "11236.18",
+      "aciklama": "",
+      "tarih": "2026-05-07"
+    },
+    {
+      "urun": "Provident",
+      "tutar": "8396.77",
+      "aciklama": "",
+      "tarih": "2026-05-21"
+    },
+    {
+      "urun": "Voluptatem",
+      "tutar": "2410.32",
+      "aciklama": "",
+      "tarih": "2026-01-23"
+    },
+    {
+      "urun": "Deleniti",
+      "tutar": "4127.48",
+      "aciklama": "",
+      "tarih": "2026-06-08"
+    },
+    {
+      "urun": "Ratione",
+      "tutar": "8756.06",
+      "aciklama": "İade 5460134778948967 numaralı karta yapıldı",
+      "tarih": "2026-02-18"
+    },
+    {
+      "urun": "Placeat",
+      "tutar": "14065.80",
+      "aciklama": "",
+      "tarih": "2026-05-06"
+    },
+    {
+      "urun": "Totam",
+      "tutar": "16091.76",
+      "aciklama": "",
+      "tarih": "2026-07-13"
+    },
+    {
+      "urun": "Eius",
+      "tutar": "3591.60",
+      "aciklama": "",
+      "tarih": "2026-07-09"
+    },
+    {
+      "urun": "Sint",
+      "tutar": "14375.49",
+      "aciklama": "",
+      "tarih": "2026-09-15"
+    },
+    {
+      "urun": "Qui",
+      "tutar": "3192.95",
+      "aciklama": "İade 5212215001418844 numaralı karta yapıldı",
+      "tarih": "2026-03-09"
+    },
+    {
+      "urun": "Exercitationem",
+      "tutar": "22552.54",
+      "aciklama": "",
+      "tarih": "2025-12-31"
+    },
+    {
+      "urun": "Fugiat",
+      "tutar": "6763.05",
+      "aciklama": "",
+      "tarih": "2026-10-01"
+    },
+    {
+      "urun": "Non",
+      "tutar": "21686.72",
+      "aciklama": "",
+      "tarih": "2026-04-08"
+    },
+    {
+      "urun": "Vitae",
+      "tutar": "2012.01",
+      "aciklama": "",
+      "tarih": "2026-11-27"
+    },
+    {
+      "urun": "Repellat",
+      "tutar": "3701.43",
+      "aciklama": "",
+      "tarih": "2026-01-07"
+    },
+    {
+      "urun": "Culpa",
+      "tutar": "20509.92",
+      "aciklama": "",
+      "tarih": "2026-08-21"
+    },
+    {
+      "urun": "Neque",
+      "tutar": "9132.36",
+      "aciklama": "",
+      "tarih": "2026-05-17"
+    }
+  ]
+}

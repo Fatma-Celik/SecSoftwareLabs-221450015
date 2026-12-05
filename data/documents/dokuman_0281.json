@@ -1,0 +1,40 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Erik Tunçkılıç Zengin Gülen",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-01"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Doç. Ulakbey Soykut Öcalan",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-17"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Gülay Hayrioğlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-07-04"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Ulakbey Yılmaz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-22"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Abdürreşit Seven",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-10"
+    }
+  ]
+}

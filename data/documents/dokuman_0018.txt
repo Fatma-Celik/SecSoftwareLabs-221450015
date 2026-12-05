@@ -1,0 +1,11 @@
+Fatura listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+fatura_no: 4629148652816852 | firma: Gül Tic. | dahili_hat: 6940 | vade: 2026-06-18 | tarih_kodu: 20260403
+fatura_no: 4235733221418888 | firma: Tekfen İnşaat | dahili_hat: 6517 | vade: 2026-04-09 | tarih_kodu: 20260509
+fatura_no: 9296222927065374 | firma: Petkim | dahili_hat: 8355 | vade: 2026-07-07 | tarih_kodu: 20260122
+fatura_no: 3834735977468867 | firma: Seven San. | dahili_hat: 4271 | vade: 2026-08-24 | tarih_kodu: 20260920
+fatura_no: 9240758181412472 | firma: Mansız Şti. | dahili_hat: 3414 | vade: 2026-03-30 | tarih_kodu: 20260510
+fatura_no: 6137506068536153 | firma: Tüpraş | dahili_hat: 1461 | vade: 2026-04-01 | tarih_kodu: 20260325
+fatura_no: 5152204727790105 | firma: Şafak Şti. | dahili_hat: 4533 | vade: 2026-07-27 | tarih_kodu: 20260815

@@ -1,0 +1,12 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+Eğitim programı için katılımcı listesi netleşti.
+
+musteri: Bican Günaydin Ertaş | kart_no: 5594 7576 9453 5366 | tutar: 18541.60 | tarih: 2026-11-10
+musteri: Hüsmen Aksu | kart_no: 5266 9861 6342 1256 | tutar: 12172.02 | tarih: 2025-12-24
+musteri: Nevise Seven | kart_no: 5409 5948 1526 9251 | tutar: 18915.48 | tarih: 2026-08-08
+musteri: Ayten Maksüde Arslan Fırat | kart_no: 5347 2130 7423 5912 | tutar: 6000.49 | tarih: 2026-08-09
+musteri: Oğuzman Akar | kart_no: 4404-8933-2614-5432 | tutar: 1879.57 | tarih: 2026-09-27
+musteri: Prof. Aykutalp Tevetoğlu | kart_no: 5463731008178526 | tutar: 3990.10 | tarih: 2026-09-22
+musteri: Arş. Gör. Güneri Bilge | kart_no: 5287 1845 2354 2681 | tutar: 8561.34 | tarih: 2026-04-05

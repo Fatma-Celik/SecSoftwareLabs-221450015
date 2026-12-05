@@ -1,0 +1,48 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Tangül Manço Durdu",
+      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
+      "bitis": "2026-08-06"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Ruhide Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-05-28"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Temizkal Çetin",
+      "aciklama": "",
+      "bitis": "2026-11-10"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Koşukhan Zorlu",
+      "aciklama": "",
+      "bitis": "2026-09-21"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Nili Ertaş",
+      "aciklama": "",
+      "bitis": "2026-06-11"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "İklim Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-11-06"
+    }
+  ]
+}

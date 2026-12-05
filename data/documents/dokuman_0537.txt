@@ -1,0 +1,11 @@
+Proje görev listesi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+gorev: Dokümantasyon | sorumlu: Baturay Oliver Bilgin Yorulmaz | durum: Tamamlandı | bitis: 2026-07-25
+gorev: Rapor hazırlama | sorumlu: Anargül Bilgin | durum: Devam ediyor | bitis: 2026-10-18
+gorev: Dokümantasyon | sorumlu: Hüda Orçin Demirel | durum: Devam ediyor | bitis: 2026-04-21
+gorev: Dokümantasyon | sorumlu: Boynak Arslan | durum: Tamamlandı | bitis: 2026-01-02
+gorev: Tasarım | sorumlu: Av. Rabih Tanhan Zorlu | durum: Açık | bitis: 2026-04-04
+gorev: Dokümantasyon | sorumlu: Açılay Duran Sezer | durum: Tamamlandı | bitis: 2026-11-15

@@ -1,0 +1,6 @@
+Personel kayıtları
+
+
+ad_soyad: Serezli Alemdar | telefon: 0505-721-71-84 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Arş. Gör. Nefaret Ergül Mansız | telefon: 0556 709 57 58 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Özüdoğru Erdoğan | telefon: 05138095403 | departman: İK | siniflandirma: CONFIDENTIAL

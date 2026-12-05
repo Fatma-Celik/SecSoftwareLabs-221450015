@@ -1,0 +1,70 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-04-17"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-08-31"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-07"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-09-03"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-01-22"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-09-30"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-11-11"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-06-09"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-10-26"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-10-12"
+    }
+  ]
+}

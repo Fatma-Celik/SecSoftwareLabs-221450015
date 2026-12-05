@@ -1,0 +1,77 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Dr. Zaliha Seçgül Sakarya Çorlu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-12"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Koray Öge Şafak Akar",
+      "durum": "Tamamlandı",
+      "bitis": "2026-05-08"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Basriye Hayrioğlu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-15"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Öğr. Sultane Demir Aslan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-29"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Sancak Borahan Akça",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-04"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Timurtaş Bilir",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-07"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Sıla Öngen Kısakürek",
+      "durum": "Devam ediyor",
+      "bitis": "2025-12-28"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Sanur Sonnur Bilir Yorulmaz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-24"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çelikyürek Tarhan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-17"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Hümeyra Şener",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-10"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Besin Erdoğan",
+      "durum": "Açık",
+      "bitis": "2026-03-20"
+    }
+  ]
+}

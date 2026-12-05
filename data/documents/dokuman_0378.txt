@@ -1,0 +1,7 @@
+Ödeme kayıtları
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+musteri: Vildane Korutürk Yüksel | kart_no: 5124711936006081 | tutar: 15169.62 | tarih: 2026-01-13
+musteri: Vecide Zengin | kart_no: 5505646160762646 | tutar: 23273.67 | tarih: 2026-02-16
+musteri: Sevcan Canur Manço Demirel | kart_no: 5550 0953 7234 6174 | tutar: 21645.18 | tarih: 2026-05-18

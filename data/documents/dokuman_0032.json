@@ -1,0 +1,53 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Destek",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-10-12"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-12-01"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-02-18"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-18"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-01-17"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-07-03"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-03-01"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Bülten abone listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Berkal İhsanoğlu | eposta: berkal.ihsanoglu@kurum.org.tr
+ad_soyad: Birgül Türk | eposta: birgul.turk@kurum.org.tr
+ad_soyad: Server Seven | eposta: server.seven@ornekmail.com
+ad_soyad: Ilgı Öcalan | eposta: ilgi.ocalan@ornekmail.com
+ad_soyad: Erşat Öcalan | eposta: ersat.ocalan89@kurum.org.tr
+ad_soyad: Saire Gül | eposta: saire.gul69@sirket.com.tr
+ad_soyad: Sebigül Seven | eposta: sebigul.seven39@kurum.org.tr

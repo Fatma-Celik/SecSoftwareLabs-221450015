@@ -1,0 +1,61 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Okt. Rana Alemdar Kısakürek",
+      "sehir": "North Zoral",
+      "not": "",
+      "tarih": "2026-08-12"
+    },
+    {
+      "katilimci": "Öğr. Kitan Değer Sakarya",
+      "sehir": "West Necilalmouth",
+      "not": "",
+      "tarih": "2025-12-14"
+    },
+    {
+      "katilimci": "Çev. Buhari Salkın Sakarya",
+      "sehir": "East Nafiletown",
+      "not": "Ulaşım için 05045681570 aranacak",
+      "tarih": "2026-09-23"
+    },
+    {
+      "katilimci": "Gülenay Âlemşah Akar",
+      "sehir": "East Sahirland",
+      "not": "",
+      "tarih": "2026-07-13"
+    },
+    {
+      "katilimci": "Seler Özgür Güçlü",
+      "sehir": "North Tekinerland",
+      "not": "",
+      "tarih": "2026-04-02"
+    },
+    {
+      "katilimci": "Hüsmen İnönü",
+      "sehir": "Özpınarhaven",
+      "not": "",
+      "tarih": "2026-02-17"
+    },
+    {
+      "katilimci": "Paksu Gül",
+      "sehir": "Erksoyville",
+      "not": "Ulaşım için 05101389775 aranacak",
+      "tarih": "2026-04-11"
+    },
+    {
+      "katilimci": "Doç. Tutkucan Cevale Zorlu",
+      "sehir": "North Muarra",
+      "not": "",
+      "tarih": "2026-10-09"
+    }
+  ]
+}

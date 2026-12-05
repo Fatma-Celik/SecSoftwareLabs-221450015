@@ -1,0 +1,51 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Gülbani Yıldırım",
+      "kart_no": "4435-6605-0337-4694",
+      "tutar": "8099.27",
+      "tarih": "2026-09-07"
+    },
+    {
+      "musteri": "Gençay Kibar Sakarya",
+      "kart_no": "4677 3067 1822 2669",
+      "tutar": "18879.82",
+      "tarih": "2026-04-07"
+    },
+    {
+      "musteri": "Kırat Akçay",
+      "kart_no": "5219087886538597",
+      "tutar": "12738.60",
+      "tarih": "2026-04-08"
+    },
+    {
+      "musteri": "Nurey Akça",
+      "kart_no": "5196342898760557",
+      "tutar": "22028.81",
+      "tarih": "2026-10-21"
+    },
+    {
+      "musteri": "Alkor Derkay Yüksel İnönü",
+      "kart_no": "5292217048618678",
+      "tutar": "13390.50",
+      "tarih": "2026-07-23"
+    },
+    {
+      "musteri": "Öğr. Oruç Çağa Zorlu",
+      "kart_no": "5120-1629-0739-9283",
+      "tutar": "2674.86",
+      "tarih": "2026-05-02"
+    },
+    {
+      "musteri": "Eryıldız Altınkaya Hayrioğlu Ertaş",
+      "kart_no": "5482-7182-6533-7173",
+      "tutar": "249.68",
+      "tarih": "2026-07-06"
+    }
+  ]
+}

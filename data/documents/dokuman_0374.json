@@ -1,0 +1,87 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "3332436296208059",
+      "firma": "Akgündüz Sezgin San.",
+      "dahili_hat": "4776",
+      "vade": "2026-10-01",
+      "tarih_kodu": "20260218"
+    },
+    {
+      "fatura_no": "1244129075965990",
+      "firma": "Çorlu Türk Şti.",
+      "dahili_hat": "1924",
+      "vade": "2026-04-12",
+      "tarih_kodu": "20260504"
+    },
+    {
+      "fatura_no": "1237631774954214",
+      "firma": "Aksa Doğalgaz",
+      "dahili_hat": "7290",
+      "vade": "2026-09-17",
+      "tarih_kodu": "20261110"
+    },
+    {
+      "fatura_no": "2941937591922672",
+      "firma": "Fırat Şti.",
+      "dahili_hat": "4753",
+      "vade": "2026-03-24",
+      "tarih_kodu": "20260225"
+    },
+    {
+      "fatura_no": "1753626475286465",
+      "firma": "Zorlu Şti.",
+      "dahili_hat": "3324",
+      "vade": "2026-04-04",
+      "tarih_kodu": "20260624"
+    },
+    {
+      "fatura_no": "0961730099284527",
+      "firma": "İnönü Şener Ltd.",
+      "dahili_hat": "2000",
+      "vade": "2025-12-13",
+      "tarih_kodu": "20251214"
+    },
+    {
+      "fatura_no": "3211535505143210",
+      "firma": "Teknosa İç ve Dış Ticaret",
+      "dahili_hat": "5907",
+      "vade": "2026-03-14",
+      "tarih_kodu": "20260307"
+    },
+    {
+      "fatura_no": "3087797247925427",
+      "firma": "Gül Şafak Şti.",
+      "dahili_hat": "2530",
+      "vade": "2026-01-15",
+      "tarih_kodu": "20260914"
+    },
+    {
+      "fatura_no": "8834581920487700",
+      "firma": "Karadeniz Tic.",
+      "dahili_hat": "9072",
+      "vade": "2026-03-14",
+      "tarih_kodu": "20260804"
+    },
+    {
+      "fatura_no": "6933329986515901",
+      "firma": "Aytemiz Akaryakıt Dağıtım",
+      "dahili_hat": "6575",
+      "vade": "2026-01-21",
+      "tarih_kodu": "20251222"
+    },
+    {
+      "fatura_no": "7846408585883824",
+      "firma": "RC Rönesans İnşaat",
+      "dahili_hat": "8163",
+      "vade": "2026-05-27",
+      "tarih_kodu": "20260329"
+    }
+  ]
+}

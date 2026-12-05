@@ -1,0 +1,13 @@
+Proje görev listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+gorev: Tasarım | sorumlu: Prof. Evrimer Zengin | durum: Açık | bitis: 2026-01-19
+gorev: Tasarım | sorumlu: Henife Yılmaz Türk | durum: Tamamlandı | bitis: 2026-07-17
+gorev: Tasarım | sorumlu: Doç. Şahdiye Manço Arsoy | durum: Tamamlandı | bitis: 2026-09-29
+gorev: Test | sorumlu: Erdursun Aksu | durum: Devam ediyor | bitis: 2026-06-16
+gorev: Tasarım | sorumlu: Uzbay Mansız | durum: Devam ediyor | bitis: 2026-04-14
+gorev: Rapor hazırlama | sorumlu: Altuğ Hüryaşar Şensoy | durum: Devam ediyor | bitis: 2026-02-01
+gorev: Rapor hazırlama | sorumlu: Bağdaş N˜zamett˜n Bilgin Hayrioğlu | durum: Tamamlandı | bitis: 2026-07-08
+gorev: Tasarım | sorumlu: Sehel Gülgen Yıldırım Sezer | durum: Tamamlandı | bitis: 2026-04-29
+gorev: Rapor hazırlama | sorumlu: Enfes Hurşide Akçay Türk | durum: Açık | bitis: 2026-06-10

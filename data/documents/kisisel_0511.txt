@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Stok durumu her hafta güncellenmektedir.
-
-ad_soyad: Hümeyra Yüksel | sehir: East Alaaddin | eposta: humeyra.yuksel76@kurum.org.tr | telefon: 0511 746 85 77
-ad_soyad: Hunalp Karadeniz | sehir: Derkaytown | eposta: hunalp.karadeniz12@ornekmail.com | telefon: 0548 635 82 49
-ad_soyad: Teybet Yaman | sehir: Şensoyville | eposta: teybet.yaman4@kurum.org.tr | telefon: 0536 832 97 76
-ad_soyad: Uluğbey İhsanoğlu | sehir: West Azize | telefon: +90 542 324 61 99
-ad_soyad: Niyazi Arsoy | sehir: Seçgülburgh | eposta: niyazi.arsoy71@posta.com.tr | telefon: 0 (558) 778 55 84

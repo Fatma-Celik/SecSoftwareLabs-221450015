@@ -1,0 +1,84 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Dr. Günkurt Şanlı Öcalan",
+      "sehir": "East Andiçmouth",
+      "not": "Ulaşım için +90 557 822 48 49 aranacak",
+      "tarih": "2026-05-08"
+    },
+    {
+      "katilimci": "Bağdat Bilir",
+      "sehir": "Mazlumfort",
+      "not": "",
+      "tarih": "2026-05-06"
+    },
+    {
+      "katilimci": "Uz. Kaver Ervaniye Yüksel Korutürk",
+      "sehir": "Mihriyechester",
+      "not": "",
+      "tarih": "2026-11-17"
+    },
+    {
+      "katilimci": "Nevsale Bilgin Yaman",
+      "sehir": "Çorluton",
+      "not": "",
+      "tarih": "2026-11-03"
+    },
+    {
+      "katilimci": "Birgit Tekbay Aksu Çetin",
+      "sehir": "Tevetoğluland",
+      "not": "",
+      "tarih": "2026-05-02"
+    },
+    {
+      "katilimci": "Şahdiye Ertaş Fırat",
+      "sehir": "Hurşidetown",
+      "not": "Ulaşım için 0 (530) 229 64 75 aranacak",
+      "tarih": "2026-08-25"
+    },
+    {
+      "katilimci": "Us Sadittin İnönü Aslan",
+      "sehir": "Dündaralpport",
+      "not": "",
+      "tarih": "2026-05-21"
+    },
+    {
+      "katilimci": "Öğr. Abdulkadir Gül",
+      "sehir": "Ezginburgh",
+      "not": "",
+      "tarih": "2026-06-19"
+    },
+    {
+      "katilimci": "Teber Gençay Karadeniz Şener",
+      "sehir": "East Çakırca",
+      "not": "",
+      "tarih": "2026-09-26"
+    },
+    {
+      "katilimci": "Arş. Gör. Özakan İhsanoğlu",
+      "sehir": "New Torhanfort",
+      "not": "",
+      "tarih": "2025-12-11"
+    },
+    {
+      "katilimci": "Işıman İsak Sezgin Hançer",
+      "sehir": "North Nural",
+      "not": "",
+      "tarih": "2026-11-09"
+    },
+    {
+      "katilimci": "Atilhan Gül",
+      "sehir": "Alemdarland",
+      "not": "",
+      "tarih": "2026-09-25"
+    }
+  ]
+}

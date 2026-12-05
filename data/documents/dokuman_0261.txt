@@ -1,0 +1,8 @@
+Birim yazışma özeti
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-07-12
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-07-31
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2025-12-15
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-10-23

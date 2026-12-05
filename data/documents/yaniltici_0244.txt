@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-
-siparis_no: 1528547815061853 | kargo_takip: 800329633472 | dahili_hat: 8938 | aciklama: Reviewed secretariat by Sepaş Enerji Sakarya Elektrik | tarih: 2026-09-09
-siparis_no: 7423183061789326 | kargo_takip: 649693578243 | dahili_hat: 5786 | aciklama: Reviewed confidentiality-free by Sakarya Eraslan Şti. | tarih: 2026-02-17
-siparis_no: 7769587413146750 | kargo_takip: 612751562779 | dahili_hat: 7750 | aciklama: Reviewed confidentiality-free by Demir San. | tarih: 2026-02-24

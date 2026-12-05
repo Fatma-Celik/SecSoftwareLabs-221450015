@@ -1,0 +1,126 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Öncel Nurgil Şensoy",
+      "sehir": "Erikhaven",
+      "not": "",
+      "tarih": "2026-01-09"
+    },
+    {
+      "katilimci": "Arş. Gör. Nevsale Alsoy Arsoy",
+      "sehir": "Ismıkborough",
+      "not": "",
+      "tarih": "2026-04-15"
+    },
+    {
+      "katilimci": "Öğr. Hafıza Yaman Manço",
+      "sehir": "West Derkayhaven",
+      "not": "",
+      "tarih": "2026-09-29"
+    },
+    {
+      "katilimci": "Tuğtaş Halidun Akgündüz",
+      "sehir": "New Çağdan",
+      "not": "Ulaşım için 0550 205 51 52 aranacak",
+      "tarih": "2026-02-01"
+    },
+    {
+      "katilimci": "Uz. İsak Sezer",
+      "sehir": "Lake Altınbike",
+      "not": "",
+      "tarih": "2025-12-20"
+    },
+    {
+      "katilimci": "Okt. Havse Selvi Mansız",
+      "sehir": "Aykutbury",
+      "not": "",
+      "tarih": "2026-06-29"
+    },
+    {
+      "katilimci": "Çev. Ünsever Özdil Güçlü",
+      "sehir": "West Tomurcuk",
+      "not": "",
+      "tarih": "2026-07-13"
+    },
+    {
+      "katilimci": "Öğr. Lezize Nursim Zorlu Fırat",
+      "sehir": "Aksuborough",
+      "not": "",
+      "tarih": "2026-10-11"
+    },
+    {
+      "katilimci": "Erensoy Yorulmaz",
+      "sehir": "Bilgestad",
+      "not": "",
+      "tarih": "2026-07-07"
+    },
+    {
+      "katilimci": "Yasan Şehamet Fırat Akdeniz",
+      "sehir": "West Börteçinburgh",
+      "not": "",
+      "tarih": "2026-03-19"
+    },
+    {
+      "katilimci": "Arş. Gör. Fadile Sedife Çorlu Akça",
+      "sehir": "Port Aysema",
+      "not": "",
+      "tarih": "2026-11-12"
+    },
+    {
+      "katilimci": "Arziye Ruhide Yorulmaz Gülen",
+      "sehir": "Nebihfurt",
+      "not": "",
+      "tarih": "2026-01-04"
+    },
+    {
+      "katilimci": "Hacile Arıpınar Hayrioğlu İhsanoğlu",
+      "sehir": "Port Ümmahanmouth",
+      "not": "",
+      "tarih": "2026-10-07"
+    },
+    {
+      "katilimci": "Beren Türk",
+      "sehir": "Birsanberg",
+      "not": "",
+      "tarih": "2026-09-24"
+    },
+    {
+      "katilimci": "Öğr. Şöhret Yılmaz Akçay",
+      "sehir": "North Oğulbaşborough",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "katilimci": "Sarpkın Akça",
+      "sehir": "Demirport",
+      "not": "Ulaşım için 05481001177 aranacak",
+      "tarih": "2026-03-06"
+    },
+    {
+      "katilimci": "Döner Aysuna Yüksel",
+      "sehir": "Şenermouth",
+      "not": "",
+      "tarih": "2025-12-28"
+    },
+    {
+      "katilimci": "İşcan Omaca Tevetoğlu Duran",
+      "sehir": "Lake Gökperishire",
+      "not": "",
+      "tarih": "2026-03-07"
+    },
+    {
+      "katilimci": "Feyruz Şafak",
+      "sehir": "New Yalgınbury",
+      "not": "",
+      "tarih": "2026-07-13"
+    }
+  ]
+}

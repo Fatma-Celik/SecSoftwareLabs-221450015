@@ -1,0 +1,24 @@
+Etkinlik katılım listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+katilimci: Çetinsu Şafak | sehir: Cumanmouth | tarih: 2026-04-15
+katilimci: Öğr. Özakan Sakarya | sehir: East Tanyolaç | tarih: 2026-06-16
+katilimci: Muhiye Yurtseven Güçlü | sehir: Lake Süvariborough | tarih: 2026-07-13
+katilimci: Güngördü Aksu | sehir: Port Özkent | tarih: 2026-10-05
+katilimci: Av. Boynak Mansız | sehir: West Göli | tarih: 2026-06-05
+katilimci: Prof. Kifaye Hamiyet İhsanoğlu | sehir: Birgülport | not: Ulaşım için 0 (508) 295 56 69 aranacak | tarih: 2026-04-27
+katilimci: Göksev Şama | sehir: Teksoymouth | not: Ulaşım için 05575531175 aranacak | tarih: 2026-04-02
+katilimci: Yrd. Doç. Pekkan Rümeysa Yılmaz | sehir: Yorulmazchester | tarih: 2026-04-20
+katilimci: Mücellib Öcalan | sehir: Akverborough | tarih: 2026-02-23
+katilimci: Mefharet Karadeniz | sehir: Alcanmouth | tarih: 2026-05-19
+katilimci: Mücevher Durmuş Durmuş | sehir: Port Melihcan | tarih: 2026-07-31
+katilimci: Av. Kutun Deniz Erdoğan Yüksel | sehir: West İnsaf | tarih: 2026-06-08
+katilimci: Bayan Orçin Sezer Çamurcuoğlu | sehir: Yükselview | tarih: 2026-07-27
+katilimci: Aşhan Sakarya Yorulmaz | sehir: Savniside | tarih: 2026-04-26
+katilimci: Çev. Dilcan Solma Yaman Akgündüz | sehir: West Şennurchester | tarih: 2026-10-20

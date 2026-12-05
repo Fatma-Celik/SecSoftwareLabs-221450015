@@ -1,0 +1,10 @@
+Bülten abone listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+ad_soyad: Şadıman Yorulmaz | eposta: sadiman.yorulmaz56@sirket.com.tr
+ad_soyad: Sonad Sezgin | eposta: sonad.sezgin20@sirket.com.tr
+ad_soyad: Özpınar Karadeniz | eposta: ozpinar.karadeniz@kurum.org.tr
+ad_soyad: İçimbike Öcalan | eposta: icimbike.ocalan17@sirket.com.tr

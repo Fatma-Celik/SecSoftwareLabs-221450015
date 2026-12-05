@@ -1,0 +1,74 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Okt. Rafih Fehim Akdeniz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-03"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Gülkadın Şener",
+      "durum": "Devam ediyor",
+      "bitis": "2026-07-05"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Efil Şener",
+      "durum": "Açık",
+      "bitis": "2026-03-31"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Onuker Şensoy",
+      "durum": "Devam ediyor",
+      "bitis": "2026-02-07"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Canal Ülker",
+      "durum": "Açık",
+      "bitis": "2026-08-03"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Özdeş Türk",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-20"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Atalay Türk",
+      "durum": "Açık",
+      "bitis": "2026-08-10"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Gülözge Öcalan",
+      "durum": "Tamamlandı",
+      "bitis": "2026-07-14"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Yrd. Doç. Asu Tercan Akgündüz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-08-04"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Menişan Süner Yüksel",
+      "durum": "Açık",
+      "bitis": "2026-10-12"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Melaha Ertaş Erdoğan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-08-28"
+    }
+  ]
+}

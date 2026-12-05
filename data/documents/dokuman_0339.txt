@@ -1,0 +1,8 @@
+Birim yazışma özeti
+
+Ekip içi geri bildirimler olumlu yönde.
+
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-07-14
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-06-04
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-06-06
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-07-10

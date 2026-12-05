@@ -1,0 +1,85 @@
+{
+  "baslik": "BSH Ev Aletleri ürün listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Soluta Seti",
+      "sehir": "Vefiastad",
+      "stok": "179",
+      "fiyat": "9332.64",
+      "tarih": "2026-11-26"
+    },
+    {
+      "urun": "Veniam Modeli",
+      "sehir": "Lake Selvi",
+      "stok": "490",
+      "fiyat": "18424.19",
+      "tarih": "2026-02-11"
+    },
+    {
+      "urun": "Provident Seti",
+      "sehir": "Özdeşville",
+      "stok": "365",
+      "fiyat": "8919.18",
+      "tarih": "2026-09-25"
+    },
+    {
+      "urun": "Libero Modeli",
+      "sehir": "Zenginshire",
+      "stok": "100",
+      "fiyat": "14207.74",
+      "tarih": "2026-08-20"
+    },
+    {
+      "urun": "Voluptatum Seti",
+      "sehir": "Tarhanside",
+      "stok": "148",
+      "fiyat": "7221.04",
+      "tarih": "2026-03-25"
+    },
+    {
+      "urun": "Nisi Paketi",
+      "sehir": "New Dorukhantown",
+      "stok": "477",
+      "fiyat": "11670.31",
+      "tarih": "2026-04-30"
+    },
+    {
+      "urun": "Dignissimos Modeli",
+      "sehir": "Lake Barakborough",
+      "stok": "326",
+      "fiyat": "12706.54",
+      "tarih": "2026-03-17"
+    },
+    {
+      "urun": "Dolorem Paketi",
+      "sehir": "Ummahaniview",
+      "stok": "495",
+      "fiyat": "3265.33",
+      "tarih": "2026-01-29"
+    },
+    {
+      "urun": "Assumenda Paketi",
+      "sehir": "Köktaşside",
+      "stok": "305",
+      "fiyat": "10232.22",
+      "tarih": "2025-12-16"
+    },
+    {
+      "urun": "Magnam Modeli",
+      "sehir": "Sakaryaside",
+      "stok": "223",
+      "fiyat": "22296.41",
+      "tarih": "2026-11-04"
+    },
+    {
+      "urun": "Et Modeli",
+      "sehir": "Yükselhaven",
+      "stok": "71",
+      "fiyat": "22441.98",
+      "tarih": "2026-10-04"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Proje durum raporu
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Eğitim programı için katılımcı listesi netleşti.
+
+gorev: Yayın | sorumlu: Nurbanu Durdu | bitis: 2026-04-29
+gorev: Yayın | sorumlu: Güneri Vâlâ Sakarya | bitis: 2026-08-05
+gorev: Geliştirme | sorumlu: Akgüneş Ferinaz Seven Güçlü | bitis: 2026-04-12
+gorev: Geliştirme | sorumlu: Cemiyle Akçay | bitis: 2026-11-23
+gorev: Geliştirme | sorumlu: Meryeme Feyzin Ertaş Duran | bitis: 2026-02-14
+gorev: Geliştirme | sorumlu: Mevlüt Sezgin | bitis: 2026-07-31
+gorev: Analiz | sorumlu: Yrd. Doç. Ünal Sebigül Gül Gülen | bitis: 2026-06-05
+gorev: Geliştirme | sorumlu: Çev. Yigit Karaer Tevetoğlu | bitis: 2026-04-14
+gorev: Test | sorumlu: Dr. Rabbiye Hançer Türk | bitis: 2026-11-29
+gorev: Test | sorumlu: Prof. Ortak Bahittin Seven | bitis: 2026-05-18
+gorev: Test | sorumlu: Ürper Gülen | bitis: 2026-07-22
+gorev: Yayın | sorumlu: Bulunç Zorlu | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-02-06
+gorev: Yayın | sorumlu: Şahinder Yazgül Akar | bitis: 2026-07-12

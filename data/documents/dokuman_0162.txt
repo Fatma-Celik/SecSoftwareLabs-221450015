@@ -1,0 +1,11 @@
+Cihaz envanteri
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+
+cihaz: Kamera | ip: 192.168.118.187 | surum: v7.11.2 | referans_kodu: 0921 607 23 58 | seri_no: 4703774386
+cihaz: Sunucu | ip: 192.168.251.242 | surum: v3.20.4 | referans_kodu: 0649 266 22 50 | seri_no: 1806801100
+cihaz: Sunucu | ip: 192.168.36.110 | surum: v4.14.6 | referans_kodu: 0677 240 93 96 | seri_no: 4470302359
+cihaz: Yazıcı | ip: 192.168.193.99 | surum: v1.3.0 | referans_kodu: 0626 354 98 10 | seri_no: 2149575829

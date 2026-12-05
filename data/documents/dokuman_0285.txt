@@ -1,0 +1,17 @@
+Proje görev listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+gorev: Dokümantasyon | sorumlu: Öğr. Seblâ Gülen Akdeniz | durum: Açık | bitis: 2026-09-12
+gorev: Test | sorumlu: Salami Bilgin | durum: Açık | bitis: 2025-12-05
+gorev: Rapor hazırlama | sorumlu: Sümerya Demir Durdu | durum: Açık | bitis: 2026-06-29
+gorev: Rapor hazırlama | sorumlu: Müveddet Merba Gülen Yorulmaz | durum: Devam ediyor | bitis: 2026-08-06
+gorev: Dokümantasyon | sorumlu: Kahir Duran | durum: Tamamlandı | bitis: 2026-10-31
+gorev: Test | sorumlu: Bezek Karadeniz | durum: Açık | bitis: 2026-05-31
+gorev: Test | sorumlu: Gülselin Göli Durmuş | durum: Devam ediyor | bitis: 2025-12-19
+gorev: Dokümantasyon | sorumlu: Gülfari Hançer Sezer | durum: Devam ediyor | bitis: 2026-05-04
+gorev: Test | sorumlu: Teksoy Uçbeyi Ergül Soylu | durum: Tamamlandı | bitis: 2026-01-05
+gorev: Dokümantasyon | sorumlu: Doç. Gülev Esengün Türk Akar | durum: Devam ediyor | bitis: 2025-12-13
+gorev: Kurulum | sorumlu: Öğr. Kete Amaç Çetin | durum: Tamamlandı | bitis: 2026-07-01
+gorev: Dokümantasyon | sorumlu: Ticen Zahfer Karadeniz | durum: Devam ediyor | bitis: 2026-10-15
+gorev: Test | sorumlu: Bayan Aycagül Nalân Yorulmaz Şama | durum: Devam ediyor | bitis: 2026-10-05

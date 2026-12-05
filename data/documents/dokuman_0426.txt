@@ -1,0 +1,15 @@
+Fatura listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+
+fatura_no: 6771966661025636 | firma: Akça Gülen Tic. | dahili_hat: 3849 | vade: 2026-05-02 | tarih_kodu: 20260612
+fatura_no: 0222349980137688 | firma: Şensoy Zengin A.Ş. | dahili_hat: 7897 | vade: 2026-05-11 | tarih_kodu: 20261112
+fatura_no: 7590177915244612 | firma: Çamurcuoğlu A.Ş. | dahili_hat: 5813 | vade: 2026-05-02 | tarih_kodu: 20261201
+fatura_no: 0923351746564261 | firma: Vodafone | dahili_hat: 2802 | vade: 2026-02-17 | tarih_kodu: 20260926
+fatura_no: 8637263199569550 | firma: Eraslan Öcalan Tic. | dahili_hat: 3993 | vade: 2026-06-19 | tarih_kodu: 20260905
+fatura_no: 7764149003850254 | firma: Şener Sezer Tic. | dahili_hat: 2041 | vade: 2026-08-31 | tarih_kodu: 20251226
+fatura_no: 3444867228839047 | firma: GAP İnşaat | dahili_hat: 4951 | vade: 2026-11-28 | tarih_kodu: 20260517
+fatura_no: 3145461574932519 | firma: Şok Marketler | dahili_hat: 5271 | vade: 2026-03-08 | tarih_kodu: 20260607

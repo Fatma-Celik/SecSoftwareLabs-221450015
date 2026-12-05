@@ -1,0 +1,15 @@
+Etkinlik takvimi
+
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+etkinlik: Panel | sehir: Port Aydinç | kontenjan: 76 | tarih: 2026-07-22
+etkinlik: Panel | sehir: West Başay | kontenjan: 182 | tarih: 2026-01-19
+etkinlik: Seminer | sehir: Fazulchester | kontenjan: 53 | tarih: 2026-02-07
+etkinlik: Panel | sehir: Hurşideburgh | kontenjan: 187 | tarih: 2026-05-23
+etkinlik: Fuar | sehir: New Atalay | kontenjan: 289 | tarih: 2026-01-24
+etkinlik: Fuar | sehir: Port Refetfurt | kontenjan: 28 | tarih: 2026-10-02
+etkinlik: Fuar | sehir: North Duha | kontenjan: 56 | tarih: 2026-01-04
+etkinlik: Panel | sehir: North Idıkland | kontenjan: 101 | tarih: 2026-09-04
+etkinlik: Atölye | sehir: İsmetfort | kontenjan: 288 | tarih: 2026-08-29

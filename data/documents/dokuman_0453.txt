@@ -1,0 +1,12 @@
+LC Waikiki Mağazacılık ürün listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: In Seti | sehir: East Nazıdil | stok: 460 | fiyat: 10922.37 | tarih: 2026-07-06
+urun: Esse Paketi | sehir: Sayrakberg | stok: 56 | fiyat: 15621.44 | tarih: 2026-09-13
+urun: Soluta Modeli | sehir: Erdoğanside | stok: 366 | fiyat: 22690.90 | tarih: 2026-03-13
+urun: Facilis Modeli | sehir: Şensoyburgh | stok: 30 | fiyat: 17773.06 | tarih: 2026-05-08
+urun: Odit Seti | sehir: West Temimechester | stok: 487 | fiyat: 17217.93 | tarih: 2026-12-04

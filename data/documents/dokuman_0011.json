@@ -1,0 +1,53 @@
+{
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Uz. Köker Nurullah Güçlü",
+      "sehir": "Port Öğet",
+      "telefon": "0 (521) 909 50 01"
+    },
+    {
+      "ad_soyad": "Burakhan Kasim Yılmaz",
+      "sehir": "Eraslanmouth",
+      "telefon": "0 (541) 565 47 86"
+    },
+    {
+      "ad_soyad": "Safinaz Çisem Ülker",
+      "sehir": "Mançoborough",
+      "telefon": "0546 942 81 47"
+    },
+    {
+      "ad_soyad": "Günsel Ağbegim Zengin",
+      "sehir": "Lake Tekbayton",
+      "telefon": "05535820379"
+    },
+    {
+      "ad_soyad": "Sittik Nevsal Zorlu",
+      "sehir": "North Fermuta",
+      "telefon": "0529-326-82-08"
+    },
+    {
+      "ad_soyad": "Şerafeddin Akçay",
+      "sehir": "New Benolbury",
+      "telefon": "+90 554 764 52 14"
+    },
+    {
+      "ad_soyad": "Dursadiye Akça Akgündüz",
+      "sehir": "New Müsemma",
+      "telefon": "0500 411 63 14"
+    },
+    {
+      "ad_soyad": "Tayaydın Atalay Seven",
+      "sehir": "Rasulborough",
+      "telefon": "0 (518) 238 49 58"
+    },
+    {
+      "ad_soyad": "Hayel Eraslan",
+      "sehir": "Yamanport",
+      "telefon": "+90 558 529 75 95"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Bülten abone listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Ayşeana Çorlu | eposta: ayseana.corlu43@posta.com.tr
+ad_soyad: Onat Hayrioğlu | eposta: onat.hayrioglu18@posta.com.tr
+ad_soyad: Yepelek Şensoy | eposta: yepelek.sensoy@kurum.org.tr
+ad_soyad: Özlem Çetin | eposta: ozlem.cetin@posta.com.tr
+ad_soyad: Günşen Demirel | eposta: gunsen.demirel@kurum.org.tr
+ad_soyad: Şeref Demir | eposta: seref.demir2@sirket.com.tr
+ad_soyad: Cenan Demir | eposta: cenan.demir@sirket.com.tr

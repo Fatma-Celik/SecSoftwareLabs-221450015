@@ -1,0 +1,7 @@
+Müşteri iletişim listesi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+ad_soyad: Ürfettin Alemdar | eposta: urfettin.alemdar@posta.com.tr | telefon: 05288307186
+ad_soyad: Ülküm Çetin | eposta: ulkum.cetin@sirket.com.tr | telefon: 05329487668
+ad_soyad: Doğanalp Hayrioğlu | eposta: doganalp.hayrioglu58@kurum.org.tr | telefon: 0 (519) 956 56 35

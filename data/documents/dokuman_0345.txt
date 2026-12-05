@@ -1,0 +1,22 @@
+Etkinlik katılım listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+katilimci: Yrd. Doç. Badegül Yalın Akar | sehir: Behizaberg | tarih: 2026-03-07
+katilimci: Çakar Tarhan | sehir: Alazchester | tarih: 2026-04-06
+katilimci: Temuçin Bilir | sehir: Aslanport | tarih: 2026-08-11
+katilimci: Çev. Uzsoy Tevetoğlu | sehir: South Nevsal | tarih: 2026-01-17
+katilimci: Dalkılıç Yıldırım | sehir: Port Taygan | tarih: 2026-06-02
+katilimci: Arş. Gör. Seblâ Şafak Şensoy | sehir: East Gümüştekinview | tarih: 2026-01-25
+katilimci: Erkinel Çetin | sehir: Sevlaside | not: Ulaşım için 0523 917 79 07 aranacak | tarih: 2026-02-10
+katilimci: Yetişal Nurullah Çetin | sehir: North Börteçinmouth | tarih: 2026-07-25
+katilimci: Banü Rebihat Akçay | sehir: Tagangülland | tarih: 2026-05-07
+katilimci: Emin Demir | sehir: New Solmashire | tarih: 2026-10-01
+katilimci: Temime Akgündüz | sehir: East Nazville | tarih: 2026-09-30
+katilimci: Mümtaze Karadeniz | sehir: Sezginbury | tarih: 2026-12-02
+katilimci: Öğr. Evrim Deniz Akçay | sehir: West Anargül | tarih: 2026-05-11
+katilimci: İnsaf Yorulmaz | sehir: Duranstad | tarih: 2026-09-01
+katilimci: Güleğen Sancak Şafak Güçlü | sehir: West Ferzi | tarih: 2026-04-23
+katilimci: Doç. Nilcan Alemdar Hançer | sehir: Lake Neptünton | tarih: 2026-10-26
+katilimci: Uğurkan Özertem Ülker | sehir: West Huban | tarih: 2026-05-02

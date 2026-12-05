@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Gülcegün Akgündüz | sehir: East Ervaniyeland | telefon: 0516-719-26-15
-ad_soyad: Taciddin Karadeniz | sehir: Aksumouth | eposta: taciddin.karadeniz6@ornekmail.com | telefon: +90 533 120 17 33
-ad_soyad: Ekber Güçlü | sehir: East Mansurali | telefon: 05323658973

@@ -1,0 +1,18 @@
+Proje görev listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+gorev: Kurulum | sorumlu: Tuğrulhan Fırat | durum: Açık | bitis: 2026-02-27
+gorev: Rapor hazırlama | sorumlu: Çev. Kâzime Bahtinur Durmuş | durum: Devam ediyor | bitis: 2026-07-21
+gorev: Rapor hazırlama | sorumlu: Dr. Umutcan Şafak | durum: Devam ediyor | bitis: 2026-07-07
+gorev: Rapor hazırlama | sorumlu: Bayan Nazende Akça Şensoy | durum: Devam ediyor | bitis: 2026-08-21
+gorev: Rapor hazırlama | sorumlu: Yaşar Hayrioğlu Sezer | durum: Açık | bitis: 2026-05-14
+gorev: Dokümantasyon | sorumlu: Uz. Melûl Nurgil Akçay | durum: Devam ediyor | bitis: 2026-09-22
+gorev: Dokümantasyon | sorumlu: Öğr. Hadrey Hançer Akdeniz | durum: Açık | bitis: 2026-09-04
+gorev: Dokümantasyon | sorumlu: Ümmet Ertaş | durum: Açık | bitis: 2026-11-24
+gorev: Rapor hazırlama | sorumlu: Selaheddin Kırat Seven | durum: Açık | bitis: 2026-07-08
+gorev: Test | sorumlu: Kerman Yüksel | durum: Devam ediyor | bitis: 2026-03-13
+gorev: Rapor hazırlama | sorumlu: Gürsal Şensoy | durum: Devam ediyor | bitis: 2026-01-03

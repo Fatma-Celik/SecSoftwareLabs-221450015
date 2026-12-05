@@ -1,0 +1,20 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Tekecan Erdoğan",
+      "eposta": "tekecan.erdogan5@posta.com.tr",
+      "telefon": "0514-139-47-48",
+      "kart_no": "5312515890418287",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Aral Akçay",
+      "eposta": "aral.akcay53@kurum.org.tr",
+      "telefon": "+90 530 826 69 14",
+      "kart_no": "5192788447909869",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

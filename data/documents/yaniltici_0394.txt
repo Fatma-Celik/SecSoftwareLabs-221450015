@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-
-siparis_no: 3394495300677628 | kargo_takip: 503250173654 | dahili_hat: 3130 | aciklama: Reviewed internally by Ford Otosan | tarih: 2026-05-17
-siparis_no: 2417842902923345 | kargo_takip: 110090605308 | dahili_hat: 7783 | aciklama: Reviewed confidentiality-free by Tosçelik Profil ve Saç | tarih: 2026-06-07
-siparis_no: 4302116673290457 | kargo_takip: 598875921299 | dahili_hat: 7938 | aciklama: Reviewed internally by Turkcell | tarih: 2026-05-27

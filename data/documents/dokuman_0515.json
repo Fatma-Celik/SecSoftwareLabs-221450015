@@ -1,0 +1,48 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "musteri": "Aysoy Akça",
+      "eposta": "aysoy.akca@posta.com.tr",
+      "kart_no": "5589-6763-5367-3556",
+      "tutar": "17324.76"
+    },
+    {
+      "musteri": "Tanbay Erdoğan",
+      "eposta": "tanbay.erdogan@kurum.org.tr",
+      "kart_no": "4722883413351394",
+      "tutar": "2488.34"
+    },
+    {
+      "musteri": "Rezzak Şama",
+      "eposta": "rezzak.sama78@kurum.org.tr",
+      "kart_no": "5227493663579673",
+      "tutar": "22807.34"
+    },
+    {
+      "musteri": "Vezrife Mansız",
+      "eposta": "vezrife.mansiz@ornekmail.com",
+      "kart_no": "5100 7356 5826 0822",
+      "tutar": "5996.85"
+    },
+    {
+      "musteri": "Çerçi Aslan",
+      "eposta": "cerci.aslan@kurum.org.tr",
+      "kart_no": "5441288669112234",
+      "tutar": "2525.33"
+    },
+    {
+      "musteri": "Zeride Aksu",
+      "eposta": "zeride.aksu@posta.com.tr",
+      "kart_no": "5226 1197 8925 9467",
+      "tutar": "14844.33"
+    },
+    {
+      "musteri": "Evrimer Zengin",
+      "eposta": "evrimer.zengin@sirket.com.tr",
+      "kart_no": "5353255441181858",
+      "tutar": "7056.48"
+    }
+  ]
+}

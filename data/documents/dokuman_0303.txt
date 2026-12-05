@@ -1,0 +1,15 @@
+Fatura listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+fatura_no: 8621750801963040 | firma: Duran A.Ş. | dahili_hat: 4184 | vade: 2026-08-13 | tarih_kodu: 20260607
+fatura_no: 0693588249353407 | firma: TAV Tepe Akfen | dahili_hat: 2701 | vade: 2026-07-17 | tarih_kodu: 20261107
+fatura_no: 8167784816524448 | firma: Selçuk Ecza | dahili_hat: 5286 | vade: 2026-09-22 | tarih_kodu: 20260919
+fatura_no: 4608385179937812 | firma: Hayrioğlu Tic. | dahili_hat: 6251 | vade: 2026-11-17 | tarih_kodu: 20260317
+fatura_no: 3912878848699962 | firma: Tepe İnşaat | dahili_hat: 9429 | vade: 2026-05-17 | tarih_kodu: 20260321
+fatura_no: 2904579271472466 | firma: Erdoğan Tic. | dahili_hat: 1596 | vade: 2026-04-17 | tarih_kodu: 20260528
+fatura_no: 1986424238397287 | firma: Zorlu Fırat A.Ş. | dahili_hat: 4903 | vade: 2026-06-04 | tarih_kodu: 20260905
+fatura_no: 9121870629328808 | firma: Assan Alüminyum | dahili_hat: 4474 | vade: 2026-10-20 | tarih_kodu: 20260628
+fatura_no: 2210102320018677 | firma: Dumanlı Mansız Tic. | dahili_hat: 7216 | vade: 2026-10-10 | tarih_kodu: 20260822
+fatura_no: 1008987610814357 | firma: Ereğli Demir Çelik | dahili_hat: 2522 | vade: 2026-02-15 | tarih_kodu: 20261115

@@ -1,0 +1,40 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Doç. İlkim Uğurtan Aslan",
+      "telefon": "0517-579-75-23",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Öğr. Gilman Çetin Bilir",
+      "telefon": "+90 551 156 56 97",
+      "departman": "Satış",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Mahnaz Şahdiye Arslan Gül",
+      "telefon": "+90 502 667 76 53",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Aykutalp Akçay",
+      "telefon": "+90 550 516 69 83",
+      "departman": "Satış",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Doç. Merva Akdeniz Çamurcuoğlu",
+      "telefon": "+90 512 337 24 87",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

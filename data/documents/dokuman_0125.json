@@ -1,0 +1,34 @@
+{
+  "baslik": "Akça San. ürün listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "urun": "Aut Paketi",
+      "sehir": "West Temizkalberg",
+      "stok": "409",
+      "fiyat": "15029.96",
+      "tarih": "2026-05-03"
+    },
+    {
+      "urun": "Reiciendis Seti",
+      "sehir": "Arsoyside",
+      "stok": "499",
+      "fiyat": "3519.78",
+      "tarih": "2026-08-26"
+    },
+    {
+      "urun": "Doloribus Modeli",
+      "sehir": "Öcalanland",
+      "stok": "400",
+      "fiyat": "3388.71",
+      "tarih": "2025-12-10"
+    },
+    {
+      "urun": "Repudiandae Seti",
+      "sehir": "North Recepaliborough",
+      "stok": "259",
+      "fiyat": "3504.21",
+      "tarih": "2025-12-19"
+    }
+  ]
+}

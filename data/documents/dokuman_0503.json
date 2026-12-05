@@ -1,0 +1,59 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Hudavent Özkutlu Çamurcuoğlu Ertaş",
+      "kart_no": "5363-4541-8299-1264",
+      "tutar": "19643.34",
+      "tarih": "2026-05-13"
+    },
+    {
+      "musteri": "Akay Akça Arsoy",
+      "kart_no": "5220641910616691",
+      "tutar": "615.07",
+      "tarih": "2026-10-03"
+    },
+    {
+      "musteri": "Arş. Gör. Fehim Ertün Akgündüz",
+      "kart_no": "5582-2421-6826-8228",
+      "tutar": "2793.81",
+      "tarih": "2026-08-16"
+    },
+    {
+      "musteri": "Mesude Karadeniz",
+      "kart_no": "5356-2699-6208-3473",
+      "tutar": "23263.11",
+      "tarih": "2026-11-19"
+    },
+    {
+      "musteri": "Dr. Hekime Adviye Akçay",
+      "kart_no": "5500-5932-5722-8708",
+      "tutar": "6644.20",
+      "tarih": "2026-11-22"
+    },
+    {
+      "musteri": "Bayan Algış Armahan Manço",
+      "kart_no": "5100748597243874",
+      "tutar": "4793.78",
+      "tarih": "2026-10-07"
+    },
+    {
+      "musteri": "Vezrife Şamiha Hayrioğlu Şama",
+      "kart_no": "5214520580286068",
+      "tutar": "9488.70",
+      "tarih": "2026-02-08"
+    },
+    {
+      "musteri": "Öğr. Çisem Paksu Akar",
+      "kart_no": "4224-0654-7476-9507",
+      "tutar": "19041.02",
+      "tarih": "2026-07-31"
+    }
+  ]
+}

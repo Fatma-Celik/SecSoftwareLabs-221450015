@@ -1,0 +1,6 @@
+Birim yazışma özeti
+
+
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-02-24
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-11-23
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-10-19

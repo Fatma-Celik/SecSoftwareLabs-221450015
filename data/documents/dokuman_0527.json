@@ -1,0 +1,91 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Rerum",
+      "tutar": "5080.29",
+      "aciklama": "",
+      "tarih": "2026-01-20"
+    },
+    {
+      "urun": "Asperiores",
+      "tutar": "4459.51",
+      "aciklama": "",
+      "tarih": "2026-06-11"
+    },
+    {
+      "urun": "Inventore",
+      "tutar": "15956.09",
+      "aciklama": "",
+      "tarih": "2025-12-05"
+    },
+    {
+      "urun": "Non",
+      "tutar": "8828.94",
+      "aciklama": "",
+      "tarih": "2026-04-19"
+    },
+    {
+      "urun": "Ut",
+      "tutar": "21796.68",
+      "aciklama": "",
+      "tarih": "2026-10-23"
+    },
+    {
+      "urun": "A",
+      "tutar": "11264.64",
+      "aciklama": "",
+      "tarih": "2025-12-23"
+    },
+    {
+      "urun": "Explicabo",
+      "tutar": "23108.12",
+      "aciklama": "",
+      "tarih": "2026-01-26"
+    },
+    {
+      "urun": "Laudantium",
+      "tutar": "4281.44",
+      "aciklama": "İade 5470-1501-9679-7206 numaralı karta yapıldı",
+      "tarih": "2026-11-10"
+    },
+    {
+      "urun": "Id",
+      "tutar": "2462.73",
+      "aciklama": "",
+      "tarih": "2026-10-04"
+    },
+    {
+      "urun": "Provident",
+      "tutar": "18903.82",
+      "aciklama": "İade 5101 8285 2332 9705 numaralı karta yapıldı",
+      "tarih": "2026-08-19"
+    },
+    {
+      "urun": "Ratione",
+      "tutar": "6528.96",
+      "aciklama": "",
+      "tarih": "2026-02-02"
+    },
+    {
+      "urun": "Commodi",
+      "tutar": "15667.74",
+      "aciklama": "",
+      "tarih": "2026-09-06"
+    },
+    {
+      "urun": "Fugit",
+      "tutar": "11206.64",
+      "aciklama": "",
+      "tarih": "2026-01-28"
+    }
+  ]
+}

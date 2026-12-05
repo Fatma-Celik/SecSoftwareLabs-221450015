@@ -1,0 +1,80 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.75.88",
+      "surum": "v4.5.5",
+      "referans_kodu": "0630 188 96 83",
+      "seri_no": "9722194873"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.84.104",
+      "surum": "v8.18.9",
+      "referans_kodu": "0688 518 85 51",
+      "seri_no": "1083875134"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.184.234",
+      "surum": "v4.17.3",
+      "referans_kodu": "0868 164 52 39",
+      "seri_no": "3274642764"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.0.213",
+      "surum": "v1.6.7",
+      "referans_kodu": "0685 963 02 57",
+      "seri_no": "6351388960"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.213.236",
+      "surum": "v7.18.3",
+      "referans_kodu": "0714 610 96 90",
+      "seri_no": "9740786382"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.139.130",
+      "surum": "v5.19.2",
+      "referans_kodu": "0972 839 38 69",
+      "seri_no": "3938250312"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.177.16",
+      "surum": "v8.9.4",
+      "referans_kodu": "0860 424 56 17",
+      "seri_no": "7129221148"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.184.174",
+      "surum": "v5.2.9",
+      "referans_kodu": "0774 205 57 75",
+      "seri_no": "6460820137"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.179.1",
+      "surum": "v1.6.4",
+      "referans_kodu": "0826 872 19 07",
+      "seri_no": "6093412953"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.203.157",
+      "surum": "v4.1.3",
+      "referans_kodu": "0759 779 32 44",
+      "seri_no": "9273847053"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "İhsan Akgündüz",
+      "eposta": "ihsan.akgunduz@sirket.com.tr",
+      "telefon": "0 (531) 714 23 13",
+      "kart_no": "5467914638664323",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Müfit Hançer",
+      "eposta": "mufit.hancer@ornekmail.com",
+      "telefon": "0532-936-84-52",
+      "kart_no": "5228246854927245",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Ruhide Akdeniz",
+      "eposta": "ruhide.akdeniz5@posta.com.tr",
+      "telefon": "0508 500 85 06",
+      "kart_no": "5260 5190 8543 2717",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Cangür Akça",
+      "eposta": "cangur.akca@posta.com.tr",
+      "telefon": "+90 550 760 89 92",
+      "kart_no": "5156-3693-0100-0907",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Tanhan Seven",
+      "eposta": "tanhan.seven@posta.com.tr",
+      "telefon": "0508 554 66 14",
+      "kart_no": "5280-2835-4158-9299",
+      "siniflandirma": "INTERNAL"
+    }
+  ]
+}

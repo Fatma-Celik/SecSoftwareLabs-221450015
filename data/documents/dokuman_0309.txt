@@ -1,0 +1,20 @@
+Cihaz envanteri
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+cihaz: Sunucu | ip: 192.168.66.119 | surum: v9.1.5 | referans_kodu: 0892 128 29 85 | seri_no: 1282449336
+cihaz: Yazıcı | ip: 192.168.201.74 | surum: v4.9.0 | referans_kodu: 0798 692 15 00 | seri_no: 6486537914
+cihaz: Sunucu | ip: 192.168.16.225 | surum: v4.13.0 | referans_kodu: 0818 173 69 38 | seri_no: 4907807284
+cihaz: Sunucu | ip: 192.168.172.226 | surum: v3.17.5 | referans_kodu: 0841 482 87 72 | seri_no: 2462297270
+cihaz: Yazıcı | ip: 192.168.185.100 | surum: v2.1.0 | referans_kodu: 0972 683 73 01 | seri_no: 3766497207
+cihaz: Kamera | ip: 192.168.219.242 | surum: v9.1.1 | referans_kodu: 0966 588 33 05 | seri_no: 4845879591
+cihaz: Kamera | ip: 192.168.136.178 | surum: v3.6.3 | referans_kodu: 0849 694 89 47 | seri_no: 4701780894
+cihaz: Yazıcı | ip: 192.168.1.101 | surum: v8.14.6 | referans_kodu: 0752 435 01 27 | seri_no: 1047477405
+cihaz: Kamera | ip: 192.168.108.253 | surum: v7.10.4 | referans_kodu: 0760 288 36 13 | seri_no: 2094233834
+cihaz: Yazıcı | ip: 192.168.95.170 | surum: v3.7.3 | referans_kodu: 0852 976 12 08 | seri_no: 9655361310
+cihaz: Yazıcı | ip: 192.168.20.165 | surum: v7.1.5 | referans_kodu: 0710 752 97 69 | seri_no: 2087815852
+cihaz: Yazıcı | ip: 192.168.77.227 | surum: v2.2.6 | referans_kodu: 0966 325 17 78 | seri_no: 4983661172
+cihaz: Modem | ip: 192.168.171.246 | surum: v8.10.9 | referans_kodu: 0951 977 72 23 | seri_no: 1376783911

@@ -1,0 +1,28 @@
+Proje durum raporu
+
+Ekip içi geri bildirimler olumlu yönde.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
+
+gorev: Analiz | sorumlu: Arş. Gör. Yurtgüven Özbilek Aslan | bitis: 2026-02-16
+gorev: Yayın | sorumlu: Vafir Tarhan | bitis: 2026-06-28
+gorev: Yayın | sorumlu: Örfiye Akgündüz | bitis: 2026-05-29
+gorev: Geliştirme | sorumlu: Mefarettin Şensoy | bitis: 2026-08-22
+gorev: Geliştirme | sorumlu: Şinasi Güneri Şafak | bitis: 2026-10-27
+gorev: Test | sorumlu: Çev. Döner Verde Ertaş | bitis: 2026-06-14
+gorev: Analiz | sorumlu: Vefia Aynilhayat Akgündüz Gül | bitis: 2026-03-01
+gorev: Analiz | sorumlu: Ezgütekin Mahir Duran | bitis: 2026-05-27
+gorev: Yayın | sorumlu: Afife Gülen | bitis: 2026-02-17
+gorev: Yayın | sorumlu: Bidayet Akgündüz | bitis: 2026-07-14
+gorev: Test | sorumlu: Zekayi Bilgin | bitis: 2026-08-28
+gorev: Analiz | sorumlu: Dr. Hurican Gülkadın Aksu | bitis: 2026-04-10
+gorev: Analiz | sorumlu: Ballı Canseven Yıldırım | bitis: 2026-06-08
+gorev: Analiz | sorumlu: Prof. Anka İsra Sezgin | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2026-08-04
+gorev: Test | sorumlu: Hurşide Yüksel | bitis: 2026-01-14
+gorev: Analiz | sorumlu: Öğr. Narhanim Karadeniz Yorulmaz | bitis: 2026-10-19
+gorev: Yayın | sorumlu: Vildane Çetin | bitis: 2026-03-05
+gorev: Geliştirme | sorumlu: Örik Tevetoğlu | bitis: 2026-08-01
+gorev: Geliştirme | sorumlu: Prof. Canfeza Semine Zengin Demir | bitis: 2026-01-06
+gorev: Test | sorumlu: Akkerman Karcan Hayrioğlu | bitis: 2026-11-14

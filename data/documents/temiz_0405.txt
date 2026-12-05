@@ -1,8 +1,0 @@
-Dumanlı Duran Ltd. ürün listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-Toplantıda haftalık hedefler gözden geçirildi.
-
-urun: Ex Paketi | sehir: North Temizkalshire | stok: 13 | fiyat: 19848.38 | tarih: 2026-01-21
-urun: Nulla Seti | sehir: Zeynelabidinburgh | stok: 495 | fiyat: 18847.88 | tarih: 2026-02-20
-urun: Ratione Seti | sehir: Lake Temuçinstad | stok: 393 | fiyat: 7180.97 | tarih: 2026-01-29

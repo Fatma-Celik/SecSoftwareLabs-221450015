@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
-Toplantıda haftalık hedefler gözden geçirildi.
-
-ad_soyad: Okanay Ertaş | sehir: Sakaryahaven | eposta: okanay.ertas43@sirket.com.tr | telefon: 0514 729 33 30
-ad_soyad: Evcimen Gül | sehir: New Demiryürekfurt | telefon: 0 (558) 595 17 22

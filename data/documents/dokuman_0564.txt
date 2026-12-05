@@ -1,0 +1,7 @@
+Fatura listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+fatura_no: 3424375391692803 | firma: Fırat Ülker Ltd. | dahili_hat: 7808 | vade: 2026-11-09 | tarih_kodu: 20260330
+fatura_no: 6316696874033043 | firma: Akgündüz Tic. | dahili_hat: 5562 | vade: 2026-08-20 | tarih_kodu: 20260610

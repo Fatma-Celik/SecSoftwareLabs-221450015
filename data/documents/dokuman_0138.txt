@@ -1,0 +1,12 @@
+Ödeme kayıtları
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+musteri: Çopur Durmuşali Durdu | kart_no: 5111150835354448 | tutar: 23172.77 | tarih: 2026-10-28
+musteri: Neptün İhsanoğlu Karadeniz | kart_no: 5184 0445 6690 7825 | tutar: 7507.29 | tarih: 2026-10-28
+musteri: Uz. Emirşan Zengin | kart_no: 5537-3898-7751-5369 | tutar: 13736.26 | tarih: 2026-04-06
+musteri: İslime Arıpınar Demirel Sezer | kart_no: 5378 0529 2407 5538 | tutar: 13999.87 | tarih: 2026-04-19
+musteri: Selatin Akça | kart_no: 5384-5909-0225-9998 | tutar: 12858.48 | tarih: 2026-02-15

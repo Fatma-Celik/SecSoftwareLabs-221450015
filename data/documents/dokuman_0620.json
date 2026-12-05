@@ -1,0 +1,109 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Baydu Şensoy",
+      "aciklama": "",
+      "bitis": "2026-05-12"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Tagangül Ayten Karadeniz",
+      "aciklama": "",
+      "bitis": "2026-06-27"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Oğulbaş Karaer Yıldırım",
+      "aciklama": "",
+      "bitis": "2026-07-11"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bayan Tuğçe Müferrih Çetin",
+      "aciklama": "",
+      "bitis": "2026-07-01"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Çev. Ümray Şama Şener",
+      "aciklama": "",
+      "bitis": "2025-12-30"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Selvi Çorlu",
+      "aciklama": "",
+      "bitis": "2026-07-08"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Rüknettin Bozbağ Sezgin Zorlu",
+      "aciklama": "",
+      "bitis": "2026-10-28"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Server İhsanoğlu",
+      "aciklama": "",
+      "bitis": "2026-06-03"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çavuldur Erdoğan",
+      "aciklama": "",
+      "bitis": "2026-09-27"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Av. Kısmet Seçgül Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-11-14"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Tulun Şama",
+      "aciklama": "",
+      "bitis": "2026-01-01"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Sevindik Şama",
+      "aciklama": "",
+      "bitis": "2026-05-29"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bayan Rafia Ümray Arslan",
+      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
+      "bitis": "2025-12-06"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Altınbike Yılmaz Bilgin",
+      "aciklama": "",
+      "bitis": "2026-04-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Uz. Işın Habibe Zengin",
+      "aciklama": "",
+      "bitis": "2026-08-22"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Yıldız Ertaş",
+      "aciklama": "",
+      "bitis": "2026-08-14"
+    }
+  ]
+}

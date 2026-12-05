@@ -1,0 +1,15 @@
+Müşteri iletişim listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Atiyye Akça | eposta: atiyye.akca@kurum.org.tr | telefon: 0 (512) 765 38 20
+ad_soyad: Necdat Akdeniz | eposta: necdat.akdeniz47@sirket.com.tr | telefon: 0505 780 83 21
+ad_soyad: Yolal Sakarya | eposta: yolal.sakarya40@posta.com.tr | telefon: +90 531 820 12 00
+ad_soyad: Varlık Arsoy | eposta: varlik.arsoy@posta.com.tr | telefon: 0543 631 87 56
+ad_soyad: Harbinaz Akçay | eposta: harbinaz.akcay44@ornekmail.com | telefon: 0532-589-09-29
+ad_soyad: Saygın Ergül | eposta: saygin.ergul14@ornekmail.com | telefon: +90 525 406 17 48
+ad_soyad: Bayman Gülen | eposta: bayman.gulen@posta.com.tr | telefon: +90 508 676 01 78
+ad_soyad: Savni Akar | eposta: savni.akar@posta.com.tr | telefon: 0552-521-78-87
+ad_soyad: Ercihan Akça | eposta: ercihan.akca@ornekmail.com | telefon: 0502-870-15-75

@@ -1,0 +1,5 @@
+Fatura listesi
+
+
+fatura_no: 8737530011972180 | firma: Gülen Tic. | dahili_hat: 2659 | vade: 2026-09-19 | tarih_kodu: 20260414
+fatura_no: 4374470120455610 | firma: Şama Ltd. | dahili_hat: 1751 | vade: 2026-01-02 | tarih_kodu: 20260620

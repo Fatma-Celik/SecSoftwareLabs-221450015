@@ -1,0 +1,25 @@
+Doğuş Otomotiv ürün listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Tenetur Seti | sehir: New Güçyeter | stok: 366 | fiyat: 6326.36 | tarih: 2026-06-12
+urun: Illo Seti | sehir: East Tekiner | stok: 461 | fiyat: 24757.68 | tarih: 2026-10-26
+urun: Odio Seti | sehir: Port Yekdatown | stok: 498 | fiyat: 23818.12 | tarih: 2026-06-10
+urun: Deleniti Seti | sehir: Port Öge | stok: 471 | fiyat: 16571.90 | tarih: 2026-07-10
+urun: Quae Paketi | sehir: Sevenfort | stok: 187 | fiyat: 22926.75 | tarih: 2026-05-14
+urun: Voluptatum Seti | sehir: Soyluburgh | stok: 225 | fiyat: 22120.13 | tarih: 2026-01-05
+urun: Recusandae Seti | sehir: Port Mihinport | stok: 427 | fiyat: 11676.48 | tarih: 2025-12-16
+urun: Harum Paketi | sehir: New Seyfullah | stok: 109 | fiyat: 16900.29 | tarih: 2026-02-07
+urun: Officia Paketi | sehir: Durmuşhaven | stok: 57 | fiyat: 24999.40 | tarih: 2026-01-16
+urun: Rem Seti | sehir: West Hanbikenstad | stok: 238 | fiyat: 3664.66 | tarih: 2026-07-02
+urun: Animi Seti | sehir: Duranborough | stok: 253 | fiyat: 11887.90 | tarih: 2026-05-18
+urun: Corporis Paketi | sehir: West Annak | stok: 285 | fiyat: 23712.05 | tarih: 2026-05-27
+urun: Fuga Seti | sehir: Cangürmouth | stok: 167 | fiyat: 16227.14 | tarih: 2026-11-05
+urun: Cumque Paketi | sehir: East Muhiye | stok: 145 | fiyat: 15023.76 | tarih: 2026-08-28
+urun: Laudantium Modeli | sehir: Aksuberg | stok: 159 | fiyat: 22563.56 | tarih: 2026-10-04
+urun: Enim Seti | sehir: Port Batırhan | stok: 283 | fiyat: 13395.37 | tarih: 2026-07-13
+urun: Laudantium Paketi | sehir: Nafileside | stok: 96 | fiyat: 2330.60 | tarih: 2026-02-07
+urun: Iste Modeli | sehir: Seyithanshire | stok: 188 | fiyat: 5925.01 | tarih: 2026-03-17
+urun: Quam Modeli | sehir: East İlimton | stok: 251 | fiyat: 22073.13 | tarih: 2026-03-21

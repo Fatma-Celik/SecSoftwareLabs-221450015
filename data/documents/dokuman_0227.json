@@ -1,0 +1,36 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Sunay Bilir",
+      "eposta": "sunay.bilir@sirket.com.tr",
+      "telefon": "0553-216-84-18",
+      "kart_no": "4026 7672 0957 9925",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Ecemiş Yüksel",
+      "eposta": "ecemis.yuksel@kurum.org.tr",
+      "telefon": "0 (559) 452 43 10",
+      "kart_no": "4229462135415973",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Rengül Şafak",
+      "eposta": "rengul.safak@kurum.org.tr",
+      "telefon": "05159713224",
+      "kart_no": "5280 7520 3447 6503",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Toy Yılmaz",
+      "eposta": "toy.yilmaz@kurum.org.tr",
+      "telefon": "+90 551 440 70 04",
+      "kart_no": "5409 0463 7660 4657",
+      "siniflandirma": "INTERNAL"
+    }
+  ]
+}

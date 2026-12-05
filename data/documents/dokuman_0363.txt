@@ -1,0 +1,24 @@
+Proje durum raporu
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Eğitim programı için katılımcı listesi netleşti.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Stok durumu her hafta güncellenmektedir.
+
+gorev: Test | sorumlu: Bayan Feyha Mahnaz Gül | bitis: 2026-02-16
+gorev: Geliştirme | sorumlu: Okt. Sefer Bilgin Zorlu | bitis: 2026-02-27
+gorev: Test | sorumlu: Şazime Akdeniz | bitis: 2026-10-27
+gorev: Analiz | sorumlu: Uz. Mecide Orçin Seven Karadeniz | bitis: 2026-12-04
+gorev: Test | sorumlu: Solma Feyha Mansız Bilir | bitis: 2026-03-23
+gorev: Yayın | sorumlu: Türkalp Güçlü | bitis: 2026-01-23
+gorev: Yayın | sorumlu: Öğr. Borataş Tevetoğlu | bitis: 2026-06-13
+gorev: Geliştirme | sorumlu: Özkutlu Kızıl Akça Soylu | bitis: 2026-03-31
+gorev: Analiz | sorumlu: Öğr. Sağcan Alcan Yıldırım | bitis: 2026-04-22
+gorev: Geliştirme | sorumlu: Nesfe Tarhan | bitis: 2026-02-03
+gorev: Analiz | sorumlu: Av. Onurcan Türk | bitis: 2026-10-13
+gorev: Test | sorumlu: Haluk Şafak | bitis: 2026-01-17
+gorev: Yayın | sorumlu: Dr. Selaheddin Eba Soylu | bitis: 2026-03-14
+gorev: Test | sorumlu: Neptün Öcalan | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2025-12-22
+gorev: Geliştirme | sorumlu: Fatinur Akdeniz | bitis: 2026-08-29

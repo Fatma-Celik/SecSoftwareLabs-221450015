@@ -1,0 +1,6 @@
+Etkinlik takvimi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+etkinlik: Panel | sehir: Güçlüville | kontenjan: 187 | tarih: 2026-08-15
+etkinlik: Panel | sehir: North Onatside | kontenjan: 290 | tarih: 2026-02-21

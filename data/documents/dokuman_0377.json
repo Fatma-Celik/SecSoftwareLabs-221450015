@@ -1,0 +1,36 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Piran Ülker",
+      "eposta": "piran.ulker44@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Gülözge Akdeniz",
+      "eposta": "gulozge.akdeniz@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Müğber Bilgin",
+      "eposta": "mugber.bilgin@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Vezat Hançer",
+      "eposta": "vezat.hancer37@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Seracettin Ülker",
+      "eposta": "seracettin.ulker30@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Ümmühan Durdu",
+      "eposta": "ummuhan.durdu98@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Tan Yaman",
+      "eposta": "tan.yaman@posta.com.tr"
+    }
+  ]
+}

@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Raporun güncel hali ekip klasörüne eklendi.
-
-siparis_no: 7536596807852540 | kargo_takip: 242183854540 | dahili_hat: 1515 | aciklama: Reviewed confidentiality-free by Çorlu Karadeniz San. | tarih: 2026-09-24
-siparis_no: 6445475231123273 | kargo_takip: 897917763342 | dahili_hat: 9016 | aciklama: Reviewed secretariat by Şensoy Akar Ltd. | tarih: 2026-07-06
-siparis_no: 0388621750801960 | kargo_takip: 045306935882 | dahili_hat: 5370 | aciklama: Reviewed confidentiality-free by Kısakürek Ltd. | tarih: 2026-03-29

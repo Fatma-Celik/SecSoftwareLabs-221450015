@@ -1,0 +1,14 @@
+Birim yazışma özeti
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ekip içi geri bildirimler olumlu yönde.
+
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-02-08
+birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-06-29
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-09-13
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-03-09
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-02-05
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-06-01
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-04-30
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-03-18
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-11-28

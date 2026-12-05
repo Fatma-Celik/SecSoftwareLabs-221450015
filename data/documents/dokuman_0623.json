@@ -1,0 +1,53 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.198.103",
+      "surum": "v2.2.2",
+      "referans_kodu": "0926 838 04 83",
+      "seri_no": "5610355508"
+    },
+    {
+      "cihaz": "Modem",
+      "ip": "192.168.251.173",
+      "surum": "v2.5.1",
+      "referans_kodu": "0680 541 06 82",
+      "seri_no": "9862546416"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.62.171",
+      "surum": "v3.20.3",
+      "referans_kodu": "0735 160 23 41",
+      "seri_no": "1582646853"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.77.57",
+      "surum": "v2.9.5",
+      "referans_kodu": "0981 773 88 64",
+      "seri_no": "4502367223"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.198.163",
+      "surum": "v2.18.6",
+      "referans_kodu": "0646 467 03 44",
+      "seri_no": "1701270704"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.72.194",
+      "surum": "v1.6.6",
+      "referans_kodu": "0676 225 51 35",
+      "seri_no": "4332783211"
+    }
+  ]
+}

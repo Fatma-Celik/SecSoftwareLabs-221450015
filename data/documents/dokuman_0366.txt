@@ -1,0 +1,25 @@
+Destek talepleri
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+talep: Kurulum | durum: Kapalı | tarih: 2026-10-03
+talep: Fatura sorusu | durum: Açık | not: Geri dönüş için deviner.alemdar@posta.com.tr adresine yazılacak | tarih: 2026-07-10
+talep: Kurulum | durum: Kapalı | tarih: 2025-12-20
+talep: Kurulum | durum: Kapalı | not: Geri dönüş için ferhan.sakarya83@sirket.com.tr adresine yazılacak | tarih: 2026-02-06
+talep: Kurulum | durum: Kapalı | tarih: 2026-08-05
+talep: Fatura sorusu | durum: Açık | tarih: 2026-01-18
+talep: Kurulum | durum: Açık | tarih: 2026-11-07
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-02-21
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-11-22
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-04-23
+talep: Kurulum | durum: Açık | tarih: 2026-02-02
+talep: Kurulum | durum: Açık | tarih: 2026-09-12
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-03-27
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-09-05
+talep: Kurulum | durum: Açık | tarih: 2026-05-24
+talep: Fatura sorusu | durum: Açık | tarih: 2026-09-25
+talep: Fatura sorusu | durum: Açık | tarih: 2026-06-18
+talep: Kurulum | durum: Açık | tarih: 2026-06-15
+talep: Fatura sorusu | durum: Açık | tarih: 2026-09-14

@@ -1,0 +1,69 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Fuar",
+      "sehir": "South Dursadiye",
+      "kontenjan": "148",
+      "tarih": "2026-01-16"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Dumanlıton",
+      "kontenjan": "80",
+      "tarih": "2025-12-28"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Servinazmouth",
+      "kontenjan": "71",
+      "tarih": "2025-12-08"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Lake Ulutay",
+      "kontenjan": "173",
+      "tarih": "2026-06-23"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "South Silanurbury",
+      "kontenjan": "221",
+      "tarih": "2026-06-09"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Sitifurt",
+      "kontenjan": "72",
+      "tarih": "2026-01-30"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "North Sanurburgh",
+      "kontenjan": "254",
+      "tarih": "2026-06-18"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Akdenizfort",
+      "kontenjan": "153",
+      "tarih": "2026-11-06"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "North Egenur",
+      "kontenjan": "257",
+      "tarih": "2026-04-07"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "West Sayın",
+      "kontenjan": "57",
+      "tarih": "2025-12-23"
+    }
+  ]
+}

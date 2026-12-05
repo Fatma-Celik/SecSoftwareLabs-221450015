@@ -1,0 +1,29 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Ayçan Arslan",
+      "eposta": "aycan.arslan14@kurum.org.tr",
+      "kart_no": "5503-3530-0499-9268",
+      "tutar": "13295.44"
+    },
+    {
+      "musteri": "Durmuşali Demirel",
+      "eposta": "durmusali.demirel50@ornekmail.com",
+      "kart_no": "5597 7317 3946 2487",
+      "tutar": "23566.92"
+    },
+    {
+      "musteri": "Çisem Çamurcuoğlu",
+      "eposta": "cisem.camurcuoglu26@sirket.com.tr",
+      "kart_no": "5465 3927 6871 4139",
+      "tutar": "18940.25"
+    }
+  ]
+}

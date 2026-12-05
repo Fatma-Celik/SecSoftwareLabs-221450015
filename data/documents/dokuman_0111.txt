@@ -1,0 +1,18 @@
+Proje görev listesi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+gorev: Rapor hazırlama | sorumlu: Ruhugül Binay Demir | durum: Açık | bitis: 2026-10-22
+gorev: Kurulum | sorumlu: Hidir Hançer | durum: Tamamlandı | bitis: 2026-04-16
+gorev: Kurulum | sorumlu: Prof. Gülsü Yahşi Güçlü Ergül | durum: Devam ediyor | bitis: 2026-06-06
+gorev: Tasarım | sorumlu: Metinkaya Yetişal Sezer Dumanlı | durum: Açık | bitis: 2026-04-06
+gorev: Kurulum | sorumlu: Ginyas Türk | durum: Tamamlandı | bitis: 2026-10-14
+gorev: Kurulum | sorumlu: Ahsen Şendoğan Şama Şensoy | durum: Açık | bitis: 2026-01-15
+gorev: Dokümantasyon | sorumlu: Doç. Erbil Fırat | durum: Tamamlandı | bitis: 2026-02-09
+gorev: Rapor hazırlama | sorumlu: Okt. Seda Şafak | durum: Açık | bitis: 2026-06-01
+gorev: Test | sorumlu: Prof. Kutay Tekiner Akçay | durum: Devam ediyor | bitis: 2026-02-14
+gorev: Kurulum | sorumlu: Öğr. Asiman Şilan Akgündüz | durum: Tamamlandı | bitis: 2026-02-18
+gorev: Tasarım | sorumlu: Yrd. Doç. Sanavber Oluş Yılmaz Demirel | durum: Açık | bitis: 2026-02-25

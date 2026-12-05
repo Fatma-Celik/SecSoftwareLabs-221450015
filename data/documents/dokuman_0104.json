@@ -1,0 +1,76 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Zebirce Arslan",
+      "aciklama": "",
+      "bitis": "2025-12-10"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Prof. Gül Deniz Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-01-10"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Ensari Akar",
+      "aciklama": "",
+      "bitis": "2026-08-01"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Nejdet Aslan",
+      "aciklama": "",
+      "bitis": "2026-10-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Beste Arsoy Gülen",
+      "aciklama": "",
+      "bitis": "2026-05-31"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Doç. Ecemiş Ginyas Tarhan",
+      "aciklama": "",
+      "bitis": "2026-10-21"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Tunçboğa Akdeniz",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-08-13"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Aygutalp Kâmil Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-04-29"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Bayan Akise Sezer Aksu",
+      "aciklama": "",
+      "bitis": "2026-01-05"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Av. Saçı Şensoy Çetin",
+      "aciklama": "",
+      "bitis": "2026-04-11"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Rezzak Akınal Bilgin Bilir",
+      "aciklama": "",
+      "bitis": "2026-11-19"
+    }
+  ]
+}

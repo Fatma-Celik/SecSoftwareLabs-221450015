@@ -1,0 +1,9 @@
+Birim yazışma özeti
+
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-02-01
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-03-06
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-01-22
