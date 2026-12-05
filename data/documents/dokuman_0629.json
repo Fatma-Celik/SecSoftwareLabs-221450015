@@ -1,0 +1,57 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-07-07"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-08-20"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-04-04"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-02-23"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-11-27"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-09-14"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-07-30"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-07-22"
+    }
+  ]
+}

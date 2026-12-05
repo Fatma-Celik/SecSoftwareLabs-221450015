@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Raporun güncel hali ekip klasörüne eklendi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
-
-ad_soyad: Şüküfe Gül | sehir: Akcivanberg | eposta: sukufe.gul@kurum.org.tr | telefon: 05107932512
-ad_soyad: Bahtinur İhsanoğlu | sehir: South Temizkal | eposta: bahtinur.ihsanoglu@ornekmail.com | telefon: 0516-210-47-36
-ad_soyad: Edgübay Çetin | sehir: Eraslanhaven | eposta: edgubay.cetin14@posta.com.tr | telefon: 0 (502) 483 37 43

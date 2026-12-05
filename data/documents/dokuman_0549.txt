@@ -1,0 +1,11 @@
+Bülten abone listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Lüfen Arsoy | eposta: lufen.arsoy@sirket.com.tr
+ad_soyad: Tülin Seven | eposta: tulin.seven@sirket.com.tr
+ad_soyad: Beyda Şensoy | eposta: beyda.sensoy@kurum.org.tr
+ad_soyad: Şide Akgündüz | eposta: side.akgunduz@sirket.com.tr
+ad_soyad: Selâtin Manço | eposta: seltin.manco@kurum.org.tr

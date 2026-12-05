@@ -1,0 +1,14 @@
+Proje görev listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+
+gorev: Rapor hazırlama | sorumlu: Altınışın Dumanlı | durum: Açık | bitis: 2026-01-13
+gorev: Tasarım | sorumlu: Bilkay Zorlu | durum: Tamamlandı | bitis: 2026-08-11
+gorev: Tasarım | sorumlu: Bay Erdogan Demirel | durum: Açık | bitis: 2026-05-23
+gorev: Dokümantasyon | sorumlu: Arş. Gör. Yasemen Şeref Aksu Arsoy | durum: Tamamlandı | bitis: 2026-04-27
+gorev: Dokümantasyon | sorumlu: Nürice Rehime Öcalan | durum: Tamamlandı | bitis: 2026-04-14
+gorev: Dokümantasyon | sorumlu: Özger Telim Şensoy | durum: Açık | bitis: 2026-04-12
+gorev: Tasarım | sorumlu: Gürelcem Sakarya | durum: Tamamlandı | bitis: 2026-07-08
+gorev: Dokümantasyon | sorumlu: Lâle Eraslan Gül | durum: Tamamlandı | bitis: 2026-10-30
+gorev: Dokümantasyon | sorumlu: Güçyeter Çorlu | durum: Açık | bitis: 2026-07-18
+gorev: Kurulum | sorumlu: Hiçsönmez Hançer | durum: Tamamlandı | bitis: 2026-08-15

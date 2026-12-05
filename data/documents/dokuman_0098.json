@@ -1,0 +1,40 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Fehmiye Kübran Akar İhsanoğlu",
+      "sehir": "North Sezenchester",
+      "not": "",
+      "tarih": "2026-07-30"
+    },
+    {
+      "katilimci": "Ensari Bilir",
+      "sehir": "North Müretton",
+      "not": "",
+      "tarih": "2026-05-26"
+    },
+    {
+      "katilimci": "Ercihan Zihni Türk",
+      "sehir": "Dumanlıbury",
+      "not": "",
+      "tarih": "2026-07-01"
+    },
+    {
+      "katilimci": "Çağlasın Bilge",
+      "sehir": "East Fatinurport",
+      "not": "Ulaşım için 0 (531) 911 69 82 aranacak",
+      "tarih": "2026-03-04"
+    },
+    {
+      "katilimci": "Ürper Tevetoğlu",
+      "sehir": "Nehipport",
+      "not": "",
+      "tarih": "2026-11-09"
+    }
+  ]
+}

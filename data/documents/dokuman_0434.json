@@ -1,0 +1,35 @@
+{
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Almast Şener",
+      "sehir": "Aydinçmouth",
+      "telefon": "0 (559) 663 81 80"
+    },
+    {
+      "ad_soyad": "Öğr. Şemsinisa Süzer Gülen Korutürk",
+      "sehir": "West Şükrifort",
+      "telefon": "0519-583-29-45"
+    },
+    {
+      "ad_soyad": "Yıldır Kaşif Arslan Tevetoğlu",
+      "sehir": "Lake Feremez",
+      "telefon": "0505-804-22-49"
+    },
+    {
+      "ad_soyad": "Başhan Oldağ Çetin",
+      "sehir": "West Tangülside",
+      "telefon": "0525-676-08-34"
+    },
+    {
+      "ad_soyad": "Uz. Semat Divan Güçlü Ülker",
+      "sehir": "East Mansurali",
+      "telefon": "05324783181"
+    }
+  ]
+}

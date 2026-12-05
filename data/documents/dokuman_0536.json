@@ -1,0 +1,22 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Pembesin Kısakürek",
+      "eposta": "pembesin.kisakurek@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Besin Durdu",
+      "eposta": "besin.durdu@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Borataş Yaman",
+      "eposta": "boratas.yaman@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Gözem Hançer",
+      "eposta": "gozem.hancer51@ornekmail.com"
+    }
+  ]
+}

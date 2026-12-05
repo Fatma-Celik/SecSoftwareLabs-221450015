@@ -1,0 +1,16 @@
+Fatura listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+fatura_no: 6460917851385444 | firma: Çorlu Gülen Tic. | dahili_hat: 8397 | vade: 2026-01-02 | tarih_kodu: 20260707
+fatura_no: 7029929596604872 | firma: Güçlü Tic. | dahili_hat: 7148 | vade: 2026-04-20 | tarih_kodu: 20260226
+fatura_no: 8269116331942260 | firma: Aygaz | dahili_hat: 7693 | vade: 2026-02-12 | tarih_kodu: 20260919
+fatura_no: 5369455158886364 | firma: İÇDAŞ Çelik Enerji | dahili_hat: 8600 | vade: 2026-06-15 | tarih_kodu: 20260916
+fatura_no: 4722640857216963 | firma: Yüksel Ltd. | dahili_hat: 7722 | vade: 2026-11-07 | tarih_kodu: 20260317
+fatura_no: 3093299819960596 | firma: Bilgin Ltd. | dahili_hat: 3727 | vade: 2026-10-24 | tarih_kodu: 20260310
+fatura_no: 9715096883275326 | firma: Aytemiz Akaryakıt Dağıtım | dahili_hat: 4273 | vade: 2026-02-02 | tarih_kodu: 20261002
+fatura_no: 5241039773973271 | firma: Demir A.Ş. | dahili_hat: 2821 | vade: 2026-08-23 | tarih_kodu: 20260818
+fatura_no: 9523710068761644 | firma: Mansız Yılmaz Şti. | dahili_hat: 2982 | vade: 2025-12-20 | tarih_kodu: 20261029
+fatura_no: 9807704605687610 | firma: Arsoy Mansız Tic. | dahili_hat: 3391 | vade: 2026-06-13 | tarih_kodu: 20261117
+fatura_no: 4912565237341515 | firma: İçtaş İnşaat | dahili_hat: 9053 | vade: 2026-06-12 | tarih_kodu: 20260213
+fatura_no: 3454757494902286 | firma: İçtaş İnşaat | dahili_hat: 1425 | vade: 2026-05-07 | tarih_kodu: 20260228

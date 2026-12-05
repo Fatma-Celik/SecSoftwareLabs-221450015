@@ -1,0 +1,27 @@
+Destek talepleri
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-09-29
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-04-04
+talep: Şifre sıfırlama | durum: Açık | not: Geri dönüş için celilay.sener@ornekmail.com adresine yazılacak | tarih: 2026-01-03
+talep: Kurulum | durum: Kapalı | tarih: 2026-01-02
+talep: Kurulum | durum: Açık | tarih: 2026-09-13
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-03-07
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-01-09
+talep: Fatura sorusu | durum: Açık | not: Geri dönüş için gursal.durdu@ornekmail.com adresine yazılacak | tarih: 2025-12-26
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-01-05
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-09-18
+talep: Kurulum | durum: Açık | tarih: 2026-03-25
+talep: Kurulum | durum: Açık | tarih: 2026-07-07
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-30
+talep: Fatura sorusu | durum: Açık | tarih: 2026-06-13
+talep: Kurulum | durum: Kapalı | tarih: 2026-10-13
+talep: Kurulum | durum: Kapalı | tarih: 2026-11-08
+talep: Şifre sıfırlama | durum: Açık | tarih: 2025-12-08
+talep: Kurulum | durum: Açık | tarih: 2026-05-17

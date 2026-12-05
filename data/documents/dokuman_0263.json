@@ -1,0 +1,71 @@
+{
+  "baslik": "Dumanlı Şti. ürün listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Neque Modeli",
+      "sehir": "Port Gülderport",
+      "stok": "56",
+      "fiyat": "22863.01",
+      "tarih": "2026-07-11"
+    },
+    {
+      "urun": "Veritatis Paketi",
+      "sehir": "Hürüyetside",
+      "stok": "54",
+      "fiyat": "11235.26",
+      "tarih": "2025-12-11"
+    },
+    {
+      "urun": "Eos Paketi",
+      "sehir": "Yalınland",
+      "stok": "73",
+      "fiyat": "4866.92",
+      "tarih": "2026-01-30"
+    },
+    {
+      "urun": "Hic Modeli",
+      "sehir": "West Çapkanside",
+      "stok": "402",
+      "fiyat": "4088.47",
+      "tarih": "2026-10-27"
+    },
+    {
+      "urun": "Doloremque Paketi",
+      "sehir": "Akçayville",
+      "stok": "500",
+      "fiyat": "13521.48",
+      "tarih": "2026-11-04"
+    },
+    {
+      "urun": "Inventore Modeli",
+      "sehir": "Özbilgeton",
+      "stok": "265",
+      "fiyat": "22342.35",
+      "tarih": "2026-03-19"
+    },
+    {
+      "urun": "Neque Paketi",
+      "sehir": "South Nerimstad",
+      "stok": "339",
+      "fiyat": "6654.81",
+      "tarih": "2026-05-28"
+    },
+    {
+      "urun": "Incidunt Seti",
+      "sehir": "New Talayer",
+      "stok": "105",
+      "fiyat": "12803.45",
+      "tarih": "2026-02-09"
+    },
+    {
+      "urun": "Culpa Seti",
+      "sehir": "Arıelborough",
+      "stok": "445",
+      "fiyat": "21868.84",
+      "tarih": "2026-11-23"
+    }
+  ]
+}

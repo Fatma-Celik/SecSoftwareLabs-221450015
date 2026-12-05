@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-
-ad_soyad: Vildane Yılmaz | sehir: Mefarettinmouth | eposta: vildane.yilmaz@sirket.com.tr | telefon: 0532-574-57-90
-ad_soyad: Laze Çetin | sehir: Nafiiside | eposta: laze.cetin6@posta.com.tr | telefon: +90 534 644 75 02
-ad_soyad: Bekbay Kısakürek | sehir: Nazlihanborough | eposta: bekbay.kisakurek@sirket.com.tr
-ad_soyad: Güllühan Bilir | sehir: New Sayınland | eposta: gulluhan.bilir@ornekmail.com | telefon: 0547 220 69 55

@@ -1,0 +1,46 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hakikat Güçlü",
+      "eposta": "hakikat.guclu@ornekmail.com",
+      "telefon": "0547-999-57-79",
+      "kart_no": "5402 3445 6844 6798",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Armahan Şafak",
+      "eposta": "armahan.safak98@posta.com.tr",
+      "telefon": "0536-405-02-08",
+      "kart_no": "5129 5737 8315 9750",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Feden Mansız",
+      "eposta": "feden.mansiz@posta.com.tr",
+      "telefon": "0542 778 56 29",
+      "kart_no": "5468302915854230",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Şilan Şafak",
+      "eposta": "silan.safak12@kurum.org.tr",
+      "telefon": "0 (555) 170 70 44",
+      "kart_no": "5439660734467468",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Görklü Alemdar",
+      "eposta": "gorklu.alemdar@sirket.com.tr",
+      "telefon": "0559 465 69 36",
+      "kart_no": "5574-9161-7050-2217",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

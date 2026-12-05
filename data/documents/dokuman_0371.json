@@ -1,0 +1,92 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "9534811050147643",
+      "firma": "Vestel Elektronik",
+      "dahili_hat": "9037",
+      "vade": "2026-01-06",
+      "tarih_kodu": "20260317"
+    },
+    {
+      "fatura_no": "8961573855128173",
+      "firma": "Demirel İnönü San.",
+      "dahili_hat": "6398",
+      "vade": "2026-04-23",
+      "tarih_kodu": "20260805"
+    },
+    {
+      "fatura_no": "1239597815542604",
+      "firma": "Şok Marketler",
+      "dahili_hat": "3634",
+      "vade": "2026-01-31",
+      "tarih_kodu": "20260922"
+    },
+    {
+      "fatura_no": "3602446546772057",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "8234",
+      "vade": "2026-10-05",
+      "tarih_kodu": "20260302"
+    },
+    {
+      "fatura_no": "1073087156478370",
+      "firma": "Sezgin San.",
+      "dahili_hat": "4547",
+      "vade": "2026-05-13",
+      "tarih_kodu": "20261125"
+    },
+    {
+      "fatura_no": "1754380274148571",
+      "firma": "Akçay Ertaş Şti.",
+      "dahili_hat": "7280",
+      "vade": "2026-10-08",
+      "tarih_kodu": "20260825"
+    },
+    {
+      "fatura_no": "0292546862728847",
+      "firma": "Akça Yıldırım San.",
+      "dahili_hat": "8351",
+      "vade": "2026-01-29",
+      "tarih_kodu": "20260929"
+    },
+    {
+      "fatura_no": "6642076327135388",
+      "firma": "Demirel Şti.",
+      "dahili_hat": "8796",
+      "vade": "2025-12-31",
+      "tarih_kodu": "20260105"
+    },
+    {
+      "fatura_no": "6259238687906040",
+      "firma": "Hayrioğlu Gülen Ltd.",
+      "dahili_hat": "9574",
+      "vade": "2026-05-21",
+      "tarih_kodu": "20251227"
+    },
+    {
+      "fatura_no": "6932055340508920",
+      "firma": "İnönü Türk Ltd.",
+      "dahili_hat": "4277",
+      "vade": "2026-11-19",
+      "tarih_kodu": "20260715"
+    },
+    {
+      "fatura_no": "9615976405356707",
+      "firma": "Şener Şti.",
+      "dahili_hat": "9195",
+      "vade": "2026-03-28",
+      "tarih_kodu": "20260515"
+    },
+    {
+      "fatura_no": "9775542619038423",
+      "firma": "Akgündüz Tarhan Şti.",
+      "dahili_hat": "8812",
+      "vade": "2026-11-08",
+      "tarih_kodu": "20260401"
+    }
+  ]
+}

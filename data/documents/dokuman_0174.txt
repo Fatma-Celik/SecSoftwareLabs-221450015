@@ -1,0 +1,20 @@
+Proje durum raporu
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+gorev: Geliştirme | sorumlu: Arş. Gör. Toktuğ Karlukhan Gülen | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-10-17
+gorev: Yayın | sorumlu: Dr. Mülâyim Mishat Sezgin | bitis: 2026-07-14
+gorev: Yayın | sorumlu: Dr. Teybet Semine Hayrioğlu Demir | bitis: 2026-06-15
+gorev: Geliştirme | sorumlu: Ağakişi Gülen | bitis: 2026-05-13
+gorev: Yayın | sorumlu: Sağcan Sarıcabay Yılmaz | bitis: 2026-10-20
+gorev: Analiz | sorumlu: Özinal Tevetoğlu | bitis: 2026-08-01
+gorev: Test | sorumlu: Tüzenur Özay Bilir | bitis: 2026-08-15
+gorev: Geliştirme | sorumlu: Okt. Nezengül Ayşenur Alemdar Bilgin | bitis: 2026-10-27
+gorev: Test | sorumlu: Okt. Örfiye Şamiha Güçlü Demirel | bitis: 2026-08-16
+gorev: Test | sorumlu: Sernur Dilsitan Sakarya İnönü | bitis: 2026-08-16
+gorev: Yayın | sorumlu: Bay Hasbek Hürdoğan Karadeniz | bitis: 2026-08-07

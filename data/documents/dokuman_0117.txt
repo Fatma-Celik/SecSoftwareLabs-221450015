@@ -1,0 +1,12 @@
+Bülten abone listesi
+
+
+ad_soyad: Şennur Çorlu | eposta: sennur.corlu@kurum.org.tr
+ad_soyad: Şehza Ertaş | eposta: sehza.ertas85@kurum.org.tr
+ad_soyad: Rojnu Ülker | eposta: rojnu.ulker@sirket.com.tr
+ad_soyad: Zemzem Ergül | eposta: zemzem.ergul@ornekmail.com
+ad_soyad: Başay Çetin | eposta: basay.cetin@ornekmail.com
+ad_soyad: Gülşa Gülen | eposta: gulsa.gulen@ornekmail.com
+ad_soyad: Merzuk Şafak | eposta: merzuk.safak41@kurum.org.tr
+ad_soyad: Mansurali Soylu | eposta: mansurali.soylu@ornekmail.com
+ad_soyad: Sadittin Hayrioğlu | eposta: sadittin.hayrioglu72@sirket.com.tr

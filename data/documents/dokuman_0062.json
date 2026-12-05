@@ -1,0 +1,53 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Çamurcuoğluland",
+      "kontenjan": "276",
+      "tarih": "2026-11-03"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Mehdiyechester",
+      "kontenjan": "80",
+      "tarih": "2026-07-14"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Demirelchester",
+      "kontenjan": "63",
+      "tarih": "2026-03-26"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "South Aközmouth",
+      "kontenjan": "154",
+      "tarih": "2026-02-08"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Karadenizstad",
+      "kontenjan": "64",
+      "tarih": "2026-01-07"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Akdenizville",
+      "kontenjan": "111",
+      "tarih": "2026-03-08"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Zenginfurt",
+      "kontenjan": "144",
+      "tarih": "2026-06-25"
+    }
+  ]
+}

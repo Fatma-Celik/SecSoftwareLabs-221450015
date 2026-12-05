@@ -1,0 +1,43 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Iure",
+      "tutar": "2940.70",
+      "aciklama": "İade 5576-1239-6121-9055 numaralı karta yapıldı",
+      "tarih": "2026-04-16"
+    },
+    {
+      "urun": "Exercitationem",
+      "tutar": "17968.12",
+      "aciklama": "",
+      "tarih": "2026-02-21"
+    },
+    {
+      "urun": "Quis",
+      "tutar": "5118.72",
+      "aciklama": "",
+      "tarih": "2025-12-25"
+    },
+    {
+      "urun": "Vel",
+      "tutar": "21252.69",
+      "aciklama": "",
+      "tarih": "2026-03-10"
+    },
+    {
+      "urun": "Vitae",
+      "tutar": "17187.82",
+      "aciklama": "",
+      "tarih": "2026-08-31"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Çalık Enerji ürün listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+urun: Natus Seti | sehir: Port Abid | stok: 409 | fiyat: 13135.30 | tarih: 2026-04-23
+urun: Accusamus Seti | sehir: West Altuğside | stok: 336 | fiyat: 3959.14 | tarih: 2026-01-17
+urun: Dicta Modeli | sehir: Ankaborough | stok: 335 | fiyat: 13264.04 | tarih: 2026-08-06
+urun: Reprehenderit Paketi | sehir: Atılgantown | stok: 232 | fiyat: 22454.86 | tarih: 2026-02-19
+urun: Eius Seti | sehir: Hidirbury | stok: 75 | fiyat: 642.40 | tarih: 2026-11-12
+urun: Fuga Seti | sehir: West Hümeyra | stok: 307 | fiyat: 15463.86 | tarih: 2026-03-09
+urun: Dolorum Seti | sehir: North Hunalp | stok: 243 | fiyat: 15693.34 | tarih: 2026-10-27
+urun: Fuga Paketi | sehir: North Teybetberg | stok: 364 | fiyat: 9176.37 | tarih: 2026-04-30
+urun: Ullam Paketi | sehir: West Mahirport | stok: 371 | fiyat: 22929.07 | tarih: 2026-05-30
+urun: Excepturi Modeli | sehir: Zülgarniburgh | stok: 347 | fiyat: 22296.98 | tarih: 2026-12-04
+urun: Qui Seti | sehir: Akgündüzland | stok: 470 | fiyat: 21040.25 | tarih: 2026-01-19
+urun: Dicta Seti | sehir: Port Kasim | stok: 227 | fiyat: 24649.08 | tarih: 2026-02-16
+urun: Quibusdam Paketi | sehir: Sezerstad | stok: 199 | fiyat: 24491.09 | tarih: 2026-04-06

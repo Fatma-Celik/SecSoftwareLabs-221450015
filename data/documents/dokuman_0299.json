@@ -1,0 +1,69 @@
+{
+  "baslik": "Hayat Kimya ürün listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "urun": "Aliquid Modeli",
+      "sehir": "Fıratfurt",
+      "stok": "148",
+      "fiyat": "9015.03",
+      "tarih": "2026-06-08"
+    },
+    {
+      "urun": "Voluptatem Modeli",
+      "sehir": "South Enfesbury",
+      "stok": "213",
+      "fiyat": "13224.08",
+      "tarih": "2026-01-05"
+    },
+    {
+      "urun": "Quos Paketi",
+      "sehir": "Lake Şemsinisachester",
+      "stok": "386",
+      "fiyat": "24309.61",
+      "tarih": "2026-02-26"
+    },
+    {
+      "urun": "Delectus Modeli",
+      "sehir": "Sudibury",
+      "stok": "33",
+      "fiyat": "16951.16",
+      "tarih": "2026-08-12"
+    },
+    {
+      "urun": "Consectetur Modeli",
+      "sehir": "South Sümeryaport",
+      "stok": "132",
+      "fiyat": "19532.68",
+      "tarih": "2026-02-04"
+    },
+    {
+      "urun": "Voluptatibus Modeli",
+      "sehir": "Akdenizshire",
+      "stok": "385",
+      "fiyat": "17961.80",
+      "tarih": "2026-09-20"
+    },
+    {
+      "urun": "Reprehenderit Seti",
+      "sehir": "South Belkizeberg",
+      "stok": "279",
+      "fiyat": "17778.93",
+      "tarih": "2026-11-08"
+    },
+    {
+      "urun": "Voluptatibus Seti",
+      "sehir": "Akçaystad",
+      "stok": "443",
+      "fiyat": "13180.59",
+      "tarih": "2026-08-04"
+    },
+    {
+      "urun": "Officiis Modeli",
+      "sehir": "Port Pesentland",
+      "stok": "74",
+      "fiyat": "3225.34",
+      "tarih": "2026-05-02"
+    }
+  ]
+}

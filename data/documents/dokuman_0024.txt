@@ -1,0 +1,13 @@
+Müşteri iletişim listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Toğan Akçay | eposta: togan.akcay92@kurum.org.tr | telefon: 0505 783 44 90
+ad_soyad: Durgadin Bilir | eposta: durgadin.bilir@sirket.com.tr | telefon: +90 522 828 90 89
+ad_soyad: Yankı Sezgin | eposta: yanki.sezgin@posta.com.tr | telefon: 0503-911-17-30
+ad_soyad: Pirahmet Şama | eposta: pirahmet.sama71@sirket.com.tr | telefon: 0538 232 78 11
+ad_soyad: Sebattin Akgündüz | eposta: sebattin.akgunduz92@kurum.org.tr | telefon: 0546 887 52 73
+ad_soyad: Müşüre Sezer | eposta: musure.sezer41@ornekmail.com | telefon: +90 537 796 66 44
+ad_soyad: Savni Durmuş | eposta: savni.durmus@posta.com.tr | telefon: 05166140715
+ad_soyad: Adıgün Fırat | eposta: adigun.firat22@posta.com.tr | telefon: 0523 454 66 36
+ad_soyad: Kaygusuz Çorlu | eposta: kaygusuz.corlu82@sirket.com.tr | telefon: 05147296811

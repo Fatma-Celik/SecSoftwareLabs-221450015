@@ -1,0 +1,45 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Vezrife Şehza Eraslan Güçlü",
+      "telefon": "0545-240-94-34",
+      "departman": "BT",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Öğr. Münezzer Erbay Aksu Fırat",
+      "telefon": "0509-526-88-02",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Bayan Muarra Seven Akçay",
+      "telefon": "0 (532) 811 80 32",
+      "departman": "Finans",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Nazlim Erdoğan",
+      "telefon": "0527-322-57-70",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Görklü Sezer",
+      "telefon": "0537 660 68 33",
+      "departman": "BT",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Demiryürek Sezer",
+      "telefon": "0509-379-53-40",
+      "departman": "BT",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

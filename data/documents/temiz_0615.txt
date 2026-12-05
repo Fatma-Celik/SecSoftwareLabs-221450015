@@ -1,9 +1,0 @@
-Unilever ürün listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-
-urun: Facilis Paketi | sehir: Özaybury | stok: 272 | fiyat: 15741.99 | tarih: 2026-05-16
-urun: Dolore Paketi | sehir: Cevherihaven | stok: 125 | fiyat: 3544.14 | tarih: 2026-04-28
-urun: Debitis Modeli | sehir: South Nurser | stok: 323 | fiyat: 24738.97 | tarih: 2025-12-24
-urun: Est Modeli | sehir: Akçayside | stok: 401 | fiyat: 371.32 | tarih: 2026-07-25
-urun: Autem Seti | sehir: Güçlümouth | stok: 185 | fiyat: 11520.39 | tarih: 2026-08-13

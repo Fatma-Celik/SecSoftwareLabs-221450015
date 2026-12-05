@@ -1,0 +1,16 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hükümdar Sezer",
+      "eposta": "hukumdar.sezer@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Melûl Akçay",
+      "eposta": "mell.akcay@posta.com.tr"
+    }
+  ]
+}

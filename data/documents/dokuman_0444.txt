@@ -1,0 +1,15 @@
+Destek talepleri
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+talep: Fatura sorusu | durum: Açık | tarih: 2026-03-09
+talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için arcan.demir44@sirket.com.tr adresine yazılacak | tarih: 2026-03-07
+talep: Kurulum | durum: Açık | tarih: 2026-05-07
+talep: Fatura sorusu | durum: Açık | tarih: 2026-06-11
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-03-31
+talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için vezrife.tevetoglu36@posta.com.tr adresine yazılacak | tarih: 2026-02-08
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-08-14
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-09-19

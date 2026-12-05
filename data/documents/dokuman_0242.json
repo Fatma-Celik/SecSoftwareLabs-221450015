@@ -1,0 +1,47 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Bişar Gül",
+      "eposta": "bisar.gul34@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Toy Çetin",
+      "eposta": "toy.cetin85@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Değer Akçay",
+      "eposta": "deger.akcay@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Dursadiye Alemdar",
+      "eposta": "dursadiye.alemdar@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Yasemen Sezer",
+      "eposta": "yasemen.sezer39@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Mehrigül Alemdar",
+      "eposta": "mehrigul.alemdar@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Dalan Tevetoğlu",
+      "eposta": "dalan.tevetoglu8@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Samahat Hançer",
+      "eposta": "samahat.hancer86@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Arıel Gül",
+      "eposta": "ariel.gul@ornekmail.com"
+    }
+  ]
+}

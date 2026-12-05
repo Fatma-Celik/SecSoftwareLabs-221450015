@@ -1,0 +1,16 @@
+Cihaz envanteri
+
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+
+cihaz: Modem | ip: 192.168.31.182 | surum: v1.9.7 | referans_kodu: 0821 239 83 30 | seri_no: 4883670776
+cihaz: Modem | ip: 192.168.154.105 | surum: v1.2.8 | referans_kodu: 0624 308 38 94 | seri_no: 5197875893
+cihaz: Modem | ip: 192.168.187.122 | surum: v2.6.3 | referans_kodu: 0998 280 59 54 | seri_no: 7643733384
+cihaz: Yazıcı | ip: 192.168.95.127 | surum: v4.9.2 | referans_kodu: 0624 254 03 98 | seri_no: 1961163542
+cihaz: Yazıcı | ip: 192.168.148.152 | surum: v5.17.0 | referans_kodu: 0789 638 77 06 | seri_no: 4055459933
+cihaz: Kamera | ip: 192.168.211.78 | surum: v6.5.3 | referans_kodu: 0683 210 86 73 | seri_no: 9744984402
+cihaz: Sunucu | ip: 192.168.35.172 | surum: v4.6.5 | referans_kodu: 0981 844 89 26 | seri_no: 5699124491
+cihaz: Sunucu | ip: 192.168.119.195 | surum: v7.20.6 | referans_kodu: 0916 407 91 89 | seri_no: 5254215023
+cihaz: Kamera | ip: 192.168.43.3 | surum: v4.17.9 | referans_kodu: 0689 217 64 97 | seri_no: 7352830471
+cihaz: Yazıcı | ip: 192.168.164.209 | surum: v1.3.3 | referans_kodu: 0730 123 97 31 | seri_no: 8726701998
+cihaz: Modem | ip: 192.168.220.8 | surum: v8.2.4 | referans_kodu: 0960 453 07 91 | seri_no: 7424976804

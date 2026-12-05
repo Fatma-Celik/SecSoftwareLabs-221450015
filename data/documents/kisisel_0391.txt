@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Refet Ergül | sehir: Kutaymouth | eposta: refet.ergul@sirket.com.tr | telefon: +90 502 100 10 85
-ad_soyad: Ergün Türk | sehir: West Esentürkville | eposta: ergun.turk@sirket.com.tr
-ad_soyad: Bergen Ertaş | sehir: Aksumouth | eposta: bergen.ertas54@ornekmail.com | telefon: 0 (505) 319 92 23

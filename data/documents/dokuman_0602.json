@@ -1,0 +1,143 @@
+{
+  "baslik": "Türk Hava Yolları ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Nam Modeli",
+      "sehir": "East Büget",
+      "stok": "85",
+      "fiyat": "13146.95",
+      "tarih": "2026-06-29"
+    },
+    {
+      "urun": "Consequatur Modeli",
+      "sehir": "Lake Ferzi",
+      "stok": "11",
+      "fiyat": "10956.43",
+      "tarih": "2026-08-06"
+    },
+    {
+      "urun": "Possimus Paketi",
+      "sehir": "Akçayview",
+      "stok": "363",
+      "fiyat": "20713.34",
+      "tarih": "2026-04-17"
+    },
+    {
+      "urun": "Officia Paketi",
+      "sehir": "Port Şennur",
+      "stok": "497",
+      "fiyat": "11539.33",
+      "tarih": "2026-10-18"
+    },
+    {
+      "urun": "Qui Seti",
+      "sehir": "Türkland",
+      "stok": "379",
+      "fiyat": "13099.64",
+      "tarih": "2026-04-09"
+    },
+    {
+      "urun": "Minima Seti",
+      "sehir": "East Nevsaleville",
+      "stok": "194",
+      "fiyat": "16648.96",
+      "tarih": "2026-05-01"
+    },
+    {
+      "urun": "Quam Paketi",
+      "sehir": "West Rümeysaport",
+      "stok": "473",
+      "fiyat": "7634.63",
+      "tarih": "2026-05-17"
+    },
+    {
+      "urun": "Natus Paketi",
+      "sehir": "East Oğuzmanland",
+      "stok": "45",
+      "fiyat": "8796.03",
+      "tarih": "2026-10-25"
+    },
+    {
+      "urun": "Non Seti",
+      "sehir": "Port Kayrabayshire",
+      "stok": "148",
+      "fiyat": "22222.34",
+      "tarih": "2026-03-15"
+    },
+    {
+      "urun": "Incidunt Modeli",
+      "sehir": "Lake Aytuna",
+      "stok": "351",
+      "fiyat": "10364.35",
+      "tarih": "2026-04-28"
+    },
+    {
+      "urun": "Rem Paketi",
+      "sehir": "Bilirchester",
+      "stok": "433",
+      "fiyat": "18616.45",
+      "tarih": "2026-03-20"
+    },
+    {
+      "urun": "Voluptas Modeli",
+      "sehir": "West Fadile",
+      "stok": "210",
+      "fiyat": "13943.03",
+      "tarih": "2026-08-21"
+    },
+    {
+      "urun": "Aperiam Seti",
+      "sehir": "Çamurcuoğluburgh",
+      "stok": "118",
+      "fiyat": "277.11",
+      "tarih": "2026-08-24"
+    },
+    {
+      "urun": "Id Seti",
+      "sehir": "Abdülkerimchester",
+      "stok": "307",
+      "fiyat": "13604.82",
+      "tarih": "2026-02-22"
+    },
+    {
+      "urun": "Ad Seti",
+      "sehir": "Ülkerberg",
+      "stok": "77",
+      "fiyat": "16320.99",
+      "tarih": "2026-03-20"
+    },
+    {
+      "urun": "Fugiat Seti",
+      "sehir": "Tevetoğlumouth",
+      "stok": "489",
+      "fiyat": "7276.66",
+      "tarih": "2026-01-10"
+    },
+    {
+      "urun": "Est Paketi",
+      "sehir": "North Özay",
+      "stok": "409",
+      "fiyat": "19286.60",
+      "tarih": "2026-04-09"
+    },
+    {
+      "urun": "Est Paketi",
+      "sehir": "New Sevindikmouth",
+      "stok": "351",
+      "fiyat": "4169.88",
+      "tarih": "2026-07-20"
+    },
+    {
+      "urun": "Nihil Seti",
+      "sehir": "Hafızafurt",
+      "stok": "333",
+      "fiyat": "23865.98",
+      "tarih": "2026-06-06"
+    }
+  ]
+}

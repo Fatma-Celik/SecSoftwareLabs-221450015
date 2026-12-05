@@ -1,0 +1,26 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Demirok Manço",
+      "eposta": "demirok.manco16@kurum.org.tr",
+      "kart_no": "5406-9685-7467-0672",
+      "tutar": "22418.45"
+    },
+    {
+      "musteri": "Sefer Arsoy",
+      "eposta": "sefer.arsoy80@ornekmail.com",
+      "kart_no": "5195 2150 1642 6106",
+      "tutar": "366.27"
+    },
+    {
+      "musteri": "Tüzeer Alemdar",
+      "eposta": "tuzeer.alemdar6@sirket.com.tr",
+      "kart_no": "5143198392484811",
+      "tutar": "822.01"
+    }
+  ]
+}

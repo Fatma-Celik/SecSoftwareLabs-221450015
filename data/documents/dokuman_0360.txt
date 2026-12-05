@@ -1,0 +1,13 @@
+Etkinlik takvimi
+
+
+etkinlik: Panel | sehir: Cannurberg | kontenjan: 217 | tarih: 2026-01-25
+etkinlik: Fuar | sehir: East Ebatown | kontenjan: 236 | tarih: 2026-08-31
+etkinlik: Atölye | sehir: Port Almus | kontenjan: 37 | tarih: 2026-02-23
+etkinlik: Seminer | sehir: Şensoyberg | kontenjan: 39 | tarih: 2026-08-13
+etkinlik: Atölye | sehir: South Perinur | kontenjan: 146 | tarih: 2026-11-02
+etkinlik: Seminer | sehir: North Sıylıhan | kontenjan: 81 | tarih: 2026-09-28
+etkinlik: Seminer | sehir: Mançofort | kontenjan: 269 | tarih: 2026-05-16
+etkinlik: Atölye | sehir: North Güçlüerberg | kontenjan: 80 | tarih: 2026-09-16
+etkinlik: Atölye | sehir: Soylufort | kontenjan: 272 | tarih: 2025-12-11
+etkinlik: Fuar | sehir: Zenginbury | kontenjan: 157 | tarih: 2026-02-20

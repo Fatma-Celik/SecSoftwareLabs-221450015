@@ -1,0 +1,84 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Nefaret Cuheyna Durdu",
+      "sehir": "East Sevgen",
+      "not": "",
+      "tarih": "2026-06-09"
+    },
+    {
+      "katilimci": "Av. Bahittin Hiçsönmez Akdeniz",
+      "sehir": "Efserview",
+      "not": "",
+      "tarih": "2026-07-14"
+    },
+    {
+      "katilimci": "Prof. Mehmetzahir Şefi Durmuş",
+      "sehir": "New Sevimview",
+      "not": "",
+      "tarih": "2025-12-15"
+    },
+    {
+      "katilimci": "Çev. Yadigar İnönü",
+      "sehir": "Umutcanstad",
+      "not": "",
+      "tarih": "2025-12-06"
+    },
+    {
+      "katilimci": "Av. Beyda Durdu",
+      "sehir": "Erdoğanberg",
+      "not": "",
+      "tarih": "2026-09-17"
+    },
+    {
+      "katilimci": "Aydinç Korutürk",
+      "sehir": "South Şahat",
+      "not": "Ulaşım için 05449652184 aranacak",
+      "tarih": "2026-05-29"
+    },
+    {
+      "katilimci": "Ferhan Arsoy",
+      "sehir": "İmgemouth",
+      "not": "",
+      "tarih": "2026-10-01"
+    },
+    {
+      "katilimci": "Alkor Manço",
+      "sehir": "Port Nurmelek",
+      "not": "",
+      "tarih": "2025-12-23"
+    },
+    {
+      "katilimci": "Esenbay Dumanlı",
+      "sehir": "Soylumouth",
+      "not": "",
+      "tarih": "2026-05-13"
+    },
+    {
+      "katilimci": "Günebakan İnönü",
+      "sehir": "West Adilaville",
+      "not": "",
+      "tarih": "2026-03-24"
+    },
+    {
+      "katilimci": "Arş. Gör. Meveddet Türk Bilgin",
+      "sehir": "Tevetoğluton",
+      "not": "Ulaşım için 0 (514) 199 60 16 aranacak",
+      "tarih": "2025-12-06"
+    },
+    {
+      "katilimci": "Giz Akça",
+      "sehir": "Port Evcimen",
+      "not": "",
+      "tarih": "2026-09-26"
+    }
+  ]
+}

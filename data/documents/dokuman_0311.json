@@ -1,0 +1,67 @@
+{
+  "baslik": "Şama Sezer A.Ş. ürün listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Animi Seti",
+      "sehir": "Maşideberg",
+      "stok": "220",
+      "fiyat": "23001.21",
+      "tarih": "2026-05-24"
+    },
+    {
+      "urun": "Facilis Seti",
+      "sehir": "Kanakborough",
+      "stok": "331",
+      "fiyat": "19972.92",
+      "tarih": "2026-07-10"
+    },
+    {
+      "urun": "Voluptatum Modeli",
+      "sehir": "Lake Temuçinstad",
+      "stok": "87",
+      "fiyat": "2262.45",
+      "tarih": "2026-01-30"
+    },
+    {
+      "urun": "Minima Modeli",
+      "sehir": "Duranburgh",
+      "stok": "402",
+      "fiyat": "4129.66",
+      "tarih": "2026-06-29"
+    },
+    {
+      "urun": "Incidunt Modeli",
+      "sehir": "North Ünseverfort",
+      "stok": "465",
+      "fiyat": "16068.92",
+      "tarih": "2026-09-28"
+    },
+    {
+      "urun": "Dignissimos Seti",
+      "sehir": "İhsanoğlumouth",
+      "stok": "351",
+      "fiyat": "12044.72",
+      "tarih": "2026-02-02"
+    },
+    {
+      "urun": "Ab Seti",
+      "sehir": "Seferport",
+      "stok": "222",
+      "fiyat": "3537.98",
+      "tarih": "2026-06-06"
+    },
+    {
+      "urun": "Illum Seti",
+      "sehir": "Port Kutun",
+      "stok": "257",
+      "fiyat": "14354.27",
+      "tarih": "2026-09-12"
+    }
+  ]
+}

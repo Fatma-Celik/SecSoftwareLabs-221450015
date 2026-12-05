@@ -1,0 +1,79 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-25"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-06-08"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-06-15"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için gok.tarhan@posta.com.tr adresine yazılacak",
+      "tarih": "2026-08-23"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-13"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-06-28"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "Geri dönüş için zerafet.demir@kurum.org.tr adresine yazılacak",
+      "tarih": "2026-05-10"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2025-12-09"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-31"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-15"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-22"
+    }
+  ]
+}

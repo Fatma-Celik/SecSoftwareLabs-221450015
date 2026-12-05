@@ -1,0 +1,16 @@
+Fatura listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+fatura_no: 2586736226609372 | firma: Öcalan Sezgin Ltd. | dahili_hat: 7370 | vade: 2026-07-27 | tarih_kodu: 20261011
+fatura_no: 0334191825537147 | firma: Bilgin Şener Ltd. | dahili_hat: 9646 | vade: 2026-08-02 | tarih_kodu: 20260311
+fatura_no: 5969691557924996 | firma: TAV Tepe Akfen | dahili_hat: 3194 | vade: 2026-09-09 | tarih_kodu: 20260928
+fatura_no: 5134125286692967 | firma: Tepe İnşaat | dahili_hat: 4043 | vade: 2026-10-25 | tarih_kodu: 20260126
+fatura_no: 7828274225790504 | firma: Turkcell | dahili_hat: 3236 | vade: 2026-11-19 | tarih_kodu: 20260804
+fatura_no: 3688767677219034 | firma: BİM Birleşik Mağazalar | dahili_hat: 1535 | vade: 2026-04-02 | tarih_kodu: 20261006
+fatura_no: 4384279788191488 | firma: Türk Zengin Tic. | dahili_hat: 9880 | vade: 2026-09-14 | tarih_kodu: 20260124
+fatura_no: 0783613407451712 | firma: Çamurcuoğlu Tic. | dahili_hat: 4438 | vade: 2026-04-09 | tarih_kodu: 20260920
+fatura_no: 9596292330958490 | firma: Akçay Akar Ltd. | dahili_hat: 3758 | vade: 2026-10-05 | tarih_kodu: 20260701
+fatura_no: 5449481260422320 | firma: Fırat Zorlu Tic. | dahili_hat: 5055 | vade: 2026-10-22 | tarih_kodu: 20260205

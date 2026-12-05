@@ -1,0 +1,13 @@
+Abonelik ödemeleri
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+musteri: İmge Korutürk | eposta: imge.koruturk83@posta.com.tr | kart_no: 5311175769171623 | tutar: 9701.20
+musteri: Tekbay Çamurcuoğlu | eposta: tekbay.camurcuoglu@sirket.com.tr | kart_no: 4448698305216908 | tutar: 19203.22
+musteri: Uçan Yılmaz | eposta: ucan.yilmaz24@kurum.org.tr | kart_no: 5480142647106804 | tutar: 14814.59
+musteri: Sebattin Akçay | eposta: sebattin.akcay@ornekmail.com | kart_no: 5116 3705 0049 3322 | tutar: 15085.23
+musteri: Gülmisal Mansız | eposta: gulmisal.mansiz36@kurum.org.tr | kart_no: 5431-7294-7638-0839 | tutar: 1115.94
+musteri: Filit Sezer | eposta: filit.sezer42@sirket.com.tr | kart_no: 4259 9851 9393 2722 | tutar: 5954.69
+musteri: Ünlen Dumanlı | eposta: unlen.dumanli@posta.com.tr | kart_no: 5416 3504 9602 6671 | tutar: 21214.42

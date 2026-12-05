@@ -1,0 +1,26 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Port Özyurt",
+      "kontenjan": "22",
+      "tarih": "2026-10-18"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "İhsanoğluland",
+      "kontenjan": "247",
+      "tarih": "2026-03-30"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "New Noman",
+      "kontenjan": "217",
+      "tarih": "2026-07-12"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Turkcell ürün listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Quibusdam Seti | sehir: East Seyyide | stok: 269 | fiyat: 15022.01 | tarih: 2026-06-06
+urun: Quo Modeli | sehir: West Gülmisal | stok: 73 | fiyat: 13484.83 | tarih: 2026-11-07
+urun: Sequi Seti | sehir: Bilirside | stok: 38 | fiyat: 15434.33 | tarih: 2026-09-23
+urun: Voluptas Paketi | sehir: Lake Taşar | stok: 319 | fiyat: 22748.50 | tarih: 2026-05-07
+urun: Velit Modeli | sehir: Altınçiçekhaven | stok: 41 | fiyat: 10816.86 | tarih: 2026-05-28
+urun: Cumque Modeli | sehir: East Başok | stok: 194 | fiyat: 10426.80 | tarih: 2026-04-14
+urun: Adipisci Modeli | sehir: New Mihin | stok: 454 | fiyat: 24934.62 | tarih: 2025-12-06
+urun: Aut Modeli | sehir: East Bengibayton | stok: 18 | fiyat: 20282.08 | tarih: 2026-11-02
+urun: Iure Seti | sehir: New Nesipview | stok: 323 | fiyat: 22476.36 | tarih: 2026-08-20
+urun: Placeat Seti | sehir: New Erseç | stok: 382 | fiyat: 3011.55 | tarih: 2026-09-10
+urun: Rem Seti | sehir: Yükselfort | stok: 389 | fiyat: 20816.90 | tarih: 2026-10-13
+urun: Nemo Seti | sehir: North Dayar | stok: 227 | fiyat: 5501.88 | tarih: 2026-08-16
+urun: Non Paketi | sehir: Şekimchester | stok: 462 | fiyat: 998.05 | tarih: 2026-06-03
+urun: Asperiores Paketi | sehir: North Ülküdeşmouth | stok: 407 | fiyat: 1888.37 | tarih: 2026-10-10
+urun: Corrupti Paketi | sehir: East Kavurt | stok: 191 | fiyat: 14162.18 | tarih: 2026-06-30
+urun: Occaecati Seti | sehir: South Kalgay | stok: 271 | fiyat: 13552.72 | tarih: 2026-03-22
+urun: Officiis Modeli | sehir: Port Binbaşar | stok: 405 | fiyat: 5950.21 | tarih: 2026-05-25

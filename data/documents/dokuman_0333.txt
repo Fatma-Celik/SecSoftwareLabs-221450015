@@ -1,0 +1,9 @@
+Müşteri kartı
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Ünsever Soylu | eposta: unsever.soylu27@sirket.com.tr | telefon: 0 (548) 707 72 20 | kart_no: 5239-4607-4299-0748 | siniflandirma: SECRET
+ad_soyad: Fitnat Aslan | eposta: fitnat.aslan@kurum.org.tr | telefon: 0539-411-08-97 | kart_no: 5496 7080 8974 7487 | siniflandirma: SECRET

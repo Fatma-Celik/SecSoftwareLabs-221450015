@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Ekip içi geri bildirimler olumlu yönde.
-Raporun güncel hali ekip klasörüne eklendi.
-
-siparis_no: 5045050928467200 | kargo_takip: 734293907737 | dahili_hat: 3324 | aciklama: Reviewed confidentiality-free by Sepaş Enerji Sakarya Elektrik | tarih: 2026-09-14
-siparis_no: 5450380162585153 | kargo_takip: 204502814353 | dahili_hat: 2060 | aciklama: Reviewed secretariat by TUSAŞ-Türk Havacılık ve Uzay | tarih: 2026-08-13

@@ -1,0 +1,99 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-24"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için seha.akca@ornekmail.com adresine yazılacak",
+      "tarih": "2026-04-19"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-06"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-15"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-03-09"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için timurtas.akcay9@posta.com.tr adresine yazılacak",
+      "tarih": "2025-12-22"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-02-12"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-19"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-04"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2025-12-24"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-17"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-19"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-04-07"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-02-24"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-03-24"
+    }
+  ]
+}

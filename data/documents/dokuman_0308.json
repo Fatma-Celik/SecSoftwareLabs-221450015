@@ -1,0 +1,58 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe",
+      "katilimci": "Ahat Bilge",
+      "karar": "Onaylandı",
+      "tarih": "2026-10-11"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Av. Rahmet Tolonbay Şama",
+      "karar": "Onaylandı",
+      "tarih": "2026-05-12"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Müferrih Soylu",
+      "karar": "Onaylandı",
+      "tarih": "2026-07-22"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Öğr. Merim Özlem Yaman Akçay",
+      "karar": "Ertelendi",
+      "tarih": "2026-10-06"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Gilman Jaruthip Bilgin",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-10"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Mahter Aysuna Manço Ergül",
+      "karar": "İncelenecek",
+      "tarih": "2026-03-24"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Uz. Feryas Zebirce Arslan Akçay",
+      "karar": "Ertelendi",
+      "tarih": "2026-02-10"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Boğatimur Yüksel",
+      "karar": "Ertelendi",
+      "tarih": "2026-01-18"
+    }
+  ]
+}

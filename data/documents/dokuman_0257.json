@@ -1,0 +1,65 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Gülhaven",
+      "kontenjan": "280",
+      "tarih": "2026-07-29"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "South Hezniye",
+      "kontenjan": "232",
+      "tarih": "2026-04-30"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Port Hasbekmouth",
+      "kontenjan": "242",
+      "tarih": "2026-07-11"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "East Ferzi",
+      "kontenjan": "285",
+      "tarih": "2026-02-11"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "South Tanırport",
+      "kontenjan": "32",
+      "tarih": "2026-09-13"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Arslanburgh",
+      "kontenjan": "180",
+      "tarih": "2026-01-18"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "East Abdülahat",
+      "kontenjan": "218",
+      "tarih": "2026-08-02"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Akarmouth",
+      "kontenjan": "252",
+      "tarih": "2026-06-15"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Durantown",
+      "kontenjan": "247",
+      "tarih": "2026-07-28"
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-RC Rönesans İnşaat iç yazışma
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-konu: Yeni ürün yol haritası | sorumlu: Sabih Şener | siniflandirma: SECRET | tarih: 2026-09-10
-konu: Personel değerlendirmesi | sorumlu: Dr. Müsemma Bilge Bilgin | siniflandirma: INTERNAL | tarih: 2026-11-29
-konu: Yeni ürün yol haritası | sorumlu: Toköz Şama | siniflandirma: INTERNAL | tarih: 2026-04-28

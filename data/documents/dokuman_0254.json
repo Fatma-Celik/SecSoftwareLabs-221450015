@@ -1,0 +1,37 @@
+{
+  "baslik": "JTI Tütün Ürünleri Pazarlama ürün listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Impedit Paketi",
+      "sehir": "Lake Görsevberg",
+      "stok": "199",
+      "fiyat": "6163.63",
+      "tarih": "2026-06-02"
+    },
+    {
+      "urun": "Tenetur Paketi",
+      "sehir": "Çorluhaven",
+      "stok": "337",
+      "fiyat": "13074.90",
+      "tarih": "2026-01-16"
+    },
+    {
+      "urun": "Ducimus Paketi",
+      "sehir": "South İlteriş",
+      "stok": "230",
+      "fiyat": "4404.41",
+      "tarih": "2026-04-08"
+    },
+    {
+      "urun": "Odio Modeli",
+      "sehir": "East Ayçanshire",
+      "stok": "494",
+      "fiyat": "23229.54",
+      "tarih": "2026-11-17"
+    }
+  ]
+}

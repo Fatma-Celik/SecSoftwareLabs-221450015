@@ -1,0 +1,67 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-07-25"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-03-05"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-18"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-15"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-03"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-06-18"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "Geri dönüş için asu.demir@ornekmail.com adresine yazılacak",
+      "tarih": "2026-06-20"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "Geri dönüş için bisar.yuksel44@ornekmail.com adresine yazılacak",
+      "tarih": "2026-02-21"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-04-09"
+    }
+  ]
+}

@@ -1,6 +1,0 @@
-Sipariş takip listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-
-siparis_no: 3211920613638523 | kargo_takip: 789561337184 | dahili_hat: 6031 | aciklama: Reviewed internally by Kısakürek Şener Şti. | tarih: 2026-10-26
-siparis_no: 9029502648016446 | kargo_takip: 373416781277 | dahili_hat: 9411 | aciklama: Reviewed secretariat by Durdu Şti. | tarih: 2026-05-03

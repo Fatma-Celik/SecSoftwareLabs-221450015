@@ -1,0 +1,37 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Fitnat Erdoğan",
+      "eposta": "fitnat.erdogan@ornekmail.com",
+      "telefon": "0542-124-75-48",
+      "kart_no": "5404-2271-1332-2887",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "İrfan Gül",
+      "eposta": "irfan.gul@sirket.com.tr",
+      "telefon": "05324473746",
+      "kart_no": "5306 3399 1297 1027",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Derkay Akçay",
+      "eposta": "derkay.akcay@ornekmail.com",
+      "telefon": "0 (531) 565 40 21",
+      "kart_no": "5114-9551-1274-7479",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Oğulbaş Şensoy",
+      "eposta": "ogulbas.sensoy@ornekmail.com",
+      "telefon": "0547-140-46-36",
+      "kart_no": "5392-7589-5516-8743",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

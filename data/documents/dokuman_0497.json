@@ -1,0 +1,54 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Tüzeer Akçay",
+      "aciklama": "",
+      "bitis": "2026-03-14"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Av. Alparslan Çorlu",
+      "aciklama": "",
+      "bitis": "2026-11-16"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Okt. Melaha Fildan Akar",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-04-18"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Öğr. Subutiye Zebirce Sezer",
+      "aciklama": "",
+      "bitis": "2026-10-04"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Doç. Mestur Ergül",
+      "aciklama": "",
+      "bitis": "2026-11-23"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Akmaral Durmuş Çetin",
+      "aciklama": "",
+      "bitis": "2026-11-16"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Asalet Gül",
+      "aciklama": "",
+      "bitis": "2026-08-20"
+    }
+  ]
+}

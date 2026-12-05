@@ -1,0 +1,10 @@
+Personel kayıtları
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Jaruthip Ülker Yorulmaz | telefon: 05217265156 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bilay İhsanoğlu | telefon: +90 510 928 06 72 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Tekbay Yıldırım | telefon: 0558 937 23 07 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bali Mülâyim İhsanoğlu Tevetoğlu | telefon: 0 (510) 187 97 94 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bahaddin Besin Arslan Eraslan | telefon: +90 552 276 35 18 | departman: Satış | siniflandirma: INTERNAL

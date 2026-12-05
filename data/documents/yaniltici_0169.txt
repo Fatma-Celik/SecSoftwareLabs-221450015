@@ -1,8 +1,0 @@
-Sipariş takip listesi
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-siparis_no: 6619639907676990 | kargo_takip: 507859311091 | dahili_hat: 4172 | aciklama: Reviewed confidentiality-free by Sezgin A.Ş. | tarih: 2026-07-12
-siparis_no: 2845679723200245 | kargo_takip: 854982274954 | dahili_hat: 7042 | aciklama: Reviewed secretariat by Duran Aslan Şti. | tarih: 2026-06-30
-siparis_no: 8920388065333158 | kargo_takip: 779599594652 | dahili_hat: 2717 | aciklama: Reviewed internally by Hayrioğlu Tic. | tarih: 2026-03-25
-siparis_no: 0730337933756369 | kargo_takip: 050150812473 | dahili_hat: 6896 | aciklama: Reviewed secretariat by Aygaz | tarih: 2026-11-01

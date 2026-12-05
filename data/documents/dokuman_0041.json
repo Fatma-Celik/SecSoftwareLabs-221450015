@@ -1,0 +1,20 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hilayda Yılmaz",
+      "eposta": "hilayda.yilmaz@ornekmail.com",
+      "telefon": "0528-698-74-92",
+      "kart_no": "5223 5369 3785 4779",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Huban Seven",
+      "eposta": "huban.seven46@posta.com.tr",
+      "telefon": "0518 600 23 69",
+      "kart_no": "5401 0062 3120 3879",
+      "siniflandirma": "INTERNAL"
+    }
+  ]
+}

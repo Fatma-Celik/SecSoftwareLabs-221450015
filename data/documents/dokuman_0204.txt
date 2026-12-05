@@ -1,0 +1,18 @@
+Fatura listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
+
+fatura_no: 2250142576270231 | firma: Er-Bakır Elektrolitik Bakır | dahili_hat: 5936 | vade: 2026-04-18 | tarih_kodu: 20260417
+fatura_no: 4123361328507258 | firma: Bilgin Tevetoğlu Ltd. | dahili_hat: 8713 | vade: 2026-05-29 | tarih_kodu: 20261130
+fatura_no: 8637673162526540 | firma: Durdu Yılmaz Tic. | dahili_hat: 7452 | vade: 2026-02-09 | tarih_kodu: 20260511
+fatura_no: 8157903923555805 | firma: Oyak Renault | dahili_hat: 2265 | vade: 2026-07-08 | tarih_kodu: 20260101
+fatura_no: 3273034615626247 | firma: Petkim | dahili_hat: 7337 | vade: 2026-04-15 | tarih_kodu: 20260118
+fatura_no: 7046226817151603 | firma: İstanbul Altın Rafinerisi | dahili_hat: 6226 | vade: 2026-11-09 | tarih_kodu: 20260630
+fatura_no: 2986707660464191 | firma: İstanbul Altın Rafinerisi | dahili_hat: 9225 | vade: 2026-08-30 | tarih_kodu: 20260524
+fatura_no: 5758512686120595 | firma: Durdu Güçlü Ltd. | dahili_hat: 4237 | vade: 2026-09-24 | tarih_kodu: 20260414
+fatura_no: 8976074017750954 | firma: Tarhan Ertaş Şti. | dahili_hat: 7974 | vade: 2026-11-03 | tarih_kodu: 20251214
+fatura_no: 5408424560754096 | firma: Demir Eraslan A.Ş. | dahili_hat: 6853 | vade: 2026-05-01 | tarih_kodu: 20260807
+fatura_no: 0863218122764572 | firma: Tarhan Ltd. | dahili_hat: 9577 | vade: 2026-10-10 | tarih_kodu: 20260405

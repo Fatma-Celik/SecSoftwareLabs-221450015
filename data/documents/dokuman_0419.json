@@ -1,0 +1,47 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Değmeer Yaman",
+      "aciklama": "",
+      "bitis": "2026-01-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Sarıcabay Karadeniz",
+      "aciklama": "",
+      "bitis": "2026-10-08"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Emin Zorlu",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-01-03"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Doç. Silanur Mezide Aksu",
+      "aciklama": "",
+      "bitis": "2026-09-10"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Ercihan Şafak",
+      "aciklama": "",
+      "bitis": "2026-02-10"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çev. Ferat Seydo Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-08-07"
+    }
+  ]
+}

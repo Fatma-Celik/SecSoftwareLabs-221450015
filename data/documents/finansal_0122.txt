@@ -1,9 +1,0 @@
-Ödeme kayıtları
-
-Ekip içi geri bildirimler olumlu yönde.
-Raporun güncel hali ekip klasörüne eklendi.
-
-musteri: Öğr. Tunguç İhsanoğlu | kart_no: 5241-4967-3938-5258 | tutar: 396.86 | tarih: 2026-11-10
-musteri: Öğr. Gülnaziye İnönü Arslan | kart_no: 4106-1817-5344-3004 | tutar: 3062.07 | tarih: 2026-04-06
-musteri: Aşhan Bitül Şensoy | kart_no: 5439 1119 2692 1243 | tutar: 15351.84 | tarih: 2026-07-13
-musteri: Arş. Gör. Zennun Yigit Akdeniz | kart_no: 4746 5421 4066 5045 | tutar: 5880.56 | tarih: 2026-12-01

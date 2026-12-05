@@ -1,0 +1,46 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Birgül Arsoy",
+      "eposta": "birgul.arsoy@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Çıdal Çamurcuoğlu",
+      "eposta": "cidal.camurcuoglu@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Ginyas Akçay",
+      "eposta": "ginyas.akcay@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Arkut Durmuş",
+      "eposta": "arkut.durmus@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Ülküm Korutürk",
+      "eposta": "ulkum.koruturk@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Sevcan Seven",
+      "eposta": "sevcan.seven@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Muhyettin Hayrioğlu",
+      "eposta": "muhyettin.hayrioglu@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Olca Seven",
+      "eposta": "olca.seven@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "İlklima Hayrioğlu",
+      "eposta": "ilklima.hayrioglu@sirket.com.tr"
+    }
+  ]
+}

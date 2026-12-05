@@ -1,0 +1,29 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Ağbegim Karadeniz",
+      "eposta": "agbegim.karadeniz@sirket.com.tr",
+      "telefon": "0548 925 22 92",
+      "kart_no": "5484968066405111",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Dölensoy Sakarya",
+      "eposta": "dolensoy.sakarya21@sirket.com.tr",
+      "telefon": "0523 772 95 35",
+      "kart_no": "5523016049860375",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Nezize Mansız",
+      "eposta": "nezize.mansiz94@kurum.org.tr",
+      "telefon": "+90 500 307 20 07",
+      "kart_no": "4978 9990 1140 0341",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

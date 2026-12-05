@@ -1,8 +1,0 @@
-Ödeme kayıtları
-
-Ekip içi geri bildirimler olumlu yönde.
-Raporun güncel hali ekip klasörüne eklendi.
-Toplantıda haftalık hedefler gözden geçirildi.
-
-musteri: Nura Sakarya Tarhan | kart_no: 4372151070296671 | tutar: 12591.87 | tarih: 2026-03-03
-musteri: Bayan Övün Hayrioğlu Çamurcuoğlu | kart_no: 5325-3244-7209-9937 | tutar: 9720.63 | tarih: 2026-07-27

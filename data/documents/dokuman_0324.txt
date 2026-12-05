@@ -1,0 +1,18 @@
+Cihaz envanteri
+
+Stok durumu her hafta güncellenmektedir.
+
+cihaz: Modem | ip: 192.168.245.2 | surum: v1.0.2 | referans_kodu: 0981 575 50 39 | seri_no: 7164388038
+cihaz: Kamera | ip: 192.168.152.147 | surum: v8.18.7 | referans_kodu: 0821 529 25 49 | seri_no: 9119749018
+cihaz: Kamera | ip: 192.168.17.66 | surum: v6.1.0 | referans_kodu: 0941 461 40 89 | seri_no: 6242397545
+cihaz: Sunucu | ip: 192.168.19.151 | surum: v7.8.9 | referans_kodu: 0988 290 59 56 | seri_no: 1339638210
+cihaz: Modem | ip: 192.168.70.146 | surum: v7.7.5 | referans_kodu: 0716 811 47 75 | seri_no: 1034175196
+cihaz: Modem | ip: 192.168.179.29 | surum: v3.16.2 | referans_kodu: 0962 790 26 54 | seri_no: 2287243206
+cihaz: Yazıcı | ip: 192.168.160.158 | surum: v5.16.9 | referans_kodu: 0888 502 44 36 | seri_no: 2866698147
+cihaz: Modem | ip: 192.168.169.193 | surum: v5.9.3 | referans_kodu: 0842 904 09 39 | seri_no: 3628462932
+cihaz: Kamera | ip: 192.168.125.193 | surum: v4.8.4 | referans_kodu: 0946 331 73 34 | seri_no: 9061968985
+cihaz: Modem | ip: 192.168.8.135 | surum: v9.5.2 | referans_kodu: 0716 707 42 64 | seri_no: 2804437058
+cihaz: Kamera | ip: 192.168.111.254 | surum: v9.20.8 | referans_kodu: 0822 355 20 13 | seri_no: 5154685831
+cihaz: Kamera | ip: 192.168.66.16 | surum: v3.3.7 | referans_kodu: 0671 434 38 66 | seri_no: 2493564807
+cihaz: Modem | ip: 192.168.211.95 | surum: v6.15.9 | referans_kodu: 0726 138 31 01 | seri_no: 5479267516
+cihaz: Modem | ip: 192.168.221.218 | surum: v5.12.1 | referans_kodu: 0788 328 72 06 | seri_no: 4534588488

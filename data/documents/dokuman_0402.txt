@@ -1,0 +1,15 @@
+Müşteri iletişim listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Ruhsat Şensoy | eposta: ruhsat.sensoy@ornekmail.com | telefon: 05563720179
+ad_soyad: Binışık Ergül | eposta: binisik.ergul@ornekmail.com | telefon: +90 519 144 75 15
+ad_soyad: Burakhan Arslan | eposta: burakhan.arslan95@posta.com.tr | telefon: 0550 246 46 17
+ad_soyad: Fadile Zorlu | eposta: fadile.zorlu@sirket.com.tr | telefon: 0 (513) 885 58 96
+ad_soyad: Havali Şensoy | eposta: havali.sensoy@sirket.com.tr | telefon: 0511-688-83-23
+ad_soyad: Borataş Çetin | eposta: boratas.cetin80@kurum.org.tr | telefon: 0502-983-59-44
+ad_soyad: Saydam İhsanoğlu | eposta: saydam.ihsanoglu@sirket.com.tr | telefon: 0524 745 75 17
+ad_soyad: Möhsim Sakarya | eposta: mohsim.sakarya96@sirket.com.tr | telefon: 0554 437 28 65
+ad_soyad: Emirşan Erdoğan | eposta: emirsan.erdogan3@ornekmail.com | telefon: 0 (558) 709 49 44
+ad_soyad: Yeneral Türk | eposta: yeneral.turk@sirket.com.tr | telefon: +90 525 507 51 20

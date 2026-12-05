@@ -1,8 +1,0 @@
-Ödeme kayıtları
-
-Raporun güncel hali ekip klasörüne eklendi.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-musteri: Tunçkılıç Ülker | kart_no: 4368 4995 1542 1446 | tutar: 14432.28 | tarih: 2026-05-29
-musteri: Nezengül Alemdar | kart_no: 5144-9134-2138-8208 | tutar: 1352.69 | tarih: 2025-12-24
-musteri: Av. Muvaffak Güçal Durmuş | kart_no: 5430 7053 4967 8279 | tutar: 3641.91 | tarih: 2026-09-27

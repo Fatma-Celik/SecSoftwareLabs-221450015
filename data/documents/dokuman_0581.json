@@ -1,0 +1,36 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.172.138",
+      "surum": "v1.8.5",
+      "referans_kodu": "0789 952 23 54",
+      "seri_no": "7952088903"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.240.85",
+      "surum": "v5.8.5",
+      "referans_kodu": "0867 876 37 08",
+      "seri_no": "6306862267"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.59.236",
+      "surum": "v3.18.3",
+      "referans_kodu": "0910 807 42 77",
+      "seri_no": "2868157083"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.170.170",
+      "surum": "v2.18.3",
+      "referans_kodu": "0858 355 66 77",
+      "seri_no": "1116889100"
+    }
+  ]
+}

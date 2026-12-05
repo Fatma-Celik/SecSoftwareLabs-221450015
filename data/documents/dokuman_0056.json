@@ -1,0 +1,26 @@
+{
+  "baslik": "Şafak Hayrioğlu Tic. iç yazışma",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Fayize Soykan Erdoğan Çorlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-10-23"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Aygutalp Şafak",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-01-10"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Elvan Çisem Yorulmaz Zengin",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-07-10"
+    }
+  ]
+}

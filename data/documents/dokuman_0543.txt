@@ -1,0 +1,12 @@
+Etkinlik takvimi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+etkinlik: Seminer | sehir: North Tansığshire | kontenjan: 269 | tarih: 2026-08-17
+etkinlik: Seminer | sehir: Risaletburgh | kontenjan: 298 | tarih: 2026-05-25
+etkinlik: Atölye | sehir: Yıldırımmouth | kontenjan: 300 | tarih: 2025-12-07
+etkinlik: Fuar | sehir: Türkstad | kontenjan: 215 | tarih: 2026-06-08
+etkinlik: Fuar | sehir: South Basım | kontenjan: 131 | tarih: 2026-07-17

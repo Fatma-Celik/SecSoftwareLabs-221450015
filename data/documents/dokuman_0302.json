@@ -1,0 +1,71 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.159.103",
+      "surum": "v3.10.9",
+      "referans_kodu": "0659 128 13 10",
+      "seri_no": "6054650444"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.47.96",
+      "surum": "v9.8.8",
+      "referans_kodu": "0917 106 97 68",
+      "seri_no": "1064484699"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.202.124",
+      "surum": "v8.17.2",
+      "referans_kodu": "0720 277 73 76",
+      "seri_no": "6834132918"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.139.115",
+      "surum": "v3.13.4",
+      "referans_kodu": "0791 931 54 09",
+      "seri_no": "1707054263"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.128.59",
+      "surum": "v8.10.3",
+      "referans_kodu": "0954 813 75 93",
+      "seri_no": "5501528110"
+    },
+    {
+      "cihaz": "Modem",
+      "ip": "192.168.86.95",
+      "surum": "v5.16.2",
+      "referans_kodu": "0826 226 85 71",
+      "seri_no": "6382529470"
+    },
+    {
+      "cihaz": "Modem",
+      "ip": "192.168.24.9",
+      "surum": "v7.8.4",
+      "referans_kodu": "0846 767 59 43",
+      "seri_no": "4177277293"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.39.29",
+      "surum": "v3.6.2",
+      "referans_kodu": "0946 888 68 78",
+      "seri_no": "5223195646"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.224.231",
+      "surum": "v7.6.3",
+      "referans_kodu": "0892 756 86 95",
+      "seri_no": "6009467923"
+    }
+  ]
+}

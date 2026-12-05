@@ -1,0 +1,45 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Bayan Türcan Nurmelek Gül Akçay",
+      "aciklama": "",
+      "bitis": "2026-11-11"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Tayaydın Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-04-24"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Okt. Yertan Amaç Ülker",
+      "aciklama": "",
+      "bitis": "2026-07-01"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Gülev Fırat Tarhan",
+      "aciklama": "",
+      "bitis": "2026-06-15"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Tansev Arslan",
+      "aciklama": "",
+      "bitis": "2026-04-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Dr. Mukbile Dilcan Sakarya",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-06-25"
+    }
+  ]
+}

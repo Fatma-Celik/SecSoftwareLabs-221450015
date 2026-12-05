@@ -1,0 +1,12 @@
+Telefon rehberi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+ad_soyad: Yazganalp Şafak | sehir: Odkanlıhaven | telefon: 05493474072
+ad_soyad: Tamaydın Muhyettin Aksu | sehir: East Biltaş | telefon: 0502-431-43-79
+ad_soyad: Emiş Vacibe Ergül Akça | sehir: South Enfesfurt | telefon: 05372555541
+ad_soyad: Okt. Barak Şama | sehir: Port Güzey | telefon: +90 536 403 03 70
+ad_soyad: Fetullah Geray Güçlü Arslan | sehir: Mecittown | telefon: 0 (545) 859 68 03

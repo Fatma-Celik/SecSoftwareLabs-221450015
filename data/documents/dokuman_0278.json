@@ -1,0 +1,115 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Revza İhsanoğlu",
+      "aciklama": "",
+      "bitis": "2026-07-04"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Avunç Aydar Durdu Güçlü",
+      "aciklama": "",
+      "bitis": "2026-09-03"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Dilhuş İhsan Güçlü Sezer",
+      "aciklama": "",
+      "bitis": "2026-01-04"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Yurttaş Gül",
+      "aciklama": "",
+      "bitis": "2026-06-26"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Seçgül Fırat",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-01-03"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Erdemer Güçlü",
+      "aciklama": "",
+      "bitis": "2026-08-05"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Utkucan Şener",
+      "aciklama": "",
+      "bitis": "2026-07-01"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Şeyda Ayşeana Akçay",
+      "aciklama": "",
+      "bitis": "2026-04-16"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Nayil Ertaş",
+      "aciklama": "",
+      "bitis": "2026-06-21"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Yrd. Doç. Müret Seven Ergül",
+      "aciklama": "",
+      "bitis": "2026-10-09"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Maksüde Fügen Türk",
+      "aciklama": "",
+      "bitis": "2026-08-30"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Özdeş Jaruthip Yorulmaz",
+      "aciklama": "",
+      "bitis": "2026-08-05"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Ganiye Durdu Yorulmaz",
+      "aciklama": "",
+      "bitis": "2026-08-15"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Arziye Mahigül Soylu",
+      "aciklama": "",
+      "bitis": "2026-01-05"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Oranlı Erdoğan",
+      "aciklama": "",
+      "bitis": "2026-10-30"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Hümeyra Yaman",
+      "aciklama": "",
+      "bitis": "2026-07-31"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Kâzime Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-03-13"
+    }
+  ]
+}

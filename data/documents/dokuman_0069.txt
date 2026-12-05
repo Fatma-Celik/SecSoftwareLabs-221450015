@@ -1,0 +1,16 @@
+Etkinlik takvimi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+etkinlik: Atölye | sehir: Akçayland | kontenjan: 243 | tarih: 2026-06-25
+etkinlik: Panel | sehir: Bengibayhaven | kontenjan: 196 | tarih: 2026-07-03
+etkinlik: Seminer | sehir: South Bilginurton | kontenjan: 124 | tarih: 2026-08-07
+etkinlik: Fuar | sehir: Arsoyview | kontenjan: 179 | tarih: 2026-09-20
+etkinlik: Fuar | sehir: West Bengibaystad | kontenjan: 196 | tarih: 2026-03-07
+etkinlik: Fuar | sehir: Port Mesudemouth | kontenjan: 68 | tarih: 2026-01-24
+etkinlik: Seminer | sehir: West Hatinmouth | kontenjan: 123 | tarih: 2026-10-15
+etkinlik: Seminer | sehir: Port Uğur | kontenjan: 184 | tarih: 2026-06-02
+etkinlik: Panel | sehir: Şenerburgh | kontenjan: 159 | tarih: 2026-10-15

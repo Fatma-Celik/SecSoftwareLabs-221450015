@@ -1,0 +1,11 @@
+Müşteri iletişim listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+ad_soyad: Serda Aksu | eposta: serda.aksu@kurum.org.tr | telefon: 0 (542) 766 98 37
+ad_soyad: Abdulbekir Yorulmaz | eposta: abdulbekir.yorulmaz@sirket.com.tr | telefon: 05005681866
+ad_soyad: Deryanur Aslan | eposta: deryanur.aslan@sirket.com.tr | telefon: 0 (542) 756 82 59
+ad_soyad: Nalân Eraslan | eposta: naln.eraslan54@ornekmail.com | telefon: 05398011492

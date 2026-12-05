@@ -1,0 +1,42 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Doç. Dağistan Yüksel",
+      "durum": "Tamamlandı",
+      "bitis": "2026-07-25"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Av. Cemalettin Yıldırım",
+      "durum": "Devam ediyor",
+      "bitis": "2026-08-13"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Doç. Dursadiye Şama Çorlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-09"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Ümmühan Sezer Akça",
+      "durum": "Açık",
+      "bitis": "2026-08-27"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Refet Kısakürek Sezer",
+      "durum": "Tamamlandı",
+      "bitis": "2026-06-06"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Şekim Şama",
+      "durum": "Devam ediyor",
+      "bitis": "2026-02-13"
+    }
+  ]
+}

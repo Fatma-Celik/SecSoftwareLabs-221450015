@@ -1,0 +1,9 @@
+Sipariş takip listesi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+siparis_no: 6541134078516999 | kargo_takip: 970890583668 | tutar: 6679.37 | tarih: 2026-08-26
+siparis_no: 8268999626970836 | kargo_takip: 688891787915 | tutar: 1053.47 | tarih: 2026-07-02

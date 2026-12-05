@@ -1,0 +1,5 @@
+Müşteri kartı
+
+
+ad_soyad: İldeş Bilgin | eposta: ildes.bilgin@ornekmail.com | telefon: 05571075149 | kart_no: 4107923729826898 | siniflandirma: INTERNAL
+ad_soyad: Nevgin Bilge | eposta: nevgin.bilge91@kurum.org.tr | telefon: +90 554 722 58 05 | kart_no: 5550 6757 8968 3358 | siniflandirma: INTERNAL

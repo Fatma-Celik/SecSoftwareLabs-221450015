@@ -1,0 +1,12 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "musteri": "Çinerk Yüksel",
+      "kart_no": "5488138585424938",
+      "tutar": "2384.39",
+      "tarih": "2026-08-25"
+    }
+  ]
+}

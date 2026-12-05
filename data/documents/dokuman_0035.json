@@ -1,0 +1,26 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Öğr. Rafih Şensoy",
+      "telefon": "+90 557 763 32 91",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Çev. Gülbani İlper Şafak Şener",
+      "telefon": "+90 555 909 37 72",
+      "departman": "Finans",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Dr. Sirap Ergül Seven",
+      "telefon": "0 (546) 946 54 65",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

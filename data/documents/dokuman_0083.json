@@ -1,0 +1,41 @@
+{
+  "baslik": "Yücel Boru ve Profil iç yazışma",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Fadıla Alemdar Tarhan",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-03-08"
+    },
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Serol Vezat Demir",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-02-16"
+    },
+    {
+      "konu": "Yol haritası",
+      "sorumlu": "Mihin Hayrioğlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-05-15"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Kırat Sezer",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-02-21"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Arş. Gör. Şevketfeza Siti Bilge",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-10-29"
+    }
+  ]
+}

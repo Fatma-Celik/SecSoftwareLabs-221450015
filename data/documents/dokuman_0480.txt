@@ -1,0 +1,26 @@
+Hayrioğlu Ltd. ürün listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+
+urun: Sapiente Modeli | sehir: Port Adlanville | stok: 164 | fiyat: 3464.23 | tarih: 2026-07-02
+urun: Labore Seti | sehir: East Eşreffort | stok: 234 | fiyat: 260.67 | tarih: 2026-09-25
+urun: Recusandae Paketi | sehir: Alemdarburgh | stok: 41 | fiyat: 3658.99 | tarih: 2026-04-02
+urun: Iure Modeli | sehir: Mançobury | stok: 385 | fiyat: 2687.79 | tarih: 2025-12-25
+urun: Quisquam Paketi | sehir: Piranside | stok: 408 | fiyat: 21106.38 | tarih: 2026-01-20
+urun: Adipisci Paketi | sehir: North Harbinazport | stok: 132 | fiyat: 11956.53 | tarih: 2026-01-12
+urun: Quaerat Modeli | sehir: Mançotown | stok: 241 | fiyat: 4695.78 | tarih: 2026-11-23
+urun: Et Paketi | sehir: East Şinasifurt | stok: 176 | fiyat: 11139.49 | tarih: 2026-01-30
+urun: Libero Seti | sehir: Musafetfurt | stok: 307 | fiyat: 6146.58 | tarih: 2026-08-27
+urun: Culpa Paketi | sehir: Aksuville | stok: 255 | fiyat: 2614.30 | tarih: 2026-03-01
+urun: Corporis Paketi | sehir: Yazganalpland | stok: 228 | fiyat: 24113.87 | tarih: 2026-07-31
+urun: Iusto Seti | sehir: West Bünyamünton | stok: 352 | fiyat: 24797.86 | tarih: 2026-07-26
+urun: Distinctio Modeli | sehir: South Gülsevil | stok: 256 | fiyat: 13657.96 | tarih: 2026-04-13
+urun: Sapiente Seti | sehir: Lake Şenkal | stok: 433 | fiyat: 13997.30 | tarih: 2026-01-31
+urun: Vel Modeli | sehir: Pekkanport | stok: 181 | fiyat: 13183.13 | tarih: 2026-04-18
+urun: Corporis Seti | sehir: Esnastad | stok: 379 | fiyat: 13213.97 | tarih: 2026-12-01
+urun: Fuga Paketi | sehir: Port Abdulmenafberg | stok: 472 | fiyat: 14488.69 | tarih: 2026-10-02
+urun: Ullam Seti | sehir: West Galip | stok: 481 | fiyat: 877.47 | tarih: 2026-05-04
+urun: Occaecati Paketi | sehir: Alemdarland | stok: 253 | fiyat: 6848.58 | tarih: 2026-01-16
+urun: Repellat Seti | sehir: Gülview | stok: 100 | fiyat: 17891.67 | tarih: 2026-01-29

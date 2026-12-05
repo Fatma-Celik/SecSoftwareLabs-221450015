@@ -1,0 +1,58 @@
+{
+  "baslik": "Petkim ürün listesi",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Quisquam Paketi",
+      "sehir": "East Simten",
+      "stok": "160",
+      "fiyat": "12470.86",
+      "tarih": "2026-08-21"
+    },
+    {
+      "urun": "Autem Seti",
+      "sehir": "Demirshire",
+      "stok": "406",
+      "fiyat": "16565.82",
+      "tarih": "2026-07-23"
+    },
+    {
+      "urun": "Officiis Paketi",
+      "sehir": "Hürmetville",
+      "stok": "385",
+      "fiyat": "9622.33",
+      "tarih": "2026-10-19"
+    },
+    {
+      "urun": "Numquam Seti",
+      "sehir": "West Üsame",
+      "stok": "43",
+      "fiyat": "17933.18",
+      "tarih": "2025-12-31"
+    },
+    {
+      "urun": "Sapiente Modeli",
+      "sehir": "Lake Nadesfurt",
+      "stok": "342",
+      "fiyat": "18936.69",
+      "tarih": "2026-04-10"
+    },
+    {
+      "urun": "Possimus Paketi",
+      "sehir": "North Mertelberg",
+      "stok": "147",
+      "fiyat": "16143.66",
+      "tarih": "2026-11-13"
+    },
+    {
+      "urun": "Repellendus Seti",
+      "sehir": "Port Filitberg",
+      "stok": "77",
+      "fiyat": "5808.97",
+      "tarih": "2026-05-28"
+    }
+  ]
+}

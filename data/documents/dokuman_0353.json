@@ -1,0 +1,93 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Aypar Durmuş",
+      "sehir": "North Tümkurtbury",
+      "not": "",
+      "tarih": "2026-06-04"
+    },
+    {
+      "katilimci": "Şelâle Şahnuray Demirel Korutürk",
+      "sehir": "North Ortakhaven",
+      "not": "",
+      "tarih": "2026-08-01"
+    },
+    {
+      "katilimci": "Menişan Gülen Ülker",
+      "sehir": "Erseçside",
+      "not": "",
+      "tarih": "2025-12-19"
+    },
+    {
+      "katilimci": "Çev. Bünyamün Zorlu",
+      "sehir": "İhsanoğlumouth",
+      "not": "",
+      "tarih": "2026-11-09"
+    },
+    {
+      "katilimci": "Uz. Bitül Miyesser Demirel Fırat",
+      "sehir": "Mançoview",
+      "not": "",
+      "tarih": "2026-01-18"
+    },
+    {
+      "katilimci": "Aynımah Yaman",
+      "sehir": "Bilgeview",
+      "not": "",
+      "tarih": "2026-09-20"
+    },
+    {
+      "katilimci": "Sanur Limon Akçay Akgündüz",
+      "sehir": "Nirgülview",
+      "not": "Ulaşım için 0 (502) 944 28 97 aranacak",
+      "tarih": "2026-06-22"
+    },
+    {
+      "katilimci": "Seblâ Akçay",
+      "sehir": "West Egenur",
+      "not": "",
+      "tarih": "2026-09-26"
+    },
+    {
+      "katilimci": "Sayın Akdeniz",
+      "sehir": "Yorulmazborough",
+      "not": "",
+      "tarih": "2026-01-30"
+    },
+    {
+      "katilimci": "Efser Cercis Türk",
+      "sehir": "Eraslanburgh",
+      "not": "",
+      "tarih": "2026-09-04"
+    },
+    {
+      "katilimci": "Öğr. Divan Taçnur Türk Dumanlı",
+      "sehir": "Özayside",
+      "not": "",
+      "tarih": "2026-06-10"
+    },
+    {
+      "katilimci": "Öğr. Dilhuş Fadıla Demir Ergül",
+      "sehir": "East Sencarburgh",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "katilimci": "Doç. Oruç Alemdar",
+      "sehir": "Kitanshire",
+      "not": "",
+      "tarih": "2026-02-24"
+    },
+    {
+      "katilimci": "Remazan Öcalan",
+      "sehir": "South Birsen",
+      "not": "",
+      "tarih": "2026-03-09"
+    }
+  ]
+}

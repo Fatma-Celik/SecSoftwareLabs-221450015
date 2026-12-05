@@ -1,0 +1,9 @@
+Proje görev listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+gorev: Tasarım | sorumlu: Kübran Eraslan | durum: Açık | bitis: 2026-11-06
+gorev: Kurulum | sorumlu: Uz. Halenur Şener Akçay | durum: Devam ediyor | bitis: 2026-01-30
+gorev: Dokümantasyon | sorumlu: Elhan Barsen Şensoy | durum: Devam ediyor | bitis: 2025-12-18
+gorev: Dokümantasyon | sorumlu: Dr. Orgün Bilge | durum: Devam ediyor | bitis: 2026-05-23

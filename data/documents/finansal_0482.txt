@@ -1,8 +1,0 @@
-Ödeme kayıtları
-
-Raporun güncel hali ekip klasörüne eklendi.
-Toplantıda haftalık hedefler gözden geçirildi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-
-musteri: Baturay Arsoy | kart_no: 5108 8081 7262 8295 | tutar: 18081.22 | tarih: 2026-03-31
-musteri: Merba Mefharet Soylu Yıldırım | kart_no: 5544850072889595 | tutar: 21073.82 | tarih: 2026-10-06

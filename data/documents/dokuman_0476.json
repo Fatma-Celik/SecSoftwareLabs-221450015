@@ -1,0 +1,62 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "4126084818762094",
+      "firma": "Akça Şti.",
+      "dahili_hat": "7945",
+      "vade": "2026-03-16",
+      "tarih_kodu": "20260910"
+    },
+    {
+      "fatura_no": "9319630399516703",
+      "firma": "Seven Şti.",
+      "dahili_hat": "6498",
+      "vade": "2026-03-28",
+      "tarih_kodu": "20260409"
+    },
+    {
+      "fatura_no": "0599822673123439",
+      "firma": "Şener A.Ş.",
+      "dahili_hat": "9693",
+      "vade": "2026-10-19",
+      "tarih_kodu": "20260421"
+    },
+    {
+      "fatura_no": "0485142025936456",
+      "firma": "Gül Tic.",
+      "dahili_hat": "3371",
+      "vade": "2026-02-10",
+      "tarih_kodu": "20260313"
+    },
+    {
+      "fatura_no": "8231342755767292",
+      "firma": "Duran Şti.",
+      "dahili_hat": "2805",
+      "vade": "2026-01-14",
+      "tarih_kodu": "20260910"
+    },
+    {
+      "fatura_no": "5490443183436957",
+      "firma": "Honda Türkiye",
+      "dahili_hat": "2385",
+      "vade": "2026-05-01",
+      "tarih_kodu": "20260814"
+    },
+    {
+      "fatura_no": "0297711506291795",
+      "firma": "Bilge Şener Şti.",
+      "dahili_hat": "7386",
+      "vade": "2026-07-05",
+      "tarih_kodu": "20260222"
+    },
+    {
+      "fatura_no": "5173281629108738",
+      "firma": "Bilgin Hayrioğlu Tic.",
+      "dahili_hat": "3567",
+      "vade": "2026-02-21",
+      "tarih_kodu": "20260717"
+    }
+  ]
+}

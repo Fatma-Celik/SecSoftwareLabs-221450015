@@ -1,0 +1,28 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Test",
+      "sorumlu": "Şanlı Karaer Akça Mansız",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-12"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Eba Yorulmaz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-20"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Berki Sakarya",
+      "durum": "Açık",
+      "bitis": "2026-04-08"
+    }
+  ]
+}

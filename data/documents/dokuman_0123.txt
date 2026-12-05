@@ -1,0 +1,10 @@
+Fatura listesi
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
+
+fatura_no: 2194168006102770 | firma: Hayrioğlu Çetin Ltd. | dahili_hat: 8974 | vade: 2026-03-10 | tarih_kodu: 20260321
+fatura_no: 4995641220310308 | firma: Toyota Otomotiv | dahili_hat: 8882 | vade: 2026-03-10 | tarih_kodu: 20260706
+fatura_no: 2368314727601226 | firma: Kroman Çelik | dahili_hat: 8947 | vade: 2026-09-10 | tarih_kodu: 20260727
+fatura_no: 7079334960501668 | firma: Öcalan Akça A.Ş. | dahili_hat: 5764 | vade: 2026-10-29 | tarih_kodu: 20261028
+fatura_no: 0767899730806954 | firma: Otokoç | dahili_hat: 2040 | vade: 2026-02-21 | tarih_kodu: 20260623

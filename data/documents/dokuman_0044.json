@@ -1,0 +1,18 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Hafıza Türk",
+      "eposta": "hafiza.turk12@sirket.com.tr",
+      "telefon": "0530 398 52 49",
+      "kart_no": "5583982622444720",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

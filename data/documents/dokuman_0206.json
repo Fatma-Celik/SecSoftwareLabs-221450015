@@ -1,0 +1,27 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Göli Duran",
+      "eposta": "goli.duran@ornekmail.com",
+      "telefon": "0 (531) 912 24 73",
+      "kart_no": "5298-8305-9736-4249",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Adlan Sezer",
+      "eposta": "adlan.sezer@kurum.org.tr",
+      "telefon": "+90 514 379 00 52",
+      "kart_no": "4624-4795-1330-5312",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Resulcan Yüksel",
+      "eposta": "resulcan.yuksel92@kurum.org.tr",
+      "telefon": "05467507642",
+      "kart_no": "5378-0555-5727-7388",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

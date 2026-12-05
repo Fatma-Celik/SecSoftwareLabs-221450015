@@ -1,0 +1,114 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Test",
+      "sorumlu": "Sezen Tülin Gülen Şener",
+      "aciklama": "",
+      "bitis": "2026-11-27"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Urhan Akdurmuş Yüksel Arsoy",
+      "aciklama": "",
+      "bitis": "2026-06-11"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Uz. Soykan İmge Durmuş Ergül",
+      "aciklama": "",
+      "bitis": "2026-04-16"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Av. Erkinel Korutürk",
+      "aciklama": "",
+      "bitis": "2026-10-22"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Fenni Yıldırım",
+      "aciklama": "",
+      "bitis": "2026-05-03"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Buhari Şinasi Durdu",
+      "aciklama": "",
+      "bitis": "2026-10-02"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Duruöz Şensoy",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-03-01"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Eryıldız Şensoy",
+      "aciklama": "",
+      "bitis": "2026-05-12"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Özaslan Öcalan",
+      "aciklama": "",
+      "bitis": "2026-08-25"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Nehip Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-01-24"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Özüdoğru Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-02-28"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Şendoğan Sezgin",
+      "aciklama": "",
+      "bitis": "2026-04-01"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Safinaz Akçay",
+      "aciklama": "",
+      "bitis": "2026-04-29"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Sevim Hümeyra Bilir Ertaş",
+      "aciklama": "",
+      "bitis": "2026-03-31"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "İlklima Sakarya Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-06-20"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Övün İçimbike Tevetoğlu Arslan",
+      "aciklama": "",
+      "bitis": "2026-03-29"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Nural Andiç Şama Aslan",
+      "aciklama": "",
+      "bitis": "2026-08-09"
+    }
+  ]
+}

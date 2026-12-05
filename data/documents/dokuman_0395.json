@@ -1,0 +1,91 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Ceyhun Azize Durmuş",
+      "aciklama": "",
+      "bitis": "2025-12-24"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Nurser Rafia Sakarya",
+      "aciklama": "",
+      "bitis": "2026-07-31"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Şahıgül Akmaral Ertaş",
+      "aciklama": "",
+      "bitis": "2026-05-02"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Prof. Samahat Cevale Şama Şensoy",
+      "aciklama": "",
+      "bitis": "2026-12-03"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Mutluhan Fırat",
+      "aciklama": "",
+      "bitis": "2026-04-10"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bahittin Sakarya",
+      "aciklama": "",
+      "bitis": "2025-12-08"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Sunel Çetin",
+      "aciklama": "",
+      "bitis": "2026-10-26"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Serol Yaman",
+      "aciklama": "",
+      "bitis": "2026-08-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Neptün Seven",
+      "aciklama": "",
+      "bitis": "2026-06-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Uz. Henife Ergül Sezgin Türk",
+      "aciklama": "",
+      "bitis": "2025-12-27"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Görklü Zengin",
+      "aciklama": "",
+      "bitis": "2026-05-22"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Mezide İlkbahar Akgündüz Duran",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-10-01"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bilender Güçlü",
+      "aciklama": "",
+      "bitis": "2026-04-02"
+    }
+  ]
+}
