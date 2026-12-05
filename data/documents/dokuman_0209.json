@@ -1,0 +1,41 @@
+{
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Öğr. Zeride Atiyye Zorlu",
+      "sehir": "Özerdinçburgh",
+      "telefon": "0558-863-66-51"
+    },
+    {
+      "ad_soyad": "Dr. Verde Sevla Hayrioğlu Sezer",
+      "sehir": "North Tanyuborough",
+      "telefon": "05424528219"
+    },
+    {
+      "ad_soyad": "İhsan Sakarya Hayrioğlu",
+      "sehir": "Niliview",
+      "telefon": "0545-635-47-48"
+    },
+    {
+      "ad_soyad": "Arş. Gör. Ersel Yüksel",
+      "sehir": "Birbenmouth",
+      "telefon": "+90 552 991 67 61"
+    },
+    {
+      "ad_soyad": "Gülcegün Teybet Şafak Bilir",
+      "sehir": "Sezerstad",
+      "telefon": "0 (536) 114 85 08"
+    },
+    {
+      "ad_soyad": "Rabbiye Lerze Dumanlı Akçay",
+      "sehir": "New Varlık",
+      "telefon": "0 (514) 311 28 19"
+    }
+  ]
+}

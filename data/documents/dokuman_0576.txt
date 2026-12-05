@@ -1,0 +1,20 @@
+Cihaz envanteri
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+cihaz: Yazıcı | ip: 192.168.222.23 | surum: v3.19.8 | referans_kodu: 0929 658 39 19 | seri_no: 3571564620
+cihaz: Sunucu | ip: 192.168.205.176 | surum: v2.20.6 | referans_kodu: 0825 548 03 00 | seri_no: 2467161344
+cihaz: Kamera | ip: 192.168.38.166 | surum: v9.13.0 | referans_kodu: 0859 846 91 50 | seri_no: 1864425625
+cihaz: Kamera | ip: 192.168.193.79 | surum: v8.18.5 | referans_kodu: 0628 577 74 67 | seri_no: 2127465845
+cihaz: Modem | ip: 192.168.121.252 | surum: v6.8.1 | referans_kodu: 0912 186 73 77 | seri_no: 8219468565
+cihaz: Yazıcı | ip: 192.168.225.1 | surum: v2.15.0 | referans_kodu: 0972 993 13 46 | seri_no: 1732506844
+cihaz: Kamera | ip: 192.168.239.167 | surum: v2.1.7 | referans_kodu: 0817 391 28 28 | seri_no: 6924078888
+cihaz: Sunucu | ip: 192.168.150.106 | surum: v2.1.5 | referans_kodu: 0621 135 73 00 | seri_no: 9810015807
+cihaz: Kamera | ip: 192.168.26.209 | surum: v2.15.8 | referans_kodu: 0813 843 22 01 | seri_no: 2598689926
+cihaz: Sunucu | ip: 192.168.178.171 | surum: v5.18.7 | referans_kodu: 0797 880 80 29 | seri_no: 3653317487
+cihaz: Yazıcı | ip: 192.168.41.4 | surum: v3.19.7 | referans_kodu: 0889 909 77 60 | seri_no: 9319653934
+cihaz: Sunucu | ip: 192.168.216.83 | surum: v8.9.4 | referans_kodu: 0754 254 49 84 | seri_no: 8481815201
+cihaz: Sunucu | ip: 192.168.28.73 | surum: v2.12.4 | referans_kodu: 0654 897 92 27 | seri_no: 7188225220
+cihaz: Yazıcı | ip: 192.168.187.24 | surum: v4.7.7 | referans_kodu: 0766 908 54 96 | seri_no: 7905984635

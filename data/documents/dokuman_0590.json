@@ -1,0 +1,52 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Atölye",
+      "sehir": "New Leyli",
+      "kontenjan": "240",
+      "tarih": "2026-02-23"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Ergülport",
+      "kontenjan": "29",
+      "tarih": "2026-02-22"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Zeynohaven",
+      "kontenjan": "63",
+      "tarih": "2026-07-06"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Cemalettinhaven",
+      "kontenjan": "222",
+      "tarih": "2026-09-30"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "West Merzuk",
+      "kontenjan": "295",
+      "tarih": "2026-06-03"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Amaçville",
+      "kontenjan": "194",
+      "tarih": "2026-06-22"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "South Fahrullah",
+      "kontenjan": "156",
+      "tarih": "2026-06-03"
+    }
+  ]
+}

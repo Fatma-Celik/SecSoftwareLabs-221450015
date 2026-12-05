@@ -1,9 +1,0 @@
-Sipariş takip listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Toplantıda haftalık hedefler gözden geçirildi.
-Raporun güncel hali ekip klasörüne eklendi.
-
-siparis_no: 1340266502374160 | kargo_takip: 872568621102 | dahili_hat: 3548 | aciklama: Reviewed internally by Yıldırım Şti. | tarih: 2026-06-06
-siparis_no: 8030569067447164 | kargo_takip: 928234143637 | dahili_hat: 2688 | aciklama: Reviewed confidentiality-free by Şama Şti. | tarih: 2026-02-19
-siparis_no: 8923923126043265 | kargo_takip: 931066843356 | dahili_hat: 8851 | aciklama: Reviewed secretariat by Şama Ltd. | tarih: 2026-11-24

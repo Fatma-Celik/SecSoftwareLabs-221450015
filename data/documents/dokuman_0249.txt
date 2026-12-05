@@ -1,0 +1,6 @@
+Müşteri kartı
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Yekda Çorlu | eposta: yekda.corlu78@ornekmail.com | telefon: 0506-239-00-36 | kart_no: 5476-8868-7859-9642 | siniflandirma: INTERNAL
+ad_soyad: Vildane Öcalan | eposta: vildane.ocalan@posta.com.tr | telefon: 0547 229 04 26 | kart_no: 5454196664505738 | siniflandirma: INTERNAL

@@ -1,6 +1,0 @@
-Ödeme kayıtları
-
-Stok durumu her hafta güncellenmektedir.
-
-musteri: Muratcan Akça | kart_no: 5249080998397675 | tutar: 17103.65 | tarih: 2026-10-22
-musteri: Temuçin Dumanlı | kart_no: 5324616303438304 | tutar: 1030.74 | tarih: 2026-08-08

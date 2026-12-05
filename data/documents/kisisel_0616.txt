@@ -1,7 +1,0 @@
-Müşteri iletişim listesi
-
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Çeviköz Aksu | sehir: Port Zoralchester | telefon: 05224734203
-ad_soyad: Kete Aslan | sehir: North Borahanstad | eposta: kete.aslan@kurum.org.tr | telefon: +90 557 657 50 03
-ad_soyad: Necilal Öcalan | sehir: Alpinbury | eposta: necilal.ocalan@posta.com.tr | telefon: 0511-592-04-11

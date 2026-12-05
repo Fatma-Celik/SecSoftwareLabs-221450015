@@ -1,0 +1,39 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.131.86",
+      "surum": "v4.10.4",
+      "referans_kodu": "0925 766 36 57",
+      "seri_no": "5418737410"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.104.48",
+      "surum": "v2.1.6",
+      "referans_kodu": "0636 304 97 72",
+      "seri_no": "6597934134"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.27.166",
+      "surum": "v4.18.4",
+      "referans_kodu": "0775 124 39 01",
+      "seri_no": "2434227096"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.198.185",
+      "surum": "v6.14.6",
+      "referans_kodu": "0772 591 71 76",
+      "seri_no": "2067378614"
+    }
+  ]
+}

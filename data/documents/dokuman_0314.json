@@ -1,0 +1,123 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-08"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-07-09"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-07"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-02-25"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-12"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-13"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-25"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-09-17"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-14"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-10-12"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-24"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için seyfullah.aksu95@sirket.com.tr adresine yazılacak",
+      "tarih": "2026-10-12"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-12"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-17"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için semsettin.gul@posta.com.tr adresine yazılacak",
+      "tarih": "2026-11-17"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-13"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-27"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-20"
+    }
+  ]
+}

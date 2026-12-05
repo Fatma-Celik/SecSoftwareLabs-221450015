@@ -1,0 +1,32 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.13.247",
+      "surum": "v4.16.4",
+      "referans_kodu": "0923 444 50 61",
+      "seri_no": "8856651742"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.221.187",
+      "surum": "v6.0.5",
+      "referans_kodu": "0679 845 64 54",
+      "seri_no": "5053086749"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.196.126",
+      "surum": "v5.8.9",
+      "referans_kodu": "0736 390 88 26",
+      "seri_no": "9518563947"
+    }
+  ]
+}

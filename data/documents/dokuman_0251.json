@@ -1,0 +1,65 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Atölye",
+      "sehir": "East Mutasım",
+      "kontenjan": "276",
+      "tarih": "2025-12-16"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "İnönütown",
+      "kontenjan": "135",
+      "tarih": "2026-11-28"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "İlsubury",
+      "kontenjan": "21",
+      "tarih": "2026-09-18"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Port Kösemen",
+      "kontenjan": "257",
+      "tarih": "2025-12-29"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "South Nurhayet",
+      "kontenjan": "178",
+      "tarih": "2026-06-12"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Aşhanbury",
+      "kontenjan": "265",
+      "tarih": "2026-05-19"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Öcalanton",
+      "kontenjan": "36",
+      "tarih": "2026-07-28"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Gülmouth",
+      "kontenjan": "141",
+      "tarih": "2026-05-06"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "New Durdalimouth",
+      "kontenjan": "85",
+      "tarih": "2026-05-30"
+    }
+  ]
+}

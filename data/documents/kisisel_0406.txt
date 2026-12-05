@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Toplantıda haftalık hedefler gözden geçirildi.
-
-ad_soyad: Gülözge Hançer | sehir: North Ünseverfort | eposta: gulozge.hancer45@sirket.com.tr | telefon: 0546-280-92-03
-ad_soyad: Fetullah Akça | sehir: İhsanoğlumouth | eposta: fetullah.akca@kurum.org.tr | telefon: 0 (522) 836 47 78
-ad_soyad: Görklü Yılmaz | sehir: Seferport | telefon: +90 553 340 18 21

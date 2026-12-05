@@ -1,0 +1,20 @@
+{
+  "baslik": "Bilgin San. iç yazışma",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Çev. İklim Zengin Aslan",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-09-23"
+    },
+    {
+      "konu": "Yol haritası",
+      "sorumlu": "Neriban Güçlü Ülker",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-07-26"
+    }
+  ]
+}

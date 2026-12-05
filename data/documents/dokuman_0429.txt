@@ -1,0 +1,19 @@
+Proje durum raporu
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+gorev: Analiz | sorumlu: Dr. Fadile Hürüyet Yüksel Tevetoğlu | bitis: 2026-07-16
+gorev: Test | sorumlu: Bay Basım Öcalan | bitis: 2026-01-08
+gorev: Test | sorumlu: Pesent Demirel Zengin | bitis: 2026-11-18
+gorev: Geliştirme | sorumlu: Rabih Çamurcuoğlu | aciklama: Bu madde SECRET olarak işaretlendi | bitis: 2026-02-15
+gorev: Analiz | sorumlu: Uz. Salimet Hümeyra Sezer | bitis: 2026-03-31
+gorev: Yayın | sorumlu: İmge Hançer Gül | bitis: 2026-05-12
+gorev: Analiz | sorumlu: Baki Şener | bitis: 2026-07-14
+gorev: Analiz | sorumlu: Evde Kifaye Korutürk Bilir | bitis: 2026-11-30
+gorev: Geliştirme | sorumlu: Meveddet Yılmaz Aksu | bitis: 2026-10-17
+gorev: Geliştirme | sorumlu: Bayan Canseven Erdoğan Öcalan | bitis: 2026-08-31
+gorev: Analiz | sorumlu: Arş. Gör. Rumeysa Mahter Gül | bitis: 2026-05-20

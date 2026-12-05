@@ -1,0 +1,64 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.243.125",
+      "surum": "v6.18.3",
+      "referans_kodu": "0881 535 09 26",
+      "seri_no": "2325420066"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.131.153",
+      "surum": "v2.18.5",
+      "referans_kodu": "0781 124 70 83",
+      "seri_no": "2278955934"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.251.219",
+      "surum": "v3.6.3",
+      "referans_kodu": "0696 930 62 51",
+      "seri_no": "5788809026"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.16.25",
+      "surum": "v2.2.3",
+      "referans_kodu": "0652 415 67 00",
+      "seri_no": "6617034180"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.101.106",
+      "surum": "v5.15.9",
+      "referans_kodu": "0719 367 74 77",
+      "seri_no": "1054830723"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.201.25",
+      "surum": "v7.8.7",
+      "referans_kodu": "0649 959 80 84",
+      "seri_no": "5104786472"
+    },
+    {
+      "cihaz": "Modem",
+      "ip": "192.168.246.58",
+      "surum": "v9.0.6",
+      "referans_kodu": "0988 686 48 59",
+      "seri_no": "3861765594"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.231.47",
+      "surum": "v1.18.6",
+      "referans_kodu": "0615 920 23 97",
+      "seri_no": "6126780305"
+    }
+  ]
+}

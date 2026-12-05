@@ -1,0 +1,27 @@
+İade işlemleri
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Eğitim programı için katılımcı listesi netleşti.
+
+urun: Eius | tutar: 2778.36 | tarih: 2026-05-20
+urun: Reprehenderit | tutar: 19761.21 | tarih: 2026-11-25
+urun: Beatae | tutar: 685.59 | tarih: 2026-03-26
+urun: Est | tutar: 11002.58 | tarih: 2025-12-16
+urun: Pariatur | tutar: 9969.89 | tarih: 2026-12-01
+urun: Libero | tutar: 3677.39 | tarih: 2026-03-10
+urun: Veritatis | tutar: 6063.38 | tarih: 2026-08-08
+urun: Molestiae | tutar: 18442.59 | tarih: 2026-05-17
+urun: Natus | tutar: 7856.74 | tarih: 2026-11-20
+urun: Consequuntur | tutar: 13551.20 | tarih: 2026-11-15
+urun: Facilis | tutar: 12681.16 | tarih: 2026-11-26
+urun: Incidunt | tutar: 11382.76 | tarih: 2026-07-23
+urun: Ipsa | tutar: 2662.66 | tarih: 2026-02-09
+urun: Recusandae | tutar: 17922.30 | tarih: 2026-05-22
+urun: Veritatis | tutar: 20869.39 | aciklama: İade 5512497736772441 numaralı karta yapıldı | tarih: 2026-11-09
+urun: Iste | tutar: 6523.80 | tarih: 2026-10-12
+urun: Repellendus | tutar: 11276.38 | tarih: 2026-01-27
+urun: Vero | tutar: 20452.59 | tarih: 2026-09-28

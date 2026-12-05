@@ -1,0 +1,71 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Dr. Aksöğüt Zahid Manço",
+      "durum": "Açık",
+      "bitis": "2026-06-11"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Nebih Çamurcuoğlu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-11-25"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Eraycan Vâlâ Şensoy",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-23"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Canberk Şener",
+      "durum": "Açık",
+      "bitis": "2025-12-23"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Canseven Sevgen Mansız",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-08"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "İkiz Alemdar",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-14"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Oldağ Sökmen Sezgin Mansız",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-27"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Ülfet Akar",
+      "durum": "Açık",
+      "bitis": "2026-05-18"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Rafia Hayrioğlu",
+      "durum": "Açık",
+      "bitis": "2026-01-19"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Gündüzalp Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-10-08"
+    }
+  ]
+}

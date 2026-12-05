@@ -1,9 +1,0 @@
-Sipariş takip listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-Stok durumu her hafta güncellenmektedir.
-
-siparis_no: 6514604014247312 | kargo_takip: 720113798440 | dahili_hat: 8859 | aciklama: Reviewed secretariat by Yorulmaz Tic. | tarih: 2026-09-30
-siparis_no: 2316600767620903 | kargo_takip: 447340433700 | dahili_hat: 8132 | aciklama: Reviewed confidentiality-free by Erdoğan Duran San. | tarih: 2026-02-11
-siparis_no: 7304519577825587 | kargo_takip: 255629657542 | dahili_hat: 9102 | aciklama: Reviewed confidentiality-free by Akçay Tic. | tarih: 2026-10-16

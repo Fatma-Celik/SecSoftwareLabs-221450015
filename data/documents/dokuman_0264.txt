@@ -1,0 +1,13 @@
+Proje görev listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+gorev: Kurulum | sorumlu: Öztürk Güçlü | durum: Açık | bitis: 2026-11-20
+gorev: Tasarım | sorumlu: Cüneyit Şama | durum: Açık | bitis: 2026-11-27
+gorev: Kurulum | sorumlu: Doç. Yazgül Hançer Öcalan | durum: Devam ediyor | bitis: 2026-04-10
+gorev: Test | sorumlu: Ökkaş Bilge | durum: Açık | bitis: 2026-01-11
+gorev: Rapor hazırlama | sorumlu: Diken Gül | durum: Tamamlandı | bitis: 2025-12-18
+gorev: Kurulum | sorumlu: Öğr. Yalın Divan Yılmaz Hançer | durum: Tamamlandı | bitis: 2026-12-01
+gorev: Tasarım | sorumlu: Uzsoy Şemsettin Tevetoğlu | durum: Açık | bitis: 2026-11-07

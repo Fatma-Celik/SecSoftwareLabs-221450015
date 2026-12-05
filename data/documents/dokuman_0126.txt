@@ -1,0 +1,12 @@
+Toplantı notları
+
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+konu: İşe alım | katilimci: Tule Ruhugül Şafak | karar: İncelenecek | tarih: 2026-09-02
+konu: Pazarlama | katilimci: Bilay Şener Duran | karar: İncelenecek | tarih: 2026-06-30
+konu: Eğitim | katilimci: Ezgütekin Çorlu | karar: İncelenecek | tarih: 2026-04-03
+konu: Eğitim | katilimci: Ozansü Çamurcuoğlu | karar: İncelenecek | tarih: 2026-02-20
+konu: Bütçe | katilimci: Sadittin Hayrioğlu | karar: Onaylandı | tarih: 2026-05-04
+konu: Pazarlama | katilimci: Gönen Sezer | karar: Ertelendi | tarih: 2026-05-22
+konu: İşe alım | katilimci: Bay Ercihan Atnan İhsanoğlu | karar: Onaylandı | tarih: 2026-05-21

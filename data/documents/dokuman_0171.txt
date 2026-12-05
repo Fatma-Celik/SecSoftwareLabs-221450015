@@ -1,0 +1,18 @@
+Sipariş takip listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+siparis_no: 0380214629613679 | kargo_takip: 577871121663 | tutar: 13207.42 | tarih: 2026-03-03
+siparis_no: 1559737147082725 | kargo_takip: 590960567303 | tutar: 801.97 | tarih: 2026-05-30
+siparis_no: 6442121461476832 | kargo_takip: 201654235677 | tutar: 17597.88 | tarih: 2026-03-28
+siparis_no: 2659608931992557 | kargo_takip: 272751648072 | tutar: 20834.57 | tarih: 2026-03-16
+siparis_no: 9103368296353393 | kargo_takip: 550448177665 | tutar: 11591.69 | tarih: 2026-06-02
+siparis_no: 6851276528928664 | kargo_takip: 649111109617 | tutar: 24624.96 | tarih: 2025-12-23
+siparis_no: 9817890463378614 | kargo_takip: 715766053844 | tutar: 21633.33 | tarih: 2026-01-11
+siparis_no: 4630600025895529 | kargo_takip: 386396096262 | tutar: 13259.40 | tarih: 2026-10-15
+siparis_no: 8263128196482539 | kargo_takip: 106092098196 | tutar: 878.95 | tarih: 2026-02-09
+siparis_no: 2752334383640416 | kargo_takip: 091179112442 | tutar: 3090.09 | tarih: 2026-11-08
+siparis_no: 7536170617136657 | kargo_takip: 224029901557 | tutar: 20169.76 | tarih: 2025-12-19

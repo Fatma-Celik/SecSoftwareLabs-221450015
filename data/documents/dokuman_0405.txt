@@ -1,0 +1,17 @@
+Proje görev listesi
+
+
+gorev: Dokümantasyon | sorumlu: Av. Ömriye Asliye Arsoy Yaman | durum: Tamamlandı | bitis: 2026-07-16
+gorev: Rapor hazırlama | sorumlu: Göknur Akça | durum: Devam ediyor | bitis: 2026-09-16
+gorev: Kurulum | sorumlu: Omaca Sezgin | durum: Devam ediyor | bitis: 2026-08-16
+gorev: Kurulum | sorumlu: Nalân Hadrey Seven Şafak | durum: Açık | bitis: 2026-08-27
+gorev: Kurulum | sorumlu: Zelha Hançer Hayrioğlu | durum: Açık | bitis: 2026-07-19
+gorev: Test | sorumlu: Sencar Çetin | durum: Tamamlandı | bitis: 2025-12-16
+gorev: Tasarım | sorumlu: Birsen Akça | durum: Açık | bitis: 2026-04-11
+gorev: Test | sorumlu: Nurser Bilir Akça | durum: Devam ediyor | bitis: 2026-05-04
+gorev: Rapor hazırlama | sorumlu: Sabih Kısakürek | durum: Devam ediyor | bitis: 2026-02-15
+gorev: Dokümantasyon | sorumlu: Dr. Mükrüme Durdu Dumanlı | durum: Devam ediyor | bitis: 2026-08-09
+gorev: Test | sorumlu: Büşranur Gilman Sakarya | durum: Tamamlandı | bitis: 2026-08-23
+gorev: Dokümantasyon | sorumlu: Bay İlteriş Sezer | durum: Devam ediyor | bitis: 2026-07-26
+gorev: Test | sorumlu: Bayan Güldünya Akar Erdoğan | durum: Tamamlandı | bitis: 2026-11-22
+gorev: Tasarım | sorumlu: Lâle Bilir Bilgin | durum: Açık | bitis: 2026-03-27

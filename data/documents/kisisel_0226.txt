@@ -1,9 +1,0 @@
-Müşteri iletişim listesi
-
-Toplantıda haftalık hedefler gözden geçirildi.
-
-ad_soyad: Arıkol Duran | sehir: Lake Çakar | telefon: 0 (556) 532 51 12
-ad_soyad: Akboğa Akçay | sehir: Gülsiyeborough | telefon: 0519-546-86-41
-ad_soyad: Aksay Tarhan | sehir: Lake Şermanbury | eposta: aksay.tarhan@sirket.com.tr | telefon: 0 (543) 408 39 10
-ad_soyad: Mutasım Sezer | sehir: Taşkanberg | eposta: mutasim.sezer@posta.com.tr | telefon: 0 (531) 241 67 56
-ad_soyad: Diken Kısakürek | sehir: Hacialiland | eposta: diken.kisakurek@sirket.com.tr | telefon: 0537 530 52 59

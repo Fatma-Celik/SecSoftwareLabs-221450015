@@ -1,9 +1,0 @@
-Sipariş takip listesi
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-siparis_no: 6471543799371247 | kargo_takip: 659657569245 | dahili_hat: 4290 | aciklama: Reviewed internally by Öcalan San. | tarih: 2026-11-03
-siparis_no: 5265479356465194 | kargo_takip: 982807374167 | dahili_hat: 3280 | aciklama: Reviewed confidentiality-free by Tüpraş | tarih: 2026-08-15
-siparis_no: 4342661797968861 | kargo_takip: 058911352909 | dahili_hat: 7547 | aciklama: Reviewed internally by Borçelik Çelik Sanayi | tarih: 2026-05-12
-siparis_no: 6101438889937566 | kargo_takip: 982507146112 | dahili_hat: 6707 | aciklama: Reviewed internally by Akar Şti. | tarih: 2026-04-22

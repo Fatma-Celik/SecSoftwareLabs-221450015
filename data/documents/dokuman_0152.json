@@ -1,0 +1,35 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Av. Canur Bilge Bilgin",
+      "telefon": "+90 508 830 19 84",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Ginyas Korutürk",
+      "telefon": "0 (539) 853 34 06",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Prof. Mujde Kifaye Gül Seven",
+      "telefon": "+90 559 528 90 58",
+      "departman": "BT",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Coşkun Dumanlı",
+      "telefon": "0527-614-36-35",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

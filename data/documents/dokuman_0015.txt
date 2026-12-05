@@ -1,0 +1,14 @@
+Müşteri iletişim listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+ad_soyad: Möhsim Bilgin | eposta: mohsim.bilgin@kurum.org.tr | telefon: +90 525 326 42 99
+ad_soyad: Alcan Ülker | eposta: alcan.ulker82@ornekmail.com | telefon: 0 (548) 298 99 44
+ad_soyad: Kelâmi Gülen | eposta: kelmi.gulen@posta.com.tr | telefon: +90 511 249 32 25
+ad_soyad: Turgut Aslan | eposta: turgut.aslan@ornekmail.com | telefon: 05175759672
+ad_soyad: Berki Öcalan | eposta: berki.ocalan@sirket.com.tr | telefon: 0555-254-56-08
+ad_soyad: Sağıt Ergül | eposta: sagit.ergul@sirket.com.tr | telefon: 0529 157 45 64
+ad_soyad: Saire Zorlu | eposta: saire.zorlu58@ornekmail.com | telefon: 0505 951 36 09
+ad_soyad: Öztürk Tarhan | eposta: ozturk.tarhan@kurum.org.tr | telefon: 0539-667-94-05

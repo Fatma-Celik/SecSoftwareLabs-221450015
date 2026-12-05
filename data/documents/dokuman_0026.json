@@ -1,0 +1,40 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Eskinalp Türk",
+      "telefon": "+90 537 308 43 77",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Saydam Feza Sezer",
+      "telefon": "+90 555 851 44 51",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Tezcan Bilge",
+      "telefon": "0548-208-40-30",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Dr. Akyıldız Durdu Arslan",
+      "telefon": "0527 353 18 12",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Öğr. Selcen Şama Akçay",
+      "telefon": "0 (539) 528 31 20",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

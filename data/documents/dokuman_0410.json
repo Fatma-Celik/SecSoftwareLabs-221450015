@@ -1,0 +1,126 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Doç. Börteçin Türk",
+      "aciklama": "",
+      "bitis": "2026-05-14"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "İbrahim Günver Hayrioğlu Durmuş",
+      "aciklama": "",
+      "bitis": "2026-08-04"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Taşkan Bilir",
+      "aciklama": "",
+      "bitis": "2026-12-01"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Samahat Demir Bilgin",
+      "aciklama": "",
+      "bitis": "2026-02-25"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Hüsmen Güngördü Akçay Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-05-09"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Akyıldız Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-02-24"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Bağdat Laze Şensoy Mansız",
+      "aciklama": "",
+      "bitis": "2026-04-26"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Aran Durdali Seven",
+      "aciklama": "",
+      "bitis": "2026-03-31"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Dr. Zehranur Çetin İhsanoğlu",
+      "aciklama": "",
+      "bitis": "2026-10-30"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çev. Aypar Tevetoğlu",
+      "aciklama": "",
+      "bitis": "2026-04-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Emiş Şama Akçay",
+      "aciklama": "",
+      "bitis": "2026-08-07"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Sümerya Erdoğan",
+      "aciklama": "",
+      "bitis": "2026-04-13"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Tanbay Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-07-19"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Umuşan Harbinaz Zorlu Zengin",
+      "aciklama": "",
+      "bitis": "2026-09-03"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Elhan Yıldırım",
+      "aciklama": "",
+      "bitis": "2026-07-31"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Gökçil Emirşan Korutürk Şafak",
+      "aciklama": "",
+      "bitis": "2026-09-24"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Yrd. Doç. Asım Altuğ Yaman",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-04-28"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çev. Gülsalın Manço Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-02-21"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Emrullah Yolal Tevetoğlu",
+      "aciklama": "",
+      "bitis": "2026-05-25"
+    }
+  ]
+}

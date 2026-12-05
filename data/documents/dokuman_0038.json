@@ -1,0 +1,41 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Yigit Mansız",
+      "eposta": "yigit.mansiz@posta.com.tr",
+      "telefon": "0541 146 54 44"
+    },
+    {
+      "ad_soyad": "Esengün Şener",
+      "eposta": "esengun.sener@ornekmail.com",
+      "telefon": "+90 507 132 36 52"
+    },
+    {
+      "ad_soyad": "Arıpınar İnönü",
+      "eposta": "aripinar.inonu@kurum.org.tr",
+      "telefon": "0526 559 48 48"
+    },
+    {
+      "ad_soyad": "Ağakişi Bilir",
+      "eposta": "agakisi.bilir@posta.com.tr",
+      "telefon": "0555-221-22-68"
+    },
+    {
+      "ad_soyad": "Saba Durmuş",
+      "eposta": "saba.durmus@posta.com.tr",
+      "telefon": "05004055986"
+    },
+    {
+      "ad_soyad": "Eroğul İhsanoğlu",
+      "eposta": "erogul.ihsanoglu@kurum.org.tr",
+      "telefon": "0 (513) 571 44 19"
+    }
+  ]
+}

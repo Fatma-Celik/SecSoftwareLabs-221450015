@@ -1,0 +1,29 @@
+{
+  "baslik": "Mansız Şti. iç yazışma",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Seyhan Zengin Durmuş",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-10-07"
+    },
+    {
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Muktedir Ünübol Durdu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-08-14"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Gündüzalp Tevetoğlu",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-06-06"
+    }
+  ]
+}

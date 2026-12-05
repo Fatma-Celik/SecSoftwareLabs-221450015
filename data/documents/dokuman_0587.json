@@ -1,0 +1,29 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Mahnaz Alemdar",
+      "eposta": "mahnaz.alemdar11@posta.com.tr",
+      "kart_no": "5529-8871-2320-3664",
+      "tutar": "14352.37"
+    },
+    {
+      "musteri": "Altınkaya Bilge",
+      "eposta": "altinkaya.bilge57@kurum.org.tr",
+      "kart_no": "5462685272876036",
+      "tutar": "256.64"
+    },
+    {
+      "musteri": "İde İhsanoğlu",
+      "eposta": "ide.ihsanoglu@kurum.org.tr",
+      "kart_no": "5383-4710-6283-3453",
+      "tutar": "23126.47"
+    }
+  ]
+}

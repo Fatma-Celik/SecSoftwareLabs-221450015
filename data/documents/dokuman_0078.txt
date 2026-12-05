@@ -1,0 +1,20 @@
+Kısakürek Şti. ürün listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+
+urun: Assumenda Modeli | sehir: South İsak | stok: 122 | fiyat: 16978.97 | tarih: 2026-06-10
+urun: Officiis Modeli | sehir: West Nesfe | stok: 413 | fiyat: 22788.87 | tarih: 2026-01-28
+urun: Ipsam Paketi | sehir: Şevketfezastad | stok: 145 | fiyat: 21298.95 | tarih: 2026-05-07
+urun: Delectus Modeli | sehir: Gökside | stok: 414 | fiyat: 8858.52 | tarih: 2026-01-14
+urun: Ipsum Seti | sehir: South Ercihan | stok: 436 | fiyat: 2293.23 | tarih: 2026-03-17
+urun: Odio Seti | sehir: East Dayar | stok: 148 | fiyat: 3666.81 | tarih: 2025-12-23
+urun: Illum Paketi | sehir: Bilgechester | stok: 316 | fiyat: 14886.34 | tarih: 2026-03-10
+urun: Dolore Modeli | sehir: Melikkanmouth | stok: 318 | fiyat: 16171.24 | tarih: 2026-02-15
+urun: Dolore Paketi | sehir: Zorlumouth | stok: 9 | fiyat: 5035.06 | tarih: 2026-06-15
+urun: Inventore Modeli | sehir: Yıldırımland | stok: 11 | fiyat: 6142.13 | tarih: 2026-05-05
+urun: Quae Paketi | sehir: Yükselborough | stok: 137 | fiyat: 4147.91 | tarih: 2026-07-18
+urun: Libero Paketi | sehir: North Selatinfort | stok: 372 | fiyat: 318.29 | tarih: 2026-07-24
+urun: Ullam Seti | sehir: Arslanside | stok: 77 | fiyat: 532.63 | tarih: 2025-12-07
+urun: Corrupti Seti | sehir: Yamanview | stok: 175 | fiyat: 13820.39 | tarih: 2026-09-12
+urun: Maiores Paketi | sehir: Arsoyton | stok: 190 | fiyat: 15244.89 | tarih: 2026-05-08
+urun: Asperiores Seti | sehir: West Hurşide | stok: 169 | fiyat: 2678.96 | tarih: 2026-03-26

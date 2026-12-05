@@ -1,0 +1,13 @@
+Destek talepleri
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için oget.turk@sirket.com.tr adresine yazılacak | tarih: 2026-03-20
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-02-16
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-29
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-01-29
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-05-18
+talep: Fatura sorusu | durum: Açık | not: Geri dönüş için aksay.mansiz@kurum.org.tr adresine yazılacak | tarih: 2026-02-19

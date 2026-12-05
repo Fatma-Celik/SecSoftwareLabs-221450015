@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Stok durumu her hafta güncellenmektedir.
-
-ad_soyad: Cihan Duran | sehir: Ergülshire | eposta: cihan.duran78@kurum.org.tr | telefon: 0 (517) 462 59 64
-ad_soyad: Fadıla Hayrioğlu | sehir: Aslanburgh | eposta: fadila.hayrioglu@posta.com.tr | telefon: 0504 516 98 40
-ad_soyad: Alkor Hayrioğlu | sehir: North Selaheddin | eposta: alkor.hayrioglu31@ornekmail.com | telefon: 05018613670
-ad_soyad: Basım Sezgin | sehir: Fıratstad | telefon: 05388481761

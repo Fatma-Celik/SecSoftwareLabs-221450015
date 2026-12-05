@@ -1,6 +1,0 @@
-Sipariş takip listesi
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-siparis_no: 7749542106294198 | kargo_takip: 759192267131 | dahili_hat: 8890 | aciklama: Reviewed internally by Netlog Lojistik Hizmetleri | tarih: 2026-06-02
-siparis_no: 3626475286461206 | kargo_takip: 173009928452 | dahili_hat: 5431 | aciklama: Reviewed secretariat by Akgündüz Tic. | tarih: 2026-09-09

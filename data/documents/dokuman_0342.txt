@@ -1,0 +1,16 @@
+Etkinlik takvimi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
+
+etkinlik: Atölye | sehir: Arıelmouth | kontenjan: 28 | tarih: 2026-08-16
+etkinlik: Panel | sehir: Durduhaven | kontenjan: 128 | tarih: 2026-11-19
+etkinlik: Fuar | sehir: Aslantown | kontenjan: 271 | tarih: 2026-08-31
+etkinlik: Seminer | sehir: Zengintown | kontenjan: 123 | tarih: 2026-04-05
+etkinlik: Atölye | sehir: Durdufurt | kontenjan: 73 | tarih: 2026-04-08
+etkinlik: Atölye | sehir: Port Duyguhanville | kontenjan: 225 | tarih: 2026-08-29
+etkinlik: Seminer | sehir: West Ergül | kontenjan: 45 | tarih: 2026-06-17
+etkinlik: Atölye | sehir: Güçyeterport | kontenjan: 132 | tarih: 2026-04-24
+etkinlik: Atölye | sehir: Akarfort | kontenjan: 228 | tarih: 2026-08-07
+etkinlik: Seminer | sehir: Port Günebakanborough | kontenjan: 272 | tarih: 2026-03-25

@@ -1,0 +1,8 @@
+Tekfen İnşaat ürün listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+urun: Omnis Seti | sehir: New Esenbayfort | stok: 448 | fiyat: 14205.54 | tarih: 2026-09-26
+urun: Magni Paketi | sehir: Işinton | stok: 10 | fiyat: 24216.88 | tarih: 2026-01-04
+urun: Itaque Modeli | sehir: Demirfurt | stok: 86 | fiyat: 23191.00 | tarih: 2026-03-24
+urun: Odit Seti | sehir: Verdemouth | stok: 2 | fiyat: 11447.25 | tarih: 2026-03-01

@@ -1,0 +1,20 @@
+Etkinlik katılım listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+katilimci: Zeride Şama Kısakürek | sehir: Port Yalın | tarih: 2026-09-11
+katilimci: Onat Korutürk | sehir: Bahaddinville | tarih: 2026-05-22
+katilimci: Av. Arıkol Hariz Tevetoğlu | sehir: Öcalanmouth | tarih: 2025-12-15
+katilimci: Serfinaz Soylu | sehir: West Hurican | tarih: 2026-12-04
+katilimci: Satıa Akçay Tarhan | sehir: Çorluport | not: Ulaşım için 05348147869 aranacak | tarih: 2026-10-09
+katilimci: Doç. Aru Atasagun Aslan | sehir: South Özlem | tarih: 2026-10-04
+katilimci: Zeynelabidin Kısakürek | sehir: Yertanville | tarih: 2026-01-08
+katilimci: Gökçebalan Dumanlı | sehir: Sakipville | tarih: 2026-01-24
+katilimci: Cindoruk Şafak | sehir: Durmuşside | tarih: 2026-06-21
+katilimci: Dr. Armahan Bitül Ergül | sehir: New Nalânmouth | tarih: 2026-11-04
+katilimci: Akyıldız Arslan Seven | sehir: Öcalanland | tarih: 2026-09-11
+katilimci: Yrd. Doç. Ramadan Bünyamün Tarhan | sehir: Aksuberg | tarih: 2026-03-18
+katilimci: Kezban Tasvir Manço | sehir: East Alabezekview | tarih: 2026-05-16
+katilimci: Süsen Berrin Arsoy | sehir: Oksevenfort | tarih: 2026-07-22
+katilimci: Müfit Sakarya | sehir: West Abid | tarih: 2026-05-06

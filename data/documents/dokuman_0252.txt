@@ -1,0 +1,7 @@
+Fatura listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+fatura_no: 8856669541329716 | firma: Akgündüz Ltd. | dahili_hat: 1932 | vade: 2026-06-23 | tarih_kodu: 20260630
+fatura_no: 6662670551437767 | firma: Korutürk Türk Şti. | dahili_hat: 7640 | vade: 2026-05-03 | tarih_kodu: 20260622
+fatura_no: 6343925295961117 | firma: Arçelik | dahili_hat: 1139 | vade: 2026-02-15 | tarih_kodu: 20260327

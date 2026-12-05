@@ -1,0 +1,12 @@
+Proje görev listesi
+
+
+gorev: Kurulum | sorumlu: Beyler Bilir | durum: Açık | bitis: 2026-03-31
+gorev: Kurulum | sorumlu: Av. Yaşar Şama Erdoğan | durum: Açık | bitis: 2026-12-01
+gorev: Kurulum | sorumlu: Birsan Yılmaz Seven | durum: Açık | bitis: 2026-08-09
+gorev: Rapor hazırlama | sorumlu: Ruhide Akçay | durum: Tamamlandı | bitis: 2026-07-07
+gorev: Dokümantasyon | sorumlu: Doç. Özpetek Ergül Akar Akçay | durum: Devam ediyor | bitis: 2026-10-23
+gorev: Tasarım | sorumlu: Maksüde Durmuş Soylu | durum: Devam ediyor | bitis: 2025-12-20
+gorev: Rapor hazırlama | sorumlu: İlper Merim Soylu | durum: Devam ediyor | bitis: 2026-07-09
+gorev: Dokümantasyon | sorumlu: Öğr. Arziye Adal Manço Eraslan | durum: Devam ediyor | bitis: 2026-03-30
+gorev: Tasarım | sorumlu: Dr. Mahnaz Seven Akçay | durum: Devam ediyor | bitis: 2026-06-13

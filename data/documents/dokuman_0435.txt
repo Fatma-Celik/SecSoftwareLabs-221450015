@@ -1,0 +1,25 @@
+Destek talepleri
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-02-08
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-09-22
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-08-17
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-09-01
+talep: Kurulum | durum: Kapalı | tarih: 2026-01-07
+talep: Kurulum | durum: Açık | tarih: 2026-01-13
+talep: Fatura sorusu | durum: Açık | tarih: 2026-05-21
+talep: Şifre sıfırlama | durum: Kapalı | not: Geri dönüş için umray.yildirim@kurum.org.tr adresine yazılacak | tarih: 2026-02-04
+talep: Kurulum | durum: Açık | tarih: 2026-11-29
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-29
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-04-09
+talep: Fatura sorusu | durum: Açık | tarih: 2026-11-19
+talep: Fatura sorusu | durum: Açık | tarih: 2026-05-01
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-09-27
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-03-22
+talep: Kurulum | durum: Kapalı | tarih: 2026-02-27

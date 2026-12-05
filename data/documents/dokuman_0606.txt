@@ -1,0 +1,9 @@
+Müşteri iletişim listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Altınışın Bilir | eposta: altinisin.bilir@ornekmail.com | telefon: 0506-222-09-38
+ad_soyad: Meleknur Ertaş | eposta: meleknur.ertas49@ornekmail.com | telefon: 0509 976 64 30

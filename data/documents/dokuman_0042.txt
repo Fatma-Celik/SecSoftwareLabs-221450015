@@ -1,0 +1,22 @@
+Şener Demirel San. ürün listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+urun: Consectetur Modeli | sehir: Port Edgübay | stok: 249 | fiyat: 565.00 | tarih: 2026-06-01
+urun: Cumque Modeli | sehir: South Ünsever | stok: 282 | fiyat: 13528.01 | tarih: 2026-03-27
+urun: Quaerat Seti | sehir: İntihapfort | stok: 271 | fiyat: 23714.35 | tarih: 2026-06-05
+urun: Exercitationem Modeli | sehir: Durmuşberg | stok: 500 | fiyat: 9444.02 | tarih: 2026-05-01
+urun: Eaque Modeli | sehir: Port Berki | stok: 416 | fiyat: 22917.86 | tarih: 2026-03-21
+urun: Nesciunt Paketi | sehir: Ferinazview | stok: 412 | fiyat: 5924.13 | tarih: 2026-10-18
+urun: A Seti | sehir: Şadımanport | stok: 268 | fiyat: 4929.30 | tarih: 2026-10-25
+urun: Repudiandae Seti | sehir: Bilgeberg | stok: 317 | fiyat: 17300.32 | tarih: 2026-05-26
+urun: Quidem Paketi | sehir: Ergülmouth | stok: 136 | fiyat: 13055.10 | tarih: 2026-07-06
+urun: Quisquam Paketi | sehir: Ertaşmouth | stok: 491 | fiyat: 13354.58 | tarih: 2026-11-06
+urun: Eaque Modeli | sehir: New Çıdal | stok: 124 | fiyat: 22897.28 | tarih: 2026-03-04
+urun: Neque Paketi | sehir: West Bitülfurt | stok: 350 | fiyat: 2691.83 | tarih: 2026-05-02
+urun: Ut Modeli | sehir: South Aru | stok: 388 | fiyat: 1088.11 | tarih: 2026-01-22
+urun: Provident Paketi | sehir: Denizalpmouth | stok: 194 | fiyat: 12409.70 | tarih: 2026-01-11
+urun: Qui Paketi | sehir: Yılmazberg | stok: 28 | fiyat: 20914.01 | tarih: 2026-05-12
+urun: Ullam Modeli | sehir: North Bilay | stok: 87 | fiyat: 2759.63 | tarih: 2026-10-03
+urun: Fuga Paketi | sehir: Orçinfurt | stok: 330 | fiyat: 10905.72 | tarih: 2026-08-13
+urun: Beatae Seti | sehir: Tasvirside | stok: 458 | fiyat: 17356.05 | tarih: 2026-04-30

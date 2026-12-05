@@ -1,0 +1,62 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "7722330604633319",
+      "firma": "İnönü Aslan Tic.",
+      "dahili_hat": "8197",
+      "vade": "2026-03-31",
+      "tarih_kodu": "20260718"
+    },
+    {
+      "fatura_no": "9757366096569991",
+      "firma": "BASF Türkiye",
+      "dahili_hat": "9605",
+      "vade": "2025-12-08",
+      "tarih_kodu": "20260315"
+    },
+    {
+      "fatura_no": "0817703886086806",
+      "firma": "Aselsan",
+      "dahili_hat": "5770",
+      "vade": "2026-08-30",
+      "tarih_kodu": "20260305"
+    },
+    {
+      "fatura_no": "7644726490827710",
+      "firma": "Ülker A.Ş.",
+      "dahili_hat": "2854",
+      "vade": "2026-06-02",
+      "tarih_kodu": "20260402"
+    },
+    {
+      "fatura_no": "2982665702793715",
+      "firma": "Gülen Şti.",
+      "dahili_hat": "6309",
+      "vade": "2026-11-27",
+      "tarih_kodu": "20261116"
+    },
+    {
+      "fatura_no": "2111751868926867",
+      "firma": "THY Opet",
+      "dahili_hat": "3799",
+      "vade": "2026-08-29",
+      "tarih_kodu": "20260118"
+    },
+    {
+      "fatura_no": "5922220644742126",
+      "firma": "Petkim",
+      "dahili_hat": "1057",
+      "vade": "2026-04-25",
+      "tarih_kodu": "20260730"
+    },
+    {
+      "fatura_no": "9407778097339772",
+      "firma": "Bilgin Ltd.",
+      "dahili_hat": "8239",
+      "vade": "2026-06-07",
+      "tarih_kodu": "20260201"
+    }
+  ]
+}

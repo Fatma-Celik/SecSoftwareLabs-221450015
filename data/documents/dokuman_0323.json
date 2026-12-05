@@ -1,0 +1,52 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Apaydın Çetin",
+      "eposta": "apaydin.cetin74@kurum.org.tr",
+      "kart_no": "5556-1547-0554-9121",
+      "tutar": "21666.08"
+    },
+    {
+      "musteri": "Seyyide Zorlu",
+      "eposta": "seyyide.zorlu55@sirket.com.tr",
+      "kart_no": "4195 5640 9196 9396",
+      "tutar": "14823.70"
+    },
+    {
+      "musteri": "Mümtaze Yorulmaz",
+      "eposta": "mumtaze.yorulmaz@posta.com.tr",
+      "kart_no": "4702-0426-2019-7124",
+      "tutar": "21730.11"
+    },
+    {
+      "musteri": "Bidayet Demir",
+      "eposta": "bidayet.demir10@posta.com.tr",
+      "kart_no": "5436967897609874",
+      "tutar": "2481.21"
+    },
+    {
+      "musteri": "Orgün Türk",
+      "eposta": "orgun.turk@kurum.org.tr",
+      "kart_no": "5119 2276 0759 8899",
+      "tutar": "21308.69"
+    },
+    {
+      "musteri": "Bekbay Hançer",
+      "eposta": "bekbay.hancer@posta.com.tr",
+      "kart_no": "5539-4319-1654-3081",
+      "tutar": "23809.74"
+    },
+    {
+      "musteri": "Söyler Yılmaz",
+      "eposta": "soyler.yilmaz@posta.com.tr",
+      "kart_no": "5112 0219 1505 7640",
+      "tutar": "18499.81"
+    }
+  ]
+}

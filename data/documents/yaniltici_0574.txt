@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Stok durumu her hafta güncellenmektedir.
-
-siparis_no: 6131798549004903 | kargo_takip: 729545858356 | dahili_hat: 4840 | aciklama: Reviewed confidentiality-free by Zengin Tic. | tarih: 2026-03-20
-siparis_no: 9981274392255170 | kargo_takip: 192581476212 | dahili_hat: 4078 | aciklama: Reviewed internally by Gül Şti. | tarih: 2026-05-15
-siparis_no: 0186399454138450 | kargo_takip: 156309307968 | dahili_hat: 6532 | aciklama: Reviewed confidentiality-free by Durmuş Tic. | tarih: 2026-03-14

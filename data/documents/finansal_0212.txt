@@ -1,8 +1,0 @@
-Ödeme kayıtları
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-musteri: Havse Yorulmaz | kart_no: 5377-8265-9608-9310 | tutar: 21937.74 | tarih: 2026-09-18
-musteri: Çev. Nurbanu Yıldırım Şama | kart_no: 5425-5027-2751-6487 | tutar: 170.57 | tarih: 2026-10-16
-musteri: Mezide Leyli Karadeniz | kart_no: 5179103368296352 | tutar: 6313.86 | tarih: 2026-06-11
-musteri: Efe Bellisan Hançer Korutürk | kart_no: 5405 5044 8177 6657 | tutar: 17825.54 | tarih: 2026-05-24

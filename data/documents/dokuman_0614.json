@@ -1,0 +1,65 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Ezgütekin Tevetoğlu",
+      "sehir": "Lake Koldanstad",
+      "not": "",
+      "tarih": "2026-06-15"
+    },
+    {
+      "katilimci": "Yrd. Doç. Akyıldız Yazgül Akçay Bilgin",
+      "sehir": "West Solma",
+      "not": "",
+      "tarih": "2025-12-16"
+    },
+    {
+      "katilimci": "Cedide Akça Şama",
+      "sehir": "West Hurşideside",
+      "not": "",
+      "tarih": "2026-10-28"
+    },
+    {
+      "katilimci": "Öztek Yorulmaz",
+      "sehir": "Durduhaven",
+      "not": "",
+      "tarih": "2026-03-10"
+    },
+    {
+      "katilimci": "Çev. Özsözlü Zeynelabidin Akçay",
+      "sehir": "East Yasemen",
+      "not": "",
+      "tarih": "2026-09-08"
+    },
+    {
+      "katilimci": "Uz. Ayhan Şennur Aslan Durmuş",
+      "sehir": "Cercisborough",
+      "not": "Ulaşım için 05389102859 aranacak",
+      "tarih": "2026-09-14"
+    },
+    {
+      "katilimci": "Bekbay Fırat",
+      "sehir": "Baymanborough",
+      "not": "",
+      "tarih": "2026-03-02"
+    },
+    {
+      "katilimci": "Yrd. Doç. Çeviköz Seçme Güçlü",
+      "sehir": "Sakaryaside",
+      "not": "",
+      "tarih": "2026-11-11"
+    },
+    {
+      "katilimci": "Gümüştekin Özger Şener",
+      "sehir": "East Cemiyleville",
+      "not": "",
+      "tarih": "2026-05-24"
+    }
+  ]
+}

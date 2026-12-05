@@ -1,0 +1,13 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Adlan Akçay",
+      "eposta": "adlan.akcay@sirket.com.tr",
+      "telefon": "0552 567 98 35",
+      "kart_no": "5533445056658836",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

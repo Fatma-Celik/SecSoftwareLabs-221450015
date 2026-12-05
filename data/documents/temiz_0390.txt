@@ -1,9 +1,0 @@
-Ertaş Ltd. ürün listesi
-
-Stok durumu her hafta güncellenmektedir.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Ekip içi geri bildirimler olumlu yönde.
-
-urun: Eligendi Modeli | sehir: Akçaybury | stok: 351 | fiyat: 675.18 | tarih: 2025-12-31
-urun: Optio Paketi | sehir: Yorulmazchester | stok: 412 | fiyat: 9714.90 | tarih: 2026-01-28
-urun: Esse Paketi | sehir: Akçayfurt | stok: 349 | fiyat: 12798.06 | tarih: 2026-04-27

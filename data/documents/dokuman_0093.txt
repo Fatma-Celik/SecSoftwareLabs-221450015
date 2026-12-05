@@ -1,0 +1,16 @@
+Etkinlik takvimi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+etkinlik: Fuar | sehir: New Aycagülhaven | kontenjan: 35 | tarih: 2026-09-03
+etkinlik: Atölye | sehir: Borahanshire | kontenjan: 24 | tarih: 2026-01-16
+etkinlik: Fuar | sehir: Port Hayelhaven | kontenjan: 35 | tarih: 2026-02-20
+etkinlik: Seminer | sehir: East Turabi | kontenjan: 206 | tarih: 2026-10-31
+etkinlik: Seminer | sehir: Demirborough | kontenjan: 54 | tarih: 2026-09-08
+etkinlik: Fuar | sehir: Çorluhaven | kontenjan: 210 | tarih: 2026-05-26
+etkinlik: Atölye | sehir: South Erseçhaven | kontenjan: 238 | tarih: 2026-05-14
+etkinlik: Panel | sehir: Durduton | kontenjan: 169 | tarih: 2026-07-09
+etkinlik: Panel | sehir: Tarhanport | kontenjan: 111 | tarih: 2026-09-10

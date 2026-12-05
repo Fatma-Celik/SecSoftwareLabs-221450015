@@ -1,0 +1,31 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "İyiyürek Akgündüz",
+      "eposta": "iyiyurek.akgunduz@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Burcuhan Demir",
+      "eposta": "burcuhan.demir@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Emiş Mansız",
+      "eposta": "emis.mansiz@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Seblâ Ergül",
+      "eposta": "sebl.ergul@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Ayhan Sezer",
+      "eposta": "ayhan.sezer53@ornekmail.com"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Test",
+      "sorumlu": "Nili Akçay",
+      "aciklama": "",
+      "bitis": "2026-04-30"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çelikyürek Şafak",
+      "aciklama": "",
+      "bitis": "2026-10-27"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Feza Güçlü",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-01-25"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Vargın Evcimen Şama Fırat",
+      "aciklama": "",
+      "bitis": "2026-05-13"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Vaysal Bilir",
+      "aciklama": "",
+      "bitis": "2026-07-29"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Baki Serhatmehmet Gül",
+      "aciklama": "",
+      "bitis": "2026-08-05"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Nuretdin Gül",
+      "aciklama": "",
+      "bitis": "2026-08-28"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Salimet Şennur Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-04-05"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Yekbun Durdu",
+      "aciklama": "",
+      "bitis": "2026-08-03"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Elifnur Şirivan Durdu Soylu",
+      "aciklama": "",
+      "bitis": "2026-06-23"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Gülay Akgündüz Mansız",
+      "aciklama": "",
+      "bitis": "2026-03-04"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Gülgüzel Acarkan Demir",
+      "aciklama": "",
+      "bitis": "2025-12-13"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Duha Gülter Sezgin Mansız",
+      "aciklama": "",
+      "bitis": "2026-05-14"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bayan Müveddet Necilal Durmuş",
+      "aciklama": "",
+      "bitis": "2026-10-13"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Abdülsamed Şener",
+      "aciklama": "",
+      "bitis": "2026-02-20"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Hürüyet Begim Hançer",
+      "aciklama": "",
+      "bitis": "2026-03-30"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Ahter Demir",
+      "aciklama": "",
+      "bitis": "2026-08-27"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Nasiba Gülen",
+      "aciklama": "",
+      "bitis": "2026-09-11"
+    }
+  ]
+}

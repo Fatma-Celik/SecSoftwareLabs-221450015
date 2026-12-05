@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Stok durumu her hafta güncellenmektedir.
-
-ad_soyad: Fayize Şama | sehir: New Naz | telefon: 0530 802 72 31
-ad_soyad: Asliye İhsanoğlu | sehir: Teksoyside | eposta: asliye.ihsanoglu@kurum.org.tr | telefon: 05261206255
-ad_soyad: Toy Akdeniz | sehir: İlmaferchester | telefon: 0 (525) 334 34 46
-ad_soyad: Şadıman Hayrioğlu | sehir: New Hasret | eposta: sadiman.hayrioglu75@posta.com.tr

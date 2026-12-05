@@ -1,0 +1,10 @@
+Telefon rehberi
+
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Nesip Akar | sehir: New Musaffaborough | telefon: 05527445725
+ad_soyad: Çev. Özyurt Yılmaz Zengin | sehir: Bilgeville | telefon: +90 538 642 46 78
+ad_soyad: Prof. Gülhisar İnsaf Sezgin Şener | sehir: Yılmazview | telefon: 05226387127
+ad_soyad: Yrd. Doç. Koncagül Tasvir Şener | sehir: West Ferhan | telefon: 05037175878

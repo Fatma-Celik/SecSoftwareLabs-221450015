@@ -1,0 +1,18 @@
+Etkinlik katılım listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+
+katilimci: Selâtin Durdu | sehir: Temirhanchester | tarih: 2026-02-07
+katilimci: Gözel Yüksel | sehir: Lake Sahil | tarih: 2026-05-22
+katilimci: Nevgin Yaman | sehir: Cihanmouth | tarih: 2026-05-25
+katilimci: Merva Tagangül Durmuş Sakarya | sehir: Lake Nesfe | tarih: 2026-01-04
+katilimci: Esengün Akçay | sehir: West Şerman | tarih: 2026-11-13
+katilimci: Yunt Erdoğan | sehir: Port Ferhantown | tarih: 2026-10-15
+katilimci: İrfan Bilir Çamurcuoğlu | sehir: New Ramadanside | not: Ulaşım için +90 507 671 78 26 aranacak | tarih: 2026-11-16
+katilimci: Dr. Faize Arsoy Gülen | sehir: Port Musaffa | tarih: 2026-09-14
+katilimci: Enfes Sezen Zorlu | sehir: South Yurdanurhaven | tarih: 2025-12-08
+katilimci: Av. Ümmet Tansığ Tarhan | sehir: Port Gilman | tarih: 2026-01-27
+katilimci: Uz. Gül Özgün Akça Durdu | sehir: Lake Şendoğan | tarih: 2026-06-09

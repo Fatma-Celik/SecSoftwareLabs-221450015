@@ -1,0 +1,85 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Eğitim",
+      "katilimci": "Dr. Vedat Önel Hançer",
+      "karar": "Ertelendi",
+      "tarih": "2026-10-30"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Özpınar Selâtin Çetin Türk",
+      "karar": "Ertelendi",
+      "tarih": "2026-04-17"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Dr. Niğmet Behiza Zorlu",
+      "karar": "İncelenecek",
+      "tarih": "2026-08-12"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Akyıldız Akdeniz",
+      "karar": "İncelenecek",
+      "tarih": "2026-05-16"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Dr. Saygın Arsoy Şener",
+      "karar": "Ertelendi",
+      "tarih": "2026-11-15"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Doç. Fayize Sebigül Akçay Gül",
+      "karar": "İncelenecek",
+      "tarih": "2026-06-24"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Şöhret Sezgin",
+      "karar": "Onaylandı",
+      "tarih": "2026-11-26"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Öğr. Seblâ Alemdar Gül",
+      "karar": "Onaylandı",
+      "tarih": "2026-07-22"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Musaffa Akdeniz",
+      "karar": "Ertelendi",
+      "tarih": "2026-03-09"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Eşref Akgündüz",
+      "karar": "Ertelendi",
+      "tarih": "2026-05-28"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Prof. Nabil Serda Mansız",
+      "karar": "Onaylandı",
+      "tarih": "2026-08-20"
+    },
+    {
+      "konu": "Pazarlama",
+      "katilimci": "Nades Yıldırım Soylu",
+      "karar": "Ertelendi",
+      "tarih": "2026-10-30"
+    }
+  ]
+}

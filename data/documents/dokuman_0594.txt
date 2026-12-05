@@ -1,0 +1,11 @@
+Sipariş takip listesi
+
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 0339801387162834 | kargo_takip: 568905810801 | tutar: 12042.27 | tarih: 2026-01-04
+siparis_no: 3743567027728716 | kargo_takip: 659695794575 | tutar: 18673.43 | tarih: 2026-02-13
+siparis_no: 9955055362917147 | kargo_takip: 541839525252 | tutar: 2071.58 | tarih: 2026-03-05
+siparis_no: 8821651192145741 | kargo_takip: 520302769473 | tutar: 892.65 | tarih: 2026-11-02

@@ -1,0 +1,62 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "3159229127065939",
+      "firma": "Kısakürek A.Ş.",
+      "dahili_hat": "2055",
+      "vade": "2026-07-17",
+      "tarih_kodu": "20260907"
+    },
+    {
+      "fatura_no": "0406291187228245",
+      "firma": "Fırat Durdu Ltd.",
+      "dahili_hat": "3032",
+      "vade": "2026-09-03",
+      "tarih_kodu": "20260106"
+    },
+    {
+      "fatura_no": "8301817960757891",
+      "firma": "Arsoy A.Ş.",
+      "dahili_hat": "5129",
+      "vade": "2026-02-20",
+      "tarih_kodu": "20261030"
+    },
+    {
+      "fatura_no": "9749979905221713",
+      "firma": "Arsoy Şti.",
+      "dahili_hat": "5573",
+      "vade": "2026-06-06",
+      "tarih_kodu": "20260124"
+    },
+    {
+      "fatura_no": "8656581898106177",
+      "firma": "Yorulmaz Tic.",
+      "dahili_hat": "6134",
+      "vade": "2026-04-23",
+      "tarih_kodu": "20261029"
+    },
+    {
+      "fatura_no": "6316312975572613",
+      "firma": "Arslan San.",
+      "dahili_hat": "5998",
+      "vade": "2026-01-28",
+      "tarih_kodu": "20261024"
+    },
+    {
+      "fatura_no": "9637881193899905",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "9690",
+      "vade": "2026-03-08",
+      "tarih_kodu": "20260223"
+    },
+    {
+      "fatura_no": "2013071675321638",
+      "firma": "Yorulmaz Ltd.",
+      "dahili_hat": "7907",
+      "vade": "2026-01-18",
+      "tarih_kodu": "20260831"
+    }
+  ]
+}

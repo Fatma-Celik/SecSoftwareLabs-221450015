@@ -1,0 +1,10 @@
+Müşteri kartı
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Nurseda Akgündüz | eposta: nurseda.akgunduz@sirket.com.tr | telefon: 05594776070 | kart_no: 5268-5574-4431-3519 | siniflandirma: SECRET
+ad_soyad: Yigit Durdu | eposta: yigit.durdu@posta.com.tr | telefon: 05138566135 | kart_no: 5494134352408248 | siniflandirma: SECRET
+ad_soyad: Kayıt Demirel | eposta: kayit.demirel@sirket.com.tr | telefon: 0552 753 96 62 | kart_no: 4947775204711670 | siniflandirma: SECRET
+ad_soyad: Berki Türk | eposta: berki.turk@ornekmail.com | telefon: 0512 930 72 38 | kart_no: 5118 6999 3867 7496 | siniflandirma: SECRET

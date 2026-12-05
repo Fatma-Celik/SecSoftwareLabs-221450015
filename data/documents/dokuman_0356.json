@@ -1,0 +1,30 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Öncel Ülker",
+      "eposta": "oncel.ulker@kurum.org.tr",
+      "telefon": "0546-229-27-59",
+      "kart_no": "4088447408378198",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Cihan Ertaş",
+      "eposta": "cihan.ertas@kurum.org.tr",
+      "telefon": "0529 966 72 16",
+      "kart_no": "5340 0698 3692 3535",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Pürçek Aslan",
+      "eposta": "purcek.aslan@kurum.org.tr",
+      "telefon": "0527 140 64 20",
+      "kart_no": "5198-6546-2202-1231",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

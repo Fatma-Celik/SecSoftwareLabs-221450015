@@ -1,0 +1,20 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Sezerborough",
+      "kontenjan": "55",
+      "tarih": "2026-11-23"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Ülkerfurt",
+      "kontenjan": "195",
+      "tarih": "2026-10-22"
+    }
+  ]
+}

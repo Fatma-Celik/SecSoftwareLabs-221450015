@@ -1,9 +1,0 @@
-Ödeme kayıtları
-
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Toplantıda haftalık hedefler gözden geçirildi.
-Raporun güncel hali ekip klasörüne eklendi.
-
-musteri: Çokan Çelem Akçay | kart_no: 5511 4262 6551 1046 | tutar: 11843.97 | tarih: 2026-06-03
-musteri: Çev. Gülbani İlper Şafak Şener | kart_no: 5212 1267 8886 1017 | tutar: 18210.11 | tarih: 2026-10-15
-musteri: Dr. Sirap Ergül Seven | kart_no: 5495-6046-6183-9829 | tutar: 12525.21 | tarih: 2026-04-11

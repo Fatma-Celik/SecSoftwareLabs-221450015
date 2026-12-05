@@ -1,0 +1,27 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Özbilek Manço",
+      "kart_no": "5238-8430-2178-1675",
+      "tutar": "232.49",
+      "tarih": "2026-04-27"
+    },
+    {
+      "musteri": "Prof. Erdemer Duran",
+      "kart_no": "5564-3158-9016-4923",
+      "tutar": "16794.11",
+      "tarih": "2026-05-17"
+    },
+    {
+      "musteri": "Bayan Acarkan Sezen Karadeniz Mansız",
+      "kart_no": "5203701709264078",
+      "tutar": "6721.03",
+      "tarih": "2026-03-26"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+İade işlemleri
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+urun: Dolores | tutar: 4010.31 | tarih: 2025-12-12
+urun: Ratione | tutar: 13389.76 | tarih: 2026-05-27
+urun: Ratione | tutar: 12494.38 | tarih: 2026-08-13
+urun: Aspernatur | tutar: 24309.67 | tarih: 2026-11-16
+urun: Laborum | tutar: 1455.89 | tarih: 2026-06-07
+urun: Voluptatibus | tutar: 9116.99 | tarih: 2026-01-30
+urun: At | tutar: 1006.60 | tarih: 2026-08-25
+urun: Libero | tutar: 7305.58 | tarih: 2025-12-29
+urun: Harum | tutar: 6899.07 | tarih: 2026-07-13
+urun: Explicabo | tutar: 16975.29 | aciklama: İade 5215 0632 4051 0261 numaralı karta yapıldı | tarih: 2026-11-17
+urun: Aliquam | tutar: 17514.57 | tarih: 2026-09-07

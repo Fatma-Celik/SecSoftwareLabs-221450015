@@ -1,0 +1,13 @@
+Ödeme kayıtları
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ekip içi geri bildirimler olumlu yönde.
+
+musteri: Şirivan Sebigül Aslan Şener | kart_no: 5192 9314 3866 3224 | tutar: 369.22 | tarih: 2026-10-07
+musteri: Arıel Ufukay Şener | kart_no: 5372-8857-4489-0610 | tutar: 5402.07 | tarih: 2026-05-10
+musteri: Uğur Fermuta Akça Yıldırım | kart_no: 5147 1754 5588 4505 | tutar: 4022.44 | tarih: 2026-01-28
+musteri: Bayan Egenur Bediriye Yüksel Öcalan | kart_no: 5593 9982 4558 7719 | tutar: 20158.36 | tarih: 2026-08-11
+musteri: Nevsale Nurtaç Akça Durdu | kart_no: 5322 5699 6112 5352 | tutar: 21447.37 | tarih: 2025-12-16
+musteri: Umutcan Dumanlı | kart_no: 5549647598762206 | tutar: 23897.30 | tarih: 2026-04-27
+musteri: Selvi Berrin Durdu Yaman | kart_no: 5541-3261-1178-0064 | tutar: 2777.13 | tarih: 2026-06-27
+musteri: Pesent Minibe Şensoy Aslan | kart_no: 5292164334722824 | tutar: 1201.84 | tarih: 2026-03-10

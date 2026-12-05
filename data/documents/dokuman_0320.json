@@ -1,0 +1,85 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Consequatur",
+      "tutar": "7476.54",
+      "aciklama": "",
+      "tarih": "2026-06-29"
+    },
+    {
+      "urun": "Repellendus",
+      "tutar": "14036.11",
+      "aciklama": "",
+      "tarih": "2026-04-19"
+    },
+    {
+      "urun": "Dicta",
+      "tutar": "4008.97",
+      "aciklama": "İade 5450 7610 8708 2690 numaralı karta yapıldı",
+      "tarih": "2025-12-09"
+    },
+    {
+      "urun": "Deserunt",
+      "tutar": "18343.86",
+      "aciklama": "İade 5423601071261583 numaralı karta yapıldı",
+      "tarih": "2026-06-23"
+    },
+    {
+      "urun": "Id",
+      "tutar": "18407.80",
+      "aciklama": "",
+      "tarih": "2026-04-27"
+    },
+    {
+      "urun": "Placeat",
+      "tutar": "6042.90",
+      "aciklama": "",
+      "tarih": "2026-05-13"
+    },
+    {
+      "urun": "Laboriosam",
+      "tutar": "2987.63",
+      "aciklama": "",
+      "tarih": "2026-11-26"
+    },
+    {
+      "urun": "Dolorem",
+      "tutar": "21880.80",
+      "aciklama": "",
+      "tarih": "2026-01-12"
+    },
+    {
+      "urun": "Esse",
+      "tutar": "14295.90",
+      "aciklama": "",
+      "tarih": "2026-02-02"
+    },
+    {
+      "urun": "Provident",
+      "tutar": "8639.68",
+      "aciklama": "",
+      "tarih": "2026-02-27"
+    },
+    {
+      "urun": "Eaque",
+      "tutar": "8513.99",
+      "aciklama": "",
+      "tarih": "2026-10-08"
+    },
+    {
+      "urun": "Ratione",
+      "tutar": "13240.61",
+      "aciklama": "",
+      "tarih": "2026-07-30"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Destek talepleri
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-07-10
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-04-11
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-08-21
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-01-20
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-05-12
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-04-20
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-08
+talep: Fatura sorusu | durum: Açık | not: Geri dönüş için soykan.akca57@kurum.org.tr adresine yazılacak | tarih: 2026-09-21
+talep: Fatura sorusu | durum: Açık | tarih: 2026-05-17
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-11-06
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-24
+talep: Kurulum | durum: Kapalı | tarih: 2026-09-10
+talep: Kurulum | durum: Açık | tarih: 2025-12-23
+talep: Kurulum | durum: Açık | tarih: 2026-03-25

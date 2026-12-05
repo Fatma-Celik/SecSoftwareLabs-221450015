@@ -1,0 +1,10 @@
+Personel kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+
+ad_soyad: Ağmur Kısakürek | telefon: 05242950574 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Tuğçe Akgündüz | telefon: 0 (541) 543 58 72 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Rıfkıye Tevetoğlu Çamurcuoğlu | telefon: 0500-610-87-18 | departman: Finans | siniflandirma: INTERNAL
+ad_soyad: Çev. Korkmazalp Hayali Arslan | telefon: +90 544 738 71 85 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Prof. Emiş Eriş Seven Tevetoğlu | telefon: 0534-166-37-01 | departman: İK | siniflandirma: INTERNAL

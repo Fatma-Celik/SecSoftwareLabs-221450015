@@ -1,0 +1,16 @@
+Birim yazışma özeti
+
+Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Eğitim programı için katılımcı listesi netleşti.
+
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-11-03
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-08-28
+birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-09-11
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-05-22
+birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-03-01
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-02-08
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-01-07
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-02-16
+birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-09-11

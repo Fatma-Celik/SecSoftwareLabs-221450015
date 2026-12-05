@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+
+musteri: Dr. Algış Manço Öcalan | kart_no: 5369 3754 0242 8619 | tutar: 23086.68 | tarih: 2026-11-07
+musteri: Züheyla Birgül Soylu | kart_no: 5425 7140 2503 8573 | tutar: 24448.22 | tarih: 2026-01-09
+musteri: Okt. Ganiye Mehdiye Aksu Erdoğan | kart_no: 5348163849368069 | tutar: 10636.65 | tarih: 2026-03-22
+musteri: Nefiye Bitül Erdoğan Akçay | kart_no: 5230-1012-7896-9511 | tutar: 21300.26 | tarih: 2026-09-05
+musteri: Çev. Sonnur Ildız İnönü Akgündüz | kart_no: 4485 2775 8670 3654 | tutar: 4856.06 | tarih: 2026-05-24
+musteri: Baytal Durdu | kart_no: 5163444394689634 | tutar: 3489.68 | tarih: 2026-06-11

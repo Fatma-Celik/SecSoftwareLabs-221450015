@@ -1,0 +1,21 @@
+İade işlemleri
+
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+
+urun: Dignissimos | tutar: 19105.94 | tarih: 2026-10-28
+urun: Hic | tutar: 3378.60 | aciklama: İade 4172-2240-5076-4877 numaralı karta yapıldı | tarih: 2026-07-17
+urun: Laudantium | tutar: 21093.81 | tarih: 2026-04-19
+urun: Dolorem | tutar: 22692.63 | tarih: 2026-11-01
+urun: Provident | tutar: 10572.33 | tarih: 2026-10-03
+urun: Similique | tutar: 13613.13 | tarih: 2026-03-07
+urun: Quae | tutar: 20441.76 | tarih: 2026-07-13
+urun: Atque | tutar: 6042.33 | tarih: 2026-01-11
+urun: Repellendus | tutar: 1689.49 | tarih: 2026-09-26
+urun: Accusantium | tutar: 11838.81 | tarih: 2026-06-27
+urun: Esse | tutar: 17797.29 | tarih: 2026-09-07
+urun: Earum | tutar: 17640.56 | tarih: 2026-03-23
+urun: Dolores | tutar: 24896.68 | aciklama: İade 5172 5812 2590 9563 numaralı karta yapıldı | tarih: 2026-11-19
+urun: Quidem | tutar: 9282.91 | tarih: 2025-12-05

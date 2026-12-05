@@ -1,0 +1,12 @@
+Etkinlik takvimi
+
+Stok durumu her hafta güncellenmektedir.
+
+etkinlik: Panel | sehir: West Solma | kontenjan: 240 | tarih: 2026-10-19
+etkinlik: Atölye | sehir: Akcivanberg | kontenjan: 119 | tarih: 2026-11-17
+etkinlik: Seminer | sehir: İhsanoğluberg | kontenjan: 139 | tarih: 2026-06-15
+etkinlik: Fuar | sehir: Edgübaychester | kontenjan: 266 | tarih: 2026-03-16
+etkinlik: Panel | sehir: South Ergenermouth | kontenjan: 95 | tarih: 2026-08-09
+etkinlik: Panel | sehir: North Mesturborough | kontenjan: 243 | tarih: 2026-05-16
+etkinlik: Panel | sehir: New Çağveren | kontenjan: 164 | tarih: 2026-02-25
+etkinlik: Atölye | sehir: Lütfiborough | kontenjan: 11 | tarih: 2026-08-24

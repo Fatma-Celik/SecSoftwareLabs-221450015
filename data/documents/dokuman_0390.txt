@@ -1,0 +1,12 @@
+Telefon rehberi
+
+
+ad_soyad: Bayan Akise Tarhan Akçay | sehir: Durmuşfort | telefon: 05134442903
+ad_soyad: Zemzem Çorlu Çetin | sehir: New Altınışınmouth | telefon: 05365387713
+ad_soyad: Huzuri Üstün Kısakürek Alemdar | sehir: Öngenburgh | telefon: 05287355116
+ad_soyad: Bayzettin Ertaş | sehir: Kelâmimouth | telefon: 05407644751
+ad_soyad: Duruöz Korutürk | sehir: Port Selaheddinstad | telefon: 0 (510) 187 60 84
+ad_soyad: Aybora Alemdar | sehir: İdebury | telefon: 0510-559-78-52
+ad_soyad: Öğr. Işıman Aksöğüt Aslan | sehir: Akçayborough | telefon: 0508-540-73-42
+ad_soyad: Delil Alemdar | sehir: Demirview | telefon: +90 514 969 00 39
+ad_soyad: Uz. Çalım Akar Ülker | sehir: North Muhiye | telefon: +90 527 363 15 90

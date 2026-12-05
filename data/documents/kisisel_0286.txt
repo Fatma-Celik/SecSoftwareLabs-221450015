@@ -1,7 +1,0 @@
-Müşteri iletişim listesi
-
-Raporun güncel hali ekip klasörüne eklendi.
-
-ad_soyad: Günebakan Yılmaz | sehir: Olcaport | eposta: gunebakan.yilmaz91@kurum.org.tr
-ad_soyad: Cihandide Gülen | sehir: Binışıkside | eposta: cihandide.gulen52@posta.com.tr | telefon: 0551 447 57 96
-ad_soyad: Hüsmen Güçlü | sehir: Yalınborough | eposta: husmen.guclu78@ornekmail.com

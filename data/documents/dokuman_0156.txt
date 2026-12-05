@@ -1,0 +1,16 @@
+Müşteri iletişim listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+ad_soyad: Toğan Bilge | eposta: togan.bilge@posta.com.tr | telefon: 0 (531) 599 00 19
+ad_soyad: Sayin Eraslan | eposta: sayin.eraslan51@sirket.com.tr | telefon: 0 (525) 538 23 68
+ad_soyad: Sevdinar Demirel | eposta: sevdinar.demirel57@kurum.org.tr | telefon: 0512 462 95 55
+ad_soyad: Semine Hançer | eposta: semine.hancer91@posta.com.tr | telefon: 0503-391-05-17
+ad_soyad: Karataş Manço | eposta: karatas.manco@sirket.com.tr | telefon: 0 (502) 782 25 61
+ad_soyad: Gözem İnönü | eposta: gozem.inonu63@kurum.org.tr | telefon: 0552-432-96-97
+ad_soyad: Noman Akçay | eposta: noman.akcay@kurum.org.tr | telefon: +90 511 210 02 16
+ad_soyad: Bariş Sezgin | eposta: baris.sezgin2@posta.com.tr | telefon: 0505 539 76 94
+ad_soyad: Naz Gülen | eposta: naz.gulen@sirket.com.tr | telefon: +90 527 184 97 54
+ad_soyad: Sezen Hayrioğlu | eposta: sezen.hayrioglu@posta.com.tr | telefon: +90 514 885 14 33

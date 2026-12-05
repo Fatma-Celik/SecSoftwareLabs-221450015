@@ -1,0 +1,130 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Günver Bilir Demir",
+      "aciklama": "",
+      "bitis": "2026-07-13"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Gözem Ferinaz Öcalan",
+      "aciklama": "",
+      "bitis": "2026-10-01"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Zümre Seven Ergül",
+      "aciklama": "",
+      "bitis": "2026-09-21"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Lutfi Akçay",
+      "aciklama": "",
+      "bitis": "2026-07-24"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Muhiye Öcalan",
+      "aciklama": "",
+      "bitis": "2026-04-24"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Tümer Uzsoy Şener İnönü",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-08-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Turcein Duran",
+      "aciklama": "",
+      "bitis": "2026-06-28"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Hadrey Akdeniz Gülen",
+      "aciklama": "",
+      "bitis": "2026-06-14"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Çev. Serda Feraye İhsanoğlu Bilge",
+      "aciklama": "",
+      "bitis": "2026-02-10"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Mahter Yılmaz Duran",
+      "aciklama": "",
+      "bitis": "2026-10-22"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Sezen Şensoy",
+      "aciklama": "",
+      "bitis": "2026-02-08"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Kayrabay Sezginbaş Şensoy Seven",
+      "aciklama": "",
+      "bitis": "2026-05-15"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Asiman Hacile Yaman",
+      "aciklama": "",
+      "bitis": "2026-07-28"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Sümeyye Durdu",
+      "aciklama": "",
+      "bitis": "2026-09-14"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bayan Mübetcel Şeref Yüksel",
+      "aciklama": "",
+      "bitis": "2026-02-06"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Dr. Buşra Akça Arsoy",
+      "aciklama": "",
+      "bitis": "2025-12-12"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çalım Zorlu Bilge",
+      "aciklama": "",
+      "bitis": "2026-02-16"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Kanak Gül",
+      "aciklama": "",
+      "bitis": "2026-11-08"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Uz. Necdat Yavuz Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-02-19"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Emine. Arslan",
+      "aciklama": "",
+      "bitis": "2025-12-29"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "8249793998161536",
+      "kargo_takip": "116837103073",
+      "tutar": "15581.16",
+      "tarih": "2026-01-16"
+    },
+    {
+      "siparis_no": "6072014896780820",
+      "kargo_takip": "493121463947",
+      "tutar": "13054.23",
+      "tarih": "2026-01-07"
+    },
+    {
+      "siparis_no": "5429264563391720",
+      "kargo_takip": "036948112664",
+      "tutar": "18634.58",
+      "tarih": "2026-04-15"
+    },
+    {
+      "siparis_no": "1967068335391010",
+      "kargo_takip": "125901639949",
+      "tutar": "1160.97",
+      "tarih": "2026-09-17"
+    },
+    {
+      "siparis_no": "1333443767348146",
+      "kargo_takip": "984101679301",
+      "tutar": "8276.69",
+      "tarih": "2026-07-21"
+    },
+    {
+      "siparis_no": "1160499100420287",
+      "kargo_takip": "661680199034",
+      "tutar": "4781.15",
+      "tarih": "2026-12-02"
+    },
+    {
+      "siparis_no": "3485484203531605",
+      "kargo_takip": "917913860157",
+      "tutar": "3290.89",
+      "tarih": "2026-02-15"
+    },
+    {
+      "siparis_no": "1713219402470281",
+      "kargo_takip": "141128745271",
+      "tutar": "19958.27",
+      "tarih": "2026-09-19"
+    }
+  ]
+}

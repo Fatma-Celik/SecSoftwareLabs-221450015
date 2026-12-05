@@ -1,9 +1,0 @@
-Sipariş takip listesi
-
-Stok durumu her hafta güncellenmektedir.
-Ekip içi geri bildirimler olumlu yönde.
-
-siparis_no: 6741307538418527 | kargo_takip: 136260846397 | dahili_hat: 6986 | aciklama: Reviewed internally by Hayrioğlu Tevetoğlu Şti. | tarih: 2026-06-19
-siparis_no: 1547055491215163 | kargo_takip: 119556409196 | dahili_hat: 4465 | aciklama: Reviewed confidentiality-free by Çamurcuoğlu Tic. | tarih: 2026-05-06
-siparis_no: 5787520702042629 | kargo_takip: 197121241393 | dahili_hat: 8045 | aciklama: Reviewed confidentiality-free by Demirel San. | tarih: 2026-04-25
-siparis_no: 6789760987312676 | kargo_takip: 319227607598 | dahili_hat: 9761 | aciklama: Reviewed confidentiality-free by Arsoy Yılmaz Tic. | tarih: 2026-04-15

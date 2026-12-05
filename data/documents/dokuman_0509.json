@@ -1,0 +1,99 @@
+{
+  "baslik": "Akçay Şener A.Ş. ürün listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Laboriosam Modeli",
+      "sehir": "Dilfezaside",
+      "stok": "105",
+      "fiyat": "12996.89",
+      "tarih": "2025-12-05"
+    },
+    {
+      "urun": "Dolore Paketi",
+      "sehir": "Erbilborough",
+      "stok": "319",
+      "fiyat": "18838.08",
+      "tarih": "2026-07-27"
+    },
+    {
+      "urun": "Aliquam Seti",
+      "sehir": "New Fügenberg",
+      "stok": "306",
+      "fiyat": "22688.19",
+      "tarih": "2026-02-26"
+    },
+    {
+      "urun": "Maiores Modeli",
+      "sehir": "East Altoğanmouth",
+      "stok": "271",
+      "fiyat": "11486.52",
+      "tarih": "2026-01-26"
+    },
+    {
+      "urun": "Est Paketi",
+      "sehir": "Lake Yepelekberg",
+      "stok": "378",
+      "fiyat": "20580.87",
+      "tarih": "2026-03-17"
+    },
+    {
+      "urun": "Harum Seti",
+      "sehir": "Akarland",
+      "stok": "411",
+      "fiyat": "16476.46",
+      "tarih": "2026-04-18"
+    },
+    {
+      "urun": "Voluptatum Modeli",
+      "sehir": "Beseyfort",
+      "stok": "21",
+      "fiyat": "5643.10",
+      "tarih": "2026-05-22"
+    },
+    {
+      "urun": "Quam Paketi",
+      "sehir": "İhsanoğluborough",
+      "stok": "496",
+      "fiyat": "10567.92",
+      "tarih": "2026-03-11"
+    },
+    {
+      "urun": "Doloribus Modeli",
+      "sehir": "Lake Üçgül",
+      "stok": "429",
+      "fiyat": "21557.27",
+      "tarih": "2026-03-23"
+    },
+    {
+      "urun": "Mollitia Modeli",
+      "sehir": "New Mufideport",
+      "stok": "125",
+      "fiyat": "692.86",
+      "tarih": "2026-02-06"
+    },
+    {
+      "urun": "Enim Paketi",
+      "sehir": "Şafakmouth",
+      "stok": "232",
+      "fiyat": "11197.40",
+      "tarih": "2026-05-17"
+    },
+    {
+      "urun": "Saepe Modeli",
+      "sehir": "Tevsville",
+      "stok": "71",
+      "fiyat": "2977.20",
+      "tarih": "2026-07-27"
+    },
+    {
+      "urun": "Molestiae Paketi",
+      "sehir": "Akarshire",
+      "stok": "93",
+      "fiyat": "13707.33",
+      "tarih": "2026-04-20"
+    }
+  ]
+}

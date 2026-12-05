@@ -1,0 +1,17 @@
+Fatura listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+fatura_no: 1273585730652407 | firma: Yaman Tic. | dahili_hat: 8168 | vade: 2026-10-12 | tarih_kodu: 20260605
+fatura_no: 8487392855749824 | firma: CarrefourSA | dahili_hat: 9702 | vade: 2026-01-30 | tarih_kodu: 20260727
+fatura_no: 2744857086209594 | firma: Anadolu Efes Biracılık | dahili_hat: 6254 | vade: 2026-04-10 | tarih_kodu: 20261130
+fatura_no: 1863878294565116 | firma: İGDAŞ İstanbul Gaz Dağıtım | dahili_hat: 2092 | vade: 2026-02-05 | tarih_kodu: 20260505
+fatura_no: 0220317310967895 | firma: Kastamonu Entegre | dahili_hat: 1804 | vade: 2026-10-27 | tarih_kodu: 20260330
+fatura_no: 5391037170586500 | firma: Limak Yatırım | dahili_hat: 9667 | vade: 2026-06-19 | tarih_kodu: 20261021
+fatura_no: 0141381138633836 | firma: Aksa Enerji Üretim | dahili_hat: 7802 | vade: 2026-06-12 | tarih_kodu: 20260905
+fatura_no: 1957612286852893 | firma: Otokoç | dahili_hat: 6772 | vade: 2026-06-06 | tarih_kodu: 20261016
+fatura_no: 5855665939836848 | firma: Arsoy Tic. | dahili_hat: 8412 | vade: 2026-08-22 | tarih_kodu: 20260115
+fatura_no: 7600490824043353 | firma: Zengin Hançer A.Ş. | dahili_hat: 5521 | vade: 2026-07-23 | tarih_kodu: 20260606

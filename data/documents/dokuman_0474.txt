@@ -1,0 +1,7 @@
+Müşteri kartı
+
+Raporun güncel hali ekip klasörüne eklendi.
+Eğitim programı için katılımcı listesi netleşti.
+
+ad_soyad: Birgül Aslan | eposta: birgul.aslan@kurum.org.tr | telefon: 05152138806 | kart_no: 5273-8385-5451-4606 | siniflandirma: CONFIDENTIAL
+ad_soyad: Nesfe Sakarya | eposta: nesfe.sakarya@ornekmail.com | telefon: 0543-431-12-10 | kart_no: 5545 5537 0627 2811 | siniflandirma: CONFIDENTIAL

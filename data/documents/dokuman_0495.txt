@@ -1,0 +1,9 @@
+Müşteri kartı
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+ad_soyad: Ünübol Çorlu | eposta: unubol.corlu@kurum.org.tr | telefon: 0520-371-19-02 | kart_no: 5375149753411579 | siniflandirma: CONFIDENTIAL
+ad_soyad: Sözer Bilge | eposta: sozer.bilge@posta.com.tr | telefon: 0509 702 07 04 | kart_no: 5440-6565-8234-4533 | siniflandirma: CONFIDENTIAL
+ad_soyad: Özpetek Dumanlı | eposta: ozpetek.dumanli@sirket.com.tr | telefon: +90 556 474 31 43 | kart_no: 5126-6000-4709-1108 | siniflandirma: CONFIDENTIAL
+ad_soyad: Şahat Fırat | eposta: sahat.firat40@sirket.com.tr | telefon: 05311807688 | kart_no: 5499 6511 8158 3748 | siniflandirma: CONFIDENTIAL

@@ -1,0 +1,23 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Nezengül Zinnure Aksu",
+      "telefon": "0522 720 39 24",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Dr. Abiye Huban Hançer",
+      "telefon": "+90 503 564 43 98",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

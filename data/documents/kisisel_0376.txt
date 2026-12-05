@@ -1,8 +1,0 @@
-Müşteri iletişim listesi
-
-Bir sonraki değerlendirme ay sonunda yapılacak.
-
-ad_soyad: Mestur Mansız | sehir: South Ümrayview | eposta: mestur.mansiz@kurum.org.tr | telefon: 0 (552) 888 53 43
-ad_soyad: Dilder Türk | sehir: North Mahigülview | eposta: dilder.turk43@sirket.com.tr | telefon: +90 500 811 86 54
-ad_soyad: Aybet Yıldırım | sehir: Mançotown | telefon: 05142859757
-ad_soyad: Arıkol Ülker | sehir: Aslanberg | telefon: 0 (557) 418 51 17

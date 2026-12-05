@@ -1,0 +1,37 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "3530688568467678",
+      "firma": "Borusan Otomotiv",
+      "dahili_hat": "1302",
+      "vade": "2026-01-23",
+      "tarih_kodu": "20260529"
+    },
+    {
+      "fatura_no": "9645837449597524",
+      "firma": "Yücel Boru ve Profil",
+      "dahili_hat": "4785",
+      "vade": "2026-10-01",
+      "tarih_kodu": "20260422"
+    },
+    {
+      "fatura_no": "5317555928974877",
+      "firma": "Yüksel Ltd.",
+      "dahili_hat": "2425",
+      "vade": "2026-03-29",
+      "tarih_kodu": "20260217"
+    },
+    {
+      "fatura_no": "1486267511997647",
+      "firma": "Şok Marketler",
+      "dahili_hat": "4670",
+      "vade": "2026-09-12",
+      "tarih_kodu": "20261002"
+    }
+  ]
+}

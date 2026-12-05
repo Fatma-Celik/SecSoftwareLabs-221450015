@@ -1,0 +1,93 @@
+{
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "siparis_no": "6848666188924149",
+      "kargo_takip": "832856914630",
+      "tutar": "8061.11",
+      "tarih": "2026-03-11"
+    },
+    {
+      "siparis_no": "6179904210202754",
+      "kargo_takip": "842524105648",
+      "tutar": "2142.33",
+      "tarih": "2026-10-10"
+    },
+    {
+      "siparis_no": "9177850792524199",
+      "kargo_takip": "380003075622",
+      "tutar": "1208.70",
+      "tarih": "2026-02-09"
+    },
+    {
+      "siparis_no": "6353654195180230",
+      "kargo_takip": "061744518705",
+      "tutar": "6625.37",
+      "tarih": "2026-01-15"
+    },
+    {
+      "siparis_no": "9493759738320605",
+      "kargo_takip": "850506413836",
+      "tutar": "16172.07",
+      "tarih": "2026-08-17"
+    },
+    {
+      "siparis_no": "2410386571918262",
+      "kargo_takip": "990623445655",
+      "tutar": "14885.34",
+      "tarih": "2026-11-05"
+    },
+    {
+      "siparis_no": "3132912127756184",
+      "kargo_takip": "374741124903",
+      "tutar": "10791.18",
+      "tarih": "2025-12-14"
+    },
+    {
+      "siparis_no": "1356804420678836",
+      "kargo_takip": "712100323651",
+      "tutar": "19131.75",
+      "tarih": "2026-01-24"
+    },
+    {
+      "siparis_no": "4101372151070299",
+      "kargo_takip": "670662532447",
+      "tutar": "4920.04",
+      "tarih": "2025-12-09"
+    },
+    {
+      "siparis_no": "9993476870146269",
+      "kargo_takip": "838065787598",
+      "tutar": "10588.49",
+      "tarih": "2026-04-22"
+    },
+    {
+      "siparis_no": "4205930407859326",
+      "kargo_takip": "334803965223",
+      "tutar": "19465.40",
+      "tarih": "2026-10-06"
+    },
+    {
+      "siparis_no": "5905992937842701",
+      "kargo_takip": "039308705932",
+      "tutar": "11215.91",
+      "tarih": "2026-10-06"
+    },
+    {
+      "siparis_no": "2500292185156916",
+      "kargo_takip": "452267528953",
+      "tutar": "21858.75",
+      "tarih": "2026-03-06"
+    },
+    {
+      "siparis_no": "2644220969029590",
+      "kargo_takip": "917251355215",
+      "tutar": "14685.01",
+      "tarih": "2026-07-20"
+    }
+  ]
+}

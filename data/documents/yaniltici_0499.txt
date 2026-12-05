@@ -1,7 +1,0 @@
-Sipariş takip listesi
-
-Stok durumu her hafta güncellenmektedir.
-Toplantıda haftalık hedefler gözden geçirildi.
-
-siparis_no: 9567333297323962 | kargo_takip: 402825326769 | dahili_hat: 4061 | aciklama: Reviewed internally by Petrol Ofisi | tarih: 2026-08-29
-siparis_no: 2773923852023205 | kargo_takip: 401693328442 | dahili_hat: 4480 | aciklama: Reviewed internally by Aksa Enerji Üretim | tarih: 2026-07-29

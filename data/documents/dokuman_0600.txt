@@ -1,0 +1,10 @@
+Sipariş takip listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+siparis_no: 9963066700599461 | kargo_takip: 693233700715 | tutar: 17184.01 | tarih: 2026-07-26
+siparis_no: 0971408633234304 | kargo_takip: 587448883923 | tutar: 15389.42 | tarih: 2026-10-13
+siparis_no: 9097228582585459 | kargo_takip: 139196034823 | tutar: 14086.63 | tarih: 2026-10-11
+siparis_no: 8838736932380045 | kargo_takip: 647584664867 | tutar: 23371.34 | tarih: 2026-11-21
+siparis_no: 1637120631755298 | kargo_takip: 760145840811 | tutar: 24602.99 | tarih: 2026-05-27

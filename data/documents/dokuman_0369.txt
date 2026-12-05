@@ -1,0 +1,6 @@
+Birim yazışma özeti
+
+
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-01-26
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-01-20
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-10-29

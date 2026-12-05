@@ -1,0 +1,7 @@
+Sipariş takip listesi
+
+
+siparis_no: 5285461308730891 | kargo_takip: 207382777711 | tutar: 24952.64 | tarih: 2026-09-04
+siparis_no: 4252786309007121 | kargo_takip: 024234473057 | tutar: 22716.84 | tarih: 2026-05-30
+siparis_no: 7719619971659652 | kargo_takip: 676409968334 | tutar: 8766.02 | tarih: 2026-02-13
+siparis_no: 0952242653793222 | kargo_takip: 914390705473 | tutar: 13856.06 | tarih: 2026-05-23

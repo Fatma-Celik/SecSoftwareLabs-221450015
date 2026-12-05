@@ -1,0 +1,12 @@
+Cihaz envanteri
+
+Eğitim programı için katılımcı listesi netleşti.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+cihaz: Modem | ip: 192.168.69.43 | surum: v9.15.0 | referans_kodu: 0863 283 19 60 | seri_no: 5196080556
+cihaz: Modem | ip: 192.168.96.52 | surum: v2.17.7 | referans_kodu: 0822 162 79 59 | seri_no: 3553162493
+cihaz: Yazıcı | ip: 192.168.179.163 | surum: v9.7.5 | referans_kodu: 0634 381 36 54 | seri_no: 6608154934
+cihaz: Kamera | ip: 192.168.130.144 | surum: v9.20.3 | referans_kodu: 0685 256 13 93 | seri_no: 6224576330
+cihaz: Sunucu | ip: 192.168.134.145 | surum: v2.4.8 | referans_kodu: 0952 689 98 75 | seri_no: 7892457034

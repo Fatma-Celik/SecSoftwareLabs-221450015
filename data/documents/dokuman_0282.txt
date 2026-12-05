@@ -1,0 +1,14 @@
+Telefon rehberi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+ad_soyad: Uygun Mucahit Ergül Bilgin | sehir: Onurcanborough | telefon: +90 548 369 08 24
+ad_soyad: Akalan Tayaydın Çorlu | sehir: New Sevgenborough | telefon: 0 (517) 337 11 16
+ad_soyad: Yamin Baydu Çorlu Akdeniz | sehir: South Sevgen | telefon: 0522 307 44 51
+ad_soyad: Dr. Vaysal Akçay | sehir: Soyselçukmouth | telefon: +90 538 181 59 01
+ad_soyad: Tezol Ertaş | sehir: Şinasimouth | telefon: 0511 180 77 20
+ad_soyad: Feyha Öcalan | sehir: West Bayzettinfurt | telefon: +90 531 324 96 54
+ad_soyad: Müsemma Yorulmaz Eraslan | sehir: Hüryaşarmouth | telefon: 05452355963

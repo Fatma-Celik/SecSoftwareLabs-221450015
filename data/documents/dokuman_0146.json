@@ -1,0 +1,47 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Öğr. Geray Aslanhan Gülen",
+      "sehir": "New Macidehaven",
+      "not": "",
+      "tarih": "2026-10-10"
+    },
+    {
+      "katilimci": "Baykan Akça",
+      "sehir": "Akçayburgh",
+      "not": "",
+      "tarih": "2026-02-24"
+    },
+    {
+      "katilimci": "Başay Türk",
+      "sehir": "Çorluchester",
+      "not": "Ulaşım için 0 (503) 967 93 42 aranacak",
+      "tarih": "2026-02-20"
+    },
+    {
+      "katilimci": "İyiyürek Tevetoğlu",
+      "sehir": "Tezolland",
+      "not": "",
+      "tarih": "2026-01-06"
+    },
+    {
+      "katilimci": "Çisem Gülen Durmuş",
+      "sehir": "Savnihaven",
+      "not": "",
+      "tarih": "2026-05-30"
+    },
+    {
+      "katilimci": "Özel Sezer",
+      "sehir": "Demirchester",
+      "not": "Ulaşım için +90 513 652 06 85 aranacak",
+      "tarih": "2026-01-31"
+    }
+  ]
+}

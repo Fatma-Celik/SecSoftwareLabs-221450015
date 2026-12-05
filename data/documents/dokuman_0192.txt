@@ -1,0 +1,9 @@
+Cihaz envanteri
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
+Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+cihaz: Modem | ip: 192.168.133.173 | surum: v6.13.6 | referans_kodu: 0964 508 33 06 | seri_no: 6447381055
+cihaz: Sunucu | ip: 192.168.173.163 | surum: v1.9.7 | referans_kodu: 0938 686 21 68 | seri_no: 3685585090

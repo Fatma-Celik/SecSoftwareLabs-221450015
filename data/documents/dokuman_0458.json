@@ -1,0 +1,33 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Lake Gelengülberg",
+      "kontenjan": "246",
+      "tarih": "2026-08-16"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "East Çelikkan",
+      "kontenjan": "255",
+      "tarih": "2026-07-12"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Babastad",
+      "kontenjan": "230",
+      "tarih": "2026-09-04"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Lake Nevise",
+      "kontenjan": "140",
+      "tarih": "2026-05-15"
+    }
+  ]
+}

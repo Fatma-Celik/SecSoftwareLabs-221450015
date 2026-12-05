@@ -1,0 +1,18 @@
+İade işlemleri
+
+Eğitim programı için katılımcı listesi netleşti.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Voluptas | tutar: 4691.20 | tarih: 2026-10-22
+urun: Qui | tutar: 23383.65 | tarih: 2026-10-28
+urun: Quibusdam | tutar: 6047.79 | aciklama: İade 4194 4258 9222 5605 numaralı karta yapıldı | tarih: 2026-09-06
+urun: Quod | tutar: 11110.27 | tarih: 2026-09-02
+urun: Cum | tutar: 12226.83 | tarih: 2026-05-15
+urun: Officia | tutar: 1665.49 | tarih: 2026-11-24
+urun: Autem | tutar: 7987.81 | tarih: 2026-01-18
+urun: Delectus | tutar: 23710.61 | tarih: 2026-11-27
+urun: Ad | tutar: 8066.08 | tarih: 2026-06-08
+urun: Laudantium | tutar: 21275.14 | tarih: 2026-04-04
+urun: Voluptas | tutar: 17468.07 | tarih: 2026-04-23

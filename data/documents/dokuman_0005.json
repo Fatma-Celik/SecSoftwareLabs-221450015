@@ -1,0 +1,34 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Satın alma",
+      "katilimci": "Beyhatun Harbinaz Bilge",
+      "karar": "Onaylandı",
+      "tarih": "2026-01-12"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Laika Ertaş Şener",
+      "karar": "Onaylandı",
+      "tarih": "2026-10-23"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Feyzin Niğmet Ergül Bilir",
+      "karar": "Ertelendi",
+      "tarih": "2026-08-21"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Benek Tevetoğlu",
+      "karar": "Ertelendi",
+      "tarih": "2026-08-07"
+    }
+  ]
+}

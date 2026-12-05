@@ -1,0 +1,14 @@
+Toplantı notları
+
+Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+konu: Pazarlama | katilimci: Okt. Topuz Temizkal Çorlu | karar: İncelenecek | tarih: 2026-04-14
+konu: Satın alma | katilimci: Prof. Canan Yazgül Eraslan Yıldırım | karar: Onaylandı | tarih: 2026-11-10
+konu: Bütçe | katilimci: Sağcan Altoğan Tarhan | karar: İncelenecek | tarih: 2026-04-27
+konu: İşe alım | katilimci: Büget Abdulbekir Fırat Yılmaz | karar: İncelenecek | tarih: 2025-12-05
+konu: İşe alım | katilimci: Nurveren Hançer | karar: Ertelendi | tarih: 2025-12-14
+konu: Eğitim | katilimci: Belgizar Goncafer Akar Şener | karar: Ertelendi | tarih: 2026-08-02
+konu: Pazarlama | katilimci: Uz. Zebirce Bilir Ergül | karar: Ertelendi | tarih: 2026-01-10

@@ -1,0 +1,92 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "5582430176464488",
+      "firma": "Tosçelik Profil ve Saç",
+      "dahili_hat": "9277",
+      "vade": "2026-08-03",
+      "tarih_kodu": "20260406"
+    },
+    {
+      "fatura_no": "0315388824527902",
+      "firma": "TUSAŞ-Türk Havacılık ve Uzay",
+      "dahili_hat": "1615",
+      "vade": "2026-05-10",
+      "tarih_kodu": "20260501"
+    },
+    {
+      "fatura_no": "4043333538495169",
+      "firma": "Duran Bilir Ltd.",
+      "dahili_hat": "3316",
+      "vade": "2026-06-06",
+      "tarih_kodu": "20260127"
+    },
+    {
+      "fatura_no": "1119787180933915",
+      "firma": "Durmuş San.",
+      "dahili_hat": "9070",
+      "vade": "2026-10-27",
+      "tarih_kodu": "20261128"
+    },
+    {
+      "fatura_no": "3265306011987564",
+      "firma": "Karadeniz Seven Ltd.",
+      "dahili_hat": "8564",
+      "vade": "2026-03-26",
+      "tarih_kodu": "20261107"
+    },
+    {
+      "fatura_no": "8688002300915615",
+      "firma": "Doğuş Otomotiv",
+      "dahili_hat": "3095",
+      "vade": "2026-01-25",
+      "tarih_kodu": "20251208"
+    },
+    {
+      "fatura_no": "9803657744916090",
+      "firma": "Şensoy A.Ş.",
+      "dahili_hat": "7418",
+      "vade": "2026-01-28",
+      "tarih_kodu": "20260910"
+    },
+    {
+      "fatura_no": "5952014911894189",
+      "firma": "Ülker Şafak Ltd.",
+      "dahili_hat": "4700",
+      "vade": "2026-01-05",
+      "tarih_kodu": "20260126"
+    },
+    {
+      "fatura_no": "3687509263223995",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "3422",
+      "vade": "2026-11-03",
+      "tarih_kodu": "20260530"
+    },
+    {
+      "fatura_no": "1374556114042884",
+      "firma": "Eren Enerji",
+      "dahili_hat": "1702",
+      "vade": "2026-11-30",
+      "tarih_kodu": "20260518"
+    },
+    {
+      "fatura_no": "5053766608112605",
+      "firma": "Şişecam",
+      "dahili_hat": "4161",
+      "vade": "2026-05-29",
+      "tarih_kodu": "20260619"
+    },
+    {
+      "fatura_no": "0835669106271534",
+      "firma": "Durmuş Alemdar San.",
+      "dahili_hat": "3875",
+      "vade": "2026-05-02",
+      "tarih_kodu": "20260420"
+    }
+  ]
+}

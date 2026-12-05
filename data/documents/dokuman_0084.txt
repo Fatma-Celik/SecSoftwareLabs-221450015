@@ -1,0 +1,19 @@
+Seven Tic. ürün listesi
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+urun: Assumenda Seti | sehir: New Kıvılcım | stok: 156 | fiyat: 17232.05 | tarih: 2026-07-09
+urun: Itaque Paketi | sehir: Fıratfurt | stok: 276 | fiyat: 18561.19 | tarih: 2026-04-04
+urun: Doloribus Paketi | sehir: Çamurcuoğluside | stok: 257 | fiyat: 22914.28 | tarih: 2026-04-15
+urun: Quisquam Seti | sehir: Teknazview | stok: 25 | fiyat: 22123.93 | tarih: 2026-07-28
+urun: Perspiciatis Paketi | sehir: East Sağıt | stok: 497 | fiyat: 14651.96 | tarih: 2026-07-08
+urun: In Modeli | sehir: West Seyfullah | stok: 294 | fiyat: 16588.11 | tarih: 2026-09-03
+urun: Eos Seti | sehir: Hayrioğlufort | stok: 221 | fiyat: 9545.50 | tarih: 2026-04-18
+urun: Ratione Seti | sehir: Sevindikville | stok: 67 | fiyat: 11065.10 | tarih: 2026-07-14
+urun: Veritatis Paketi | sehir: Akçayfurt | stok: 292 | fiyat: 24472.06 | tarih: 2026-10-17
+urun: Laborum Modeli | sehir: West Atgun | stok: 204 | fiyat: 8653.10 | tarih: 2026-03-25
+urun: Beatae Paketi | sehir: Arıpınarview | stok: 256 | fiyat: 14287.99 | tarih: 2026-09-20
+urun: Perferendis Modeli | sehir: East Güverçin | stok: 66 | fiyat: 4469.61 | tarih: 2026-03-19
+urun: Ratione Modeli | sehir: Evcimenville | stok: 101 | fiyat: 16036.50 | tarih: 2026-07-31
+urun: Repudiandae Modeli | sehir: East Azettin | stok: 292 | fiyat: 6475.71 | tarih: 2026-08-21
+urun: Quia Modeli | sehir: Lake Nafii | stok: 376 | fiyat: 17228.31 | tarih: 2025-12-24

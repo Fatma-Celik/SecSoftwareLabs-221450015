@@ -1,0 +1,23 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "1647286174685904",
+      "firma": "Unilever",
+      "dahili_hat": "7347",
+      "vade": "2026-05-28",
+      "tarih_kodu": "20260225"
+    },
+    {
+      "fatura_no": "2976116628660341",
+      "firma": "Mansız Eraslan Şti.",
+      "dahili_hat": "3088",
+      "vade": "2026-05-23",
+      "tarih_kodu": "20260118"
+    }
+  ]
+}

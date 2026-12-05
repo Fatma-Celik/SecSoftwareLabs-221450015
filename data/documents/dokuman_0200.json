@@ -1,0 +1,45 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Uluğbey Sezgin",
+      "eposta": "ulugbey.sezgin50@kurum.org.tr",
+      "telefon": "05249586640",
+      "kart_no": "4932426877418659",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Hezniye Mansız",
+      "eposta": "hezniye.mansiz47@kurum.org.tr",
+      "telefon": "05558455427",
+      "kart_no": "5436 5203 7583 0940",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Zelha Tarhan",
+      "eposta": "zelha.tarhan48@sirket.com.tr",
+      "telefon": "0 (540) 721 34 04",
+      "kart_no": "5576 0440 9079 7722",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Çolpan Yorulmaz",
+      "eposta": "colpan.yorulmaz@ornekmail.com",
+      "telefon": "+90 505 129 78 91",
+      "kart_no": "5522-1610-7051-8434",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Gündüzalp Kısakürek",
+      "eposta": "gunduzalp.kisakurek@ornekmail.com",
+      "telefon": "0 (525) 826 21 75",
+      "kart_no": "5406 6013 8241 2702",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

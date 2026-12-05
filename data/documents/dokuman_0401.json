@@ -1,0 +1,53 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Eğitim",
+      "katilimci": "Ülküm Aksu İhsanoğlu",
+      "karar": "İncelenecek",
+      "tarih": "2026-10-27"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Hürüyet Zümre Çorlu Yaman",
+      "karar": "Onaylandı",
+      "tarih": "2026-09-21"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Galip Dumanlı",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-23"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Hanbiken İlkbahar Türk Ertaş",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-20"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Saire Dumanlı",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-03"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Öğr. Nilcan Tercan Hayrioğlu",
+      "karar": "Ertelendi",
+      "tarih": "2026-03-20"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Aral Akçay Dumanlı",
+      "karar": "Onaylandı",
+      "tarih": "2026-03-04"
+    }
+  ]
+}

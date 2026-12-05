@@ -1,0 +1,17 @@
+{
+  "baslik": "Bilir San. iç yazışma",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe planı",
+      "sorumlu": "Bekbay Zengin",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-03-01"
+    }
+  ]
+}
