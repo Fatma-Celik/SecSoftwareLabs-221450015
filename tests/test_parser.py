@@ -18,11 +18,10 @@ from src.parser import (
     parse_file,
 )
 from src.rules import scan_document
+from src.scoring import assess_document
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
-
-# ------------------- doğru dosyalar
 
 def test_txt_okunur(tmp_path):
     path = tmp_path / "not.txt"
@@ -79,8 +78,6 @@ def test_json_liste_kok():
     assert doc.text.splitlines() == ["[0]: a", "[1]: 5"]
 
 
-# ------------- bozuk dosyalar
-
 @pytest.mark.parametrize(
     "filename, data, error, code",
     [
@@ -107,7 +104,7 @@ def test_bozuk_dosyalar(filename, data, error, code):
         parse_bytes(filename, data)
     assert info.value.code == code
     assert info.value.filename == filename
-    assert info.value.reason  # kullanıcıya gösterilecek bir açıklama var
+    assert info.value.reason
 
 
 def test_tum_hatalar_parseerror():
@@ -126,8 +123,6 @@ def test_hata_mesaji_hassas_veri_icermez():
         parse_bytes("a.json", b'{"kart": "4111111111111111"')
     assert "4111111111111111" not in str(info.value)
 
-
-# -------------- klasör okuma
 
 def test_klasor_bozuk_dosyada_durmaz(tmp_path):
     (tmp_path / "iyi.txt").write_text("merhaba", encoding="utf-8")
@@ -153,23 +148,25 @@ def test_bozuk_ornek_dosyalarin_hepsi_reddedilir(tmp_path):
     assert codes["json_icerikli.csv"] == "CONTENT_MISMATCH"
 
 
-# ------- uçtan uca normal doküman
-
 @pytest.mark.parametrize("filename, data", [
     ("toplanti.txt", "Toplantı notları\n\nkonu: Bütçe | karar: Onaylandı | tarih: 2026-03-14\n"),
     ("stok.csv", "urun,stok,fiyat,tarih\nKalem Seti,120,45.50,2026-05-01\n"),
     ("etkinlik.json", '{"baslik": "Etkinlik", "kayitlar": [{"sehir": "Ankara", "kontenjan": 40}]}'),
 ])
 def test_normal_dokuman_uctan_uca(tmp_path, filename, data):
-    """Hassas veri içermeyen doküman okunur, kurallardan bulgusuz geçer."""
+    """Hassas veri içermeyen doküman: okunur -> bulgu yok -> skor 0, LOW, ALLOW."""
     path = tmp_path / filename
     path.write_text(data, encoding="utf-8")
     doc = parse_file(path)
     assert doc.text
     assert scan_document(doc) == []
 
+    result = assess_document(doc)
+    assert result.findings == []
+    assert result.risk_score == 0
+    assert result.risk_level == "LOW"
+    assert result.decision == "ALLOW"
 
-# ------ üretilen veriyle uyum
 
 @pytest.mark.skipif(
     not (DATA_DIR / "labels.csv").exists(),
