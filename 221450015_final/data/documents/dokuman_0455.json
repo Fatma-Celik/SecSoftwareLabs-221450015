@@ -1,0 +1,79 @@
+{
+  "baslik": "Destek talepleri",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2025-12-31"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-05"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "Geri dönüş için sennur.aslan@ornekmail.com adresine yazılacak",
+      "tarih": "2026-08-06"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-31"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-11"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-02-16"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-09-07"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-04-27"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-07-10"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-16"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-12"
+    }
+  ]
+}

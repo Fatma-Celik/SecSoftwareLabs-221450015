@@ -1,0 +1,87 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "0310287950830447",
+      "firma": "Sezer A.Ş.",
+      "dahili_hat": "6789",
+      "vade": "2026-04-21",
+      "tarih_kodu": "20261129"
+    },
+    {
+      "fatura_no": "8093511871813351",
+      "firma": "Oyak Renault",
+      "dahili_hat": "7815",
+      "vade": "2026-03-26",
+      "tarih_kodu": "20261005"
+    },
+    {
+      "fatura_no": "1642059556574904",
+      "firma": "Otokoç",
+      "dahili_hat": "7034",
+      "vade": "2026-07-27",
+      "tarih_kodu": "20260106"
+    },
+    {
+      "fatura_no": "0429019358895369",
+      "firma": "İnönü İhsanoğlu San.",
+      "dahili_hat": "3458",
+      "vade": "2026-05-01",
+      "tarih_kodu": "20260506"
+    },
+    {
+      "fatura_no": "6113989868180971",
+      "firma": "Opet Petrolcülük",
+      "dahili_hat": "9525",
+      "vade": "2026-06-06",
+      "tarih_kodu": "20260202"
+    },
+    {
+      "fatura_no": "7543943535375131",
+      "firma": "Enka İnşaat",
+      "dahili_hat": "7716",
+      "vade": "2026-01-25",
+      "tarih_kodu": "20260920"
+    },
+    {
+      "fatura_no": "5158815793763920",
+      "firma": "Çetin Sezgin Şti.",
+      "dahili_hat": "5013",
+      "vade": "2026-03-28",
+      "tarih_kodu": "20260807"
+    },
+    {
+      "fatura_no": "6929445511668295",
+      "firma": "Hançer Tic.",
+      "dahili_hat": "4245",
+      "vade": "2025-12-08",
+      "tarih_kodu": "20260706"
+    },
+    {
+      "fatura_no": "2702164871206028",
+      "firma": "LC Waikiki Mağazacılık",
+      "dahili_hat": "3168",
+      "vade": "2026-01-20",
+      "tarih_kodu": "20251220"
+    },
+    {
+      "fatura_no": "8866526834155998",
+      "firma": "Durdu Şti.",
+      "dahili_hat": "1741",
+      "vade": "2026-05-06",
+      "tarih_kodu": "20260630"
+    },
+    {
+      "fatura_no": "1576764722981205",
+      "firma": "Toyota Otomotiv",
+      "dahili_hat": "8430",
+      "vade": "2026-04-01",
+      "tarih_kodu": "20260223"
+    }
+  ]
+}

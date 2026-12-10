@@ -1,0 +1,5 @@
+Abonelik ödemeleri
+
+
+musteri: Sevindik Dumanlı | eposta: sevindik.dumanli@kurum.org.tr | kart_no: 5403 3119 0790 3069 | tutar: 7728.69
+musteri: Zeride Soylu | eposta: zeride.soylu8@posta.com.tr | kart_no: 5443 9599 5342 8365 | tutar: 9066.07

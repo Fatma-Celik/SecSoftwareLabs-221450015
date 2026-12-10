@@ -1,0 +1,22 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "musteri": "Vacibe Akdeniz",
+      "eposta": "vacibe.akdeniz@sirket.com.tr",
+      "kart_no": "5114 1052 7698 1981",
+      "tutar": "18448.07"
+    },
+    {
+      "musteri": "Büreyre Soylu",
+      "eposta": "bureyre.soylu@posta.com.tr",
+      "kart_no": "5304-5238-8856-2256",
+      "tutar": "14079.53"
+    }
+  ]
+}

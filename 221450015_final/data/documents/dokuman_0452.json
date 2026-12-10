@@ -1,0 +1,41 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "9821478233720947",
+      "firma": "Güneş Ekspres Havacılık",
+      "dahili_hat": "2049",
+      "vade": "2026-01-27",
+      "tarih_kodu": "20260716"
+    },
+    {
+      "fatura_no": "6767063632863015",
+      "firma": "Sezer Hayrioğlu Şti.",
+      "dahili_hat": "3266",
+      "vade": "2026-11-22",
+      "tarih_kodu": "20260419"
+    },
+    {
+      "fatura_no": "2008484264833361",
+      "firma": "Aksa Enerji Üretim",
+      "dahili_hat": "7242",
+      "vade": "2026-06-20",
+      "tarih_kodu": "20260223"
+    },
+    {
+      "fatura_no": "0828967136054944",
+      "firma": "Turkcell",
+      "dahili_hat": "3180",
+      "vade": "2026-08-18",
+      "tarih_kodu": "20261018"
+    },
+    {
+      "fatura_no": "0856490132495195",
+      "firma": "Yüksel A.Ş.",
+      "dahili_hat": "7130",
+      "vade": "2026-02-15",
+      "tarih_kodu": "20260128"
+    }
+  ]
+}

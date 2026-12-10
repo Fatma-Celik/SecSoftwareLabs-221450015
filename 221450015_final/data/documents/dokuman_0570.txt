@@ -1,0 +1,12 @@
+Telefon rehberi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Eğitim programı için katılımcı listesi netleşti.
+
+ad_soyad: Bilkay Erdoğan | sehir: New İmrihanchester | telefon: 0 (555) 710 23 05
+ad_soyad: Acar Korutürk | sehir: North Şöhret | telefon: 0 (555) 677 52 56
+ad_soyad: Gülgüzel Karadeniz Tevetoğlu | sehir: Topuzchester | telefon: 0537 713 77 11
+ad_soyad: Gökay Aslan | sehir: Akarville | telefon: 05539045775
+ad_soyad: Ünsever Güçlü | sehir: Arslanchester | telefon: 0 (510) 825 39 97

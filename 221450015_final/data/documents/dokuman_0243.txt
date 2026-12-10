@@ -1,0 +1,8 @@
+Ödeme kayıtları
+
+Stok durumu her hafta güncellenmektedir.
+
+musteri: Beste Öcalan Yorulmaz | kart_no: 5333-7773-1268-8120 | tutar: 4210.65 | tarih: 2026-11-27
+musteri: Nazıdil Akgündüz | kart_no: 5117 8192 3653 4600 | tutar: 1456.41 | tarih: 2026-10-17
+musteri: Öğr. Duyguhan Halenur Korutürk | kart_no: 5303567932798623 | tutar: 19677.66 | tarih: 2026-08-14
+musteri: Temuçin Öcalan | kart_no: 5271 6906 1812 0546 | tutar: 9252.59 | tarih: 2026-08-06

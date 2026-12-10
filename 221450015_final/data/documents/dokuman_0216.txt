@@ -1,0 +1,9 @@
+Fatura listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+fatura_no: 3822311649133424 | firma: Kısakürek Şti. | dahili_hat: 6384 | vade: 2026-03-25 | tarih_kodu: 20260602
+fatura_no: 7988942565290606 | firma: LC Waikiki Mağazacılık | dahili_hat: 3984 | vade: 2026-11-06 | tarih_kodu: 20260207
+fatura_no: 0203265097753968 | firma: Limak Yatırım | dahili_hat: 4519 | vade: 2026-05-16 | tarih_kodu: 20260806
+fatura_no: 7948714855245787 | firma: BASF Türkiye | dahili_hat: 2581 | vade: 2026-05-10 | tarih_kodu: 20261029

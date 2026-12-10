@@ -1,0 +1,13 @@
+Sipariş takip listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+siparis_no: 9867874422758540 | kargo_takip: 596559428249 | tutar: 3938.10 | tarih: 2026-02-10
+siparis_no: 6502000245393130 | kargo_takip: 155130557083 | tutar: 20805.81 | tarih: 2026-02-04
+siparis_no: 6821444889669971 | kargo_takip: 736774620258 | tutar: 24257.90 | tarih: 2026-08-21
+siparis_no: 2543183281231230 | kargo_takip: 049106018364 | tutar: 16091.20 | tarih: 2026-11-27
+siparis_no: 3875082768172258 | kargo_takip: 754584726290 | tutar: 10713.18 | tarih: 2025-12-20
+siparis_no: 9187683160827178 | kargo_takip: 173373992052 | tutar: 5703.19 | tarih: 2025-12-24
+siparis_no: 9993621659143883 | kargo_takip: 325539835844 | tutar: 13742.15 | tarih: 2026-08-11

@@ -1,0 +1,7 @@
+Cihaz envanteri
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
+
+cihaz: Yazıcı | ip: 192.168.35.199 | surum: v7.16.6 | referans_kodu: 0865 274 22 47 | seri_no: 1576951818
+cihaz: Kamera | ip: 192.168.93.129 | surum: v2.14.9 | referans_kodu: 0733 305 07 95 | seri_no: 4260587490

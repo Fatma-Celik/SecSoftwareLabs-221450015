@@ -1,0 +1,16 @@
+Cihaz envanteri
+
+Ekip içi geri bildirimler olumlu yönde.
+
+cihaz: Yazıcı | ip: 192.168.251.44 | surum: v2.7.1 | referans_kodu: 0855 178 78 42 | seri_no: 5803280863
+cihaz: Yazıcı | ip: 192.168.22.155 | surum: v3.5.6 | referans_kodu: 0886 285 86 54 | seri_no: 8806371697
+cihaz: Modem | ip: 192.168.53.70 | surum: v8.11.4 | referans_kodu: 0610 982 19 99 | seri_no: 3816872014
+cihaz: Modem | ip: 192.168.75.100 | surum: v8.15.1 | referans_kodu: 0683 537 93 35 | seri_no: 1621343575
+cihaz: Modem | ip: 192.168.65.47 | surum: v7.11.5 | referans_kodu: 0964 592 88 52 | seri_no: 8029161450
+cihaz: Sunucu | ip: 192.168.125.99 | surum: v7.17.7 | referans_kodu: 0978 649 29 49 | seri_no: 9949069966
+cihaz: Kamera | ip: 192.168.112.180 | surum: v2.7.5 | referans_kodu: 0636 971 02 46 | seri_no: 7693167380
+cihaz: Sunucu | ip: 192.168.56.16 | surum: v6.11.2 | referans_kodu: 0868 247 70 53 | seri_no: 2041518442
+cihaz: Sunucu | ip: 192.168.28.192 | surum: v3.3.2 | referans_kodu: 0913 812 54 47 | seri_no: 9822220773
+cihaz: Yazıcı | ip: 192.168.37.123 | surum: v3.0.2 | referans_kodu: 0828 180 31 09 | seri_no: 9643525901
+cihaz: Kamera | ip: 192.168.76.196 | surum: v3.15.2 | referans_kodu: 0870 521 92 43 | seri_no: 5351701335
+cihaz: Yazıcı | ip: 192.168.79.16 | surum: v1.19.2 | referans_kodu: 0711 505 54 87 | seri_no: 6271277159

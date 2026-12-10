@@ -1,0 +1,51 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Banü Sezer",
+      "eposta": "banu.sezer@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Ünübol Bilge",
+      "eposta": "unubol.bilge@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Sevim Korutürk",
+      "eposta": "sevim.koruturk@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Nazlihan Gül",
+      "eposta": "nazlihan.gul3@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Doğannur Hançer",
+      "eposta": "dogannur.hancer@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Nurseda Alemdar",
+      "eposta": "nurseda.alemdar27@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Nurhayet Arsoy",
+      "eposta": "nurhayet.arsoy@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Yaşar Tarhan",
+      "eposta": "yasar.tarhan@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Yazgül Tarhan",
+      "eposta": "yazgul.tarhan@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Özger Sezgin",
+      "eposta": "ozger.sezgin@sirket.com.tr"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Personel kayıtları
+
+
+ad_soyad: Ayçan Sezgin İhsanoğlu | telefon: 0559-617-42-55 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Uz. Orçin Gök Gülen | telefon: 0 (510) 196 49 42 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Vefia Aksu | telefon: 05136277162 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Öğr. Cedide Egenur Zorlu | telefon: 05564555489 | departman: Finans | siniflandirma: INTERNAL
+ad_soyad: Telim Seydo Çetin Gülen | telefon: 0503-498-84-06 | departman: Finans | siniflandirma: INTERNAL
+ad_soyad: Çağlar Aksu | telefon: +90 519 123 11 12 | departman: BT | siniflandirma: INTERNAL

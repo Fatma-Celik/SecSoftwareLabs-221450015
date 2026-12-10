@@ -1,0 +1,11 @@
+Toplantı notları
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Eğitim programı için katılımcı listesi netleşti.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+konu: Eğitim | katilimci: Erginel Nezihi Demir | karar: İncelenecek | tarih: 2026-10-19
+konu: Eğitim | katilimci: Koçak Soylu | karar: Ertelendi | tarih: 2026-01-01
+konu: Pazarlama | katilimci: Binışık Bilgütay Sezgin | karar: Ertelendi | tarih: 2026-07-10
+konu: Bütçe | katilimci: Binay Huban Demir | karar: Onaylandı | tarih: 2026-07-08

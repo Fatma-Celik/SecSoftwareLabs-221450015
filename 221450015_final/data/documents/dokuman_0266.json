@@ -1,0 +1,62 @@
+{
+  "baslik": "Cihaz envanteri",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "cihaz": "Modem",
+      "ip": "192.168.82.123",
+      "surum": "v4.14.2",
+      "referans_kodu": "0640 760 62 49",
+      "seri_no": "5011397503"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.137.185",
+      "surum": "v6.16.4",
+      "referans_kodu": "0644 982 84 66",
+      "seri_no": "8728627585"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.10.17",
+      "surum": "v2.7.4",
+      "referans_kodu": "0841 875 85 71",
+      "seri_no": "4959218902"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.1.39",
+      "surum": "v1.10.8",
+      "referans_kodu": "0982 449 00 61",
+      "seri_no": "1830728880"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.156.185",
+      "surum": "v7.8.4",
+      "referans_kodu": "0790 511 85 77",
+      "seri_no": "2532820191"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.241.160",
+      "surum": "v4.7.5",
+      "referans_kodu": "0653 465 60 97",
+      "seri_no": "6727034720"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.220.246",
+      "surum": "v9.0.1",
+      "referans_kodu": "0682 240 29 52",
+      "seri_no": "4721810600"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.239.106",
+      "surum": "v9.2.1",
+      "referans_kodu": "0927 326 94 27",
+      "seri_no": "6233290778"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Zorluport",
+      "kontenjan": "17",
+      "tarih": "2026-08-11"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Risaletside",
+      "kontenjan": "189",
+      "tarih": "2026-03-10"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Satrettinside",
+      "kontenjan": "136",
+      "tarih": "2026-06-17"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Perenmouth",
+      "kontenjan": "224",
+      "tarih": "2026-01-16"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "South Abid",
+      "kontenjan": "163",
+      "tarih": "2026-04-06"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Soyluburgh",
+      "kontenjan": "262",
+      "tarih": "2026-02-11"
+    }
+  ]
+}

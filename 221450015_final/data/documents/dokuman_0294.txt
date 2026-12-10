@@ -1,0 +1,6 @@
+Sipariş takip listesi
+
+
+siparis_no: 1661220190725875 | kargo_takip: 393049366538 | tutar: 489.84 | tarih: 2026-08-23
+siparis_no: 2748124211408681 | kargo_takip: 509522946209 | tutar: 6395.89 | tarih: 2026-11-17
+siparis_no: 5561039952970131 | kargo_takip: 124365858564 | tutar: 4320.27 | tarih: 2026-04-09

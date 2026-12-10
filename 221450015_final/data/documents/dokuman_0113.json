@@ -1,0 +1,54 @@
+{
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "musteri": "Yurtseven Manço",
+      "eposta": "yurtseven.manco34@sirket.com.tr",
+      "kart_no": "5571-4627-3014-7196",
+      "tutar": "11904.74"
+    },
+    {
+      "musteri": "Firdevis Kısakürek",
+      "eposta": "firdevis.kisakurek@kurum.org.tr",
+      "kart_no": "5271-5890-4290-2570",
+      "tutar": "4489.45"
+    },
+    {
+      "musteri": "İşcan Tevetoğlu",
+      "eposta": "iscan.tevetoglu35@sirket.com.tr",
+      "kart_no": "5350 4481 8321 9282",
+      "tutar": "10411.87"
+    },
+    {
+      "musteri": "Evrimer Durdu",
+      "eposta": "evrimer.durdu@sirket.com.tr",
+      "kart_no": "5551 8952 0284 5769",
+      "tutar": "5392.13"
+    },
+    {
+      "musteri": "Çıvgın Şafak",
+      "eposta": "civgin.safak65@posta.com.tr",
+      "kart_no": "5189 8881 6711 2077",
+      "tutar": "10259.88"
+    },
+    {
+      "musteri": "Karabaş Soylu",
+      "eposta": "karabas.soylu57@sirket.com.tr",
+      "kart_no": "5140-1322-3423-2164",
+      "tutar": "3710.09"
+    },
+    {
+      "musteri": "Ruhide Duran",
+      "eposta": "ruhide.duran62@kurum.org.tr",
+      "kart_no": "4310890714014017",
+      "tutar": "19769.26"
+    },
+    {
+      "musteri": "Yurtseven Çamurcuoğlu",
+      "eposta": "yurtseven.camurcuoglu@posta.com.tr",
+      "kart_no": "5150-1249-5528-9389",
+      "tutar": "2289.12"
+    }
+  ]
+}

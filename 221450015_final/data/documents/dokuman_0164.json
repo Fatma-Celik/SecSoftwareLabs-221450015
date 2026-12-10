@@ -1,0 +1,23 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "İşe alım",
+      "katilimci": "Kızıltunç Mishat Kısakürek Demir",
+      "karar": "Onaylandı",
+      "tarih": "2026-07-04"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Soykan Sezer",
+      "karar": "Ertelendi",
+      "tarih": "2026-02-01"
+    }
+  ]
+}

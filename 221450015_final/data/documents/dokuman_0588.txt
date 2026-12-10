@@ -1,0 +1,17 @@
+Etkinlik katılım listesi
+
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
+
+katilimci: Yrd. Doç. Sevcan Soylu Akçay | sehir: Korutürkside | tarih: 2026-10-13
+katilimci: Akver Kanpulat Yıldırım Mansız | sehir: Lake Şöhret | tarih: 2026-02-10
+katilimci: Atasagun Seven | sehir: North Asuton | tarih: 2026-04-05
+katilimci: Samurtay Ezgütekin Akdeniz Akar | sehir: West Talibemouth | tarih: 2026-11-17
+katilimci: Yrd. Doç. Yetişal Akça | sehir: Gölitown | tarih: 2026-12-04
+katilimci: Rumeysa Karadeniz Ülker | sehir: North Kelâmihaven | tarih: 2026-01-30
+katilimci: Bilginur Akçay | sehir: Türkview | tarih: 2026-07-28
+katilimci: Uçbeyi Zorlu | sehir: Akçaytown | not: Ulaşım için +90 530 157 32 42 aranacak | tarih: 2026-04-03
+katilimci: Övün Ergül | sehir: West Beriyeshire | tarih: 2026-10-24
+katilimci: Selâtin İhsanoğlu | sehir: Çorluville | tarih: 2026-11-25
+katilimci: Cenan Gül | sehir: East Tenvirshire | tarih: 2026-08-04

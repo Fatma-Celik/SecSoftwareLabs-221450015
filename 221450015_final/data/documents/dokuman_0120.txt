@@ -1,0 +1,15 @@
+Proje durum raporu
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+gorev: Test | sorumlu: Bayan Akgüneş Naz Alemdar Demir | bitis: 2026-11-03
+gorev: Test | sorumlu: Doç. Emine. Susam Erdoğan | bitis: 2026-03-02
+gorev: Yayın | sorumlu: Bitül Gül Sezgin | bitis: 2026-01-12
+gorev: Test | sorumlu: Gözel Kamar Akgündüz Hançer | bitis: 2026-01-26
+gorev: Analiz | sorumlu: Emiş Şensoy Tarhan | bitis: 2026-01-28
+gorev: Geliştirme | sorumlu: Ruhsat Durdu | bitis: 2025-12-07
+gorev: Geliştirme | sorumlu: Öğr. Hudavent Gül | aciklama: Bu madde SECRET olarak işaretlendi | bitis: 2026-02-24
+gorev: Test | sorumlu: Kınel Mansız | bitis: 2026-08-27

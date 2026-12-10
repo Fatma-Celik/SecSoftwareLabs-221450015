@@ -1,0 +1,12 @@
+Bülten abone listesi
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Müfit Alemdar | eposta: mufit.alemdar@ornekmail.com
+ad_soyad: Demiryürek Gül | eposta: demiryurek.gul@posta.com.tr
+ad_soyad: Sakip Sezgin | eposta: sakip.sezgin@sirket.com.tr
+ad_soyad: Nebih Durmuş | eposta: nebih.durmus@kurum.org.tr
+ad_soyad: Akgüneş Akdeniz | eposta: akgunes.akdeniz@sirket.com.tr
+ad_soyad: Çinerk Akar | eposta: cinerk.akar@sirket.com.tr
+ad_soyad: Feyruz Sezgin | eposta: feyruz.sezgin@ornekmail.com
+ad_soyad: Geray Güçlü | eposta: geray.guclu@ornekmail.com

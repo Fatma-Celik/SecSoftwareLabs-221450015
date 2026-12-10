@@ -1,0 +1,72 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "1162411241272386",
+      "firma": "Sezer Akçay Şti.",
+      "dahili_hat": "5803",
+      "vade": "2026-07-22",
+      "tarih_kodu": "20260808"
+    },
+    {
+      "fatura_no": "6827567043103855",
+      "firma": "Sakarya Ltd.",
+      "dahili_hat": "6616",
+      "vade": "2026-08-16",
+      "tarih_kodu": "20260819"
+    },
+    {
+      "fatura_no": "5798877492424371",
+      "firma": "Aksu Şensoy Şti.",
+      "dahili_hat": "5720",
+      "vade": "2025-12-21",
+      "tarih_kodu": "20260710"
+    },
+    {
+      "fatura_no": "0254729284222238",
+      "firma": "Assan Alüminyum",
+      "dahili_hat": "1674",
+      "vade": "2026-08-12",
+      "tarih_kodu": "20260508"
+    },
+    {
+      "fatura_no": "5927452380552571",
+      "firma": "Çetin Şafak A.Ş.",
+      "dahili_hat": "3663",
+      "vade": "2025-12-08",
+      "tarih_kodu": "20260111"
+    },
+    {
+      "fatura_no": "8410672752088543",
+      "firma": "Bilgin Zorlu Şti.",
+      "dahili_hat": "5748",
+      "vade": "2026-07-08",
+      "tarih_kodu": "20260717"
+    },
+    {
+      "fatura_no": "9297517028140697",
+      "firma": "BASF Türkiye",
+      "dahili_hat": "8306",
+      "vade": "2026-02-27",
+      "tarih_kodu": "20260526"
+    },
+    {
+      "fatura_no": "5150939834301879",
+      "firma": "Gülen Ertaş Şti.",
+      "dahili_hat": "9385",
+      "vade": "2026-08-29",
+      "tarih_kodu": "20260616"
+    },
+    {
+      "fatura_no": "6375998056265655",
+      "firma": "Ergül A.Ş.",
+      "dahili_hat": "5663",
+      "vade": "2026-06-09",
+      "tarih_kodu": "20260113"
+    }
+  ]
+}

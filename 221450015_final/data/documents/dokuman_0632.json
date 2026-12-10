@@ -1,0 +1,48 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Cumque",
+      "tutar": "22367.72",
+      "aciklama": "İade 4682313799818103 numaralı karta yapıldı",
+      "tarih": "2026-06-24"
+    },
+    {
+      "urun": "Ipsa",
+      "tutar": "12595.19",
+      "aciklama": "",
+      "tarih": "2026-06-25"
+    },
+    {
+      "urun": "Corporis",
+      "tutar": "10232.20",
+      "aciklama": "",
+      "tarih": "2026-09-29"
+    },
+    {
+      "urun": "Sunt",
+      "tutar": "13432.44",
+      "aciklama": "",
+      "tarih": "2026-07-24"
+    },
+    {
+      "urun": "Optio",
+      "tutar": "15226.66",
+      "aciklama": "",
+      "tarih": "2026-03-04"
+    },
+    {
+      "urun": "Ut",
+      "tutar": "20253.96",
+      "aciklama": "",
+      "tarih": "2026-05-23"
+    }
+  ]
+}

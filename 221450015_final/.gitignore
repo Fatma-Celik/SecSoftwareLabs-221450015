@@ -1,0 +1,15 @@
+# Sanal ortam
+venv/
+
+# Python'un ara dosyaları
+__pycache__/
+*.pyc
+
+# Gizli bilgiler (webhook adresi vb.)
+.env
+
+# Programın ürettiği çıktılar
+output/*
+!output/.gitkeep
+data/quarantine/*
+!data/quarantine/.gitkeep

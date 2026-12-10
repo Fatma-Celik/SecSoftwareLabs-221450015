@@ -1,0 +1,25 @@
+Etkinlik katılım listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+katilimci: Öğr. Gülmisal Gülsiye Öcalan Kısakürek | sehir: North Hiçsönmezhaven | tarih: 2026-11-23
+katilimci: Buhari Çelem Bilir Demir | sehir: Korutürkstad | tarih: 2026-09-21
+katilimci: Ruhugül Akar | sehir: North Ferhan | tarih: 2026-04-22
+katilimci: Çev. Tüzenur Demir Akça | sehir: Yıldırımtown | tarih: 2026-04-30
+katilimci: Öğr. Cemiyle Neptün Arsoy | sehir: Bedrichester | tarih: 2026-10-29
+katilimci: Hamiyet Bilkay Şensoy | sehir: Akgündüzfort | tarih: 2025-12-10
+katilimci: Muvahhide Türk | sehir: Port Oldağ | tarih: 2026-02-10
+katilimci: Başok Fırat | sehir: East Zahfer | tarih: 2026-06-04
+katilimci: Altınkaya Sözer Sezgin | sehir: Port Seçgül | not: Ulaşım için 0508-960-30-34 aranacak | tarih: 2026-03-27
+katilimci: Ruhide Ferhan Seven Akçay | sehir: New Gökbudun | tarih: 2026-09-18
+katilimci: Okt. Balatekin Çetin | sehir: North Eriş | tarih: 2026-02-21
+katilimci: Rakide Nurda Çamurcuoğlu | sehir: Nüricemouth | tarih: 2025-12-15
+katilimci: Güçal Yıldırım | sehir: Türkberg | tarih: 2026-11-23
+katilimci: Bayan Zerafet Nurhayet İnönü | sehir: East Denizalp | tarih: 2025-12-09
+katilimci: Habibe Büreyre Seven Erdoğan | sehir: South Benicechester | tarih: 2026-11-01
+katilimci: Uz. Şefiye Abiye Hançer Güçlü | sehir: Akçayview | tarih: 2026-01-22
+katilimci: Zerafet Arsoy | sehir: South Elifnurshire | tarih: 2026-02-18
+katilimci: Durmuşali Zorlu | sehir: Port Ferat | tarih: 2026-03-01
+katilimci: Züfer Sakarya | sehir: Arslanville | tarih: 2026-03-11
+katilimci: Çev. Cezayir Yurttaş Ülker | sehir: Tutkunmouth | tarih: 2026-08-20

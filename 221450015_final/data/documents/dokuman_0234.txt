@@ -1,0 +1,7 @@
+Etkinlik takvimi
+
+Stok durumu her hafta güncellenmektedir.
+
+etkinlik: Panel | sehir: New Übeydullah | kontenjan: 202 | tarih: 2026-06-18
+etkinlik: Seminer | sehir: Sevicanburgh | kontenjan: 232 | tarih: 2026-06-29
+etkinlik: Panel | sehir: İhsanoğlustad | kontenjan: 212 | tarih: 2026-11-19

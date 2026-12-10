@@ -1,0 +1,31 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Asalet Akdeniz",
+      "eposta": "asalet.akdeniz28@posta.com.tr",
+      "telefon": "0524-435-15-00"
+    },
+    {
+      "ad_soyad": "Bilkay Bilgin",
+      "eposta": "bilkay.bilgin@posta.com.tr",
+      "telefon": "05166459029"
+    },
+    {
+      "ad_soyad": "Korugan Alemdar",
+      "eposta": "korugan.alemdar@sirket.com.tr",
+      "telefon": "0506-982-94-05"
+    },
+    {
+      "ad_soyad": "Banü Ergül",
+      "eposta": "banu.ergul10@sirket.com.tr",
+      "telefon": "0546-687-51-90"
+    },
+    {
+      "ad_soyad": "Tanhan Alemdar",
+      "eposta": "tanhan.alemdar52@ornekmail.com",
+      "telefon": "0 (522) 920 79 58"
+    }
+  ]
+}

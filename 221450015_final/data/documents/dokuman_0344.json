@@ -1,0 +1,41 @@
+{
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Yaşattin Akdeniz",
+      "sehir": "New Uluview",
+      "telefon": "0521 349 92 54"
+    },
+    {
+      "ad_soyad": "Semender Sezgin",
+      "sehir": "Şafakborough",
+      "telefon": "05408066741"
+    },
+    {
+      "ad_soyad": "Berrin Menişan Zorlu Sezgin",
+      "sehir": "Akiseside",
+      "telefon": "0 (508) 834 15 05"
+    },
+    {
+      "ad_soyad": "Gülnaziye Seven",
+      "sehir": "Eraslanhaven",
+      "telefon": "0520-238-38-27"
+    },
+    {
+      "ad_soyad": "Dr. Züheyla Gülay Akgündüz Yıldırım",
+      "sehir": "New Esna",
+      "telefon": "05161714389"
+    },
+    {
+      "ad_soyad": "Tuğrulhan Alemdar",
+      "sehir": "Aslanside",
+      "telefon": "+90 533 488 96 51"
+    }
+  ]
+}

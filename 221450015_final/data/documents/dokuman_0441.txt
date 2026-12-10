@@ -1,0 +1,9 @@
+Proje görev listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Eğitim programı için katılımcı listesi netleşti.
+
+gorev: Kurulum | sorumlu: Dr. Konguralp Abdülhadi Duran | durum: Açık | bitis: 2026-10-31
+gorev: Rapor hazırlama | sorumlu: Okt. Ezgin Mehrigül Karadeniz Bilgin | durum: Devam ediyor | bitis: 2026-06-16
+gorev: Tasarım | sorumlu: Uz. Şayan Lâle Manço Korutürk | durum: Devam ediyor | bitis: 2026-08-19

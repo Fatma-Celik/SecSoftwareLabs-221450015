@@ -1,0 +1,16 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Lâle Akdeniz",
+      "eposta": "lle.akdeniz@posta.com.tr",
+      "telefon": "05028114279",
+      "kart_no": "5419 3873 3703 4248",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

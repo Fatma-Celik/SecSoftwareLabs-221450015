@@ -1,0 +1,46 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2025-12-19"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-06"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-11-14"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-11-10"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-04-11"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-08-29"
+    }
+  ]
+}

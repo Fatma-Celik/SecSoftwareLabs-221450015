@@ -1,0 +1,25 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "8580018731439159",
+      "firma": "Assan Alüminyum",
+      "dahili_hat": "2063",
+      "vade": "2025-12-14",
+      "tarih_kodu": "20260831"
+    },
+    {
+      "fatura_no": "4367862107818711",
+      "firma": "Eti Gıda",
+      "dahili_hat": "7641",
+      "vade": "2026-01-30",
+      "tarih_kodu": "20260315"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Repudiandae",
+      "tutar": "4095.92",
+      "aciklama": "",
+      "tarih": "2026-06-24"
+    },
+    {
+      "urun": "Odio",
+      "tutar": "24287.74",
+      "aciklama": "",
+      "tarih": "2026-05-13"
+    },
+    {
+      "urun": "Doloremque",
+      "tutar": "22080.19",
+      "aciklama": "",
+      "tarih": "2026-02-13"
+    },
+    {
+      "urun": "Adipisci",
+      "tutar": "6794.56",
+      "aciklama": "",
+      "tarih": "2026-01-21"
+    },
+    {
+      "urun": "Ex",
+      "tutar": "4716.86",
+      "aciklama": "",
+      "tarih": "2026-08-18"
+    },
+    {
+      "urun": "Explicabo",
+      "tutar": "9076.97",
+      "aciklama": "",
+      "tarih": "2026-12-04"
+    },
+    {
+      "urun": "Voluptates",
+      "tutar": "20039.58",
+      "aciklama": "İade 5201-8481-9737-4182 numaralı karta yapıldı",
+      "tarih": "2026-09-21"
+    },
+    {
+      "urun": "Beatae",
+      "tutar": "5085.09",
+      "aciklama": "",
+      "tarih": "2026-02-23"
+    },
+    {
+      "urun": "Doloremque",
+      "tutar": "24765.92",
+      "aciklama": "",
+      "tarih": "2026-05-07"
+    },
+    {
+      "urun": "Corporis",
+      "tutar": "11236.34",
+      "aciklama": "",
+      "tarih": "2026-01-10"
+    },
+    {
+      "urun": "At",
+      "tutar": "1392.48",
+      "aciklama": "",
+      "tarih": "2026-12-02"
+    },
+    {
+      "urun": "Pariatur",
+      "tutar": "8420.14",
+      "aciklama": "",
+      "tarih": "2026-07-04"
+    },
+    {
+      "urun": "Asperiores",
+      "tutar": "20592.59",
+      "aciklama": "",
+      "tarih": "2025-12-14"
+    }
+  ]
+}

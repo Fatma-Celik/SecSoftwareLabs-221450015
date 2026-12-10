@@ -1,0 +1,27 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Baytalshire",
+      "kontenjan": "224",
+      "tarih": "2026-06-30"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Port Örik",
+      "kontenjan": "300",
+      "tarih": "2026-05-17"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Yurttaşberg",
+      "kontenjan": "162",
+      "tarih": "2026-06-23"
+    }
+  ]
+}

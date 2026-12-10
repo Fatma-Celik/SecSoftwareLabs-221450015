@@ -1,0 +1,53 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Gökçil Şafak",
+      "eposta": "gokcil.safak@posta.com.tr",
+      "telefon": "0 (507) 358 52 39"
+    },
+    {
+      "ad_soyad": "Semine Zengin",
+      "eposta": "semine.zengin@ornekmail.com",
+      "telefon": "0 (529) 713 52 00"
+    },
+    {
+      "ad_soyad": "Ortak Eraslan",
+      "eposta": "ortak.eraslan@kurum.org.tr",
+      "telefon": "0 (547) 420 83 30"
+    },
+    {
+      "ad_soyad": "Günebakan Şafak",
+      "eposta": "gunebakan.safak@kurum.org.tr",
+      "telefon": "0548 979 94 93"
+    },
+    {
+      "ad_soyad": "Kutgün Arsoy",
+      "eposta": "kutgun.arsoy@kurum.org.tr",
+      "telefon": "0551 484 16 96"
+    },
+    {
+      "ad_soyad": "Nilcan Aslan",
+      "eposta": "nilcan.aslan96@ornekmail.com",
+      "telefon": "0513-548-14-04"
+    },
+    {
+      "ad_soyad": "Tuğçe Gülen",
+      "eposta": "tugce.gulen@kurum.org.tr",
+      "telefon": "0 (518) 528 51 01"
+    },
+    {
+      "ad_soyad": "Köktaş Seven",
+      "eposta": "koktas.seven38@sirket.com.tr",
+      "telefon": "+90 545 729 47 72"
+    },
+    {
+      "ad_soyad": "Hoşkadem Çetin",
+      "eposta": "hoskadem.cetin67@posta.com.tr",
+      "telefon": "0545-631-77-32"
+    }
+  ]
+}

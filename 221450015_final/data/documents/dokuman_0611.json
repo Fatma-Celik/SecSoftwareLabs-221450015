@@ -1,0 +1,76 @@
+{
+  "baslik": "Pegasus Hava Taşımacılığı ürün listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "urun": "Saepe Seti",
+      "sehir": "Port Fahrullahberg",
+      "stok": "367",
+      "fiyat": "15501.98",
+      "tarih": "2026-06-24"
+    },
+    {
+      "urun": "Illo Modeli",
+      "sehir": "East Ziyaettinshire",
+      "stok": "357",
+      "fiyat": "23458.06",
+      "tarih": "2026-04-23"
+    },
+    {
+      "urun": "Illum Seti",
+      "sehir": "Ünalburgh",
+      "stok": "278",
+      "fiyat": "22755.74",
+      "tarih": "2026-07-12"
+    },
+    {
+      "urun": "Tempora Paketi",
+      "sehir": "Cananmouth",
+      "stok": "72",
+      "fiyat": "21512.26",
+      "tarih": "2026-08-22"
+    },
+    {
+      "urun": "Impedit Paketi",
+      "sehir": "Lake Zahfer",
+      "stok": "479",
+      "fiyat": "1165.26",
+      "tarih": "2026-01-22"
+    },
+    {
+      "urun": "Dignissimos Modeli",
+      "sehir": "Ögeview",
+      "stok": "228",
+      "fiyat": "415.34",
+      "tarih": "2026-08-08"
+    },
+    {
+      "urun": "Eum Seti",
+      "sehir": "Port Mansuralishire",
+      "stok": "97",
+      "fiyat": "7692.97",
+      "tarih": "2026-03-31"
+    },
+    {
+      "urun": "Dignissimos Seti",
+      "sehir": "West Yurdanurhaven",
+      "stok": "349",
+      "fiyat": "4106.80",
+      "tarih": "2026-09-19"
+    },
+    {
+      "urun": "Quas Modeli",
+      "sehir": "Güçlüburgh",
+      "stok": "275",
+      "fiyat": "16913.26",
+      "tarih": "2026-04-16"
+    },
+    {
+      "urun": "Temporibus Modeli",
+      "sehir": "New Eşim",
+      "stok": "143",
+      "fiyat": "12080.51",
+      "tarih": "2026-04-05"
+    }
+  ]
+}

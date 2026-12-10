@@ -1,0 +1,71 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Dolore",
+      "tutar": "20255.58",
+      "aciklama": "",
+      "tarih": "2026-01-06"
+    },
+    {
+      "urun": "Harum",
+      "tutar": "19500.73",
+      "aciklama": "",
+      "tarih": "2026-10-02"
+    },
+    {
+      "urun": "Natus",
+      "tutar": "22807.55",
+      "aciklama": "",
+      "tarih": "2026-04-20"
+    },
+    {
+      "urun": "Velit",
+      "tutar": "24001.51",
+      "aciklama": "",
+      "tarih": "2026-05-06"
+    },
+    {
+      "urun": "Necessitatibus",
+      "tutar": "15568.31",
+      "aciklama": "",
+      "tarih": "2026-07-19"
+    },
+    {
+      "urun": "Eligendi",
+      "tutar": "8326.92",
+      "aciklama": "",
+      "tarih": "2026-06-23"
+    },
+    {
+      "urun": "Accusantium",
+      "tutar": "12279.76",
+      "aciklama": "",
+      "tarih": "2026-09-16"
+    },
+    {
+      "urun": "Voluptatibus",
+      "tutar": "5424.65",
+      "aciklama": "İade 5276403816649695 numaralı karta yapıldı",
+      "tarih": "2025-12-30"
+    },
+    {
+      "urun": "Consectetur",
+      "tutar": "5502.38",
+      "aciklama": "",
+      "tarih": "2026-07-05"
+    },
+    {
+      "urun": "Id",
+      "tutar": "19607.89",
+      "aciklama": "",
+      "tarih": "2026-09-12"
+    }
+  ]
+}

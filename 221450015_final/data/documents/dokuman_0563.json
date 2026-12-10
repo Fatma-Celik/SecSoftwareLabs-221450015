@@ -1,0 +1,38 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe",
+      "katilimci": "Pehlil Akdeniz",
+      "karar": "Onaylandı",
+      "tarih": "2026-09-10"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Abdulkadir Şafak",
+      "karar": "Ertelendi",
+      "tarih": "2025-12-30"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Arş. Gör. Şerman Bilir Demirel",
+      "karar": "Ertelendi",
+      "tarih": "2026-02-11"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Lutfi Uçan Eraslan",
+      "karar": "Onaylandı",
+      "tarih": "2026-07-30"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "İlkbahar Yüksel Şener",
+      "karar": "Ertelendi",
+      "tarih": "2026-04-18"
+    }
+  ]
+}

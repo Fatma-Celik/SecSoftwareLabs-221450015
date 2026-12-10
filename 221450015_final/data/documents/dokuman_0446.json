@@ -1,0 +1,28 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Atölye",
+      "sehir": "North Tulun",
+      "kontenjan": "77",
+      "tarih": "2025-12-28"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "South Zubeyde",
+      "kontenjan": "164",
+      "tarih": "2025-12-11"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Durmuşside",
+      "kontenjan": "218",
+      "tarih": "2026-10-04"
+    }
+  ]
+}

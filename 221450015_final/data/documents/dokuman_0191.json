@@ -1,0 +1,57 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-02-22"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-06-23"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-11-21"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-10-07"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-04-23"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-03"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-06-04"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-11-25"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+faker
+pandas
+matplotlib
+fastapi
+scikit-learn
+uvicorn
+pytest
+httpx2

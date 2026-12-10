@@ -1,0 +1,59 @@
+{
+  "baslik": "İade işlemleri",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Laborum",
+      "tutar": "2552.31",
+      "aciklama": "İade 5585184668985934 numaralı karta yapıldı",
+      "tarih": "2026-08-05"
+    },
+    {
+      "urun": "Accusantium",
+      "tutar": "11747.73",
+      "aciklama": "",
+      "tarih": "2026-11-29"
+    },
+    {
+      "urun": "Earum",
+      "tutar": "13552.15",
+      "aciklama": "",
+      "tarih": "2026-03-20"
+    },
+    {
+      "urun": "Id",
+      "tutar": "16436.85",
+      "aciklama": "",
+      "tarih": "2026-10-18"
+    },
+    {
+      "urun": "Nobis",
+      "tutar": "6919.06",
+      "aciklama": "",
+      "tarih": "2026-07-18"
+    },
+    {
+      "urun": "Inventore",
+      "tutar": "21646.58",
+      "aciklama": "",
+      "tarih": "2026-04-25"
+    },
+    {
+      "urun": "Soluta",
+      "tutar": "23748.88",
+      "aciklama": "",
+      "tarih": "2026-09-27"
+    },
+    {
+      "urun": "Necessitatibus",
+      "tutar": "6556.83",
+      "aciklama": "",
+      "tarih": "2026-12-01"
+    }
+  ]
+}

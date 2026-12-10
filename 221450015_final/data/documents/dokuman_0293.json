@@ -1,0 +1,33 @@
+{
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "konu": "Bütçe",
+      "katilimci": "Safet Cansin Aksu",
+      "karar": "Onaylandı",
+      "tarih": "2026-10-05"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Nurkan Zorlu",
+      "karar": "Onaylandı",
+      "tarih": "2026-01-18"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Elöve Gül",
+      "karar": "Ertelendi",
+      "tarih": "2026-05-25"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Sabihe Akar",
+      "karar": "İncelenecek",
+      "tarih": "2026-09-20"
+    }
+  ]
+}

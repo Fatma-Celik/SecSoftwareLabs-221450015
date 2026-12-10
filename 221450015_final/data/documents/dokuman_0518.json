@@ -1,0 +1,79 @@
+{
+  "baslik": "Yorulmaz A.Ş. ürün listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Culpa Paketi",
+      "sehir": "North Basriye",
+      "stok": "413",
+      "fiyat": "24900.77",
+      "tarih": "2026-02-14"
+    },
+    {
+      "urun": "Fugiat Paketi",
+      "sehir": "South Silanurhaven",
+      "stok": "51",
+      "fiyat": "16197.63",
+      "tarih": "2026-05-28"
+    },
+    {
+      "urun": "Libero Seti",
+      "sehir": "Emirşanside",
+      "stok": "438",
+      "fiyat": "15973.89",
+      "tarih": "2026-01-05"
+    },
+    {
+      "urun": "Libero Seti",
+      "sehir": "Bilirberg",
+      "stok": "98",
+      "fiyat": "1120.44",
+      "tarih": "2026-05-07"
+    },
+    {
+      "urun": "Provident Paketi",
+      "sehir": "Zorlumouth",
+      "stok": "256",
+      "fiyat": "14857.07",
+      "tarih": "2025-12-24"
+    },
+    {
+      "urun": "Nulla Modeli",
+      "sehir": "Zeynelabidinville",
+      "stok": "155",
+      "fiyat": "2465.16",
+      "tarih": "2025-12-23"
+    },
+    {
+      "urun": "Totam Paketi",
+      "sehir": "Gülchester",
+      "stok": "465",
+      "fiyat": "22943.48",
+      "tarih": "2026-02-17"
+    },
+    {
+      "urun": "Impedit Seti",
+      "sehir": "South Huzuri",
+      "stok": "168",
+      "fiyat": "3104.50",
+      "tarih": "2026-07-22"
+    },
+    {
+      "urun": "Harum Paketi",
+      "sehir": "Fıratchester",
+      "stok": "276",
+      "fiyat": "7647.97",
+      "tarih": "2026-01-15"
+    },
+    {
+      "urun": "Vero Modeli",
+      "sehir": "Lake Oldağville",
+      "stok": "323",
+      "fiyat": "18245.75",
+      "tarih": "2026-02-27"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Ödeme kayıtları
+
+
+musteri: Narhanim Hayrioğlu | kart_no: 5570934099165085 | tutar: 2331.24 | tarih: 2026-04-17
+musteri: Uz. Seyhan Teybet Bilir Duran | kart_no: 5340-3484-8437-7008 | tutar: 13811.22 | tarih: 2026-08-31
+musteri: Dr. Kibar Eraslan | kart_no: 5395 9514 2954 4964 | tutar: 18926.42 | tarih: 2026-05-09
+musteri: Tuğrulhan Şevket Durdu | kart_no: 5221 7562 7528 0013 | tutar: 24379.91 | tarih: 2026-01-03
+musteri: Arş. Gör. Nazi Çorlu Bilir | kart_no: 4734-4794-5923-5165 | tutar: 7024.70 | tarih: 2026-09-20
+musteri: Merim Maynur İnönü Hayrioğlu | kart_no: 5126-4897-1001-7073 | tutar: 3439.16 | tarih: 2026-05-28

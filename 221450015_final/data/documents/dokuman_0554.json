@@ -1,0 +1,61 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Çev. Musaffa Nurveren Hayrioğlu",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-09-24"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Uz. Aköz Alemdar",
+      "aciklama": "",
+      "bitis": "2026-09-15"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Melihcan Fırat",
+      "aciklama": "",
+      "bitis": "2026-03-22"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Cedide Ergül",
+      "aciklama": "",
+      "bitis": "2026-03-24"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Ferihan Aslan",
+      "aciklama": "",
+      "bitis": "2026-06-10"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Ganiye Mahter Akça Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-03-14"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Ekmel Türabi Aslan Manço",
+      "aciklama": "",
+      "bitis": "2026-01-10"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Savni Karadeniz",
+      "aciklama": "",
+      "bitis": "2026-06-19"
+    }
+  ]
+}

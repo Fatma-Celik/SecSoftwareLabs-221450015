@@ -1,0 +1,8 @@
+Personel kayıtları
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Enfes Aslan | telefon: 0555-627-54-87 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Aygönenç Fırat | telefon: +90 546 297 86 69 | departman: İK | siniflandirma: CONFIDENTIAL

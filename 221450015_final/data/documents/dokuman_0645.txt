@@ -1,0 +1,6 @@
+Sipariş takip listesi
+
+
+siparis_no: 0276078195164844 | kargo_takip: 797383306144 | tutar: 7093.41 | tarih: 2026-01-10
+siparis_no: 7547893505260277 | kargo_takip: 687567071812 | tutar: 19701.23 | tarih: 2026-04-03
+siparis_no: 3613912377459981 | kargo_takip: 133768705807 | tutar: 19015.08 | tarih: 2026-04-20

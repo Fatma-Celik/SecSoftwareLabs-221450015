@@ -1,0 +1,115 @@
+{
+  "baslik": "Çetin Şti. ürün listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Minus Modeli",
+      "sehir": "Mufideland",
+      "stok": "205",
+      "fiyat": "4348.94",
+      "tarih": "2026-06-22"
+    },
+    {
+      "urun": "Explicabo Paketi",
+      "sehir": "Çamurcuoğlubury",
+      "stok": "441",
+      "fiyat": "2832.09",
+      "tarih": "2026-06-22"
+    },
+    {
+      "urun": "Necessitatibus Seti",
+      "sehir": "Uğanfort",
+      "stok": "258",
+      "fiyat": "23712.90",
+      "tarih": "2026-10-07"
+    },
+    {
+      "urun": "Perspiciatis Modeli",
+      "sehir": "New Ezgütekinmouth",
+      "stok": "212",
+      "fiyat": "710.01",
+      "tarih": "2026-02-06"
+    },
+    {
+      "urun": "Eum Modeli",
+      "sehir": "New Sanurview",
+      "stok": "425",
+      "fiyat": "17800.77",
+      "tarih": "2026-02-24"
+    },
+    {
+      "urun": "Distinctio Seti",
+      "sehir": "East Yilmaz",
+      "stok": "48",
+      "fiyat": "24163.75",
+      "tarih": "2026-07-25"
+    },
+    {
+      "urun": "Cumque Paketi",
+      "sehir": "South Tuğrulhan",
+      "stok": "99",
+      "fiyat": "19897.39",
+      "tarih": "2026-09-09"
+    },
+    {
+      "urun": "Cum Paketi",
+      "sehir": "Tarhanfort",
+      "stok": "217",
+      "fiyat": "16838.95",
+      "tarih": "2026-06-08"
+    },
+    {
+      "urun": "Eos Seti",
+      "sehir": "Lake İlgi",
+      "stok": "154",
+      "fiyat": "9030.58",
+      "tarih": "2025-12-12"
+    },
+    {
+      "urun": "Exercitationem Seti",
+      "sehir": "East Masumeshire",
+      "stok": "51",
+      "fiyat": "8709.83",
+      "tarih": "2026-02-04"
+    },
+    {
+      "urun": "Deleniti Modeli",
+      "sehir": "New Filitton",
+      "stok": "241",
+      "fiyat": "12389.37",
+      "tarih": "2026-02-06"
+    },
+    {
+      "urun": "Facilis Paketi",
+      "sehir": "New Ürfettin",
+      "stok": "47",
+      "fiyat": "7332.52",
+      "tarih": "2026-07-24"
+    },
+    {
+      "urun": "Recusandae Modeli",
+      "sehir": "Lake Şahıgülport",
+      "stok": "142",
+      "fiyat": "15888.36",
+      "tarih": "2026-01-06"
+    },
+    {
+      "urun": "Esse Modeli",
+      "sehir": "Tevetoğlufort",
+      "stok": "273",
+      "fiyat": "16650.31",
+      "tarih": "2026-11-05"
+    },
+    {
+      "urun": "Perspiciatis Paketi",
+      "sehir": "East İlgi",
+      "stok": "8",
+      "fiyat": "16336.93",
+      "tarih": "2026-07-25"
+    }
+  ]
+}

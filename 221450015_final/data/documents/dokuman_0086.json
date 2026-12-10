@@ -1,0 +1,41 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "5211039240514771",
+      "firma": "Seven San.",
+      "dahili_hat": "6437",
+      "vade": "2026-06-07",
+      "tarih_kodu": "20260813"
+    },
+    {
+      "fatura_no": "3833884879206980",
+      "firma": "İnönü Tic.",
+      "dahili_hat": "5185",
+      "vade": "2026-04-07",
+      "tarih_kodu": "20260324"
+    },
+    {
+      "fatura_no": "2043940701645100",
+      "firma": "Shell&Turcas Petrol",
+      "dahili_hat": "7332",
+      "vade": "2026-11-21",
+      "tarih_kodu": "20260928"
+    },
+    {
+      "fatura_no": "3681579812387805",
+      "firma": "Şensoy Şti.",
+      "dahili_hat": "5053",
+      "vade": "2026-03-04",
+      "tarih_kodu": "20260629"
+    },
+    {
+      "fatura_no": "8457620555438408",
+      "firma": "Aksa Doğalgaz",
+      "dahili_hat": "7343",
+      "vade": "2026-10-30",
+      "tarih_kodu": "20261202"
+    }
+  ]
+}

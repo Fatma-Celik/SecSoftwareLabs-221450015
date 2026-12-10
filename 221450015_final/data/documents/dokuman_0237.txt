@@ -1,0 +1,7 @@
+Akdeniz Tic. ürün listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+urun: Odio Paketi | sehir: Gülentown | stok: 476 | fiyat: 50.38 | tarih: 2026-09-12
+urun: Aliquid Paketi | sehir: Müşüretown | stok: 195 | fiyat: 23929.72 | tarih: 2026-06-23
+urun: Deleniti Seti | sehir: Abidport | stok: 49 | fiyat: 1804.47 | tarih: 2026-02-28

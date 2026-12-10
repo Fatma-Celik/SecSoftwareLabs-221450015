@@ -1,0 +1,89 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Dölensoy Seven",
+      "sehir": "Dilaraport",
+      "not": "",
+      "tarih": "2026-11-21"
+    },
+    {
+      "katilimci": "Öğr. Adak Olca Gül",
+      "sehir": "Akçastad",
+      "not": "",
+      "tarih": "2026-09-26"
+    },
+    {
+      "katilimci": "Mutasım Eba Durdu Yıldırım",
+      "sehir": "Öcalanbury",
+      "not": "",
+      "tarih": "2026-05-26"
+    },
+    {
+      "katilimci": "Sunay Özbilge Sakarya Şensoy",
+      "sehir": "Tümerberg",
+      "not": "",
+      "tarih": "2026-10-14"
+    },
+    {
+      "katilimci": "Aypar Durmuş",
+      "sehir": "East Ecegül",
+      "not": "",
+      "tarih": "2026-07-22"
+    },
+    {
+      "katilimci": "Dr. Berran Koşukhan Mansız",
+      "sehir": "Fıratshire",
+      "not": "Ulaşım için 0 (548) 314 78 66 aranacak",
+      "tarih": "2026-09-25"
+    },
+    {
+      "katilimci": "Bay Çıvgın Okseven Eraslan",
+      "sehir": "Hançermouth",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "katilimci": "Aksöğüt Hayrioğlu",
+      "sehir": "Bilgetown",
+      "not": "",
+      "tarih": "2026-03-18"
+    },
+    {
+      "katilimci": "Çağveren Durmuş",
+      "sehir": "Duranfort",
+      "not": "",
+      "tarih": "2026-04-04"
+    },
+    {
+      "katilimci": "Okt. Mürit Yamin Güçlü",
+      "sehir": "North Şerafeddinland",
+      "not": "",
+      "tarih": "2026-04-28"
+    },
+    {
+      "katilimci": "Çelikkan Yılmaz",
+      "sehir": "New Eraycan",
+      "not": "",
+      "tarih": "2026-02-06"
+    },
+    {
+      "katilimci": "Metinkaya Bilge",
+      "sehir": "North Şemsettinfort",
+      "not": "",
+      "tarih": "2026-02-08"
+    },
+    {
+      "katilimci": "Uz. Züheyla Seven Gülen",
+      "sehir": "West Elövechester",
+      "not": "",
+      "tarih": "2026-03-28"
+    }
+  ]
+}

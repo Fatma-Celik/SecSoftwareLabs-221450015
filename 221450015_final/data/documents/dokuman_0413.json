@@ -1,0 +1,27 @@
+{
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-10-07"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-05-14"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-08-12"
+    }
+  ]
+}

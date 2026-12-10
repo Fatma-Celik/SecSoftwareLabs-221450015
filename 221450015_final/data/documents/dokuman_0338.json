@@ -1,0 +1,58 @@
+{
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Çopur Türk",
+      "telefon": "0520 148 00 27",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Dr. Nurtaç Serda Hayrioğlu",
+      "telefon": "0556 878 86 51",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Selmin Ertaş Türk",
+      "telefon": "0 (553) 117 45 49",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Cantez Sağcan Ülker",
+      "telefon": "0544-885-72-24",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Fildan Tanyu Şafak",
+      "telefon": "0537-683-06-64",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Görklü Demirel",
+      "telefon": "0551-643-60-20",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Talibe İnönü Demir",
+      "telefon": "0501-746-96-26",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Dr. Çevregül Tarhan Duran",
+      "telefon": "0 (551) 148 29 34",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    }
+  ]
+}

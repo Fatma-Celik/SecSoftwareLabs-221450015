@@ -1,0 +1,20 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "fatura_no": "3346771167507624",
+      "firma": "Selçuk Ecza",
+      "dahili_hat": "6691",
+      "vade": "2026-07-20",
+      "tarih_kodu": "20261118"
+    },
+    {
+      "fatura_no": "5302453012398473",
+      "firma": "Akçay Tic.",
+      "dahili_hat": "4850",
+      "vade": "2025-12-15",
+      "tarih_kodu": "20260108"
+    }
+  ]
+}

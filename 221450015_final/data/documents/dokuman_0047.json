@@ -1,0 +1,56 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Zöhrehan Ferhan Erdoğan",
+      "durum": "Açık",
+      "bitis": "2026-05-24"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "İmrihan Melikkan Şener Şafak",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-29"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Sevgen Akdeniz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-03-31"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Kayıt Akdeniz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-09"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Emirşan Kayagün Durdu Ergül",
+      "durum": "Tamamlandı",
+      "bitis": "2026-07-15"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Mehdiye Amre Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-08-16"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Kâzime Yılmaz Durdu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-11-04"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Tali Âdem Soylu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-23"
+    }
+  ]
+}

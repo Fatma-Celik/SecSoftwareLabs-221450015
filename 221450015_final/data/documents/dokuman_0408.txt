@@ -1,0 +1,12 @@
+Telefon rehberi
+
+
+ad_soyad: Uz. Hümeyra Gülter Zorlu Türk | sehir: Yıldırımland | telefon: 0519-815-98-73
+ad_soyad: Öğr. Naz Piran Akdeniz Akar | sehir: Türktown | telefon: 0 (559) 958 69 90
+ad_soyad: Dilşat Demirel | sehir: West Süsen | telefon: 05413637690
+ad_soyad: Öğr. Sevsevil Begim Çorlu Durmuş | sehir: Lake Altınbike | telefon: 0 (530) 703 94 79
+ad_soyad: Nebih Alemdar | sehir: Güneriburgh | telefon: +90 520 987 36 76
+ad_soyad: Tamaydın Sakarya | sehir: West Erdursun | telefon: +90 516 893 55 37
+ad_soyad: Gabel Erdoğan Ülker | sehir: Lake Sançarberg | telefon: 0 (512) 863 28 75
+ad_soyad: Okt. Gözem Güngören Demirel Türk | sehir: South Zehranur | telefon: 05312331220
+ad_soyad: İşcan Tenvir Sezgin | sehir: South Yazgülport | telefon: 0548 924 83 09

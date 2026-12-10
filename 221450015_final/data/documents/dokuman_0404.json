@@ -1,0 +1,45 @@
+{
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
+  "kayitlar": [
+    {
+      "fatura_no": "9644028253267691",
+      "firma": "Sepaş Enerji Sakarya Elektrik",
+      "dahili_hat": "5231",
+      "vade": "2026-02-23",
+      "tarih_kodu": "20260606"
+    },
+    {
+      "fatura_no": "2773923852023205",
+      "firma": "Fırat Şti.",
+      "dahili_hat": "5118",
+      "vade": "2026-10-05",
+      "tarih_kodu": "20260706"
+    },
+    {
+      "fatura_no": "0169332844234719",
+      "firma": "Gül Alemdar San.",
+      "dahili_hat": "3446",
+      "vade": "2026-04-15",
+      "tarih_kodu": "20261007"
+    },
+    {
+      "fatura_no": "9075515452607567",
+      "firma": "Hayrioğlu Ltd.",
+      "dahili_hat": "4305",
+      "vade": "2026-05-19",
+      "tarih_kodu": "20260929"
+    },
+    {
+      "fatura_no": "8310064332262270",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "8658",
+      "vade": "2026-02-23",
+      "tarih_kodu": "20260523"
+    }
+  ]
+}

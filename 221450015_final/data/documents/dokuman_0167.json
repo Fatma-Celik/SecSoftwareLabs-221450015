@@ -1,0 +1,51 @@
+{
+  "baslik": "Sezer San. ürün listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "urun": "Accusamus Seti",
+      "sehir": "Şahmettinville",
+      "stok": "185",
+      "fiyat": "19815.99",
+      "tarih": "2026-08-18"
+    },
+    {
+      "urun": "Quasi Paketi",
+      "sehir": "Oluşberg",
+      "stok": "14",
+      "fiyat": "7898.36",
+      "tarih": "2026-05-15"
+    },
+    {
+      "urun": "Corporis Seti",
+      "sehir": "West Efeville",
+      "stok": "277",
+      "fiyat": "3538.08",
+      "tarih": "2026-06-15"
+    },
+    {
+      "urun": "Eius Seti",
+      "sehir": "Port Remazan",
+      "stok": "305",
+      "fiyat": "409.96",
+      "tarih": "2026-10-22"
+    },
+    {
+      "urun": "Quasi Paketi",
+      "sehir": "West Zümre",
+      "stok": "96",
+      "fiyat": "18127.25",
+      "tarih": "2026-05-12"
+    },
+    {
+      "urun": "Impedit Modeli",
+      "sehir": "North Hayrünnisa",
+      "stok": "475",
+      "fiyat": "1110.30",
+      "tarih": "2026-06-14"
+    }
+  ]
+}

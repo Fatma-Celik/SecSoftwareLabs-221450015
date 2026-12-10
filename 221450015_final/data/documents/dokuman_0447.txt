@@ -1,0 +1,9 @@
+Personel kayıtları
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+ad_soyad: Dr. Vezrife Karadeniz Zengin | telefon: 0539-314-60-00 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Çağdan Çağdan Bilir Ülker | telefon: 0515 869 04 27 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Cemalettin Sümeyye Sezer Akçay | telefon: 05426120538 | departman: Satış | siniflandirma: SECRET
+ad_soyad: Sayrak Dumanlı | telefon: 0502 254 05 53 | departman: İK | siniflandirma: SECRET
+ad_soyad: Dürrüşehvar Türk | telefon: +90 509 345 82 31 | departman: Satış | siniflandirma: SECRET

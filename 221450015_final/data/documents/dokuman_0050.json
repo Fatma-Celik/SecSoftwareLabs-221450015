@@ -1,0 +1,45 @@
+{
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Rehime Doğannur Yaman",
+      "durum": "Açık",
+      "bitis": "2025-12-21"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Göken Okgüçlü Demir",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-10"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Arş. Gör. Bengibay Kerman Ertaş",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-27"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Yrd. Doç. Fehmiye Ruhide Şensoy",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-11"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Yrd. Doç. Refet Akça Akça",
+      "durum": "Açık",
+      "bitis": "2026-03-22"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Uğan Kapagan Bilir",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-25"
+    }
+  ]
+}

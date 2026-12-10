@@ -1,0 +1,9 @@
+Müşteri iletişim listesi
+
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Gülter Sezgin | eposta: gulter.sezgin63@posta.com.tr | telefon: 05304660761
+ad_soyad: Safet Seven | eposta: safet.seven67@ornekmail.com | telefon: 05556397273
+ad_soyad: Karataş Akdeniz | eposta: karatas.akdeniz@posta.com.tr | telefon: +90 525 238 57 97
+ad_soyad: Beren Akçay | eposta: beren.akcay81@kurum.org.tr | telefon: 0536 486 10 62

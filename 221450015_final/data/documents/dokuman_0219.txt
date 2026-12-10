@@ -1,0 +1,18 @@
+Proje görev listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+gorev: Test | sorumlu: Yazgül İnönü Çorlu | durum: Tamamlandı | bitis: 2026-01-13
+gorev: Kurulum | sorumlu: Ferahdiba Çorlu | durum: Devam ediyor | bitis: 2026-08-15
+gorev: Test | sorumlu: Mevlüdiye Bilgin Yüksel | durum: Tamamlandı | bitis: 2026-09-16
+gorev: Rapor hazırlama | sorumlu: Selmin Egenur Yaman | durum: Açık | bitis: 2026-06-26
+gorev: Dokümantasyon | sorumlu: Bay Akmaner Ülker | durum: Tamamlandı | bitis: 2026-04-21
+gorev: Tasarım | sorumlu: Sultane Ertaş | durum: Açık | bitis: 2026-11-07
+gorev: Kurulum | sorumlu: Zülbiye Dumanlı | durum: Tamamlandı | bitis: 2026-01-25
+gorev: Kurulum | sorumlu: Yrd. Doç. Sücaettin Ertaş | durum: Devam ediyor | bitis: 2026-08-06
+gorev: Rapor hazırlama | sorumlu: Arş. Gör. Zahfer Meyhanim Çamurcuoğlu | durum: Tamamlandı | bitis: 2026-04-17
+gorev: Rapor hazırlama | sorumlu: Arş. Gör. Halenur Sezgin Çorlu | durum: Devam ediyor | bitis: 2026-05-24
+gorev: Tasarım | sorumlu: Neşrin Risalet Eraslan | durum: Devam ediyor | bitis: 2026-02-02
+gorev: Dokümantasyon | sorumlu: Akmaral Abiye Fırat | durum: Devam ediyor | bitis: 2026-10-16

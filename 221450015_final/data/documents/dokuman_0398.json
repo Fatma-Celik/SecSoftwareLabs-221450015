@@ -1,0 +1,16 @@
+{
+  "baslik": "Telefon rehberi",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "ad_soyad": "Okyalaz Durmuşali Çamurcuoğlu",
+      "sehir": "Lake Mucahitbury",
+      "telefon": "0512 930 49 48"
+    },
+    {
+      "ad_soyad": "Yrd. Doç. Gülşeref Hayel Güçlü Korutürk",
+      "sehir": "Çavuldurborough",
+      "telefon": "0 (505) 650 35 70"
+    }
+  ]
+}

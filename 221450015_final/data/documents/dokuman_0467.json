@@ -1,0 +1,100 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Günsel İhsanoğlu Hançer",
+      "aciklama": "",
+      "bitis": "2026-11-29"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Müzekker Tartış Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-06-11"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Hüryaşar Abdurrahman Mansız",
+      "aciklama": "",
+      "bitis": "2026-05-31"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Meleknur Ergül",
+      "aciklama": "",
+      "bitis": "2026-01-14"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Hiçsönmez Akgündüz",
+      "aciklama": "",
+      "bitis": "2026-09-10"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Hürdoğan Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-01-12"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Güllühan Bilkay Fırat",
+      "aciklama": "",
+      "bitis": "2026-06-21"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Kılıçbay Demir",
+      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
+      "bitis": "2026-11-23"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Bayan Ferahdiba Öcalan Ülker",
+      "aciklama": "",
+      "bitis": "2026-03-11"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Konguralp Karakucak Hançer",
+      "aciklama": "",
+      "bitis": "2026-04-24"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Uz. Zehranur Kifaye Sakarya",
+      "aciklama": "",
+      "bitis": "2026-05-23"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Uz. Esengün Nejdet Korutürk Şafak",
+      "aciklama": "",
+      "bitis": "2025-12-06"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Gülmisal Dilcan Akar Arslan",
+      "aciklama": "",
+      "bitis": "2025-12-19"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Konguralp Seven",
+      "aciklama": "",
+      "bitis": "2026-09-18"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Atanur Aksu",
+      "aciklama": "",
+      "bitis": "2026-08-19"
+    }
+  ]
+}

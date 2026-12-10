@@ -1,0 +1,16 @@
+İade işlemleri
+
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+
+urun: Dignissimos | tutar: 23697.25 | aciklama: İade 4232129833816746 numaralı karta yapıldı | tarih: 2026-07-12
+urun: Repudiandae | tutar: 12427.21 | aciklama: İade 5162 9344 9734 7156 numaralı karta yapıldı | tarih: 2026-07-18
+urun: Consequuntur | tutar: 15474.56 | tarih: 2026-11-28
+urun: Corrupti | tutar: 13900.64 | tarih: 2026-07-10
+urun: Consequuntur | tutar: 20018.94 | tarih: 2026-10-05
+urun: Illo | tutar: 14252.97 | tarih: 2026-11-05
+urun: Quidem | tutar: 5157.61 | tarih: 2026-11-10

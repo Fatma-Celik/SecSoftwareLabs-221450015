@@ -1,0 +1,14 @@
+Proje görev listesi
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+gorev: Test | sorumlu: Erenalp Sezer | durum: Açık | bitis: 2025-12-30
+gorev: Test | sorumlu: Ildız Deryanur Gül Yılmaz | durum: Tamamlandı | bitis: 2025-12-22
+gorev: Kurulum | sorumlu: Sefer Gül Seven | durum: Devam ediyor | bitis: 2026-02-06
+gorev: Rapor hazırlama | sorumlu: Öğr. Nuriyet Necva Duran | durum: Devam ediyor | bitis: 2026-04-28
+gorev: Test | sorumlu: İmren Nihai Çetin Bilge | durum: Açık | bitis: 2026-07-16
+gorev: Test | sorumlu: Uz. Musafet Aru Sezgin | durum: Devam ediyor | bitis: 2026-10-28
+gorev: Kurulum | sorumlu: Fuzuli Adıgün Hayrioğlu | durum: Tamamlandı | bitis: 2026-03-15
+gorev: Kurulum | sorumlu: Aru Hatem Aksu Akgündüz | durum: Açık | bitis: 2026-04-28
+gorev: Dokümantasyon | sorumlu: Doç. Arıel Durmuş | durum: Tamamlandı | bitis: 2026-12-04

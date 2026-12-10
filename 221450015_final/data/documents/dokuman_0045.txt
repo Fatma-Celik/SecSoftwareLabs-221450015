@@ -1,0 +1,11 @@
+Abonelik ödemeleri
+
+Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+musteri: Nuriyet Erdoğan | eposta: nuriyet.erdogan@sirket.com.tr | kart_no: 5237 9937 1240 6594 | tutar: 10848.56
+musteri: Nayil Şener | eposta: nayil.sener84@posta.com.tr | kart_no: 5259 3752 6547 9355 | tutar: 9234.50
+musteri: Uyanser Çamurcuoğlu | eposta: uyanser.camurcuoglu73@posta.com.tr | kart_no: 5482807374167249 | tutar: 8329.84
+musteri: Sevdi Bilgin | eposta: sevdi.bilgin55@kurum.org.tr | kart_no: 4797968868058915 | tutar: 8184.84
+musteri: Cemalettin Şafak | eposta: cemalettin.safak@posta.com.tr | kart_no: 5590-9656-1014-3884 | tutar: 19072.88

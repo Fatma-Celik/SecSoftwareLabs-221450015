@@ -1,0 +1,69 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Ergülborough",
+      "kontenjan": "121",
+      "tarih": "2026-07-19"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Aydinçburgh",
+      "kontenjan": "70",
+      "tarih": "2026-09-17"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "West Cebesoyfurt",
+      "kontenjan": "114",
+      "tarih": "2026-09-01"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Port Fahrullahside",
+      "kontenjan": "174",
+      "tarih": "2026-03-22"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Bilirhaven",
+      "kontenjan": "288",
+      "tarih": "2026-10-11"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Türknurmouth",
+      "kontenjan": "77",
+      "tarih": "2026-08-07"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Öncelmouth",
+      "kontenjan": "286",
+      "tarih": "2026-03-20"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Lake Toktuğ",
+      "kontenjan": "177",
+      "tarih": "2026-04-15"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "South Natalia",
+      "kontenjan": "162",
+      "tarih": "2026-04-10"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Lake Ertuncaytown",
+      "kontenjan": "79",
+      "tarih": "2026-07-28"
+    }
+  ]
+}

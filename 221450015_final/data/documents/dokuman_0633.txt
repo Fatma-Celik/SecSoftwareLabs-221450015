@@ -1,0 +1,9 @@
+Müşteri kartı
+
+Stok durumu her hafta güncellenmektedir.
+
+ad_soyad: Sücaettin Alemdar | eposta: sucaettin.alemdar@sirket.com.tr | telefon: 0 (522) 527 27 98 | kart_no: 5488 2372 5442 2536 | siniflandirma: CONFIDENTIAL
+ad_soyad: Erenalp Duran | eposta: erenalp.duran60@posta.com.tr | telefon: 0 (540) 439 05 31 | kart_no: 5253 8828 7204 7679 | siniflandirma: CONFIDENTIAL
+ad_soyad: Nezengül Ertaş | eposta: nezengul.ertas49@ornekmail.com | telefon: 0 (542) 653 69 63 | kart_no: 5287-1207-5313-6851 | siniflandirma: CONFIDENTIAL
+ad_soyad: Gökten Erdoğan | eposta: gokten.erdogan48@posta.com.tr | telefon: 0532 197 84 83 | kart_no: 5341443010614450 | siniflandirma: CONFIDENTIAL
+ad_soyad: İlkbahar Şama | eposta: ilkbahar.sama@kurum.org.tr | telefon: 0 (525) 824 59 39 | kart_no: 5131 9971 1533 3492 | siniflandirma: CONFIDENTIAL

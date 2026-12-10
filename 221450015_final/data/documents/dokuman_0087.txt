@@ -1,0 +1,9 @@
+Personel kayıtları
+
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Cannur Ledün Akgündüz | telefon: 05521899348 | departman: Finans | siniflandirma: CONFIDENTIAL
+ad_soyad: Bay İşcan Gülen | telefon: 0 (533) 686 19 54 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Uz. Maksüde Akgündüz Türk | telefon: +90 538 234 26 83 | departman: Finans | siniflandirma: CONFIDENTIAL
+ad_soyad: Gençay Durdu | telefon: +90 514 805 90 67 | departman: BT | siniflandirma: CONFIDENTIAL
+ad_soyad: Hakikat Fenni Ertaş Şensoy | telefon: 05192614008 | departman: İK | siniflandirma: CONFIDENTIAL

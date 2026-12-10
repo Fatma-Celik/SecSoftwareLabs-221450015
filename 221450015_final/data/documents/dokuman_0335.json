@@ -1,0 +1,19 @@
+{
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Mürit Şener",
+      "eposta": "murit.sener@posta.com.tr",
+      "telefon": "0 (558) 925 50 01"
+    },
+    {
+      "ad_soyad": "Eryıldız Yıldırım",
+      "eposta": "eryildiz.yildirim@ornekmail.com",
+      "telefon": "0502 508 17 58"
+    }
+  ]
+}

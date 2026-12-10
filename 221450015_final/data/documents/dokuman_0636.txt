@@ -1,0 +1,9 @@
+Etkinlik takvimi
+
+Stok durumu her hafta güncellenmektedir.
+Eğitim programı için katılımcı listesi netleşti.
+
+etkinlik: Atölye | sehir: Bilginshire | kontenjan: 39 | tarih: 2026-05-21
+etkinlik: Panel | sehir: Dincerfort | kontenjan: 270 | tarih: 2026-07-09
+etkinlik: Fuar | sehir: Tevetoğluhaven | kontenjan: 300 | tarih: 2026-11-07
+etkinlik: Fuar | sehir: Türkville | kontenjan: 91 | tarih: 2026-07-21

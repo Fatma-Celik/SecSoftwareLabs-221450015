@@ -1,0 +1,15 @@
+Birim yazışma özeti
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-03-12
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-07-09
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-07-02
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-08-10
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-08-17
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-02-20
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-01-03
+birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-07-22
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-02-01
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-01-12

@@ -1,0 +1,71 @@
+{
+  "baslik": "Proje durum raporu",
+  "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+  ],
+  "kayitlar": [
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Yrd. Doç. Neriban Mihrab Şama Alemdar",
+      "aciklama": "",
+      "bitis": "2026-02-18"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Çağveren İnönü",
+      "aciklama": "",
+      "bitis": "2026-06-02"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Aygutalp Alemdar",
+      "aciklama": "",
+      "bitis": "2026-10-11"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Dr. Sevdinar Meyhanim Tarhan Şensoy",
+      "aciklama": "",
+      "bitis": "2026-09-05"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Öğr. Hansultan Hacile Manço Bilge",
+      "aciklama": "",
+      "bitis": "2026-11-16"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Nezengül Gülen",
+      "aciklama": "",
+      "bitis": "2026-02-13"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Mübetcel Ertaş",
+      "aciklama": "",
+      "bitis": "2026-06-11"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Annak Güçlü",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-01-16"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Söyler Sevsevil Akdeniz Aksu",
+      "aciklama": "",
+      "bitis": "2026-03-23"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Şehreban Ümray Yaman Zorlu",
+      "aciklama": "",
+      "bitis": "2026-01-12"
+    }
+  ]
+}

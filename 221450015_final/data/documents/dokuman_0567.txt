@@ -1,0 +1,18 @@
+Proje durum raporu
+
+Stok durumu her hafta güncellenmektedir.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
+
+gorev: Geliştirme | sorumlu: Yrd. Doç. Rezin Tarhan Yüksel | bitis: 2025-12-15
+gorev: Geliştirme | sorumlu: Kezban Türknur Bilir | bitis: 2026-11-14
+gorev: Analiz | sorumlu: Bayan Özay Musaffa Eraslan | bitis: 2026-08-23
+gorev: Test | sorumlu: Rezin Gülen | bitis: 2026-10-14
+gorev: Geliştirme | sorumlu: Öğr. Piran Jaruthip Çamurcuoğlu Yorulmaz | bitis: 2026-03-18
+gorev: Yayın | sorumlu: Doç. Gürcüye Şama Şener | bitis: 2026-10-17
+gorev: Yayın | sorumlu: Gökçebalan Muhip Seven | bitis: 2026-02-27
+gorev: Test | sorumlu: Arş. Gör. Dilder Öcalan | bitis: 2026-08-03
+gorev: Geliştirme | sorumlu: Tansığ Tanhan Şama Yaman | bitis: 2026-07-26
+gorev: Test | sorumlu: Yetişal Yıldırım | bitis: 2026-10-11
+gorev: Test | sorumlu: Burcuhan Öcalan Demirel | bitis: 2026-04-12
+gorev: Analiz | sorumlu: Çağlar Ballı Şensoy Yorulmaz | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-06-23

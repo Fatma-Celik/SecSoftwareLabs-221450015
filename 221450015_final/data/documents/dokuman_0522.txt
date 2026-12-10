@@ -1,0 +1,19 @@
+İade işlemleri
+
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+urun: Voluptas | tutar: 12888.41 | aciklama: İade 5506-9430-6952-3578 numaralı karta yapıldı | tarih: 2026-03-06
+urun: Dolores | tutar: 4656.76 | tarih: 2026-04-05
+urun: Vero | tutar: 10061.11 | tarih: 2025-12-30
+urun: Doloremque | tutar: 4524.64 | tarih: 2026-02-14
+urun: Iusto | tutar: 11310.31 | tarih: 2026-11-18
+urun: Odit | tutar: 15857.91 | tarih: 2026-01-28
+urun: Accusantium | tutar: 20751.96 | aciklama: İade 4064-4885-4875-3112 numaralı karta yapıldı | tarih: 2026-08-19
+urun: Pariatur | tutar: 17098.01 | tarih: 2026-05-19
+urun: Iusto | tutar: 8436.21 | tarih: 2025-12-12
+urun: Dolorum | tutar: 11915.44 | tarih: 2026-03-16
+urun: Autem | tutar: 10241.18 | tarih: 2026-02-08
+urun: Veritatis | tutar: 17397.00 | tarih: 2026-09-25
+urun: Accusamus | tutar: 10666.31 | tarih: 2026-07-22

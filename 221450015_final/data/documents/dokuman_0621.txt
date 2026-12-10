@@ -1,0 +1,14 @@
+Cihaz envanteri
+
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+
+cihaz: Modem | ip: 192.168.225.71 | surum: v8.13.9 | referans_kodu: 0694 859 10 54 | seri_no: 1348166328
+cihaz: Sunucu | ip: 192.168.59.208 | surum: v6.1.3 | referans_kodu: 0999 420 44 70 | seri_no: 8682199133
+cihaz: Yazıcı | ip: 192.168.22.11 | surum: v5.3.5 | referans_kodu: 0737 321 47 16 | seri_no: 2722680005
+cihaz: Yazıcı | ip: 192.168.114.132 | surum: v6.10.0 | referans_kodu: 0631 700 43 61 | seri_no: 3227620323
+cihaz: Yazıcı | ip: 192.168.15.18 | surum: v3.9.5 | referans_kodu: 0922 654 11 47 | seri_no: 3400614333
+cihaz: Kamera | ip: 192.168.46.154 | surum: v5.19.9 | referans_kodu: 0634 510 80 92 | seri_no: 2604931554
+cihaz: Modem | ip: 192.168.172.31 | surum: v2.18.3 | referans_kodu: 0978 548 10 64 | seri_no: 8130780835
+cihaz: Yazıcı | ip: 192.168.247.2 | surum: v9.0.4 | referans_kodu: 0786 971 26 90 | seri_no: 2570413237

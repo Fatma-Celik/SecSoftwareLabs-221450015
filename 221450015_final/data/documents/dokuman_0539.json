@@ -1,0 +1,40 @@
+{
+  "baslik": "Etkinlik katılım listesi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
+  "kayitlar": [
+    {
+      "katilimci": "Arş. Gör. Eriş Divan Dumanlı",
+      "sehir": "New Zahidstad",
+      "not": "",
+      "tarih": "2026-02-17"
+    },
+    {
+      "katilimci": "Sedife Çamurcuoğlu",
+      "sehir": "East Nabilland",
+      "not": "Ulaşım için 0550-646-28-06 aranacak",
+      "tarih": "2026-07-20"
+    },
+    {
+      "katilimci": "Edgübay Seven",
+      "sehir": "Port Akdorabury",
+      "not": "",
+      "tarih": "2026-10-15"
+    },
+    {
+      "katilimci": "Arısoy Alpsü Yaman",
+      "sehir": "Akçayport",
+      "not": "",
+      "tarih": "2025-12-20"
+    },
+    {
+      "katilimci": "Necilal Tevetoğlu",
+      "sehir": "West Erksoy",
+      "not": "Ulaşım için 05476329776 aranacak",
+      "tarih": "2026-07-27"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Fatura listesi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+
+fatura_no: 3727186244756313 | firma: Öcalan Ülker Tic. | dahili_hat: 3130 | vade: 2026-09-12 | tarih_kodu: 20260517
+fatura_no: 1380782878066154 | firma: Mansız Şti. | dahili_hat: 6680 | vade: 2026-11-09 | tarih_kodu: 20261126

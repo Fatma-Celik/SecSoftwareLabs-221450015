@@ -1,0 +1,12 @@
+{
+  "baslik": "Ödeme kayıtları",
+  "notlar": [],
+  "kayitlar": [
+    {
+      "musteri": "Mahnaz Korutürk",
+      "kart_no": "4732-5900-7397-1308",
+      "tutar": "14843.21",
+      "tarih": "2026-06-13"
+    }
+  ]
+}

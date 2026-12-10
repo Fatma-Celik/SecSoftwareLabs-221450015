@@ -1,0 +1,20 @@
+{
+  "baslik": "Etkinlik takvimi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir."
+  ],
+  "kayitlar": [
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Çeviközmouth",
+      "kontenjan": "150",
+      "tarih": "2026-06-29"
+    },
+    {
+      "etkinlik": "Atölye",
+      "sehir": "Tarancıview",
+      "kontenjan": "222",
+      "tarih": "2026-04-22"
+    }
+  ]
+}

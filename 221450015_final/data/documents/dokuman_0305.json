@@ -1,0 +1,40 @@
+{
+  "baslik": "Bülten abone listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Seydo Erdoğan",
+      "eposta": "seydo.erdogan@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Durdali Aksu",
+      "eposta": "durdali.aksu@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Savni Demir",
+      "eposta": "savni.demir36@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Zelha Manço",
+      "eposta": "zelha.manco@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Erem Manço",
+      "eposta": "erem.manco@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Kösemen Fırat",
+      "eposta": "kosemen.firat89@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Pesent Yıldırım",
+      "eposta": "pesent.yildirim@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Songurkan Seven",
+      "eposta": "songurkan.seven@ornekmail.com"
+    }
+  ]
+}

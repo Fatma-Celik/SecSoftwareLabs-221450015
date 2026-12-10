@@ -1,0 +1,20 @@
+Proje görev listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+
+gorev: Rapor hazırlama | sorumlu: Okt. Benice Akise Ertaş Mansız | durum: Devam ediyor | bitis: 2026-07-10
+gorev: Dokümantasyon | sorumlu: Aru Safet Bilir Zorlu | durum: Devam ediyor | bitis: 2026-03-16
+gorev: Tasarım | sorumlu: Hindal Akgündüz | durum: Açık | bitis: 2025-12-30
+gorev: Tasarım | sorumlu: Okt. Fenni Boynak Dumanlı | durum: Açık | bitis: 2026-10-23
+gorev: Kurulum | sorumlu: Şevketfeza Yosma Yılmaz | durum: Devam ediyor | bitis: 2026-08-20
+gorev: Test | sorumlu: Cuheyna Enfes Eraslan | durum: Devam ediyor | bitis: 2026-01-17
+gorev: Rapor hazırlama | sorumlu: Zoral Saydam Manço Aslan | durum: Tamamlandı | bitis: 2026-03-23
+gorev: Tasarım | sorumlu: Yaşattin Şama | durum: Tamamlandı | bitis: 2026-02-21
+gorev: Tasarım | sorumlu: Tülin Soylu | durum: Açık | bitis: 2026-03-11
+gorev: Kurulum | sorumlu: Aydınbey Temuçin Şafak | durum: Devam ediyor | bitis: 2026-10-22
+gorev: Test | sorumlu: Aynımah Yılmaz | durum: Açık | bitis: 2026-04-12
+gorev: Kurulum | sorumlu: Tevs Eraslan | durum: Açık | bitis: 2026-02-04
+gorev: Test | sorumlu: Arş. Gör. Salimet Övün Yılmaz Demir | durum: Tamamlandı | bitis: 2026-01-02

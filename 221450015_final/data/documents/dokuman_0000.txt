@@ -1,0 +1,13 @@
+Proje görev listesi
+
+Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Eğitim programı için katılımcı listesi netleşti.
+
+gorev: Tasarım | sorumlu: Akar Ziyaettin Aslan Yüksel | durum: Devam ediyor | bitis: 2026-02-28
+gorev: Kurulum | sorumlu: Zamir Sakarya | durum: Açık | bitis: 2026-08-23
+gorev: Kurulum | sorumlu: Suat Şafak | durum: Devam ediyor | bitis: 2025-12-16
+gorev: Kurulum | sorumlu: Aygutalp Bilir | durum: Tamamlandı | bitis: 2026-03-04
+gorev: Test | sorumlu: Seha Akar | durum: Devam ediyor | bitis: 2026-09-08
+gorev: Test | sorumlu: Öğr. Seniha İnsaf Aslan | durum: Tamamlandı | bitis: 2026-10-14

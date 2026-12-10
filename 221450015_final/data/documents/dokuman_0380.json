@@ -1,0 +1,39 @@
+{
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
+  "kayitlar": [
+    {
+      "ad_soyad": "Divan Yıldırım",
+      "eposta": "divan.yildirim@posta.com.tr",
+      "telefon": "0529 399 23 79",
+      "kart_no": "5261-7551-8870-1793",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Ferat Manço",
+      "eposta": "ferat.manco@posta.com.tr",
+      "telefon": "05221422136",
+      "kart_no": "5174-4417-2345-6534",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Musaffa Seven",
+      "eposta": "musaffa.seven@sirket.com.tr",
+      "telefon": "0 (539) 879 01 21",
+      "kart_no": "5285-3626-8904-7230",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Aytek İhsanoğlu",
+      "eposta": "aytek.ihsanoglu@sirket.com.tr",
+      "telefon": "+90 500 103 76 43",
+      "kart_no": "5455742164359909",
+      "siniflandirma": "SECRET"
+    }
+  ]
+}

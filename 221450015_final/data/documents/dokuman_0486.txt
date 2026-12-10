@@ -1,0 +1,10 @@
+Bülten abone listesi
+
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+
+ad_soyad: Metinkaya Gülen | eposta: metinkaya.gulen@ornekmail.com
+ad_soyad: Kamar Alemdar | eposta: kamar.alemdar@ornekmail.com
+ad_soyad: Kadınana Tevetoğlu | eposta: kadinana.tevetoglu@posta.com.tr
+ad_soyad: Bişar Alemdar | eposta: bisar.alemdar10@ornekmail.com
+ad_soyad: Yosma Ertaş | eposta: yosma.ertas26@sirket.com.tr

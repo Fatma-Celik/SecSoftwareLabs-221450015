@@ -1,0 +1,12 @@
+Etkinlik takvimi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+
+etkinlik: Fuar | sehir: Mansızshire | kontenjan: 30 | tarih: 2026-05-26
+etkinlik: Fuar | sehir: East Türcan | kontenjan: 249 | tarih: 2026-11-09
+etkinlik: Seminer | sehir: Sümeyyeshire | kontenjan: 32 | tarih: 2026-10-08
+etkinlik: Seminer | sehir: Alabezekstad | kontenjan: 11 | tarih: 2026-01-07
+etkinlik: Panel | sehir: New Fildanfurt | kontenjan: 135 | tarih: 2026-10-29
+etkinlik: Fuar | sehir: Port Soykut | kontenjan: 186 | tarih: 2025-12-28
+etkinlik: Panel | sehir: Hekimeton | kontenjan: 55 | tarih: 2025-12-04

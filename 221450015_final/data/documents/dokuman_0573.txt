@@ -1,0 +1,13 @@
+Sipariş takip listesi
+
+Eğitim programı için katılımcı listesi netleşti.
+
+siparis_no: 9965857837568166 | kargo_takip: 843407307177 | tutar: 12761.12 | tarih: 2026-09-09
+siparis_no: 3500788369223388 | kargo_takip: 403369995285 | tutar: 22401.98 | tarih: 2026-11-27
+siparis_no: 0231265327355143 | kargo_takip: 249032234771 | tutar: 9618.54 | tarih: 2026-11-10
+siparis_no: 9509355557020069 | kargo_takip: 741364459476 | tutar: 3692.98 | tarih: 2026-08-23
+siparis_no: 2189391270650769 | kargo_takip: 222830564468 | tutar: 22822.45 | tarih: 2026-03-19
+siparis_no: 3045555950263561 | kargo_takip: 777894332763 | tutar: 18942.92 | tarih: 2026-06-24
+siparis_no: 9046008236962693 | kargo_takip: 222097550617 | tutar: 19890.04 | tarih: 2026-04-08
+siparis_no: 6701512003934498 | kargo_takip: 769721621833 | tutar: 24786.87 | tarih: 2026-07-30
+siparis_no: 3919296921053070 | kargo_takip: 226008228377 | tutar: 24580.35 | tarih: 2026-11-14

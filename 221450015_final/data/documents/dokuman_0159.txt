@@ -1,0 +1,12 @@
+Bülten abone listesi
+
+
+ad_soyad: Canfeza Çamurcuoğlu | eposta: canfeza.camurcuoglu@posta.com.tr
+ad_soyad: Tagangül Ergül | eposta: tagangul.ergul95@sirket.com.tr
+ad_soyad: Ferhan Hançer | eposta: ferhan.hancer@sirket.com.tr
+ad_soyad: Hariz Karadeniz | eposta: hariz.karadeniz36@posta.com.tr
+ad_soyad: Sevican Akgündüz | eposta: sevican.akgunduz@ornekmail.com
+ad_soyad: Jaruthip Akçay | eposta: jaruthip.akcay@posta.com.tr
+ad_soyad: Soydaner Sakarya | eposta: soydaner.sakarya@ornekmail.com
+ad_soyad: Binay Yaman | eposta: binay.yaman84@posta.com.tr
+ad_soyad: Pirahmet Gül | eposta: pirahmet.gul58@ornekmail.com

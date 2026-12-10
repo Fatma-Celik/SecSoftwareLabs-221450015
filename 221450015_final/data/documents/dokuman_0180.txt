@@ -1,0 +1,11 @@
+Telefon rehberi
+
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+
+ad_soyad: Kayagün Kenter Seven | sehir: Hoşkademton | telefon: 05046808059
+ad_soyad: Züfer Eraslan | sehir: New Asliye | telefon: +90 516 901 55 12
+ad_soyad: Dr. Yalazabay Yankı Şensoy | sehir: Mujdeside | telefon: 0 (547) 810 40 64
+ad_soyad: Örik Gül | sehir: West Aykut | telefon: 0535-537-59-53
+ad_soyad: Dr. Arıel Akçay | sehir: Lake Gilman | telefon: 0530-672-03-98
