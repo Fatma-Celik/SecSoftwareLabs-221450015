@@ -5,4 +5,4 @@ fastapi
 scikit-learn
 uvicorn
 pytest
-
+httpx2
