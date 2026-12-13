@@ -53,23 +53,28 @@ cd Homework_5
 <br>
 
 **Deney 1 — Decision Tree (`max_depth=10`, `random_state=42`)**
-![Decision Tree depth 10](Homework_5/images/image_e30d9f.png)
+
+![Decision Tree depth 10](<Homework_5/image/Decision Tree depth 10.png>)
 
 **Deney 2 — Random Forest (`max_depth=10`, `random_state=42`)**
-![Random Forest depth 10 rs 42](Homework_5/images/image_e31085.png)
+
+![Random Forest depth 10 rs 42](<Homework_5/image/Random Forest depth 10 rs 42.png>)
 
 **Deney 3 — Random Forest (`max_depth=5`, `random_state=42`)**
-![Random Forest depth 5](Homework_5/images/image_e310e4.png)
+
+![Random Forest depth 5](<Homework_5/image/Random Forest depth 5.png>)
 
 **Deney 4 — Random Forest (`max_depth=20`, `random_state=42`)**
-![Random Forest depth 20](Homework_5/images/image_e31428.png)
+
+![Random Forest depth 20](<Homework_5/image/Random Forest depth 20.png>)
 
 **Deney 5 — Random Forest (`max_depth=10`, `random_state=4`)**
-![Random Forest depth 10 rs 4](Homework_5/images/image_e314bc.png)
+
+![Random Forest depth 10 rs 4](<Homework_5/image/Random Forest depth 10 rs 4.png>)
 
 **Deney 6 — Random Forest (`max_depth=10`, `random_state=359`)**
-![Random Forest depth 10 rs 359](Homework_5/images/image_e3151d.png)
 
+![Random Forest depth 10 rs 359](<Homework_5/image/Random Forest depth 10 rs 359.png>)
 </details>
 </details>
 
