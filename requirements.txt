@@ -6,3 +6,5 @@ scikit-learn
 uvicorn
 pytest
 httpx2
+python-dotenv
+python-multipart

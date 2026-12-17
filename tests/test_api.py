@@ -18,6 +18,7 @@ def ortam(tmp_path, monkeypatch):
     belgeler.mkdir()
     monkeypatch.setattr(security, "BASE_DIR", belgeler.resolve())
     monkeypatch.setattr(quarantine, "QUARANTINE_DIR", tmp_path / "quarantine")
+    monkeypatch.delenv("N8N_WEBHOOK_URL", raising=False)
     api.SCAN_RESULTS.clear()
     return belgeler
 
@@ -54,3 +55,21 @@ def test_riskli_tarama_incidents_ve_stats_te_gorunur(ortam):
 
     istatistik = client.get("/api/stats").json()
     assert istatistik["total_scans"] == 1
+
+def test_yuklenen_dosya_taranir():
+    dosya = {"dosya": ("not.txt", "Toplantı notları".encode("utf-8"), "text/plain")}
+    cevap = client.post("/api/upload", files=dosya)
+    assert cevap.status_code == 200
+    assert cevap.json()["filename"] == "yuklenen_not.txt"
+
+
+def test_izinsiz_uzanti_yuklenemez():
+    dosya = {"dosya": ("zararli.exe", b"x", "application/octet-stream")}
+    cevap = client.post("/api/upload", files=dosya)
+    assert cevap.status_code == 403
+
+
+def test_dosya_listesi_sadece_izinli_turleri_gosterir(ortam):
+    (ortam / "a.txt").write_text("x")
+    (ortam / "b.exe").write_text("x")
+    assert client.get("/api/documents").json() == ["a.txt"]

@@ -1,8 +1,7 @@
 import pytest
 
 from src import security
-from src.security import SecurityError, validate_path
-
+from src.security import SecurityError, save_upload, validate_path
 
 @pytest.fixture
 def test_klasoru(tmp_path, monkeypatch):
@@ -43,3 +42,15 @@ def test_buyuk_dosya_reddedilir(test_klasoru):
     (test_klasoru / "buyuk.txt").write_bytes(b"a" * (security.MAX_FILE_SIZE + 1))
     with pytest.raises(SecurityError):
         validate_path("buyuk.txt")
+
+def test_yuklenen_dosya_adindaki_klasor_atilir(test_klasoru):
+    ad = save_upload("../../hack.txt", b"merhaba")
+    assert ad == "yuklenen_hack.txt"
+    assert (test_klasoru / "yuklenen_hack.txt").exists()
+
+
+def test_ayni_adla_yukleme_uzerine_yazmaz(test_klasoru):
+    save_upload("rapor.txt", b"birinci")
+    ikinci = save_upload("rapor.txt", b"ikinci")
+    assert ikinci == "yuklenen_rapor_1.txt"
+    assert (test_klasoru / "yuklenen_rapor.txt").read_bytes() == b"birinci"
