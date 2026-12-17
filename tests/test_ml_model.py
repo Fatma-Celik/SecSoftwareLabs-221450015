@@ -167,3 +167,19 @@ def test_yalniz_bir_sinif_gelen_test_kumesi_uyarilir():
     groups = ["A"] * 6 + ["B"] * 2
     with pytest.raises(ValueError, match="iki sinif da bulunmuyor"):
         split_by_template(labels, groups, test_size=0.5, random_state=42)
+
+
+def test_default_model_yolu_models_klasorunde():
+    from src.ml_model import DEFAULT_MODEL_PATH, PROJECT_ROOT
+
+    assert DEFAULT_MODEL_PATH == PROJECT_ROOT / "models" / "dlp_random_forest.joblib"
+    assert DEFAULT_MODEL_PATH.is_file()
+
+
+def test_repodaki_model_api_tarafindan_yuklenebilir():
+    from src.ml_model import load_model
+
+    text = "Toplantı notları. İletişim: ali@ornek.com"
+    document = Document("ornek.txt", "txt", text, len(text.encode("utf-8")))
+    model = load_model()
+    assert predict_document(model, document) == "SENSITIVE"
