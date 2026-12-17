@@ -1,25 +1,3 @@
-"""Sahte (sentetik) doküman üretici.
-
-Faker ile Türkçe isim, şirket ve şehir üretir; hassas değerleri (e-posta,
-telefon, kart benzeri numara, gizlilik kelimesi) kontrollü olarak dokümanlara
-koyar. Her dokümanın etiketi üretim sırasında, dokümanı üreten şablona göre
-yazılır; DLP kurallarının çıktısından türetilmez.
-
-Beş senaryo tipi (görev dağılımındaki sırayla):
-    1. normal     - hiç hassas veri yok                       -> SAFE
-    2. tek_tur    - tek bir hassas veri türü                  -> SENSITIVE
-    3. coklu_tur  - birden fazla hassas veri türü             -> SENSITIVE
-    4. benzer     - hassas veriye benzeyen ama eşleşmeyen     -> SAFE
-    5. karisik    - çoğu normal, arada hassas veri            -> SENSITIVE
-
-Her senaryoda 4 şablon vardır (toplam 20). Aynı şablondan gelen dokümanlar
-birbirine çok benzer; ML train/test ayrımı template_id'ye göre yapılır.
-
-Kullanım:
-    python -m src.generator                 # 650 doküman, seed 42
-    python -m src.generator --count 800 --seed 7
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -49,8 +27,7 @@ SCENARIO_LABELS = {
     "karisik": SENSITIVE,
 }
 
-# İlk dört sütun görev tanımındaki zorunlu sütunlar; geri kalanı test ve
-# analiz için yardımcı bilgidir.
+
 LABEL_COLUMNS = [
     "filename",
     "label",
@@ -94,9 +71,8 @@ class GeneratedDocument:
     keyword_count: int = 0
 
 
-# --------------------------------------------------------------------------
 # Hassas ve benzer değer üreticileri
-# --------------------------------------------------------------------------
+# ----------------------
 
 def luhn_check_digit(partial: str) -> int:
     """Luhn kontrol basamağını hesaplar (partial: kontrol basamağı hariç)."""
@@ -154,7 +130,7 @@ def make_phone_like(rng: random.Random) -> str:
 
 
 def make_email(rng: random.Random, first: str, last: str) -> str:
-    # Önce Türkçe harfleri dönüştür, sonra küçült: "İ".lower() ASCII değildir.
+    
     raw = f"{first}.{last}".translate(TR_ASCII).lower()
     local = "".join(ch for ch in raw if ch.isascii() and (ch.isalnum() or ch == "."))
     if rng.random() < 0.4:
@@ -178,12 +154,7 @@ def _person(fake: Faker) -> tuple[str, str]:
     return fake.first_name(), fake.last_name()
 
 
-# --------------------------------------------------------------------------
-# Şablonlar
-# --------------------------------------------------------------------------
-# Kural: sayılan tüm hassas değerler rows içinde durur, notes yalnızca nötr
-# metindir. CSV yalnızca rows'u yazdığı için TXT/CSV/JSON aynı sayımı verir.
-# Bir satırdaki tüm sütunlar aynı olmalı (CSV başlığı ilk satırdan alınır).
+
 
 # ---- 1. normal (SAFE)
 
@@ -423,9 +394,9 @@ TEMPLATES: dict[str, list[tuple[str, Template]]] = {
 }
 
 
-# --------------------------------------------------------------------------
+
 # Dosya biçimleri
-# --------------------------------------------------------------------------
+# -------------
 
 def render(doc: GeneratedDocument, file_type: str) -> str:
     if file_type == "txt":
@@ -448,9 +419,9 @@ def render(doc: GeneratedDocument, file_type: str) -> str:
     raise ValueError(f"Bilinmeyen dosya türü: {file_type}")
 
 
-# --------------------------------------------------------------------------
+
 # Senaryo dağılımı
-# --------------------------------------------------------------------------
+# ---------------
 
 def scenario_plan(count: int) -> list[str]:
     """Senaryo listesini SAFE/SENSITIVE yarı yarıya olacak şekilde hazırlar.
@@ -466,9 +437,9 @@ def scenario_plan(count: int) -> list[str]:
     return split(safe, ["normal", "benzer"]) + split(count - safe, ["tek_tur", "coklu_tur", "karisik"])
 
 
-# --------------------------------------------------------------------------
+
 # Bozuk örnek dosyalar
-# --------------------------------------------------------------------------
+# ----------------------------
 
 CORRUPT_SAMPLES: dict[str, bytes] = {
     # kapanmayan süslü parantez
@@ -500,10 +471,6 @@ def write_corrupt_samples(directory: Path = DEFAULT_CORRUPT_DIR) -> list[Path]:
     return paths
 
 
-# --------------------------------------------------------------------------
-# Ana akış
-# --------------------------------------------------------------------------
-
 def generate_dataset(
     count: int = 650,
     seed: int = 42,
@@ -520,7 +487,7 @@ def generate_dataset(
         raise NotADirectoryError(f"{output_dir} bir klasör değil, dosya. Silip tekrar çalıştırın.")
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # Önceki üretimden kalan dosyaları temizle (yalnızca bizim uzantılarımız).
+  
     for old in output_dir.iterdir():
         if old.is_file() and old.suffix.lstrip(".") in FILE_TYPES:
             old.unlink()
@@ -540,7 +507,7 @@ def generate_dataset(
         doc = build(fake, rng)
 
         filename = f"dokuman_{index:04d}.{file_type}"
-        # newline="\n": Windows'ta da \r\n yazılmasın; dosyalar her sistemde aynı olsun.
+       
         (output_dir / filename).write_text(render(doc, file_type), encoding="utf-8", newline="\n")
 
         labels.append({
