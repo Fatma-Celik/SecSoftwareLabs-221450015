@@ -28,7 +28,7 @@ from src.parser import parse_file
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_LABELS_PATH = PROJECT_ROOT / "data" / "labels.csv"
 DEFAULT_DOCUMENTS_DIR = PROJECT_ROOT / "data" / "documents"
-DEFAULT_MODEL_PATH = PROJECT_ROOT / "output" / "dlp_random_forest.joblib"
+DEFAULT_MODEL_PATH = PROJECT_ROOT / "models" / "dlp_random_forest.joblib"
 DEFAULT_REPORT_PATH = PROJECT_ROOT / "output" / "ml_egitim_sonuclari.json"
 LABELS = ("SAFE", "SENSITIVE")
 REQUIRED_COLUMNS = ("filename", "label", "template_id", "scenario_type")
@@ -186,7 +186,7 @@ def save_training_result(
     model_path: str | Path = DEFAULT_MODEL_PATH,
     report_path: str | Path = DEFAULT_REPORT_PATH,
 ) -> None:
-    """Modeli ve etiket/sablon bazli test ozetini output/ icine kaydeder.
+    """Modeli models/ altina, test ozetini output/ altina kaydeder.
 
     joblib dosyasi Python serilestirmesidir: yalnizca kendi olusturdugunuz,
     guvenilir model dosyalarini yukleyin.

@@ -99,7 +99,7 @@ pip install -r requirements.txt
 | :-- | :-- |
 | `python -m pytest` | Tüm testleri çalıştırır |
 | `python -m src.generator` | <!-- Zuhal: sentetik veri setini üretir --> |
-| `python -m src.ml_model` | Modeli eğitir; `output/dlp_random_forest.joblib` ve `output/ml_egitim_sonuclari.json` dosyalarını üretir |
+| `python -m src.ml_model` | Modeli eğitir; `models/dlp_random_forest.joblib` ve `output/ml_egitim_sonuclari.json` dosyalarını üretir |
 | `python -m src.compare` | İki yöntemi aynı test belgelerinde karşılaştırır; `output/karsilastirma_sonuclari.json` dosyasını üretir |
 | `python -m src.analysis` | <!-- Zuhal: analizleri çalıştırır, grafikleri output/ klasörüne kaydeder --> |
 | `uvicorn src.api:app --reload` | <!-- Fatma: API'yi başlatır, http://127.0.0.1:8000/docs --> |
@@ -167,9 +167,10 @@ Eğitim/test ayrımında `template_id` gruplaması kullanılır; aynı şablonda
 <!-- Tahir: zor örnekler eklendikten sonra güncellenecek -->
 
 - Toplam **650** sentetik doküman; eğitimde **510**, testte **140** doküman.
-- Accuracy, Precision, Recall, F1-score: <!-- -->
-- Yöntemler arasında farklı tahmin sayısı: <!-- -->
-- **Farklı karar verilen örnek:** <!-- dosya adı, kuralın kararı, modelin kararı, nedeni -->
+- Accuracy, Precision, Recall ve F1-score: **Rule-Based %100 / Random Forest %100** (140 sentetik test belgesi).
+- Yöntemler arasında farklı tahmin sayısı: **0** (140 test belgesinde).
+- **Farklı karar verilen örnek (test kümesinin dışında):** `toplanti_notlari_ornegi.txt` — `Toplantı notları. İletişim: ali@ornek.com`. **Kural:** 10 puan, LOW, ALLOW → SAFE. **Random Forest:** SENSITIVE. Modelin girdisinde `email_count=1` ve `finding_type_count=1` bulunur; bu özelliklerin modeldeki genel önemleri sırasıyla yaklaşık **%10,23** ve **%50,97** düzeyindedir. E-posta çıkarılan alternatif cümlede tahmin SAFE'dir; bu, e-posta örüntüsünün önemli olabileceğini düşündürür ancak tek başına kesin neden kanıtı değildir. Bu örnek 140 test belgesinin metriklerine dahil değildir.
+- **Model dosyası:** `models/dlp_random_forest.joblib` Git'e eklenmiştir; API varsayılan olarak buradan yükler. `python -m src.ml_model` komutu modeli yeniden eğitir. Güvenilmeyen `.joblib` dosyaları yüklenmemelidir. Modellerin uyumluluğu için aynı scikit-learn sürümü kullanılmalıdır.
 
 Bu sonuçlar yalnızca mevcut sentetik veri seti için geçerlidir; gerçek dünya performansını kanıtlamaz.
 
