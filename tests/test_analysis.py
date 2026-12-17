@@ -125,11 +125,11 @@ def test_uretilen_veriyle_uctan_uca(tmp_path):
 
 
 def test_safe_dokumanlar_dusuk_risk(tmp_path):
-    """Yanlış pozitif olmayan SAFE dokümanların hepsi LOW / ALLOW olmalı."""
+    """SAFE etiketli dokümanların hepsi LOW / ALLOW olmalı."""
     docs = tmp_path / "documents"
     labels = generate_dataset(60, seed=4, output_dir=docs, labels_path=tmp_path / "l.csv")
     df = results_to_frame(scan_directory(docs)).set_index("filename")
     for row in labels:
-        if row["label"] == "SAFE" and not row["false_positive"]:
+        if row["label"] == "SAFE":
             assert df.loc[row["filename"], "risk_level"] == "LOW", row["filename"]
             assert df.loc[row["filename"], "decision"] == "ALLOW", row["filename"]
