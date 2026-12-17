@@ -7,7 +7,9 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from src.models import ScanResult
 from src.pipeline import scan_file
-from src.security import SecurityError
+from fastapi import FastAPI, HTTPException, UploadFile
+from src import security
+from src.security import ALLOWED_EXTENSIONS, SecurityError, save_upload
 
 app = FastAPI(title="DLP Doküman Risk Analizörü")
 
@@ -67,3 +69,23 @@ def stats():
         "finding_types": dict(Counter(f.finding_type for s in SCAN_RESULTS for f in s.findings)),
         "file_types": dict(Counter(Path(s.filename).suffix.lstrip(".") for s in SCAN_RESULTS)),
     }
+
+@app.post("/api/upload")
+def upload(dosya: UploadFile):
+    """Yüklenen dosyayı kaydeder ve hemen tarar."""
+    icerik = dosya.file.read(security.MAX_FILE_SIZE + 1)
+    try:
+        yeni_ad = save_upload(dosya.filename or "", icerik)
+    except SecurityError as hata:
+        raise HTTPException(status_code=403, detail=str(hata))
+    return scan(ScanRequest(filename=yeni_ad))
+
+
+@app.get("/api/documents")
+def documents():
+    """Tarama klasöründeki dosyaların adlarını listeler."""
+    return sorted(
+        p.name
+        for p in security.BASE_DIR.iterdir()
+        if p.is_file() and p.suffix.lower() in ALLOWED_EXTENSIONS
+    )

@@ -22,5 +22,5 @@ def test_findings_listeleri_birbirinden_bagimsiz():
     
     sonuc1.findings.append(bulgu)
 
-    assert len(sonuc1.findings) == 1
+    assert len(sonuc1.findings) == 1 #Assert - Doğru olması gereken bir ifade şeklinde çalışır
     assert len(sonuc2.findings) == 0

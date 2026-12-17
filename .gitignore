@@ -13,3 +13,5 @@ output/*
 !output/.gitkeep
 data/quarantine/*
 !data/quarantine/.gitkeep
+
+data/documents/yuklenen_*
