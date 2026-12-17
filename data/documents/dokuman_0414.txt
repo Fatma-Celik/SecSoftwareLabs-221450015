@@ -1,12 +1,7 @@
 Müşteri kartı
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Ekip içi geri bildirimler olumlu yönde.
 Toplantıda haftalık hedefler gözden geçirildi.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Aksoy Akgündüz | eposta: aksoy.akgunduz36@sirket.com.tr | telefon: 0510 999 27 54 | kart_no: 5494-1184-9135-9925 | siniflandirma: INTERNAL
-ad_soyad: Özgün Erdoğan | eposta: ozgun.erdogan98@posta.com.tr | telefon: 0 (529) 448 18 05 | kart_no: 5310067990069687 | siniflandirma: INTERNAL
-ad_soyad: Emirşan Manço | eposta: emirsan.manco50@kurum.org.tr | telefon: +90 534 145 99 89 | kart_no: 5384 2339 4495 3001 | siniflandirma: INTERNAL
-ad_soyad: Ermutlu Çetin | eposta: ermutlu.cetin@kurum.org.tr | telefon: +90 515 435 01 27 | kart_no: 5550 1736 5426 2417 | siniflandirma: INTERNAL
-ad_soyad: Kasim Akar | eposta: kasim.akar@posta.com.tr | telefon: 05407422384 | kart_no: 5523 3451 1009 0608 | siniflandirma: INTERNAL
+ad_soyad: Seydo İnönü | eposta: seydo.inonu@kurum.org.tr | telefon: 0508-894-29-40 | kart_no: 4170363094423868 | siniflandirma: SECRET
+ad_soyad: Alcan Bilgin | eposta: alcan.bilgin89@sirket.com.tr | telefon: 05506537894 | kart_no: 5109-4134-9096-1970 | siniflandirma: SECRET

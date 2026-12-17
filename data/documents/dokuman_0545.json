@@ -1,33 +1,20 @@
 {
-  "baslik": "Personel kayıtları",
-  "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
-  ],
+  "baslik": "Müşteri kartı",
+  "notlar": [],
   "kayitlar": [
     {
-      "ad_soyad": "Öğr. Kasim Cevheri Ülker",
-      "telefon": "0 (548) 314 13 09",
-      "departman": "İK",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Tekecan Erdoğan",
+      "eposta": "tekecan.erdogan5@posta.com.tr",
+      "telefon": "0514-139-47-48",
+      "kart_no": "5312515890418287",
+      "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Arş. Gör. Ayülker Merva Türk",
-      "telefon": "0527 152 83 89",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Armahan Şennur İnönü Akçay",
-      "telefon": "0515-971-06-25",
-      "departman": "BT",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Kadınana Sezgin",
-      "telefon": "05057429650",
-      "departman": "İK",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Aral Akçay",
+      "eposta": "aral.akcay53@kurum.org.tr",
+      "telefon": "+90 530 826 69 14",
+      "kart_no": "5192788447909869",
+      "siniflandirma": "SECRET"
     }
   ]
 }

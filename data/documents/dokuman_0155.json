@@ -1,120 +1,114 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "katilimci": "Bay Resulcan Nezihi Yılmaz",
-      "sehir": "Nuraborough",
-      "not": "",
-      "tarih": "2026-10-25"
+      "gorev": "Test",
+      "sorumlu": "Sezen Tülin Gülen Şener",
+      "aciklama": "",
+      "bitis": "2026-11-27"
     },
     {
-      "katilimci": "Hariz Demirel",
-      "sehir": "Port Topuz",
-      "not": "",
-      "tarih": "2026-01-08"
+      "gorev": "Analiz",
+      "sorumlu": "Urhan Akdurmuş Yüksel Arsoy",
+      "aciklama": "",
+      "bitis": "2026-06-11"
     },
     {
-      "katilimci": "Bilgen Zengin",
-      "sehir": "Port Dölensoy",
-      "not": "",
-      "tarih": "2026-11-09"
+      "gorev": "Yayın",
+      "sorumlu": "Uz. Soykan İmge Durmuş Ergül",
+      "aciklama": "",
+      "bitis": "2026-04-16"
     },
     {
-      "katilimci": "Benice Nurda Demirel Akça",
-      "sehir": "Zenginville",
-      "not": "",
-      "tarih": "2026-04-25"
+      "gorev": "Yayın",
+      "sorumlu": "Av. Erkinel Korutürk",
+      "aciklama": "",
+      "bitis": "2026-10-22"
     },
     {
-      "katilimci": "Musaffa Erem Aksu",
-      "sehir": "Çetinfort",
-      "not": "",
-      "tarih": "2026-08-25"
+      "gorev": "Analiz",
+      "sorumlu": "Fenni Yıldırım",
+      "aciklama": "",
+      "bitis": "2026-05-03"
     },
     {
-      "katilimci": "Gökperi Demirel",
-      "sehir": "Muhammetshire",
-      "not": "",
-      "tarih": "2026-10-28"
+      "gorev": "Test",
+      "sorumlu": "Buhari Şinasi Durdu",
+      "aciklama": "",
+      "bitis": "2026-10-02"
     },
     {
-      "katilimci": "Öğr. Gökten Gül",
-      "sehir": "Ergünburgh",
-      "not": "",
-      "tarih": "2026-09-25"
+      "gorev": "Yayın",
+      "sorumlu": "Duruöz Şensoy",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-03-01"
     },
     {
-      "katilimci": "Vâlâ Akça",
-      "sehir": "Akdenizshire",
-      "not": "",
-      "tarih": "2025-12-28"
+      "gorev": "Test",
+      "sorumlu": "Eryıldız Şensoy",
+      "aciklama": "",
+      "bitis": "2026-05-12"
     },
     {
-      "katilimci": "Yrd. Doç. Gülşahin Çamurcuoğlu",
-      "sehir": "Lake Kâzime",
-      "not": "Ulaşım için 0 (505) 145 16 63 aranacak",
-      "tarih": "2026-01-25"
+      "gorev": "Test",
+      "sorumlu": "Özaslan Öcalan",
+      "aciklama": "",
+      "bitis": "2026-08-25"
     },
     {
-      "katilimci": "Uz. Müret Korutürk Erdoğan",
-      "sehir": "West Tezol",
-      "not": "",
-      "tarih": "2026-02-19"
+      "gorev": "Test",
+      "sorumlu": "Nehip Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-01-24"
     },
     {
-      "katilimci": "İlgi Demirel",
-      "sehir": "Aycagültown",
-      "not": "",
-      "tarih": "2026-03-28"
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Özüdoğru Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-02-28"
     },
     {
-      "katilimci": "Erenalp Sezer",
-      "sehir": "West Oğurataville",
-      "not": "",
-      "tarih": "2026-09-21"
+      "gorev": "Analiz",
+      "sorumlu": "Şendoğan Sezgin",
+      "aciklama": "",
+      "bitis": "2026-04-01"
     },
     {
-      "katilimci": "Alexandru Kısakürek",
-      "sehir": "Gülchester",
-      "not": "",
-      "tarih": "2026-02-18"
+      "gorev": "Test",
+      "sorumlu": "Safinaz Akçay",
+      "aciklama": "",
+      "bitis": "2026-04-29"
     },
     {
-      "katilimci": "Öğr. Nuriyet Necva Duran",
-      "sehir": "Sakaryafort",
-      "not": "",
-      "tarih": "2026-10-18"
+      "gorev": "Geliştirme",
+      "sorumlu": "Sevim Hümeyra Bilir Ertaş",
+      "aciklama": "",
+      "bitis": "2026-03-31"
     },
     {
-      "katilimci": "Uz. Musafet Aru Sezgin",
-      "sehir": "West Akçasumouth",
-      "not": "",
-      "tarih": "2026-03-27"
+      "gorev": "Yayın",
+      "sorumlu": "İlklima Sakarya Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-06-20"
     },
     {
-      "katilimci": "Aru Hatem Aksu Akgündüz",
-      "sehir": "Aksuland",
-      "not": "",
-      "tarih": "2026-07-16"
+      "gorev": "Test",
+      "sorumlu": "Övün İçimbike Tevetoğlu Arslan",
+      "aciklama": "",
+      "bitis": "2026-03-29"
     },
     {
-      "katilimci": "Hami Tevetoğlu",
-      "sehir": "Demireltown",
-      "not": "",
-      "tarih": "2026-06-01"
-    },
-    {
-      "katilimci": "Yrd. Doç. Merdi Aksu",
-      "sehir": "North Törelborough",
-      "not": "",
-      "tarih": "2026-02-27"
+      "gorev": "Analiz",
+      "sorumlu": "Nural Andiç Şama Aslan",
+      "aciklama": "",
+      "bitis": "2026-08-09"
     }
   ]
 }

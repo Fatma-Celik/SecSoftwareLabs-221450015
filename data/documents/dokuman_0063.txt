@@ -1,12 +1,5 @@
-Sipariş takip listesi
+Fatura listesi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-siparis_no: 6220863536541950 | kargo_takip: 802380617445 | tutar: 2880.70 | tarih: 2026-04-12
-siparis_no: 7053494937597383 | kargo_takip: 206038505064 | tutar: 3456.26 | tarih: 2026-06-11
-siparis_no: 8367024103865715 | kargo_takip: 826199062344 | tutar: 10372.50 | tarih: 2026-08-22
-siparis_no: 5574313291212775 | kargo_takip: 618537474112 | tutar: 22530.38 | tarih: 2025-12-28
-siparis_no: 9035213568044206 | kargo_takip: 788317121003 | tutar: 4333.25 | tarih: 2026-01-08
-siparis_no: 6519941013721516 | kargo_takip: 702966706625 | tutar: 7085.23 | tarih: 2026-06-20
-siparis_no: 4472099934768701 | kargo_takip: 462638380657 | tutar: 17892.62 | tarih: 2026-11-10
+fatura_no: 8737530011972180 | firma: Gülen Tic. | dahili_hat: 2659 | vade: 2026-09-19 | tarih_kodu: 20260414
+fatura_no: 4374470120455610 | firma: Şama Ltd. | dahili_hat: 1751 | vade: 2026-01-02 | tarih_kodu: 20260620

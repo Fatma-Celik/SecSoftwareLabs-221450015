@@ -1,6 +1,4 @@
-Telefon rehberi
+Yüksel Yılmaz A.Ş. iç yazışma
 
 
-ad_soyad: Turabi Soylu | sehir: Rafihchester | telefon: 05583865526
-ad_soyad: Oguş Korutürk Türk | sehir: West Şahdiye | telefon: 0 (545) 798 43 81
-ad_soyad: Dr. Sabih Tezcan Çetin | sehir: Çamurcuoğlustad | telefon: 0 (557) 379 31 84
+konu: Yol haritası | sorumlu: Bali Karadeniz | siniflandirma: SECRET | tarih: 2026-07-14

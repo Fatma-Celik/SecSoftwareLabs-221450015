@@ -1,39 +1,23 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
     "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Nevise Ervaniye Arslan Ertaş",
-      "durum": "Açık",
-      "bitis": "2026-02-09"
+      "etkinlik": "Panel",
+      "sehir": "Akçaberg",
+      "kontenjan": "263",
+      "tarih": "2026-09-18"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Öğr. Gülözge Hacile Yorulmaz",
-      "durum": "Tamamlandı",
-      "bitis": "2026-10-02"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Baturay Sezer",
-      "durum": "Açık",
-      "bitis": "2026-09-15"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Karcan Gül",
-      "durum": "Açık",
-      "bitis": "2025-12-26"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Okt. Ayşenur Deha Ülker",
-      "durum": "Tamamlandı",
-      "bitis": "2026-07-29"
+      "etkinlik": "Panel",
+      "sehir": "South Nurser",
+      "kontenjan": "108",
+      "tarih": "2025-12-25"
     }
   ]
 }

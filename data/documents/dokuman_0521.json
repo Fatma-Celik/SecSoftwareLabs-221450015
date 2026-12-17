@@ -1,30 +1,40 @@
 {
-  "baslik": "Abonelik ödemeleri",
-  "notlar": [],
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
   "kayitlar": [
     {
-      "musteri": "Şilan Akdeniz",
-      "eposta": "silan.akdeniz@sirket.com.tr",
-      "kart_no": "5405-2632-1196-0475",
-      "tutar": "22077.20"
+      "ad_soyad": "Doç. İlkim Uğurtan Aslan",
+      "telefon": "0517-579-75-23",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
     },
     {
-      "musteri": "Kınel Sezer",
-      "eposta": "kinel.sezer41@posta.com.tr",
-      "kart_no": "5470774544708233",
-      "tutar": "14592.96"
+      "ad_soyad": "Öğr. Gilman Çetin Bilir",
+      "telefon": "+90 551 156 56 97",
+      "departman": "Satış",
+      "siniflandirma": "SECRET"
     },
     {
-      "musteri": "Borahan Erdoğan",
-      "eposta": "borahan.erdogan50@ornekmail.com",
-      "kart_no": "5495 3946 7662 6235",
-      "tutar": "23089.97"
+      "ad_soyad": "Mahnaz Şahdiye Arslan Gül",
+      "telefon": "+90 502 667 76 53",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
     },
     {
-      "musteri": "Emine. Yorulmaz",
-      "eposta": "emine..yorulmaz@ornekmail.com",
-      "kart_no": "5230261840257876",
-      "tutar": "7130.49"
+      "ad_soyad": "Aykutalp Akçay",
+      "telefon": "+90 550 516 69 83",
+      "departman": "Satış",
+      "siniflandirma": "SECRET"
+    },
+    {
+      "ad_soyad": "Doç. Merva Akdeniz Çamurcuoğlu",
+      "telefon": "+90 512 337 24 87",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
     }
   ]
 }

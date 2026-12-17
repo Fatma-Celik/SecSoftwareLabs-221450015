@@ -1,10 +1,6 @@
-Abonelik ödemeleri
+Personel kayıtları
 
-Stok durumu her hafta güncellenmektedir.
 
-musteri: Taçnur Şener | eposta: tacnur.sener@kurum.org.tr | kart_no: 5100 3638 5646 1496 | tutar: 8807.40
-musteri: Gökçil Hançer | eposta: gokcil.hancer@posta.com.tr | kart_no: 4839979849149863 | tutar: 19359.94
-musteri: Pürçek Hançer | eposta: purcek.hancer@sirket.com.tr | kart_no: 5204 9326 6432 2390 | tutar: 12534.12
-musteri: İklim İhsanoğlu | eposta: iklim.ihsanoglu21@ornekmail.com | kart_no: 5515 9485 3400 1273 | tutar: 24341.89
-musteri: Abid Sezgin | eposta: abid.sezgin@posta.com.tr | kart_no: 5139847422567872 | tutar: 16872.99
-musteri: Dilsitan Mansız | eposta: dilsitan.mansiz@posta.com.tr | kart_no: 5137 8870 5841 6806 | tutar: 22906.09
+ad_soyad: Serezli Alemdar | telefon: 0505-721-71-84 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Arş. Gör. Nefaret Ergül Mansız | telefon: 0556 709 57 58 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Özüdoğru Erdoğan | telefon: 05138095403 | departman: İK | siniflandirma: CONFIDENTIAL

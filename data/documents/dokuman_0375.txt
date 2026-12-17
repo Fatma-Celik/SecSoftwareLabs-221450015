@@ -1,11 +1,11 @@
-Personel kayıtları
+Müşteri iletişim listesi
 
-Raporun güncel hali ekip klasörüne eklendi.
+Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-ad_soyad: Okyalaz Fırat | telefon: +90 523 908 73 69 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Fetullah Ertaş | telefon: 0544-373-53-15 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Dr. Susam Melûl Manço | telefon: 0 (557) 324 20 50 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Utkucan Akçay | telefon: 05094403332 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Huban Yasemen Şafak | telefon: 05412845777 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Özyurt Aysuna Durmuş | telefon: 0502 684 22 56 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Alanalp Zorlu | telefon: 0505-352-85-76 | departman: BT | siniflandirma: CONFIDENTIAL
+ad_soyad: Mahter Korutürk | eposta: mahter.koruturk28@sirket.com.tr | telefon: +90 555 182 74 50
+ad_soyad: Abdülkerim Ertaş | eposta: abdulkerim.ertas@posta.com.tr | telefon: 05151089613
+ad_soyad: Umman Yüksel | eposta: umman.yuksel94@kurum.org.tr | telefon: 0514-557-22-70
+ad_soyad: Mesude Durdu | eposta: mesude.durdu98@sirket.com.tr | telefon: +90 510 192 21 20

@@ -1,9 +1,4 @@
-birim,aciklama,iletisim,tarih
-Genel secretariat,Secretariat approval pending,destek@ofis,2026-06-10
-Destek,Secretariat approval pending,destek@sirket,2026-05-09
-Hukuk,Reviewed internally,destek@kurum,2026-09-02
-Genel secretariat,Secretariat approval pending,destek@sirket,2026-09-30
-Genel secretariat,Secretariat approval pending,destek@kurum,2026-09-12
-Hukuk,Secretariat approval pending,destek@ofis,2026-07-13
-Destek,Secretariat approval pending,destek@ofis,2026-05-27
-Genel secretariat,No confidentiality clause,destek@ofis,2026-08-01
+fatura_no,firma,dahili_hat,vade,tarih_kodu
+6894210447898564,Kısakürek Şti.,6615,2026-09-03,20260303
+7532603323098219,Gübre Fabrikaları,1612,2026-10-23,20260820
+6489090100167615,Erdoğan Gülen A.Ş.,5140,2026-05-22,20251211

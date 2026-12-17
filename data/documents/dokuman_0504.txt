@@ -1,11 +1,9 @@
-Abonelik ödemeleri
+Personel kayıtları
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Toplantıda haftalık hedefler gözden geçirildi.
 
-musteri: Terlan Fırat | eposta: terlan.firat@posta.com.tr | kart_no: 5343 8500 9537 2341 | tutar: 3003.56
-musteri: Güleğen Şafak | eposta: gulegen.safak@posta.com.tr | kart_no: 5113361094416426 | tutar: 23492.12
-musteri: Müslum Sakarya | eposta: muslum.sakarya36@sirket.com.tr | kart_no: 4372-7768-5760-6344 | tutar: 9628.23
-musteri: Özdeş Sezgin | eposta: ozdes.sezgin@ornekmail.com | kart_no: 5261-7551-8870-1793 | tutar: 18551.24
-musteri: Erginel Zorlu | eposta: erginel.zorlu90@posta.com.tr | kart_no: 4248 3744 4172 3452 | tutar: 11035.25
+ad_soyad: Ayçan Sezgin İhsanoğlu | telefon: 0559-617-42-55 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Uz. Orçin Gök Gülen | telefon: 0 (510) 196 49 42 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Vefia Aksu | telefon: 05136277162 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Öğr. Cedide Egenur Zorlu | telefon: 05564555489 | departman: Finans | siniflandirma: INTERNAL
+ad_soyad: Telim Seydo Çetin Gülen | telefon: 0503-498-84-06 | departman: Finans | siniflandirma: INTERNAL
+ad_soyad: Çağlar Aksu | telefon: +90 519 123 11 12 | departman: BT | siniflandirma: INTERNAL

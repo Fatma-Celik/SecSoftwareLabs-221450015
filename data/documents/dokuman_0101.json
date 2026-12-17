@@ -1,40 +1,20 @@
 {
   "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
       "etkinlik": "Seminer",
-      "sehir": "Şevketfezastad",
-      "kontenjan": "117",
-      "tarih": "2026-05-19"
+      "sehir": "Çeviközmouth",
+      "kontenjan": "150",
+      "tarih": "2026-06-29"
     },
     {
       "etkinlik": "Atölye",
-      "sehir": "Port Zihni",
-      "kontenjan": "213",
-      "tarih": "2026-07-03"
-    },
-    {
-      "etkinlik": "Seminer",
-      "sehir": "West Nuretdinmouth",
-      "kontenjan": "58",
-      "tarih": "2026-02-01"
-    },
-    {
-      "etkinlik": "Seminer",
-      "sehir": "Aylilbury",
-      "kontenjan": "252",
-      "tarih": "2026-02-08"
-    },
-    {
-      "etkinlik": "Seminer",
-      "sehir": "North Sezginbaşfurt",
-      "kontenjan": "23",
-      "tarih": "2026-11-16"
+      "sehir": "Tarancıview",
+      "kontenjan": "222",
+      "tarih": "2026-04-22"
     }
   ]
 }

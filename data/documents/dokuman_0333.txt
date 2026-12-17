@@ -1,12 +1,9 @@
-Personel kayıtları
+Müşteri kartı
 
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+Ekip içi geri bildirimler olumlu yönde.
 
-ad_soyad: Akyıldız Lüfen Ergül Ergül | telefon: 05313737537 | departman: İK | siniflandirma: CONFIDENTIAL
-ad_soyad: Semat Övün Çorlu | telefon: 05442410859 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Yurdanur Akgündüz | telefon: +90 518 198 63 77 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Doç. Ruhugül Selmin Arslan Aksu | telefon: +90 506 972 43 85 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Doç. Ruhide Ervaniye Karadeniz | telefon: 0535-621-39-37 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Beyler Bilir | telefon: +90 514 782 41 26 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Subutiye Yaşar Şama | telefon: 05121371007 | departman: İK | siniflandirma: CONFIDENTIAL
-ad_soyad: Suat İnönü | telefon: 0511 559 16 19 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Ünsever Soylu | eposta: unsever.soylu27@sirket.com.tr | telefon: 0 (548) 707 72 20 | kart_no: 5239-4607-4299-0748 | siniflandirma: SECRET
+ad_soyad: Fitnat Aslan | eposta: fitnat.aslan@kurum.org.tr | telefon: 0539-411-08-97 | kart_no: 5496 7080 8974 7487 | siniflandirma: SECRET

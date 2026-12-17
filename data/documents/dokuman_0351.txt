@@ -1,12 +1,5 @@
-Bülten abone listesi
+Telefon rehberi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Toplantıda haftalık hedefler gözden geçirildi.
-Ekip içi geri bildirimler olumlu yönde.
-Stok durumu her hafta güncellenmektedir.
 
-ad_soyad: Noman Manço | eposta: noman.manco@posta.com.tr
-ad_soyad: Vacibe İnönü | eposta: vacibe.inonu@kurum.org.tr
-ad_soyad: Süvari Akdeniz | eposta: suvari.akdeniz@posta.com.tr
-ad_soyad: Alaz Seven | eposta: alaz.seven@kurum.org.tr
-ad_soyad: Tevs Bilge | eposta: tevs.bilge@posta.com.tr
+ad_soyad: Elvan Şafak Akdeniz | sehir: New Memili | telefon: 0518 932 48 72
+ad_soyad: Güler Rıfkıye Akçay | sehir: Çetinberg | telefon: 0558-583-09-83

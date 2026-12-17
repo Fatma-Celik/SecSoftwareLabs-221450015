@@ -1,33 +1,27 @@
 {
-  "baslik": "Abonelik ödemeleri",
-  "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ekip içi geri bildirimler olumlu yönde."
-  ],
+  "baslik": "Müşteri kartı",
+  "notlar": [],
   "kayitlar": [
     {
-      "musteri": "Görsev Alemdar",
-      "eposta": "gorsev.alemdar@posta.com.tr",
-      "kart_no": "5202000534749168",
-      "tutar": "8316.62"
+      "ad_soyad": "Göli Duran",
+      "eposta": "goli.duran@ornekmail.com",
+      "telefon": "0 (531) 912 24 73",
+      "kart_no": "5298-8305-9736-4249",
+      "siniflandirma": "SECRET"
     },
     {
-      "musteri": "Çamok Zorlu",
-      "eposta": "camok.zorlu39@ornekmail.com",
-      "kart_no": "4082 5559 8953 4397",
-      "tutar": "2908.13"
+      "ad_soyad": "Adlan Sezer",
+      "eposta": "adlan.sezer@kurum.org.tr",
+      "telefon": "+90 514 379 00 52",
+      "kart_no": "4624-4795-1330-5312",
+      "siniflandirma": "SECRET"
     },
     {
-      "musteri": "Feryas Dumanlı",
-      "eposta": "feryas.dumanli96@ornekmail.com",
-      "kart_no": "4933711895473821",
-      "tutar": "4238.24"
-    },
-    {
-      "musteri": "Doğannur Türk",
-      "eposta": "dogannur.turk@sirket.com.tr",
-      "kart_no": "5455 7161 7688 0292",
-      "tutar": "22879.16"
+      "ad_soyad": "Resulcan Yüksel",
+      "eposta": "resulcan.yuksel92@kurum.org.tr",
+      "telefon": "05467507642",
+      "kart_no": "5378-0555-5727-7388",
+      "siniflandirma": "SECRET"
     }
   ]
 }

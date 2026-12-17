@@ -1,32 +1,40 @@
 {
-  "baslik": "Kibar Dış Ticaret iç yazışma",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir."
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "konu": "Birleşme görüşmesi",
-      "sorumlu": "Aksöğüt Korutürk",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-02-08"
+      "ad_soyad": "Seydo Erdoğan",
+      "eposta": "seydo.erdogan@kurum.org.tr"
     },
     {
-      "konu": "Yol haritası",
-      "sorumlu": "Dr. Altınbike Güçlü Çamurcuoğlu",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-12-07"
+      "ad_soyad": "Durdali Aksu",
+      "eposta": "durdali.aksu@ornekmail.com"
     },
     {
-      "konu": "Tedarikçi sözleşmesi",
-      "sorumlu": "Eraycan Vâlâ Şensoy",
-      "siniflandirma": "INTERNAL",
-      "tarih": "2026-02-04"
+      "ad_soyad": "Savni Demir",
+      "eposta": "savni.demir36@sirket.com.tr"
     },
     {
-      "konu": "Birleşme görüşmesi",
-      "sorumlu": "Canberk Şener",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-01-04"
+      "ad_soyad": "Zelha Manço",
+      "eposta": "zelha.manco@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Erem Manço",
+      "eposta": "erem.manco@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Kösemen Fırat",
+      "eposta": "kosemen.firat89@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Pesent Yıldırım",
+      "eposta": "pesent.yildirim@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Songurkan Seven",
+      "eposta": "songurkan.seven@ornekmail.com"
     }
   ]
 }

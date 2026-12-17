@@ -1,74 +1,33 @@
 {
-  "baslik": "Demir Duran A.Ş. ürün listesi",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "urun": "In Paketi",
-      "sehir": "East Nazıdil",
-      "stok": "190",
-      "fiyat": "22592.15",
-      "tarih": "2026-07-18"
+      "etkinlik": "Atölye",
+      "sehir": "Lake Gelengülberg",
+      "kontenjan": "246",
+      "tarih": "2026-08-16"
     },
     {
-      "urun": "Esse Seti",
-      "sehir": "Sayrakberg",
-      "stok": "118",
-      "fiyat": "8942.37",
-      "tarih": "2026-09-25"
+      "etkinlik": "Atölye",
+      "sehir": "East Çelikkan",
+      "kontenjan": "255",
+      "tarih": "2026-07-12"
     },
     {
-      "urun": "Soluta Paketi",
-      "sehir": "Erdoğanside",
-      "stok": "486",
-      "fiyat": "8309.16",
-      "tarih": "2026-03-25"
+      "etkinlik": "Fuar",
+      "sehir": "Babastad",
+      "kontenjan": "230",
+      "tarih": "2026-09-04"
     },
     {
-      "urun": "Facilis Modeli",
-      "sehir": "Şensoyburgh",
-      "stok": "304",
-      "fiyat": "1467.50",
-      "tarih": "2026-05-20"
-    },
-    {
-      "urun": "Odit Paketi",
-      "sehir": "West Temimechester",
-      "stok": "140",
-      "fiyat": "21849.43",
-      "tarih": "2026-12-16"
-    },
-    {
-      "urun": "Voluptate Paketi",
-      "sehir": "New Köktaş",
-      "stok": "286",
-      "fiyat": "13185.47",
-      "tarih": "2026-01-12"
-    },
-    {
-      "urun": "Suscipit Seti",
-      "sehir": "Rengülborough",
-      "stok": "154",
-      "fiyat": "1315.48",
-      "tarih": "2026-09-19"
-    },
-    {
-      "urun": "Minima Seti",
-      "sehir": "South Gökten",
-      "stok": "403",
-      "fiyat": "4180.14",
-      "tarih": "2026-04-17"
-    },
-    {
-      "urun": "Nostrum Paketi",
-      "sehir": "Yıldırımbury",
-      "stok": "466",
-      "fiyat": "11328.78",
-      "tarih": "2026-01-15"
+      "etkinlik": "Atölye",
+      "sehir": "Lake Nevise",
+      "kontenjan": "140",
+      "tarih": "2026-05-15"
     }
   ]
 }

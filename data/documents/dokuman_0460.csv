@@ -1,13 +1,10 @@
-fatura_no,firma,dahili_hat,vade,tarih_kodu
-4704747648455933,Tekfen İnşaat,6345,2026-01-10,20260422
-2138350712455313,Tofaş Oto Fabrika,1923,2026-05-05,20261204
-0362211732772649,Öcalan Aslan Ltd.,9938,2026-11-18,20261021
-3958558522942522,Aslan A.Ş.,2661,2026-01-23,20260511
-6185759171050801,Kısakürek A.Ş.,6054,2026-10-15,20261210
-9147744735352475,Akçay Şti.,5846,2026-09-24,20261121
-1715949734493055,Zengin Alemdar San.,9000,2026-01-22,20260709
-8803318361133896,Sezer Durdu Tic.,7997,2026-07-18,20260331
-0878828152787303,Turkcell,8123,2026-11-29,20260103
-2515217465353782,Hayrioğlu San.,2663,2026-02-24,20260429
-8915673446717765,Assan Alüminyum,7512,2026-10-18,20260710
-9143362999466455,Kroman Çelik,1475,2026-11-23,20261110
+birim,aciklama,iletisim,tarih
+Destek,Secretariat approval pending,destek@sirket,2026-04-20
+Genel secretariat,No confidentiality clause,destek@sirket,2026-10-10
+Destek,Secretariat approval pending,destek@sirket,2026-06-04
+Genel secretariat,Reviewed internally,destek@kurum,2026-06-17
+Destek,Reviewed internally,destek@kurum,2026-03-25
+Genel secretariat,Reviewed internally,destek@ofis,2026-03-21
+Genel secretariat,Reviewed internally,destek@kurum,2026-05-19
+Hukuk,Secretariat approval pending,destek@ofis,2026-06-24
+Destek,Reviewed internally,destek@ofis,2026-12-04

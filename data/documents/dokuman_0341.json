@@ -1,96 +1,118 @@
 {
   "baslik": "İade işlemleri",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "urun": "Dicta",
-      "tutar": "4104.23",
-      "aciklama": "İade 4452 1289 9151 1456 numaralı karta yapıldı",
+      "urun": "Assumenda",
+      "tutar": "20283.44",
+      "aciklama": "",
+      "tarih": "2025-12-14"
+    },
+    {
+      "urun": "Rerum",
+      "tutar": "18258.41",
+      "aciklama": "",
       "tarih": "2025-12-21"
     },
     {
-      "urun": "Deserunt",
-      "tutar": "18937.27",
+      "urun": "Debitis",
+      "tutar": "23392.86",
       "aciklama": "",
-      "tarih": "2026-07-05"
+      "tarih": "2026-10-25"
     },
     {
-      "urun": "Id",
-      "tutar": "19128.10",
+      "urun": "Maiores",
+      "tutar": "10576.70",
       "aciklama": "",
-      "tarih": "2026-05-09"
+      "tarih": "2026-04-18"
     },
     {
-      "urun": "Placeat",
-      "tutar": "7636.06",
+      "urun": "Reprehenderit",
+      "tutar": "10690.21",
       "aciklama": "",
-      "tarih": "2026-05-25"
+      "tarih": "2025-12-14"
     },
     {
-      "urun": "Laboriosam",
-      "tutar": "9110.39",
+      "urun": "Sunt",
+      "tutar": "5979.74",
       "aciklama": "",
-      "tarih": "2026-12-08"
+      "tarih": "2026-04-15"
     },
     {
-      "urun": "Dolorem",
-      "tutar": "24974.70",
+      "urun": "Modi",
+      "tutar": "21958.39",
       "aciklama": "",
-      "tarih": "2026-01-24"
+      "tarih": "2026-01-10"
     },
     {
-      "urun": "Esse",
-      "tutar": "10970.34",
-      "aciklama": "İade 5418-9848-4160-4614 numaralı karta yapıldı",
-      "tarih": "2026-02-14"
+      "urun": "Nobis",
+      "tutar": "1843.43",
+      "aciklama": "İade 5152516185759172 numaralı karta yapıldı",
+      "tarih": "2026-04-17"
     },
     {
-      "urun": "Provident",
-      "tutar": "24334.06",
+      "urun": "Magnam",
+      "tutar": "1761.67",
       "aciklama": "",
-      "tarih": "2026-03-11"
+      "tarih": "2026-05-12"
     },
     {
-      "urun": "Eaque",
-      "tutar": "4535.08",
+      "urun": "Laudantium",
+      "tutar": "20914.06",
       "aciklama": "",
-      "tarih": "2026-10-20"
+      "tarih": "2025-12-25"
     },
     {
-      "urun": "Ratione",
-      "tutar": "3140.75",
+      "urun": "Ut",
+      "tutar": "11953.39",
       "aciklama": "",
-      "tarih": "2026-08-11"
+      "tarih": "2026-03-08"
+    },
+    {
+      "urun": "Expedita",
+      "tutar": "19687.11",
+      "aciklama": "",
+      "tarih": "2026-03-05"
+    },
+    {
+      "urun": "Tenetur",
+      "tutar": "8514.57",
+      "aciklama": "",
+      "tarih": "2026-04-04"
+    },
+    {
+      "urun": "Rerum",
+      "tutar": "14930.39",
+      "aciklama": "",
+      "tarih": "2026-01-05"
     },
     {
       "urun": "Voluptas",
-      "tutar": "181.13",
+      "tutar": "8872.60",
       "aciklama": "",
-      "tarih": "2026-11-03"
+      "tarih": "2025-12-29"
     },
     {
-      "urun": "Qui",
-      "tutar": "15679.05",
+      "urun": "Inventore",
+      "tutar": "7597.97",
       "aciklama": "",
-      "tarih": "2026-11-09"
+      "tarih": "2026-01-17"
     },
     {
-      "urun": "Quibusdam",
-      "tutar": "15425.46",
+      "urun": "Labore",
+      "tutar": "12047.81",
       "aciklama": "",
-      "tarih": "2026-09-18"
+      "tarih": "2026-02-07"
     },
     {
-      "urun": "Quod",
-      "tutar": "13353.69",
-      "aciklama": "",
-      "tarih": "2026-09-14"
+      "urun": "Adipisci",
+      "tutar": "6585.33",
+      "aciklama": "İade 5152 4784 1715 9491 numaralı karta yapıldı",
+      "tarih": "2026-07-01"
     }
   ]
 }

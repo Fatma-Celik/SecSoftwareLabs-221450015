@@ -1,11 +1,9 @@
-Müşteri iletişim listesi
+Personel kayıtları
 
-Toplantıda haftalık hedefler gözden geçirildi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-ad_soyad: Zülfüye Türk | eposta: zulfuye.turk@kurum.org.tr | telefon: 0 (545) 173 78 98
-ad_soyad: Nasiba Hayrioğlu | eposta: nasiba.hayrioglu88@kurum.org.tr | telefon: 0534-738-89-23
-ad_soyad: Tartış Zorlu | eposta: tartis.zorlu@posta.com.tr | telefon: +90 519 858 40 53
-ad_soyad: Yahşi Demir | eposta: yahsi.demir58@kurum.org.tr | telefon: 0 (535) 913 21 20
-ad_soyad: Sargın Akdeniz | eposta: sargin.akdeniz@ornekmail.com | telefon: 0531 508 44 69
-ad_soyad: Çisem Durdu | eposta: cisem.durdu78@posta.com.tr | telefon: +90 505 686 92 20
-ad_soyad: Cemiyle Şener | eposta: cemiyle.sener@ornekmail.com | telefon: +90 505 985 98 52
+ad_soyad: Dr. Vezrife Karadeniz Zengin | telefon: 0539-314-60-00 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Çağdan Çağdan Bilir Ülker | telefon: 0515 869 04 27 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Cemalettin Sümeyye Sezer Akçay | telefon: 05426120538 | departman: Satış | siniflandirma: SECRET
+ad_soyad: Sayrak Dumanlı | telefon: 0502 254 05 53 | departman: İK | siniflandirma: SECRET
+ad_soyad: Dürrüşehvar Türk | telefon: +90 509 345 82 31 | departman: Satış | siniflandirma: SECRET

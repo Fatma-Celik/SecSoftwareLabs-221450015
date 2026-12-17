@@ -1,42 +1,26 @@
 {
-  "baslik": "Bülten abone listesi",
+  "baslik": "Şafak Hayrioğlu Tic. iç yazışma",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Mahnaz Ergül",
-      "eposta": "mahnaz.ergul@kurum.org.tr"
+      "konu": "Bütçe planı",
+      "sorumlu": "Fayize Soykan Erdoğan Çorlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-10-23"
     },
     {
-      "ad_soyad": "Mecide Arslan",
-      "eposta": "mecide.arslan89@posta.com.tr"
+      "konu": "Bütçe planı",
+      "sorumlu": "Aygutalp Şafak",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-01-10"
     },
     {
-      "ad_soyad": "Zeyno Arslan",
-      "eposta": "zeyno.arslan@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Alaaddin Karadeniz",
-      "eposta": "alaaddin.karadeniz36@ornekmail.com"
-    },
-    {
-      "ad_soyad": "Sevla Gülen",
-      "eposta": "sevla.gulen@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Sarıcabay Yılmaz",
-      "eposta": "saricabay.yilmaz86@posta.com.tr"
-    },
-    {
-      "ad_soyad": "Kübran Bilge",
-      "eposta": "kubran.bilge81@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Varlık Öcalan",
-      "eposta": "varlik.ocalan@posta.com.tr"
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Elvan Çisem Yorulmaz Zengin",
+      "siniflandirma": "SECRET",
+      "tarih": "2026-07-10"
     }
   ]
 }

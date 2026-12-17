@@ -1,51 +1,45 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Seminer",
-      "sehir": "South Aru",
-      "kontenjan": "194",
-      "tarih": "2026-02-03"
+      "gorev": "Kurulum",
+      "sorumlu": "Rehime Doğannur Yaman",
+      "durum": "Açık",
+      "bitis": "2025-12-21"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Denizalpmouth",
-      "kontenjan": "65",
-      "tarih": "2026-01-23"
+      "gorev": "Kurulum",
+      "sorumlu": "Göken Okgüçlü Demir",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-10"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "Yılmazberg",
-      "kontenjan": "191",
-      "tarih": "2026-05-24"
+      "gorev": "Tasarım",
+      "sorumlu": "Arş. Gör. Bengibay Kerman Ertaş",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-27"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "North Bilay",
-      "kontenjan": "32",
-      "tarih": "2026-10-15"
+      "gorev": "Tasarım",
+      "sorumlu": "Yrd. Doç. Fehmiye Ruhide Şensoy",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-11"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Uluğbeyfurt",
-      "kontenjan": "179",
-      "tarih": "2026-08-25"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Yrd. Doç. Refet Akça Akça",
+      "durum": "Açık",
+      "bitis": "2026-03-22"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Port Turgutside",
-      "kontenjan": "64",
-      "tarih": "2026-05-12"
-    },
-    {
-      "etkinlik": "Seminer",
-      "sehir": "Permunfort",
-      "kontenjan": "60",
-      "tarih": "2026-11-19"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Uğan Kapagan Bilir",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-25"
     }
   ]
 }

@@ -1,99 +1,72 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
     "Ekip içi geri bildirimler olumlu yönde.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "urun": "Itaque",
-      "tutar": "7533.68",
-      "aciklama": "",
-      "tarih": "2026-12-01"
+      "katilimci": "Şemsettin Gül",
+      "sehir": "Lake Şirivan",
+      "not": "",
+      "tarih": "2025-12-24"
     },
     {
-      "urun": "Molestiae",
-      "tutar": "12063.06",
-      "aciklama": "",
-      "tarih": "2026-10-09"
+      "katilimci": "Av. N˜zamett˜n Gül",
+      "sehir": "Hançerburgh",
+      "not": "",
+      "tarih": "2025-12-12"
     },
     {
-      "urun": "Hic",
-      "tutar": "17099.19",
-      "aciklama": "İade 5128946652752338 numaralı karta yapıldı",
-      "tarih": "2026-03-11"
+      "katilimci": "Nafile Şafak Tarhan",
+      "sehir": "Ergülfurt",
+      "not": "Ulaşım için 0522 317 38 65 aranacak",
+      "tarih": "2026-05-04"
     },
     {
-      "urun": "Facere",
-      "tutar": "20484.29",
-      "aciklama": "",
-      "tarih": "2026-08-31"
+      "katilimci": "Rezzak Gül",
+      "sehir": "Selviborough",
+      "not": "",
+      "tarih": "2026-09-02"
     },
     {
-      "urun": "Pariatur",
-      "tutar": "355.17",
-      "aciklama": "",
-      "tarih": "2026-11-29"
+      "katilimci": "Canseven Yaman Hayrioğlu",
+      "sehir": "Port Özbilgeport",
+      "not": "",
+      "tarih": "2026-05-30"
     },
     {
-      "urun": "Velit",
-      "tutar": "582.17",
-      "aciklama": "",
-      "tarih": "2026-02-01"
+      "katilimci": "Yrd. Doç. Beren Dumanlı",
+      "sehir": "Arslanberg",
+      "not": "",
+      "tarih": "2026-02-23"
     },
     {
-      "urun": "Vel",
-      "tutar": "10869.51",
-      "aciklama": "",
-      "tarih": "2026-02-06"
+      "katilimci": "Ülfet Korutürk",
+      "sehir": "Lake Semat",
+      "not": "",
+      "tarih": "2025-12-07"
     },
     {
-      "urun": "Quibusdam",
-      "tutar": "18846.13",
-      "aciklama": "",
-      "tarih": "2026-08-19"
+      "katilimci": "Ünal Ceyhun Tarhan Çetin",
+      "sehir": "South Şinasi",
+      "not": "",
+      "tarih": "2026-08-24"
     },
     {
-      "urun": "Porro",
-      "tutar": "7112.26",
-      "aciklama": "",
-      "tarih": "2026-01-20"
+      "katilimci": "Bay Aysoy Ergül",
+      "sehir": "Akçayton",
+      "not": "",
+      "tarih": "2026-01-18"
     },
     {
-      "urun": "Voluptate",
-      "tutar": "376.29",
-      "aciklama": "",
-      "tarih": "2026-04-24"
-    },
-    {
-      "urun": "Et",
-      "tutar": "769.28",
-      "aciklama": "",
-      "tarih": "2026-12-12"
-    },
-    {
-      "urun": "Repellat",
-      "tutar": "6514.32",
-      "aciklama": "",
-      "tarih": "2026-10-09"
-    },
-    {
-      "urun": "Sapiente",
-      "tutar": "13428.59",
-      "aciklama": "",
-      "tarih": "2026-01-10"
-    },
-    {
-      "urun": "Temporibus",
-      "tutar": "14499.08",
-      "aciklama": "",
-      "tarih": "2026-04-28"
-    },
-    {
-      "urun": "Minus",
-      "tutar": "24103.88",
-      "aciklama": "",
-      "tarih": "2026-12-04"
+      "katilimci": "İzel Şafak",
+      "sehir": "Lake İncifir",
+      "not": "",
+      "tarih": "2026-05-09"
     }
   ]
 }

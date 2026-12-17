@@ -1,30 +1,48 @@
 {
-  "baslik": "Müşteri kartı",
-  "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
-  ],
+  "baslik": "Abonelik ödemeleri",
+  "notlar": [],
   "kayitlar": [
     {
-      "ad_soyad": "Aygutalp Aslan",
-      "eposta": "aygutalp.aslan27@kurum.org.tr",
-      "telefon": "+90 522 750 69 60",
-      "kart_no": "4998656422405923",
-      "siniflandirma": "SECRET"
+      "musteri": "Aysoy Akça",
+      "eposta": "aysoy.akca@posta.com.tr",
+      "kart_no": "5589-6763-5367-3556",
+      "tutar": "17324.76"
     },
     {
-      "ad_soyad": "Şali Demir",
-      "eposta": "sali.demir@posta.com.tr",
-      "telefon": "0523-131-72-62",
-      "kart_no": "5391-9489-6298-0567",
-      "siniflandirma": "SECRET"
+      "musteri": "Tanbay Erdoğan",
+      "eposta": "tanbay.erdogan@kurum.org.tr",
+      "kart_no": "4722883413351394",
+      "tutar": "2488.34"
     },
     {
-      "ad_soyad": "Erdursun Dumanlı",
-      "eposta": "erdursun.dumanli1@ornekmail.com",
-      "telefon": "0535-351-80-00",
-      "kart_no": "5466 1869 5724 0438",
-      "siniflandirma": "SECRET"
+      "musteri": "Rezzak Şama",
+      "eposta": "rezzak.sama78@kurum.org.tr",
+      "kart_no": "5227493663579673",
+      "tutar": "22807.34"
+    },
+    {
+      "musteri": "Vezrife Mansız",
+      "eposta": "vezrife.mansiz@ornekmail.com",
+      "kart_no": "5100 7356 5826 0822",
+      "tutar": "5996.85"
+    },
+    {
+      "musteri": "Çerçi Aslan",
+      "eposta": "cerci.aslan@kurum.org.tr",
+      "kart_no": "5441288669112234",
+      "tutar": "2525.33"
+    },
+    {
+      "musteri": "Zeride Aksu",
+      "eposta": "zeride.aksu@posta.com.tr",
+      "kart_no": "5226 1197 8925 9467",
+      "tutar": "14844.33"
+    },
+    {
+      "musteri": "Evrimer Zengin",
+      "eposta": "evrimer.zengin@sirket.com.tr",
+      "kart_no": "5353255441181858",
+      "tutar": "7056.48"
     }
   ]
 }

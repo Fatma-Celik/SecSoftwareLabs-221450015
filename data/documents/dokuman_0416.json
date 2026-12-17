@@ -1,52 +1,43 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Çev. İklim Gülen Şener",
-      "aciklama": "",
-      "bitis": "2026-12-08"
+      "urun": "Iure",
+      "tutar": "2940.70",
+      "aciklama": "İade 5576-1239-6121-9055 numaralı karta yapıldı",
+      "tarih": "2026-04-16"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Dincer Durmuşali Akçay",
+      "urun": "Exercitationem",
+      "tutar": "17968.12",
       "aciklama": "",
-      "bitis": "2026-03-04"
+      "tarih": "2026-02-21"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Av. Hasret Perinur Bilir Hançer",
+      "urun": "Quis",
+      "tutar": "5118.72",
       "aciklama": "",
-      "bitis": "2026-05-30"
+      "tarih": "2025-12-25"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Ülküm Aksu İhsanoğlu",
-      "aciklama": "Bu madde SECRET olarak işaretlendi",
-      "bitis": "2026-11-08"
+      "urun": "Vel",
+      "tutar": "21252.69",
+      "aciklama": "",
+      "tarih": "2026-03-10"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Hürüyet Zümre Çorlu Yaman",
+      "urun": "Vitae",
+      "tutar": "17187.82",
       "aciklama": "",
-      "bitis": "2026-10-03"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Galip Dumanlı",
-      "aciklama": "",
-      "bitis": "2026-07-05"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Hanbiken İlkbahar Türk Ertaş",
-      "aciklama": "",
-      "bitis": "2026-07-02"
+      "tarih": "2026-08-31"
     }
   ]
 }

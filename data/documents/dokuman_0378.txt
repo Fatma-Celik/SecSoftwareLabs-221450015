@@ -1,13 +1,7 @@
 Ödeme kayıtları
 
-Eğitim programı için katılımcı listesi netleşti.
-Stok durumu her hafta güncellenmektedir.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-musteri: Doç. Rana Şazime Gül Soylu | kart_no: 5585 2386 0030 4438 | tutar: 21198.10 | tarih: 2026-04-12
-musteri: Peren Menişan Çorlu Yaman | kart_no: 5495171523910297 | tutar: 23962.75 | tarih: 2026-02-06
-musteri: Dalan Demir | kart_no: 5550-1437-4830-9300 | tutar: 13667.60 | tarih: 2026-10-28
-musteri: Vaysal Akar | kart_no: 4397191260221320 | tutar: 22554.89 | tarih: 2026-11-14
-musteri: Dinçsü Güçlü | kart_no: 5367201911166122 | tutar: 1421.15 | tarih: 2026-08-24
-musteri: Toğan Yüksel | kart_no: 5407258733930491 | tutar: 14187.48 | tarih: 2026-06-03
+musteri: Vildane Korutürk Yüksel | kart_no: 5124711936006081 | tutar: 15169.62 | tarih: 2026-01-13
+musteri: Vecide Zengin | kart_no: 5505646160762646 | tutar: 23273.67 | tarih: 2026-02-16
+musteri: Sevcan Canur Manço Demirel | kart_no: 5550 0953 7234 6174 | tutar: 21645.18 | tarih: 2026-05-18

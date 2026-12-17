@@ -1,10 +1,11 @@
-Sipariş takip listesi
+Cihaz envanteri
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Stok durumu her hafta güncellenmektedir.
 
-siparis_no: 8360854566766400 | kargo_takip: 735047639283 | tutar: 20539.14 | tarih: 2026-08-23
-siparis_no: 9952980061558103 | kargo_takip: 358328634255 | tutar: 13596.27 | tarih: 2026-05-18
-siparis_no: 8300081867024402 | kargo_takip: 304166241118 | tutar: 23712.90 | tarih: 2026-03-31
-siparis_no: 6008921963945685 | kargo_takip: 447314976461 | tutar: 7332.52 | tarih: 2026-11-25
-siparis_no: 8474883607658179 | kargo_takip: 906375791452 | tutar: 20691.10 | tarih: 2026-06-06
-siparis_no: 1823793126978935 | kargo_takip: 746452059960 | tutar: 8836.88 | tarih: 2026-10-15
+cihaz: Sunucu | ip: 192.168.112.159 | surum: v5.17.5 | referans_kodu: 0729 123 70 74 | seri_no: 1944344373
+cihaz: Kamera | ip: 192.168.104.139 | surum: v1.5.1 | referans_kodu: 0872 227 12 31 | seri_no: 8925856505
+cihaz: Sunucu | ip: 192.168.123.118 | surum: v3.5.3 | referans_kodu: 0823 103 30 85 | seri_no: 6619939965
+cihaz: Kamera | ip: 192.168.228.55 | surum: v4.3.1 | referans_kodu: 0966 553 19 94 | seri_no: 9109406829
+cihaz: Kamera | ip: 192.168.11.139 | surum: v5.6.7 | referans_kodu: 0977 450 41 02 | seri_no: 7939111649

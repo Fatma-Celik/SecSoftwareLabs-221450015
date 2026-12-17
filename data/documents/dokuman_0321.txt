@@ -1,29 +1,18 @@
 İade işlemleri
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Raporun güncel hali ekip klasörüne eklendi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Eğitim programı için katılımcı listesi netleşti.
 Ekip içi geri bildirimler olumlu yönde.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-urun: Sunt | tutar: 19704.03 | tarih: 2026-01-12
-urun: Molestiae | tutar: 13724.08 | tarih: 2026-11-27
-urun: Voluptas | tutar: 18455.10 | tarih: 2026-04-24
-urun: Quia | tutar: 23134.99 | tarih: 2025-12-28
-urun: Impedit | tutar: 4819.98 | tarih: 2026-05-30
-urun: Fugit | tutar: 21067.05 | tarih: 2026-09-13
-urun: Similique | tutar: 12158.35 | tarih: 2026-07-14
-urun: Repellat | tutar: 12936.35 | tarih: 2026-10-20
-urun: Eos | tutar: 15270.83 | tarih: 2026-10-17
-urun: Vitae | tutar: 11239.38 | tarih: 2026-01-16
-urun: Sit | tutar: 17590.77 | tarih: 2026-11-23
-urun: Iusto | tutar: 10768.39 | tarih: 2026-09-27
-urun: Aspernatur | tutar: 15448.65 | tarih: 2026-07-03
-urun: Veniam | tutar: 20247.80 | aciklama: İade 5369-8999-2751-7580 numaralı karta yapıldı | tarih: 2026-05-06
-urun: Asperiores | tutar: 2112.32 | tarih: 2026-01-28
-urun: Molestiae | tutar: 20665.34 | tarih: 2026-05-06
-urun: Omnis | tutar: 8938.36 | tarih: 2026-08-13
-urun: Animi | tutar: 19528.65 | tarih: 2026-05-06
-urun: Maiores | tutar: 7515.40 | tarih: 2026-02-22
-urun: Tenetur | tutar: 10672.30 | tarih: 2026-07-21
+urun: Voluptas | tutar: 4691.20 | tarih: 2026-10-22
+urun: Qui | tutar: 23383.65 | tarih: 2026-10-28
+urun: Quibusdam | tutar: 6047.79 | aciklama: İade 4194 4258 9222 5605 numaralı karta yapıldı | tarih: 2026-09-06
+urun: Quod | tutar: 11110.27 | tarih: 2026-09-02
+urun: Cum | tutar: 12226.83 | tarih: 2026-05-15
+urun: Officia | tutar: 1665.49 | tarih: 2026-11-24
+urun: Autem | tutar: 7987.81 | tarih: 2026-01-18
+urun: Delectus | tutar: 23710.61 | tarih: 2026-11-27
+urun: Ad | tutar: 8066.08 | tarih: 2026-06-08
+urun: Laudantium | tutar: 21275.14 | tarih: 2026-04-04
+urun: Voluptas | tutar: 17468.07 | tarih: 2026-04-23

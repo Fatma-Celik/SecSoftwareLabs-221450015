@@ -1,38 +1,16 @@
 {
   "baslik": "Müşteri kartı",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Özalpsan Gül",
-      "eposta": "ozalpsan.gul@ornekmail.com",
-      "telefon": "05428163376",
-      "kart_no": "5480 8806 7821 4175",
-      "siniflandirma": "INTERNAL"
-    },
-    {
-      "ad_soyad": "İklim Korutürk",
-      "eposta": "iklim.koruturk@ornekmail.com",
-      "telefon": "0515-737-23-50",
-      "kart_no": "5286 9893 9698 7487",
-      "siniflandirma": "INTERNAL"
-    },
-    {
-      "ad_soyad": "Erginel Fırat",
-      "eposta": "erginel.firat@ornekmail.com",
-      "telefon": "0525 702 33 40",
-      "kart_no": "4192 9207 5360 5111",
-      "siniflandirma": "INTERNAL"
-    },
-    {
-      "ad_soyad": "Hadrey Arslan",
-      "eposta": "hadrey.arslan88@ornekmail.com",
-      "telefon": "05196509698",
-      "kart_no": "5336536218945597",
-      "siniflandirma": "INTERNAL"
+      "ad_soyad": "Lâle Akdeniz",
+      "eposta": "lle.akdeniz@posta.com.tr",
+      "telefon": "05028114279",
+      "kart_no": "5419 3873 3703 4248",
+      "siniflandirma": "CONFIDENTIAL"
     }
   ]
 }

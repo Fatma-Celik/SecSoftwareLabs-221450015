@@ -1,16 +1,19 @@
-Ergül Ltd. ürün listesi
+Seven Tic. ürün listesi
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-urun: Optio Modeli | sehir: Port Çevregül | stok: 160 | fiyat: 455.90 | tarih: 2026-06-16
-urun: Occaecati Modeli | sehir: North Aktemürview | stok: 268 | fiyat: 24417.73 | tarih: 2026-03-09
-urun: Distinctio Modeli | sehir: Demirport | stok: 289 | fiyat: 7389.85 | tarih: 2026-03-18
-urun: Incidunt Paketi | sehir: North Nevsalchester | stok: 265 | fiyat: 17191.88 | tarih: 2026-08-21
-urun: Soluta Modeli | sehir: Erdoğanville | stok: 316 | fiyat: 3170.55 | tarih: 2026-11-05
-urun: Praesentium Modeli | sehir: Lake Gökperishire | stok: 372 | fiyat: 8195.61 | tarih: 2026-03-19
-urun: Dicta Paketi | sehir: Adaltown | stok: 339 | fiyat: 22210.82 | tarih: 2026-08-11
-urun: Libero Paketi | sehir: New İvecen | stok: 76 | fiyat: 18345.78 | tarih: 2026-02-26
-urun: Vel Seti | sehir: New Yertanland | stok: 5 | fiyat: 21132.20 | tarih: 2026-07-08
-urun: Quisquam Modeli | sehir: South Bilginurton | stok: 434 | fiyat: 15427.63 | tarih: 2026-08-19
-urun: Molestias Seti | sehir: Ortaktown | stok: 38 | fiyat: 24672.62 | tarih: 2026-05-03
+urun: Assumenda Seti | sehir: New Kıvılcım | stok: 156 | fiyat: 17232.05 | tarih: 2026-07-09
+urun: Itaque Paketi | sehir: Fıratfurt | stok: 276 | fiyat: 18561.19 | tarih: 2026-04-04
+urun: Doloribus Paketi | sehir: Çamurcuoğluside | stok: 257 | fiyat: 22914.28 | tarih: 2026-04-15
+urun: Quisquam Seti | sehir: Teknazview | stok: 25 | fiyat: 22123.93 | tarih: 2026-07-28
+urun: Perspiciatis Paketi | sehir: East Sağıt | stok: 497 | fiyat: 14651.96 | tarih: 2026-07-08
+urun: In Modeli | sehir: West Seyfullah | stok: 294 | fiyat: 16588.11 | tarih: 2026-09-03
+urun: Eos Seti | sehir: Hayrioğlufort | stok: 221 | fiyat: 9545.50 | tarih: 2026-04-18
+urun: Ratione Seti | sehir: Sevindikville | stok: 67 | fiyat: 11065.10 | tarih: 2026-07-14
+urun: Veritatis Paketi | sehir: Akçayfurt | stok: 292 | fiyat: 24472.06 | tarih: 2026-10-17
+urun: Laborum Modeli | sehir: West Atgun | stok: 204 | fiyat: 8653.10 | tarih: 2026-03-25
+urun: Beatae Paketi | sehir: Arıpınarview | stok: 256 | fiyat: 14287.99 | tarih: 2026-09-20
+urun: Perferendis Modeli | sehir: East Güverçin | stok: 66 | fiyat: 4469.61 | tarih: 2026-03-19
+urun: Ratione Modeli | sehir: Evcimenville | stok: 101 | fiyat: 16036.50 | tarih: 2026-07-31
+urun: Repudiandae Modeli | sehir: East Azettin | stok: 292 | fiyat: 6475.71 | tarih: 2026-08-21
+urun: Quia Modeli | sehir: Lake Nafii | stok: 376 | fiyat: 17228.31 | tarih: 2025-12-24

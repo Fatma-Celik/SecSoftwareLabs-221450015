@@ -1,39 +1,23 @@
 {
-  "baslik": "Bülten abone listesi",
+  "baslik": "Akar Güçlü A.Ş. iç yazışma",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Törel Akçay",
-      "eposta": "torel.akcay@kurum.org.tr"
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Öğr. Şuayp Zengin",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-08-05"
     },
     {
-      "ad_soyad": "Amaç Aksu",
-      "eposta": "amac.aksu@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Sultane Akar",
-      "eposta": "sultane.akar@kurum.org.tr"
-    },
-    {
-      "ad_soyad": "Ceyhun Ülker",
-      "eposta": "ceyhun.ulker72@kurum.org.tr"
-    },
-    {
-      "ad_soyad": "Rüknettin Demir",
-      "eposta": "ruknettin.demir@kurum.org.tr"
-    },
-    {
-      "ad_soyad": "Şali Soylu",
-      "eposta": "sali.soylu60@kurum.org.tr"
-    },
-    {
-      "ad_soyad": "Heva Soylu",
-      "eposta": "heva.soylu@ornekmail.com"
+      "konu": "Yol haritası",
+      "sorumlu": "Eflâtun Demir",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-24"
     }
   ]
 }

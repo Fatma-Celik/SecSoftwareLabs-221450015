@@ -1,39 +1,46 @@
 {
-  "baslik": "Ödeme kayıtları",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "musteri": "Doç. Erbil Fırat",
-      "kart_no": "5100 9109 3911 1926",
-      "tutar": "21558.97",
-      "tarih": "2026-02-21"
+      "ad_soyad": "Birgül Arsoy",
+      "eposta": "birgul.arsoy@kurum.org.tr"
     },
     {
-      "musteri": "Okt. Seda Şafak",
-      "kart_no": "5592124471746546",
-      "tutar": "2474.35",
-      "tarih": "2026-06-13"
+      "ad_soyad": "Çıdal Çamurcuoğlu",
+      "eposta": "cidal.camurcuoglu@sirket.com.tr"
     },
     {
-      "musteri": "Prof. Kutay Tekiner Akçay",
-      "kart_no": "4665-0442-7173-9621",
-      "tutar": "16173.13",
-      "tarih": "2026-02-26"
+      "ad_soyad": "Ginyas Akçay",
+      "eposta": "ginyas.akcay@sirket.com.tr"
     },
     {
-      "musteri": "Öğr. Asiman Şilan Akgündüz",
-      "kart_no": "5186 3917 4101 1942",
-      "tutar": "664.63",
-      "tarih": "2026-03-02"
+      "ad_soyad": "Arkut Durmuş",
+      "eposta": "arkut.durmus@ornekmail.com"
     },
     {
-      "musteri": "Yrd. Doç. Sanavber Oluş Yılmaz Demirel",
-      "kart_no": "5100 6425 6908 7767",
-      "tutar": "23897.99",
-      "tarih": "2026-03-09"
+      "ad_soyad": "Ülküm Korutürk",
+      "eposta": "ulkum.koruturk@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Sevcan Seven",
+      "eposta": "sevcan.seven@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Muhyettin Hayrioğlu",
+      "eposta": "muhyettin.hayrioglu@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Olca Seven",
+      "eposta": "olca.seven@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "İlklima Hayrioğlu",
+      "eposta": "ilklima.hayrioglu@sirket.com.tr"
     }
   ]
 }

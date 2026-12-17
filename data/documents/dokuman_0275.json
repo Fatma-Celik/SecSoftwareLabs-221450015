@@ -1,97 +1,92 @@
 {
-  "baslik": "Cihaz envanteri",
-  "notlar": [],
+  "baslik": "Fatura listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
   "kayitlar": [
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.110.159",
-      "surum": "v9.14.4",
-      "referans_kodu": "0619 348 20 41",
-      "seri_no": "8399580743"
+      "fatura_no": "5582430176464488",
+      "firma": "Tosçelik Profil ve Saç",
+      "dahili_hat": "9277",
+      "vade": "2026-08-03",
+      "tarih_kodu": "20260406"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.23.200",
-      "surum": "v7.15.3",
-      "referans_kodu": "0887 700 48 07",
-      "seri_no": "1435681141"
+      "fatura_no": "0315388824527902",
+      "firma": "TUSAŞ-Türk Havacılık ve Uzay",
+      "dahili_hat": "1615",
+      "vade": "2026-05-10",
+      "tarih_kodu": "20260501"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.141.138",
-      "surum": "v6.14.4",
-      "referans_kodu": "0670 237 95 09",
-      "seri_no": "5672946587"
+      "fatura_no": "4043333538495169",
+      "firma": "Duran Bilir Ltd.",
+      "dahili_hat": "3316",
+      "vade": "2026-06-06",
+      "tarih_kodu": "20260127"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.167.147",
-      "surum": "v9.8.8",
-      "referans_kodu": "0898 122 17 98",
-      "seri_no": "4306720589"
+      "fatura_no": "1119787180933915",
+      "firma": "Durmuş San.",
+      "dahili_hat": "9070",
+      "vade": "2026-10-27",
+      "tarih_kodu": "20261128"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.184.232",
-      "surum": "v8.6.2",
-      "referans_kodu": "0869 333 58 46",
-      "seri_no": "2430276094"
+      "fatura_no": "3265306011987564",
+      "firma": "Karadeniz Seven Ltd.",
+      "dahili_hat": "8564",
+      "vade": "2026-03-26",
+      "tarih_kodu": "20261107"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.130.155",
-      "surum": "v1.4.1",
-      "referans_kodu": "0964 505 62 06",
-      "seri_no": "2604060189"
+      "fatura_no": "8688002300915615",
+      "firma": "Doğuş Otomotiv",
+      "dahili_hat": "3095",
+      "vade": "2026-01-25",
+      "tarih_kodu": "20251208"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.16.246",
-      "surum": "v9.10.8",
-      "referans_kodu": "0946 688 42 81",
-      "seri_no": "9878167585"
+      "fatura_no": "9803657744916090",
+      "firma": "Şensoy A.Ş.",
+      "dahili_hat": "7418",
+      "vade": "2026-01-28",
+      "tarih_kodu": "20260910"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.47.250",
-      "surum": "v9.3.8",
-      "referans_kodu": "0775 966 11 73",
-      "seri_no": "9257061242"
+      "fatura_no": "5952014911894189",
+      "firma": "Ülker Şafak Ltd.",
+      "dahili_hat": "4700",
+      "vade": "2026-01-05",
+      "tarih_kodu": "20260126"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.37.197",
-      "surum": "v7.8.7",
-      "referans_kodu": "0929 766 42 09",
-      "seri_no": "7765534579"
+      "fatura_no": "3687509263223995",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "3422",
+      "vade": "2026-11-03",
+      "tarih_kodu": "20260530"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.221.228",
-      "surum": "v1.12.9",
-      "referans_kodu": "0810 738 49 02",
-      "seri_no": "1036670023"
+      "fatura_no": "1374556114042884",
+      "firma": "Eren Enerji",
+      "dahili_hat": "1702",
+      "vade": "2026-11-30",
+      "tarih_kodu": "20260518"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.218.39",
-      "surum": "v5.7.9",
-      "referans_kodu": "0878 568 83 85",
-      "seri_no": "9269343397"
+      "fatura_no": "5053766608112605",
+      "firma": "Şişecam",
+      "dahili_hat": "4161",
+      "vade": "2026-05-29",
+      "tarih_kodu": "20260619"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.96.198",
-      "surum": "v3.6.4",
-      "referans_kodu": "0722 126 68 77",
-      "seri_no": "5592466298"
-    },
-    {
-      "cihaz": "Modem",
-      "ip": "192.168.117.169",
-      "surum": "v4.6.4",
-      "referans_kodu": "0764 377 29 27",
-      "seri_no": "8612165250"
+      "fatura_no": "0835669106271534",
+      "firma": "Durmuş Alemdar San.",
+      "dahili_hat": "3875",
+      "vade": "2026-05-02",
+      "tarih_kodu": "20260420"
     }
   ]
 }

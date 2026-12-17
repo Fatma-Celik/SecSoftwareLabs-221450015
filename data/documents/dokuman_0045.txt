@@ -1,11 +1,11 @@
-Müşteri iletişim listesi
+Abonelik ödemeleri
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-ad_soyad: Minibe Şafak | eposta: minibe.safak@kurum.org.tr | telefon: 0520-749-34-57
-ad_soyad: Rojnu Alemdar | eposta: rojnu.alemdar71@kurum.org.tr | telefon: 0532-796-74-84
-ad_soyad: Elamiye Çorlu | eposta: elamiye.corlu80@sirket.com.tr | telefon: 0511-184-34-19
-ad_soyad: Bilginur Ergül | eposta: bilginur.ergul@posta.com.tr | telefon: 0556 424 46 13
-ad_soyad: İdiris Şama | eposta: idiris.sama40@kurum.org.tr | telefon: +90 524 204 16 11
-ad_soyad: Toker Ülker | eposta: toker.ulker@kurum.org.tr | telefon: 0500 191 45 70
-ad_soyad: Dinçsü Akdeniz | eposta: dincsu.akdeniz@sirket.com.tr | telefon: 0530 398 52 49
+musteri: Nuriyet Erdoğan | eposta: nuriyet.erdogan@sirket.com.tr | kart_no: 5237 9937 1240 6594 | tutar: 10848.56
+musteri: Nayil Şener | eposta: nayil.sener84@posta.com.tr | kart_no: 5259 3752 6547 9355 | tutar: 9234.50
+musteri: Uyanser Çamurcuoğlu | eposta: uyanser.camurcuoglu73@posta.com.tr | kart_no: 5482807374167249 | tutar: 8329.84
+musteri: Sevdi Bilgin | eposta: sevdi.bilgin55@kurum.org.tr | kart_no: 4797968868058915 | tutar: 8184.84
+musteri: Cemalettin Şafak | eposta: cemalettin.safak@posta.com.tr | kart_no: 5590-9656-1014-3884 | tutar: 19072.88

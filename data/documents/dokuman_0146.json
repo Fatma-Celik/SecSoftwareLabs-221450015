@@ -1,47 +1,47 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
     "Stok durumu her hafta güncellenmektedir.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "urun": "Minima",
-      "tutar": "11481.94",
-      "aciklama": "",
-      "tarih": "2026-06-12"
+      "katilimci": "Öğr. Geray Aslanhan Gülen",
+      "sehir": "New Macidehaven",
+      "not": "",
+      "tarih": "2026-10-10"
     },
     {
-      "urun": "Blanditiis",
-      "tutar": "19185.03",
-      "aciklama": "",
-      "tarih": "2026-07-29"
+      "katilimci": "Baykan Akça",
+      "sehir": "Akçayburgh",
+      "not": "",
+      "tarih": "2026-02-24"
     },
     {
-      "urun": "Consequatur",
-      "tutar": "2833.88",
-      "aciklama": "İade 5556-1655-6503-3345 numaralı karta yapıldı",
-      "tarih": "2026-06-30"
+      "katilimci": "Başay Türk",
+      "sehir": "Çorluchester",
+      "not": "Ulaşım için 0 (503) 967 93 42 aranacak",
+      "tarih": "2026-02-20"
     },
     {
-      "urun": "Deleniti",
-      "tutar": "2196.39",
-      "aciklama": "",
-      "tarih": "2026-08-20"
+      "katilimci": "İyiyürek Tevetoğlu",
+      "sehir": "Tezolland",
+      "not": "",
+      "tarih": "2026-01-06"
     },
     {
-      "urun": "Mollitia",
-      "tutar": "3800.43",
-      "aciklama": "",
-      "tarih": "2026-01-14"
+      "katilimci": "Çisem Gülen Durmuş",
+      "sehir": "Savnihaven",
+      "not": "",
+      "tarih": "2026-05-30"
     },
     {
-      "urun": "Rerum",
-      "tutar": "5613.02",
-      "aciklama": "",
-      "tarih": "2026-07-24"
+      "katilimci": "Özel Sezer",
+      "sehir": "Demirchester",
+      "not": "Ulaşım için +90 513 652 06 85 aranacak",
+      "tarih": "2026-01-31"
     }
   ]
 }

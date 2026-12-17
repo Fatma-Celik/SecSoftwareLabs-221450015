@@ -1,95 +1,45 @@
 {
-  "baslik": "Cihaz envanteri",
+  "baslik": "Fatura listesi",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.24.202",
-      "surum": "v8.8.6",
-      "referans_kodu": "0734 422 39 52",
-      "seri_no": "7823421383"
+      "fatura_no": "9644028253267691",
+      "firma": "Sepaş Enerji Sakarya Elektrik",
+      "dahili_hat": "5231",
+      "vade": "2026-02-23",
+      "tarih_kodu": "20260606"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.17.1",
-      "surum": "v4.0.7",
-      "referans_kodu": "0933 103 47 35",
-      "seri_no": "9347090313"
+      "fatura_no": "2773923852023205",
+      "firma": "Fırat Şti.",
+      "dahili_hat": "5118",
+      "vade": "2026-10-05",
+      "tarih_kodu": "20260706"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.224.214",
-      "surum": "v2.10.0",
-      "referans_kodu": "0665 543 85 49",
-      "seri_no": "7107794839"
+      "fatura_no": "0169332844234719",
+      "firma": "Gül Alemdar San.",
+      "dahili_hat": "3446",
+      "vade": "2026-04-15",
+      "tarih_kodu": "20261007"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.37.4",
-      "surum": "v7.11.4",
-      "referans_kodu": "0621 820 28 36",
-      "seri_no": "2391273095"
+      "fatura_no": "9075515452607567",
+      "firma": "Hayrioğlu Ltd.",
+      "dahili_hat": "4305",
+      "vade": "2026-05-19",
+      "tarih_kodu": "20260929"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.137.198",
-      "surum": "v8.1.8",
-      "referans_kodu": "0657 891 71 97",
-      "seri_no": "6130971251"
-    },
-    {
-      "cihaz": "Kamera",
-      "ip": "192.168.103.76",
-      "surum": "v9.4.6",
-      "referans_kodu": "0930 497 77 58",
-      "seri_no": "4371169839"
-    },
-    {
-      "cihaz": "Sunucu",
-      "ip": "192.168.221.143",
-      "surum": "v9.16.9",
-      "referans_kodu": "0670 641 87 84",
-      "seri_no": "8047348633"
-    },
-    {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.186.8",
-      "surum": "v6.18.6",
-      "referans_kodu": "0756 564 09 72",
-      "seri_no": "2619437043"
-    },
-    {
-      "cihaz": "Sunucu",
-      "ip": "192.168.64.6",
-      "surum": "v2.4.6",
-      "referans_kodu": "0868 969 80 66",
-      "seri_no": "6097146801"
-    },
-    {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.154.251",
-      "surum": "v2.17.0",
-      "referans_kodu": "0827 174 59 46",
-      "seri_no": "5111730750"
-    },
-    {
-      "cihaz": "Kamera",
-      "ip": "192.168.249.117",
-      "surum": "v5.2.2",
-      "referans_kodu": "0947 494 77 23",
-      "seri_no": "4367505004"
-    },
-    {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.74.72",
-      "surum": "v2.19.9",
-      "referans_kodu": "0927 546 34 22",
-      "seri_no": "1698871873"
+      "fatura_no": "8310064332262270",
+      "firma": "Ülker Bisküvi",
+      "dahili_hat": "8658",
+      "vade": "2026-02-23",
+      "tarih_kodu": "20260523"
     }
   ]
 }

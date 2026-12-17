@@ -1,38 +1,41 @@
 {
-  "baslik": "Abonelik ödemeleri",
+  "baslik": "Müşteri iletişim listesi",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "musteri": "Selâtin Sakarya",
-      "eposta": "seltin.sakarya66@kurum.org.tr",
-      "kart_no": "4728-6790-8740-6405",
-      "tutar": "7190.74"
+      "ad_soyad": "Yigit Mansız",
+      "eposta": "yigit.mansiz@posta.com.tr",
+      "telefon": "0541 146 54 44"
     },
     {
-      "musteri": "Kerman Arslan",
-      "eposta": "kerman.arslan55@sirket.com.tr",
-      "kart_no": "5518 0170 4622 6567",
-      "tutar": "12419.48"
+      "ad_soyad": "Esengün Şener",
+      "eposta": "esengun.sener@ornekmail.com",
+      "telefon": "+90 507 132 36 52"
     },
     {
-      "musteri": "Muvaffak Arsoy",
-      "eposta": "muvaffak.arsoy85@posta.com.tr",
-      "kart_no": "5551 2868 2300 4780",
-      "tutar": "17480.48"
+      "ad_soyad": "Arıpınar İnönü",
+      "eposta": "aripinar.inonu@kurum.org.tr",
+      "telefon": "0526 559 48 48"
     },
     {
-      "musteri": "Idık Hançer",
-      "eposta": "idik.hancer@posta.com.tr",
-      "kart_no": "5352-4310-6903-3116",
-      "tutar": "1150.57"
+      "ad_soyad": "Ağakişi Bilir",
+      "eposta": "agakisi.bilir@posta.com.tr",
+      "telefon": "0555-221-22-68"
     },
     {
-      "musteri": "Akboğa Demirel",
-      "eposta": "akboga.demirel@ornekmail.com",
-      "kart_no": "5106-7383-0284-3955",
-      "tutar": "19642.98"
+      "ad_soyad": "Saba Durmuş",
+      "eposta": "saba.durmus@posta.com.tr",
+      "telefon": "05004055986"
+    },
+    {
+      "ad_soyad": "Eroğul İhsanoğlu",
+      "eposta": "erogul.ihsanoglu@kurum.org.tr",
+      "telefon": "0 (513) 571 44 19"
     }
   ]
 }

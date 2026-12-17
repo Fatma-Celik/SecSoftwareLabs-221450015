@@ -1,41 +1,36 @@
 {
-  "baslik": "Abonelik ödemeleri",
+  "baslik": "Müşteri kartı",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Stok durumu her hafta güncellenmektedir.",
     "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "musteri": "Mülâyim Dumanlı",
-      "eposta": "mulyim.dumanli@ornekmail.com",
-      "kart_no": "5472401078356746",
-      "tutar": "752.07"
+      "ad_soyad": "Sunay Bilir",
+      "eposta": "sunay.bilir@sirket.com.tr",
+      "telefon": "0553-216-84-18",
+      "kart_no": "4026 7672 0957 9925",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "musteri": "Zeyno Akça",
-      "eposta": "zeyno.akca26@kurum.org.tr",
-      "kart_no": "5508706626682171",
-      "tutar": "20223.47"
+      "ad_soyad": "Ecemiş Yüksel",
+      "eposta": "ecemis.yuksel@kurum.org.tr",
+      "telefon": "0 (559) 452 43 10",
+      "kart_no": "4229462135415973",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "musteri": "Güngördü Sakarya",
-      "eposta": "gungordu.sakarya44@kurum.org.tr",
-      "kart_no": "4331903689003017",
-      "tutar": "4202.56"
+      "ad_soyad": "Rengül Şafak",
+      "eposta": "rengul.safak@kurum.org.tr",
+      "telefon": "05159713224",
+      "kart_no": "5280 7520 3447 6503",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "musteri": "Mehmetzahir Zorlu",
-      "eposta": "mehmetzahir.zorlu6@sirket.com.tr",
-      "kart_no": "5293 4296 7111 4839",
-      "tutar": "23159.94"
-    },
-    {
-      "musteri": "Özüdoğru Çetin",
-      "eposta": "ozudogru.cetin@posta.com.tr",
-      "kart_no": "5345 8438 4588 1057",
-      "tutar": "23167.79"
+      "ad_soyad": "Toy Yılmaz",
+      "eposta": "toy.yilmaz@kurum.org.tr",
+      "telefon": "+90 551 440 70 04",
+      "kart_no": "5409 0463 7660 4657",
+      "siniflandirma": "INTERNAL"
     }
   ]
 }

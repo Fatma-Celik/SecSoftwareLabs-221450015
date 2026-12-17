@@ -1,70 +1,76 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "katilimci": "Günşen İhsanoğlu",
-      "sehir": "Günkurtfurt",
-      "not": "",
-      "tarih": "2026-08-12"
+      "gorev": "Geliştirme",
+      "sorumlu": "Zebirce Arslan",
+      "aciklama": "",
+      "bitis": "2025-12-10"
     },
     {
-      "katilimci": "İzel Nades Zorlu",
-      "sehir": "Demirelshire",
-      "not": "Ulaşım için 0533-109-05-74 aranacak",
-      "tarih": "2026-04-11"
+      "gorev": "Analiz",
+      "sorumlu": "Prof. Gül Deniz Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2026-01-10"
     },
     {
-      "katilimci": "Av. Almast Arsoy Şama",
-      "sehir": "South Mezideport",
-      "not": "",
-      "tarih": "2026-10-21"
+      "gorev": "Yayın",
+      "sorumlu": "Ensari Akar",
+      "aciklama": "",
+      "bitis": "2026-08-01"
     },
     {
-      "katilimci": "Sücaettin Güçlü",
-      "sehir": "Sevcanshire",
-      "not": "",
-      "tarih": "2026-07-28"
+      "gorev": "Yayın",
+      "sorumlu": "Nejdet Aslan",
+      "aciklama": "",
+      "bitis": "2026-10-08"
     },
     {
-      "katilimci": "Doç. Aliseydi Siper Güçlü",
-      "sehir": "New Rafia",
-      "not": "",
-      "tarih": "2026-09-22"
+      "gorev": "Analiz",
+      "sorumlu": "Beste Arsoy Gülen",
+      "aciklama": "",
+      "bitis": "2026-05-31"
     },
     {
-      "katilimci": "Fadıla Alemdar Tarhan",
-      "sehir": "North Mahter",
-      "not": "",
-      "tarih": "2026-09-14"
+      "gorev": "Yayın",
+      "sorumlu": "Doç. Ecemiş Ginyas Tarhan",
+      "aciklama": "",
+      "bitis": "2026-10-21"
     },
     {
-      "katilimci": "Dalan Adlan Dumanlı Hayrioğlu",
-      "sehir": "Mançochester",
-      "not": "",
-      "tarih": "2026-09-10"
+      "gorev": "Geliştirme",
+      "sorumlu": "Tunçboğa Akdeniz",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-08-13"
     },
     {
-      "katilimci": "Kılıçbay Zorlu",
-      "sehir": "Bilgeton",
-      "not": "",
-      "tarih": "2026-09-16"
+      "gorev": "Yayın",
+      "sorumlu": "Aygutalp Kâmil Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-04-29"
     },
     {
-      "katilimci": "Rafih Bilir",
-      "sehir": "Simberfort",
-      "not": "",
-      "tarih": "2026-07-08"
+      "gorev": "Geliştirme",
+      "sorumlu": "Bayan Akise Sezer Aksu",
+      "aciklama": "",
+      "bitis": "2026-01-05"
     },
     {
-      "katilimci": "Minibe Akçay Ertaş",
-      "sehir": "Hatinstad",
-      "not": "Ulaşım için 0559 258 47 98 aranacak",
-      "tarih": "2026-09-04"
+      "gorev": "Yayın",
+      "sorumlu": "Av. Saçı Şensoy Çetin",
+      "aciklama": "",
+      "bitis": "2026-04-11"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Rezzak Akınal Bilgin Bilir",
+      "aciklama": "",
+      "bitis": "2026-11-19"
     }
   ]
 }

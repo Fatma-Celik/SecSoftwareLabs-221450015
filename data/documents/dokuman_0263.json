@@ -1,100 +1,71 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Dumanlı Şti. ürün listesi",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Gülel Nurkan Bilge Tevetoğlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-07-10"
+      "urun": "Neque Modeli",
+      "sehir": "Port Gülderport",
+      "stok": "56",
+      "fiyat": "22863.01",
+      "tarih": "2026-07-11"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Cihandide Akar",
-      "durum": "Tamamlandı",
-      "bitis": "2026-06-28"
+      "urun": "Veritatis Paketi",
+      "sehir": "Hürüyetside",
+      "stok": "54",
+      "fiyat": "11235.26",
+      "tarih": "2025-12-11"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Arş. Gör. Amre Aygönenç Yüksel İhsanoğlu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-07-09"
+      "urun": "Eos Paketi",
+      "sehir": "Yalınland",
+      "stok": "73",
+      "fiyat": "4866.92",
+      "tarih": "2026-01-30"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Müveddet Tangül Gülen",
-      "durum": "Tamamlandı",
-      "bitis": "2026-10-01"
+      "urun": "Hic Modeli",
+      "sehir": "West Çapkanside",
+      "stok": "402",
+      "fiyat": "4088.47",
+      "tarih": "2026-10-27"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Bay Heyvetullah Tarhan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-01"
+      "urun": "Doloremque Paketi",
+      "sehir": "Akçayville",
+      "stok": "500",
+      "fiyat": "13521.48",
+      "tarih": "2026-11-04"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Menişan Hatin Zorlu Aslan",
-      "durum": "Açık",
-      "bitis": "2026-10-27"
+      "urun": "Inventore Modeli",
+      "sehir": "Özbilgeton",
+      "stok": "265",
+      "fiyat": "22342.35",
+      "tarih": "2026-03-19"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Teber Erkan Akgündüz",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-15"
+      "urun": "Neque Paketi",
+      "sehir": "South Nerimstad",
+      "stok": "339",
+      "fiyat": "6654.81",
+      "tarih": "2026-05-28"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Sayrak Akça",
-      "durum": "Açık",
-      "bitis": "2026-04-03"
+      "urun": "Incidunt Seti",
+      "sehir": "New Talayer",
+      "stok": "105",
+      "fiyat": "12803.45",
+      "tarih": "2026-02-09"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Uz. Hasbek Kocabaş Ülker",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-07"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Yurttaş Kısakürek",
-      "durum": "Açık",
-      "bitis": "2026-07-06"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Öğr. Ensari Serol Manço",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-30"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Şehza Mümtaze Dumanlı",
-      "durum": "Açık",
-      "bitis": "2026-07-14"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Dilder Şensoy",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-07"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Berkal Hançer",
-      "durum": "Açık",
-      "bitis": "2026-09-09"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Melihcan Çamurcuoğlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-10-11"
+      "urun": "Culpa Seti",
+      "sehir": "Arıelborough",
+      "stok": "445",
+      "fiyat": "21868.84",
+      "tarih": "2026-11-23"
     }
   ]
 }

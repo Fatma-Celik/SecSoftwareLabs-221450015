@@ -1,22 +1,16 @@
 {
-  "baslik": "Ödeme kayıtları",
-  "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ekip içi geri bildirimler olumlu yönde."
-  ],
+  "baslik": "Telefon rehberi",
+  "notlar": [],
   "kayitlar": [
     {
-      "musteri": "Nurhayet Güçlü",
-      "kart_no": "5352 4445 4460 8386",
-      "tutar": "22608.08",
-      "tarih": "2026-11-05"
+      "ad_soyad": "Okyalaz Durmuşali Çamurcuoğlu",
+      "sehir": "Lake Mucahitbury",
+      "telefon": "0512 930 49 48"
     },
     {
-      "musteri": "Çinerk Yaman",
-      "kart_no": "5399 3781 0539 1286",
-      "tutar": "16510.65",
-      "tarih": "2026-06-30"
+      "ad_soyad": "Yrd. Doç. Gülşeref Hayel Güçlü Korutürk",
+      "sehir": "Çavuldurborough",
+      "telefon": "0 (505) 650 35 70"
     }
   ]
 }

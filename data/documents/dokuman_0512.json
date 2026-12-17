@@ -1,82 +1,28 @@
 {
   "baslik": "Proje görev listesi",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Yrd. Doç. Kumral Mufide Mansız",
-      "durum": "Devam ediyor",
-      "bitis": "2026-01-26"
-    },
-    {
       "gorev": "Test",
-      "sorumlu": "Sanavber Akar Durdu",
-      "durum": "Açık",
-      "bitis": "2026-05-02"
+      "sorumlu": "Şanlı Karaer Akça Mansız",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-12"
     },
     {
       "gorev": "Tasarım",
-      "sorumlu": "Banü Serda Aksu Akgündüz",
-      "durum": "Devam ediyor",
-      "bitis": "2025-12-29"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "İmge Seven",
+      "sorumlu": "Eba Yorulmaz",
       "durum": "Tamamlandı",
-      "bitis": "2026-04-08"
+      "bitis": "2026-10-20"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Pesent Asliye Demir Akçay",
-      "durum": "Tamamlandı",
-      "bitis": "2026-10-26"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Sanavber Çetin",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-26"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Hilayda Benice Bilir Ülker",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-09"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Ezgin Minibe Demir Yılmaz",
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Berki Sakarya",
       "durum": "Açık",
-      "bitis": "2026-04-18"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Yaşattin Şama",
-      "durum": "Devam ediyor",
-      "bitis": "2026-03-09"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Yrd. Doç. Mukbile Harbinaz Durmuş Erdoğan",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-14"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Şazime Gülşa Fırat",
-      "durum": "Devam ediyor",
-      "bitis": "2026-03-10"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Seha Ezgütekin Demirel Tevetoğlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-11-24"
+      "bitis": "2026-04-08"
     }
   ]
 }

@@ -1,8 +1,5 @@
-Bülten abone listesi
+Mansız Şti. iç yazışma
 
-Raporun güncel hali ekip klasörüne eklendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-ad_soyad: Taçnur Korutürk | eposta: tacnur.koruturk@ornekmail.com
-ad_soyad: Kerime Bilge | eposta: kerime.bilge@posta.com.tr
-ad_soyad: Muhyettin Korutürk | eposta: muhyettin.koruturk8@posta.com.tr
-ad_soyad: Sefer Durmuş | eposta: sefer.durmus@posta.com.tr
+konu: Tedarikçi sözleşmesi | sorumlu: Fügen Gül | siniflandirma: SECRET | tarih: 2026-08-27

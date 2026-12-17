@@ -1,97 +1,74 @@
 {
-  "baslik": "Erdoğan Tic. ürün listesi",
-  "notlar": [],
+  "baslik": "Proje görev listesi",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
   "kayitlar": [
     {
-      "urun": "Blanditiis Modeli",
-      "sehir": "North Okyalaz",
-      "stok": "90",
-      "fiyat": "10319.81",
-      "tarih": "2026-09-16"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Okt. Rafih Fehim Akdeniz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-03"
     },
     {
-      "urun": "Nulla Seti",
-      "sehir": "Fırathaven",
-      "stok": "2",
-      "fiyat": "14862.35",
-      "tarih": "2026-08-09"
+      "gorev": "Kurulum",
+      "sorumlu": "Gülkadın Şener",
+      "durum": "Devam ediyor",
+      "bitis": "2026-07-05"
     },
     {
-      "urun": "Dolore Seti",
-      "sehir": "Âdemport",
-      "stok": "389",
-      "fiyat": "5574.73",
-      "tarih": "2026-05-15"
+      "gorev": "Tasarım",
+      "sorumlu": "Efil Şener",
+      "durum": "Açık",
+      "bitis": "2026-03-31"
     },
     {
-      "urun": "Nemo Seti",
-      "sehir": "Tuleton",
-      "stok": "250",
-      "fiyat": "2934.16",
-      "tarih": "2026-10-18"
+      "gorev": "Kurulum",
+      "sorumlu": "Onuker Şensoy",
+      "durum": "Devam ediyor",
+      "bitis": "2026-02-07"
     },
     {
-      "urun": "Suscipit Modeli",
-      "sehir": "Behremmouth",
-      "stok": "222",
-      "fiyat": "20808.54",
-      "tarih": "2026-01-21"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Canal Ülker",
+      "durum": "Açık",
+      "bitis": "2026-08-03"
     },
     {
-      "urun": "Quos Paketi",
-      "sehir": "Arslanview",
-      "stok": "219",
-      "fiyat": "15693.49",
-      "tarih": "2026-09-23"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Özdeş Türk",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-20"
     },
     {
-      "urun": "Unde Seti",
-      "sehir": "West Buhari",
-      "stok": "19",
-      "fiyat": "17540.25",
-      "tarih": "2026-07-30"
+      "gorev": "Tasarım",
+      "sorumlu": "Atalay Türk",
+      "durum": "Açık",
+      "bitis": "2026-08-10"
     },
     {
-      "urun": "Ut Modeli",
-      "sehir": "West Taygan",
-      "stok": "191",
-      "fiyat": "511.41",
-      "tarih": "2026-08-27"
+      "gorev": "Kurulum",
+      "sorumlu": "Gülözge Öcalan",
+      "durum": "Tamamlandı",
+      "bitis": "2026-07-14"
     },
     {
-      "urun": "Voluptatem Modeli",
-      "sehir": "Yamanland",
-      "stok": "97",
-      "fiyat": "637.86",
-      "tarih": "2026-04-15"
+      "gorev": "Kurulum",
+      "sorumlu": "Yrd. Doç. Asu Tercan Akgündüz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-08-04"
     },
     {
-      "urun": "Ratione Seti",
-      "sehir": "Şensoymouth",
-      "stok": "320",
-      "fiyat": "24088.31",
-      "tarih": "2026-10-27"
+      "gorev": "Test",
+      "sorumlu": "Menişan Süner Yüksel",
+      "durum": "Açık",
+      "bitis": "2026-10-12"
     },
     {
-      "urun": "Debitis Seti",
-      "sehir": "Lake Süzerchester",
-      "stok": "355",
-      "fiyat": "11333.39",
-      "tarih": "2026-07-01"
-    },
-    {
-      "urun": "Magni Seti",
-      "sehir": "West Tartışburgh",
-      "stok": "52",
-      "fiyat": "12618.64",
-      "tarih": "2026-03-09"
-    },
-    {
-      "urun": "Laboriosam Modeli",
-      "sehir": "Akarbury",
-      "stok": "156",
-      "fiyat": "5522.08",
-      "tarih": "2026-02-07"
+      "gorev": "Kurulum",
+      "sorumlu": "Melaha Ertaş Erdoğan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-08-28"
     }
   ]
 }

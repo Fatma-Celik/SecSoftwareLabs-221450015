@@ -1,81 +1,71 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-03-18"
+      "gorev": "Yayın",
+      "sorumlu": "Yrd. Doç. Neriban Mihrab Şama Alemdar",
+      "aciklama": "",
+      "bitis": "2026-02-18"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-03-10"
+      "gorev": "Analiz",
+      "sorumlu": "Çağveren İnönü",
+      "aciklama": "",
+      "bitis": "2026-06-02"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-01"
+      "gorev": "Geliştirme",
+      "sorumlu": "Aygutalp Alemdar",
+      "aciklama": "",
+      "bitis": "2026-10-11"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-29"
+      "gorev": "Test",
+      "sorumlu": "Dr. Sevdinar Meyhanim Tarhan Şensoy",
+      "aciklama": "",
+      "bitis": "2026-09-05"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "Geri dönüş için canfeza.ertas@posta.com.tr adresine yazılacak",
-      "tarih": "2026-05-24"
+      "gorev": "Analiz",
+      "sorumlu": "Öğr. Hansultan Hacile Manço Bilge",
+      "aciklama": "",
+      "bitis": "2026-11-16"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "Geri dönüş için arziye.corlu48@sirket.com.tr adresine yazılacak",
-      "tarih": "2026-08-06"
+      "gorev": "Geliştirme",
+      "sorumlu": "Nezengül Gülen",
+      "aciklama": "",
+      "bitis": "2026-02-13"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-08-06"
+      "gorev": "Yayın",
+      "sorumlu": "Mübetcel Ertaş",
+      "aciklama": "",
+      "bitis": "2026-06-11"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2025-12-18"
+      "gorev": "Analiz",
+      "sorumlu": "Annak Güçlü",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-01-16"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-03-21"
+      "gorev": "Geliştirme",
+      "sorumlu": "Söyler Sevsevil Akdeniz Aksu",
+      "aciklama": "",
+      "bitis": "2026-03-23"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-11-23"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-07-16"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-04-03"
+      "gorev": "Geliştirme",
+      "sorumlu": "Şehreban Ümray Yaman Zorlu",
+      "aciklama": "",
+      "bitis": "2026-01-12"
     }
   ]
 }

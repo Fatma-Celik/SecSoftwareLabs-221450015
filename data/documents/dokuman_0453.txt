@@ -1,20 +1,12 @@
-Hayrioğlu A.Ş. ürün listesi
+LC Waikiki Mağazacılık ürün listesi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
 
-urun: Asperiores Modeli | sehir: Aşhanburgh | stok: 156 | fiyat: 3610.00 | tarih: 2026-07-28
-urun: Deserunt Seti | sehir: Sezerfort | stok: 97 | fiyat: 5130.84 | tarih: 2026-04-08
-urun: Dignissimos Modeli | sehir: East Kiramettin | stok: 405 | fiyat: 5189.25 | tarih: 2026-09-27
-urun: Totam Seti | sehir: West Şadımanshire | stok: 367 | fiyat: 19998.19 | tarih: 2026-01-24
-urun: Veritatis Seti | sehir: South Şinasi | stok: 344 | fiyat: 17763.65 | tarih: 2026-09-05
-urun: Dolores Modeli | sehir: North Yasanfort | stok: 497 | fiyat: 7383.44 | tarih: 2026-02-23
-urun: Asperiores Seti | sehir: New Selvimouth | stok: 236 | fiyat: 24205.76 | tarih: 2026-08-03
-urun: Nostrum Modeli | sehir: Lake İncifir | stok: 438 | fiyat: 2124.67 | tarih: 2026-05-21
-urun: Exercitationem Paketi | sehir: North Nuralfurt | stok: 166 | fiyat: 23257.97 | tarih: 2026-06-23
-urun: Incidunt Modeli | sehir: Lake Çapkan | stok: 481 | fiyat: 22997.02 | tarih: 2026-10-13
-urun: Voluptate Paketi | sehir: Port Belkizefurt | stok: 487 | fiyat: 15853.63 | tarih: 2026-04-01
-urun: Suscipit Paketi | sehir: Arsoytown | stok: 48 | fiyat: 21370.05 | tarih: 2026-01-31
-urun: Cum Paketi | sehir: North Dönerhaven | stok: 386 | fiyat: 20665.92 | tarih: 2026-03-13
-urun: Adipisci Paketi | sehir: Aslanville | stok: 422 | fiyat: 19121.21 | tarih: 2026-10-20
-urun: Rerum Seti | sehir: South Dilfeza | stok: 325 | fiyat: 17686.66 | tarih: 2026-08-23
-urun: Voluptates Seti | sehir: Hançershire | stok: 438 | fiyat: 21486.34 | tarih: 2026-02-02
+urun: In Seti | sehir: East Nazıdil | stok: 460 | fiyat: 10922.37 | tarih: 2026-07-06
+urun: Esse Paketi | sehir: Sayrakberg | stok: 56 | fiyat: 15621.44 | tarih: 2026-09-13
+urun: Soluta Modeli | sehir: Erdoğanside | stok: 366 | fiyat: 22690.90 | tarih: 2026-03-13
+urun: Facilis Modeli | sehir: Şensoyburgh | stok: 30 | fiyat: 17773.06 | tarih: 2026-05-08
+urun: Odit Seti | sehir: West Temimechester | stok: 487 | fiyat: 17217.93 | tarih: 2026-12-04

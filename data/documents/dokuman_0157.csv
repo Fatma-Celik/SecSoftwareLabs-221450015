@@ -1,9 +1,2 @@
-musteri,eposta,kart_no,tutar
-Şuayp Çorlu,suayp.corlu@posta.com.tr,4513-4228-4993-9085,5966.53
-Soyselçuk Alemdar,soyselcuk.alemdar@posta.com.tr,5315 0416 5915 2014,23240.84
-Silanur Şener,silanur.sener@sirket.com.tr,5405-0975-9230-4501,2367.70
-Nazende Güçlü,nazende.guclu@kurum.org.tr,4642 3610 3266 4213,16134.55
-Korugan Sakarya,korugan.sakarya@sirket.com.tr,5592-5158-3776-7490,13913.11
-Aliseydi Bilir,aliseydi.bilir@sirket.com.tr,5426610857327887,9575.59
-Hasbek Şener,hasbek.sener@kurum.org.tr,5222438649081083,16783.54
-Siper Çorlu,siper.corlu@kurum.org.tr,5594549180172261,2779.53
+ad_soyad,eposta,telefon,kart_no,siniflandirma
+Tülin Yaman,tulin.yaman@posta.com.tr,+90 519 744 81 19,4260-4326-0931-0661,INTERNAL

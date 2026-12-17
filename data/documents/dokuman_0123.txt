@@ -1,12 +1,10 @@
 Fatura listesi
 
-Raporun güncel hali ekip klasörüne eklendi.
-Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
 
-fatura_no: 4946519098624056 | firma: Akçay San. | dahili_hat: 1870 | vade: 2026-06-08 | tarih_kodu: 20260720
-fatura_no: 0851403696566665 | firma: İpragaz | dahili_hat: 4460 | vade: 2026-05-23 | tarih_kodu: 20260125
-fatura_no: 2723865624220100 | firma: Çorlu Tic. | dahili_hat: 8974 | vade: 2026-07-19 | tarih_kodu: 20260121
-fatura_no: 6212679692786873 | firma: Kroman Çelik | dahili_hat: 6821 | vade: 2026-10-16 | tarih_kodu: 20260420
-fatura_no: 3269097384689508 | firma: Yılmaz Arslan San. | dahili_hat: 8917 | vade: 2026-05-15 | tarih_kodu: 20261014
-fatura_no: 5197128478189136 | firma: Gül Şti. | dahili_hat: 2279 | vade: 2026-12-02 | tarih_kodu: 20260320
-fatura_no: 8949058077879568 | firma: Zorlu Enerji | dahili_hat: 5827 | vade: 2026-02-19 | tarih_kodu: 20260908
+fatura_no: 2194168006102770 | firma: Hayrioğlu Çetin Ltd. | dahili_hat: 8974 | vade: 2026-03-10 | tarih_kodu: 20260321
+fatura_no: 4995641220310308 | firma: Toyota Otomotiv | dahili_hat: 8882 | vade: 2026-03-10 | tarih_kodu: 20260706
+fatura_no: 2368314727601226 | firma: Kroman Çelik | dahili_hat: 8947 | vade: 2026-09-10 | tarih_kodu: 20260727
+fatura_no: 7079334960501668 | firma: Öcalan Akça A.Ş. | dahili_hat: 5764 | vade: 2026-10-29 | tarih_kodu: 20261028
+fatura_no: 0767899730806954 | firma: Otokoç | dahili_hat: 2040 | vade: 2026-02-21 | tarih_kodu: 20260623

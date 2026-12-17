@@ -1,13 +1,13 @@
 Toplantı notları
 
+Eğitim programı için katılımcı listesi netleşti.
+Raporun güncel hali ekip klasörüne eklendi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Ekip içi geri bildirimler olumlu yönde.
 
-konu: Eğitim | katilimci: Rana Gül | karar: Onaylandı | tarih: 2026-02-18
-konu: Pazarlama | katilimci: Uz. Zahfer Arziye Çamurcuoğlu Gülen | karar: İncelenecek | tarih: 2026-08-02
-konu: İşe alım | katilimci: Atatöre Şensoy | karar: Ertelendi | tarih: 2026-05-31
-konu: Pazarlama | katilimci: Mürit Akçay | karar: İncelenecek | tarih: 2026-01-04
-konu: Pazarlama | katilimci: Nurmelek Hayrioğlu | karar: Ertelendi | tarih: 2026-03-08
-konu: İşe alım | katilimci: Okt. Nafile Nurmelek Aslan İnönü | karar: Ertelendi | tarih: 2026-11-04
-konu: Satın alma | katilimci: Çev. Bidayet Sirap Yıldırım | karar: İncelenecek | tarih: 2026-10-02
-konu: Bütçe | katilimci: Hiçsönmez Eba Şensoy | karar: Ertelendi | tarih: 2026-01-11
-konu: İşe alım | katilimci: Çağlasın Akdurmuş Akça | karar: Ertelendi | tarih: 2026-03-22
+konu: Satın alma | katilimci: Tandoğdu Zeynelabidin Sakarya | karar: İncelenecek | tarih: 2026-09-26
+konu: Eğitim | katilimci: Teber Bilir | karar: İncelenecek | tarih: 2026-03-16
+konu: Bütçe | katilimci: Borataş Yüksel | karar: Onaylandı | tarih: 2026-02-09
+konu: Bütçe | katilimci: Borataş Yılmaz | karar: Onaylandı | tarih: 2026-05-11
+konu: Pazarlama | katilimci: Doç. İçimbike Sirap Arslan Türk | karar: Ertelendi | tarih: 2026-03-03

@@ -1,18 +1,15 @@
-Proje görev listesi
+Etkinlik takvimi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Stok durumu her hafta güncellenmektedir.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-gorev: Kurulum | sorumlu: Doç. Ongay Eryıldız Seven | durum: Tamamlandı | bitis: 2026-12-10
-gorev: Dokümantasyon | sorumlu: Avunç Aydar Durdu Güçlü | durum: Devam ediyor | bitis: 2026-09-15
-gorev: Tasarım | sorumlu: Dilhuş İhsan Güçlü Sezer | durum: Tamamlandı | bitis: 2026-01-16
-gorev: Tasarım | sorumlu: Yurttaş Gül | durum: Devam ediyor | bitis: 2026-07-08
-gorev: Kurulum | sorumlu: Seçgül Fırat | durum: Devam ediyor | bitis: 2026-01-15
-gorev: Tasarım | sorumlu: Erdemer Güçlü | durum: Açık | bitis: 2026-08-17
-gorev: Tasarım | sorumlu: Utkucan Şener | durum: Tamamlandı | bitis: 2026-07-13
-gorev: Tasarım | sorumlu: Şeyda Ayşeana Akçay | durum: Açık | bitis: 2026-04-28
-gorev: Test | sorumlu: Nayil Ertaş | durum: Devam ediyor | bitis: 2026-07-03
-gorev: Test | sorumlu: Yrd. Doç. Müret Seven Ergül | durum: Tamamlandı | bitis: 2026-10-21
-gorev: Dokümantasyon | sorumlu: Maksüde Fügen Türk | durum: Açık | bitis: 2026-09-11
-gorev: Rapor hazırlama | sorumlu: Özdeş Jaruthip Yorulmaz | durum: Tamamlandı | bitis: 2026-08-17
+etkinlik: Panel | sehir: Port Aydinç | kontenjan: 76 | tarih: 2026-07-22
+etkinlik: Panel | sehir: West Başay | kontenjan: 182 | tarih: 2026-01-19
+etkinlik: Seminer | sehir: Fazulchester | kontenjan: 53 | tarih: 2026-02-07
+etkinlik: Panel | sehir: Hurşideburgh | kontenjan: 187 | tarih: 2026-05-23
+etkinlik: Fuar | sehir: New Atalay | kontenjan: 289 | tarih: 2026-01-24
+etkinlik: Fuar | sehir: Port Refetfurt | kontenjan: 28 | tarih: 2026-10-02
+etkinlik: Fuar | sehir: North Duha | kontenjan: 56 | tarih: 2026-01-04
+etkinlik: Panel | sehir: North Idıkland | kontenjan: 101 | tarih: 2026-09-04
+etkinlik: Atölye | sehir: İsmetfort | kontenjan: 288 | tarih: 2026-08-29

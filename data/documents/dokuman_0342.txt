@@ -1,12 +1,16 @@
-Sakarya A.Ş. ürün listesi
+Etkinlik takvimi
 
-Eğitim programı için katılımcı listesi netleşti.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
 
-urun: Cum Modeli | sehir: Ertaşland | stok: 481 | fiyat: 18439.31 | tarih: 2026-01-30
-urun: Delectus Seti | sehir: South Vedatport | stok: 171 | fiyat: 5567.23 | tarih: 2026-09-10
-urun: Magni Modeli | sehir: Port Arıpınar | stok: 470 | fiyat: 18695.89 | tarih: 2026-11-26
-urun: Saepe Seti | sehir: Hayretport | stok: 322 | fiyat: 601.60 | tarih: 2025-12-27
-urun: Cumque Seti | sehir: East Yücel | stok: 373 | fiyat: 23255.16 | tarih: 2026-02-09
-urun: Voluptas Seti | sehir: West Erensoy | stok: 377 | fiyat: 22412.65 | tarih: 2026-03-07
-urun: Delectus Seti | sehir: South Yaşarville | stok: 208 | fiyat: 223.87 | tarih: 2026-01-15
-urun: Ad Modeli | sehir: İnönüchester | stok: 448 | fiyat: 9005.73 | tarih: 2026-01-01
+etkinlik: Atölye | sehir: Arıelmouth | kontenjan: 28 | tarih: 2026-08-16
+etkinlik: Panel | sehir: Durduhaven | kontenjan: 128 | tarih: 2026-11-19
+etkinlik: Fuar | sehir: Aslantown | kontenjan: 271 | tarih: 2026-08-31
+etkinlik: Seminer | sehir: Zengintown | kontenjan: 123 | tarih: 2026-04-05
+etkinlik: Atölye | sehir: Durdufurt | kontenjan: 73 | tarih: 2026-04-08
+etkinlik: Atölye | sehir: Port Duyguhanville | kontenjan: 225 | tarih: 2026-08-29
+etkinlik: Seminer | sehir: West Ergül | kontenjan: 45 | tarih: 2026-06-17
+etkinlik: Atölye | sehir: Güçyeterport | kontenjan: 132 | tarih: 2026-04-24
+etkinlik: Atölye | sehir: Akarfort | kontenjan: 228 | tarih: 2026-08-07
+etkinlik: Seminer | sehir: Port Günebakanborough | kontenjan: 272 | tarih: 2026-03-25

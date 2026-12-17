@@ -1,131 +1,88 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "Geri dönüş için tugrulhan.gul34@ornekmail.com adresine yazılacak",
-      "tarih": "2026-01-29"
+      "urun": "Repudiandae",
+      "tutar": "4095.92",
+      "aciklama": "",
+      "tarih": "2026-06-24"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-06-21"
+      "urun": "Odio",
+      "tutar": "24287.74",
+      "aciklama": "",
+      "tarih": "2026-05-13"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-09-04"
+      "urun": "Doloremque",
+      "tutar": "22080.19",
+      "aciklama": "",
+      "tarih": "2026-02-13"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-06-19"
+      "urun": "Adipisci",
+      "tutar": "6794.56",
+      "aciklama": "",
+      "tarih": "2026-01-21"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-06-20"
+      "urun": "Ex",
+      "tutar": "4716.86",
+      "aciklama": "",
+      "tarih": "2026-08-18"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-03-07"
+      "urun": "Explicabo",
+      "tutar": "9076.97",
+      "aciklama": "",
+      "tarih": "2026-12-04"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-02"
+      "urun": "Voluptates",
+      "tutar": "20039.58",
+      "aciklama": "İade 5201-8481-9737-4182 numaralı karta yapıldı",
+      "tarih": "2026-09-21"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-02-16"
+      "urun": "Beatae",
+      "tutar": "5085.09",
+      "aciklama": "",
+      "tarih": "2026-02-23"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-08-24"
+      "urun": "Doloremque",
+      "tutar": "24765.92",
+      "aciklama": "",
+      "tarih": "2026-05-07"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-11-04"
+      "urun": "Corporis",
+      "tutar": "11236.34",
+      "aciklama": "",
+      "tarih": "2026-01-10"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "Geri dönüş için ilgi.yildirim@sirket.com.tr adresine yazılacak",
-      "tarih": "2026-03-20"
+      "urun": "At",
+      "tutar": "1392.48",
+      "aciklama": "",
+      "tarih": "2026-12-02"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-01-01"
+      "urun": "Pariatur",
+      "tutar": "8420.14",
+      "aciklama": "",
+      "tarih": "2026-07-04"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-02-03"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-07-26"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-03"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-02-16"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-02-06"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-17"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-07-03"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2025-12-31"
+      "urun": "Asperiores",
+      "tutar": "20592.59",
+      "aciklama": "",
+      "tarih": "2025-12-14"
     }
   ]
 }

@@ -1,112 +1,123 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "Destek talepleri",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir.",
     "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "gorev": "Yayın",
-      "sorumlu": "Alparslan Tolonbay Arsoy",
-      "aciklama": "",
-      "bitis": "2026-04-05"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-08"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Mertel Eraslan",
-      "aciklama": "",
-      "bitis": "2026-04-24"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-07-09"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Bayan Cuheyna Ayülker İhsanoğlu Duran",
-      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
-      "bitis": "2026-02-22"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-07"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Prof. Akcivan Soylu",
-      "aciklama": "",
-      "bitis": "2026-07-03"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-02-25"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Arkut Elöve Gül Dumanlı",
-      "aciklama": "",
-      "bitis": "2026-08-03"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-12"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Sabihe Akar",
-      "aciklama": "",
-      "bitis": "2026-10-02"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-13"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Hanbiken Öcalan",
-      "aciklama": "",
-      "bitis": "2026-01-27"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-25"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Haliye Sakarya",
-      "aciklama": "",
-      "bitis": "2026-03-18"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-09-17"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Av. Gülnaziye Nurey Akçay",
-      "aciklama": "",
-      "bitis": "2026-03-11"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-14"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Nebih Zengin",
-      "aciklama": "",
-      "bitis": "2026-06-22"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-10-12"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Merzuk Beyzade Bilir",
-      "aciklama": "",
-      "bitis": "2026-12-11"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-24"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Uz. Nürice Nurda Yaman Ertaş",
-      "aciklama": "",
-      "bitis": "2026-09-21"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için seyfullah.aksu95@sirket.com.tr adresine yazılacak",
+      "tarih": "2026-10-12"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Temirhan Ergül",
-      "aciklama": "",
-      "bitis": "2026-03-30"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-12"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Hakikat Yaman",
-      "aciklama": "",
-      "bitis": "2025-12-28"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-17"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Fami Benol Demir",
-      "aciklama": "",
-      "bitis": "2026-11-11"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için semsettin.gul@posta.com.tr adresine yazılacak",
+      "tarih": "2026-11-17"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Öğr. Rıfkıye Gilman İnönü Şama",
-      "aciklama": "",
-      "bitis": "2026-03-11"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-13"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Şehreban Feraye Çetin",
-      "aciklama": "",
-      "bitis": "2026-10-20"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-27"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-20"
     }
   ]
 }

@@ -1,11 +1,7 @@
-Müşteri iletişim listesi
+Müşteri kartı
 
+Raporun güncel hali ekip klasörüne eklendi.
+Eğitim programı için katılımcı listesi netleşti.
 
-ad_soyad: Seda Çamurcuoğlu | eposta: seda.camurcuoglu@ornekmail.com | telefon: +90 541 493 72 96
-ad_soyad: Nesfe Sakarya | eposta: nesfe.sakarya@posta.com.tr | telefon: 05573065894
-ad_soyad: Afife Akçay | eposta: afife.akcay@kurum.org.tr | telefon: 05591454901
-ad_soyad: Onursu Akça | eposta: onursu.akca@sirket.com.tr | telefon: 0528-962-10-70
-ad_soyad: Egenur Arsoy | eposta: egenur.arsoy@sirket.com.tr | telefon: 05331410602
-ad_soyad: Türkmen Hançer | eposta: turkmen.hancer@sirket.com.tr | telefon: 0553 355 55 15
-ad_soyad: Dündaralp Sakarya | eposta: dundaralp.sakarya@posta.com.tr | telefon: 0 (531) 198 66 10
-ad_soyad: Sümerya Yılmaz | eposta: sumerya.yilmaz78@sirket.com.tr | telefon: 05544376418
+ad_soyad: Birgül Aslan | eposta: birgul.aslan@kurum.org.tr | telefon: 05152138806 | kart_no: 5273-8385-5451-4606 | siniflandirma: CONFIDENTIAL
+ad_soyad: Nesfe Sakarya | eposta: nesfe.sakarya@ornekmail.com | telefon: 0543-431-12-10 | kart_no: 5545 5537 0627 2811 | siniflandirma: CONFIDENTIAL

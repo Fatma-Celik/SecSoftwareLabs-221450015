@@ -1,16 +1,8 @@
-Toplantı notları
+Yüksel Ülker San. ürün listesi
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-konu: Pazarlama | katilimci: Dr. Duha Kutgün Manço Aksu | karar: Ertelendi | tarih: 2026-04-01
-konu: Bütçe | katilimci: Acar Tayyip Durmuş Zorlu | karar: İncelenecek | tarih: 2026-01-24
-konu: Bütçe | katilimci: Salurbay Ergül | karar: İncelenecek | tarih: 2026-07-17
-konu: Pazarlama | katilimci: Koncagül Manço | karar: İncelenecek | tarih: 2026-09-15
-konu: Bütçe | katilimci: Ümmühan Hezniye Aksu | karar: İncelenecek | tarih: 2026-01-12
-konu: Satın alma | katilimci: Şeyda Naide Duran | karar: Ertelendi | tarih: 2026-06-06
-konu: İşe alım | katilimci: Bedri Akcivan Güçlü | karar: İncelenecek | tarih: 2026-12-01
-konu: Eğitim | katilimci: Baba Kayrabay Yorulmaz | karar: Ertelendi | tarih: 2026-01-18
-konu: Bütçe | katilimci: Öğr. Gül Şahdiye Akçay | karar: İncelenecek | tarih: 2026-08-03
-konu: Satın alma | katilimci: Yrd. Doç. Neriban Mihrab Şama Alemdar | karar: Ertelendi | tarih: 2026-03-02
-konu: İşe alım | katilimci: Çağveren İnönü | karar: Onaylandı | tarih: 2026-06-14
-konu: Pazarlama | katilimci: Aygutalp Alemdar | karar: Ertelendi | tarih: 2026-10-23
+urun: Accusantium Modeli | sehir: New Hindalshire | stok: 98 | fiyat: 20100.42 | tarih: 2026-09-16
+urun: Distinctio Seti | sehir: Arsoyburgh | stok: 24 | fiyat: 2219.48 | tarih: 2026-03-15
+urun: Voluptates Modeli | sehir: South Işıkay | stok: 28 | fiyat: 20106.82 | tarih: 2026-10-10
+urun: Quia Paketi | sehir: West Bügetberg | stok: 41 | fiyat: 9652.80 | tarih: 2026-07-23
+urun: Dolor Modeli | sehir: İnönüchester | stok: 37 | fiyat: 24223.41 | tarih: 2026-09-29

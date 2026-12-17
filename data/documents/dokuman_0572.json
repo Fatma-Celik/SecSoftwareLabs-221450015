@@ -1,72 +1,89 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "urun": "Ex",
-      "tutar": "15673.70",
-      "aciklama": "",
-      "tarih": "2026-08-20"
-    },
-    {
-      "urun": "Laudantium",
-      "tutar": "1850.52",
-      "aciklama": "",
-      "tarih": "2026-06-22"
-    },
-    {
-      "urun": "Quia",
-      "tutar": "21748.09",
-      "aciklama": "",
-      "tarih": "2026-08-28"
-    },
-    {
-      "urun": "Ducimus",
-      "tutar": "23687.79",
-      "aciklama": "",
+      "katilimci": "Dölensoy Seven",
+      "sehir": "Dilaraport",
+      "not": "",
       "tarih": "2026-11-21"
     },
     {
-      "urun": "In",
-      "tutar": "2011.19",
-      "aciklama": "",
-      "tarih": "2026-11-07"
+      "katilimci": "Öğr. Adak Olca Gül",
+      "sehir": "Akçastad",
+      "not": "",
+      "tarih": "2026-09-26"
     },
     {
-      "urun": "Eveniet",
-      "tutar": "4489.19",
-      "aciklama": "İade 5131167870676358 numaralı karta yapıldı",
-      "tarih": "2026-11-20"
+      "katilimci": "Mutasım Eba Durdu Yıldırım",
+      "sehir": "Öcalanbury",
+      "not": "",
+      "tarih": "2026-05-26"
     },
     {
-      "urun": "Illum",
-      "tutar": "6551.87",
-      "aciklama": "",
-      "tarih": "2026-09-01"
+      "katilimci": "Sunay Özbilge Sakarya Şensoy",
+      "sehir": "Tümerberg",
+      "not": "",
+      "tarih": "2026-10-14"
     },
     {
-      "urun": "Placeat",
-      "tutar": "15984.15",
-      "aciklama": "",
-      "tarih": "2026-06-24"
+      "katilimci": "Aypar Durmuş",
+      "sehir": "East Ecegül",
+      "not": "",
+      "tarih": "2026-07-22"
     },
     {
-      "urun": "Suscipit",
-      "tutar": "17716.45",
-      "aciklama": "",
-      "tarih": "2026-05-17"
+      "katilimci": "Dr. Berran Koşukhan Mansız",
+      "sehir": "Fıratshire",
+      "not": "Ulaşım için 0 (548) 314 78 66 aranacak",
+      "tarih": "2026-09-25"
     },
     {
-      "urun": "Sapiente",
-      "tutar": "19244.19",
-      "aciklama": "",
-      "tarih": "2026-05-03"
+      "katilimci": "Bay Çıvgın Okseven Eraslan",
+      "sehir": "Hançermouth",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "katilimci": "Aksöğüt Hayrioğlu",
+      "sehir": "Bilgetown",
+      "not": "",
+      "tarih": "2026-03-18"
+    },
+    {
+      "katilimci": "Çağveren Durmuş",
+      "sehir": "Duranfort",
+      "not": "",
+      "tarih": "2026-04-04"
+    },
+    {
+      "katilimci": "Okt. Mürit Yamin Güçlü",
+      "sehir": "North Şerafeddinland",
+      "not": "",
+      "tarih": "2026-04-28"
+    },
+    {
+      "katilimci": "Çelikkan Yılmaz",
+      "sehir": "New Eraycan",
+      "not": "",
+      "tarih": "2026-02-06"
+    },
+    {
+      "katilimci": "Metinkaya Bilge",
+      "sehir": "North Şemsettinfort",
+      "not": "",
+      "tarih": "2026-02-08"
+    },
+    {
+      "katilimci": "Uz. Züheyla Seven Gülen",
+      "sehir": "West Elövechester",
+      "not": "",
+      "tarih": "2026-03-28"
     }
   ]
 }

@@ -1,9 +1,8 @@
-Abonelik ödemeleri
+Personel kayıtları
 
-Stok durumu her hafta güncellenmektedir.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
 
-musteri: İklim Akçay | eposta: iklim.akcay@posta.com.tr | kart_no: 5192-0908-5510-7403 | tutar: 19713.13
-musteri: Umutcan Akdeniz | eposta: umutcan.akdeniz@ornekmail.com | kart_no: 4178619025476024 | tutar: 20819.03
-musteri: Hümeyra Yüksel | eposta: humeyra.yuksel@sirket.com.tr | kart_no: 5154120122759508 | tutar: 5224.53
-musteri: Hüsmen Akar | eposta: husmen.akar@ornekmail.com | kart_no: 4515325947950748 | tutar: 16182.12
+ad_soyad: Enfes Aslan | telefon: 0555-627-54-87 | departman: Satış | siniflandirma: CONFIDENTIAL
+ad_soyad: Aygönenç Fırat | telefon: +90 546 297 86 69 | departman: İK | siniflandirma: CONFIDENTIAL

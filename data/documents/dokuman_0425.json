@@ -1,83 +1,12 @@
 {
-  "baslik": "Toplantı notları",
-  "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
-  ],
+  "baslik": "Etkinlik takvimi",
+  "notlar": [],
   "kayitlar": [
     {
-      "konu": "İşe alım",
-      "katilimci": "Kocabaş Velitdin Akça Türk",
-      "karar": "Onaylandı",
-      "tarih": "2026-03-19"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Çev. Tekecan Duran",
-      "karar": "Onaylandı",
-      "tarih": "2026-04-08"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Veis Gül",
-      "karar": "İncelenecek",
-      "tarih": "2026-09-22"
-    },
-    {
-      "konu": "Eğitim",
-      "katilimci": "Okseven Seven",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-07"
-    },
-    {
-      "konu": "Satın alma",
-      "katilimci": "Kanak Arısoy İnönü Sakarya",
-      "karar": "Onaylandı",
-      "tarih": "2026-06-29"
-    },
-    {
-      "konu": "Satın alma",
-      "katilimci": "Rengül Dumanlı",
-      "karar": "İncelenecek",
-      "tarih": "2026-02-18"
-    },
-    {
-      "konu": "Satın alma",
-      "katilimci": "Gülter Zorlu",
-      "karar": "Onaylandı",
-      "tarih": "2026-01-02"
-    },
-    {
-      "konu": "Bütçe",
-      "katilimci": "Bayan Benice Sevsevil Kısakürek Şama",
-      "karar": "Ertelendi",
-      "tarih": "2026-10-01"
-    },
-    {
-      "konu": "Pazarlama",
-      "katilimci": "Gülhisar Gülen Türk",
-      "karar": "Ertelendi",
-      "tarih": "2025-12-20"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Dilşat Demirel",
-      "karar": "Ertelendi",
-      "tarih": "2026-12-07"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Günver Ülker",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-02"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Öğr. Sevsevil Begim Çorlu Durmuş",
-      "karar": "Ertelendi",
-      "tarih": "2026-08-28"
+      "etkinlik": "Fuar",
+      "sehir": "Egenurfurt",
+      "kontenjan": "105",
+      "tarih": "2026-11-28"
     }
   ]
 }

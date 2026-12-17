@@ -1,14 +1,10 @@
-Abonelik ödemeleri
+Personel kayıtları
 
-Toplantıda haftalık hedefler gözden geçirildi.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
 
-musteri: Efil Çetin | eposta: efil.cetin@sirket.com.tr | kart_no: 5169-4203-9831-3540 | tutar: 21012.76
-musteri: Alaaddin Seven | eposta: alaaddin.seven@ornekmail.com | kart_no: 5259 9670 6921 9589 | tutar: 6271.00
-musteri: Bilender Soylu | eposta: bilender.soylu78@posta.com.tr | kart_no: 5238-8430-2178-1675 | tutar: 232.49
-musteri: Peren Erdoğan | eposta: peren.erdogan@sirket.com.tr | kart_no: 5531 5890 1649 2810 | tutar: 98.25
-musteri: Mahir Tarhan | eposta: mahir.tarhan@ornekmail.com | kart_no: 4709-2640-7030-8802 | tutar: 21041.08
-musteri: Şahat Kısakürek | eposta: sahat.kisakurek@kurum.org.tr | kart_no: 5182968244850076 | tutar: 16969.64
-musteri: Tekbay Şener | eposta: tekbay.sener@sirket.com.tr | kart_no: 5427411680691964 | tutar: 5669.60
-musteri: Aysema Sezgin | eposta: aysema.sezgin@posta.com.tr | kart_no: 4808 2039 1702 6342 | tutar: 8875.27
+ad_soyad: Jaruthip Ülker Yorulmaz | telefon: 05217265156 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bilay İhsanoğlu | telefon: +90 510 928 06 72 | departman: Satış | siniflandirma: INTERNAL
+ad_soyad: Tekbay Yıldırım | telefon: 0558 937 23 07 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bali Mülâyim İhsanoğlu Tevetoğlu | telefon: 0 (510) 187 97 94 | departman: BT | siniflandirma: INTERNAL
+ad_soyad: Bahaddin Besin Arslan Eraslan | telefon: +90 552 276 35 18 | departman: Satış | siniflandirma: INTERNAL

@@ -1,16 +1,8 @@
-Fatura listesi
+Birim yazışma özeti
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-fatura_no: 4389760740177504 | firma: Akçay Soylu Şti. | dahili_hat: 5134 | vade: 2026-10-30 | tarih_kodu: 20261203
-fatura_no: 6540842456075408 | firma: Tevetoğlu Tic. | dahili_hat: 6853 | vade: 2025-12-30 | tarih_kodu: 20260925
-fatura_no: 0863218122764572 | firma: TUSAŞ-Türk Havacılık ve Uzay | dahili_hat: 9577 | vade: 2026-01-15 | tarih_kodu: 20261014
-fatura_no: 9701550291681546 | firma: Çamurcuoğlu Tic. | dahili_hat: 7565 | vade: 2026-04-30 | tarih_kodu: 20261122
-fatura_no: 0241613944988307 | firma: Seven İhsanoğlu A.Ş. | dahili_hat: 8748 | vade: 2026-11-18 | tarih_kodu: 20261011
-fatura_no: 3642480962440635 | firma: Korutürk Şti. | dahili_hat: 7788 | vade: 2026-12-11 | tarih_kodu: 20251220
-fatura_no: 2447951330531947 | firma: Yücel Boru ve Profil | dahili_hat: 7893 | vade: 2026-05-13 | tarih_kodu: 20260106
-fatura_no: 9586780555572779 | firma: Fırat Türk Tic. | dahili_hat: 9720 | vade: 2026-07-13 | tarih_kodu: 20260723
-fatura_no: 2646091785138546 | firma: Hayrioğlu Şti. | dahili_hat: 6166 | vade: 2026-09-12 | tarih_kodu: 20260311
-fatura_no: 7702992959660483 | firma: Yorulmaz San. | dahili_hat: 4845 | vade: 2026-06-07 | tarih_kodu: 20261004
-fatura_no: 6826911633194224 | firma: BASF Türkiye | dahili_hat: 7693 | vade: 2026-06-30 | tarih_kodu: 20260119
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-07-12
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-07-31
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2025-12-15
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-10-23

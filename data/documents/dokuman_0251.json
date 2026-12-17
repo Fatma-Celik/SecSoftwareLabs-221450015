@@ -1,77 +1,65 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "konu": "Satın alma",
-      "katilimci": "Arş. Gör. Zahfer Meyhanim Çamurcuoğlu",
-      "karar": "Ertelendi",
-      "tarih": "2026-04-29"
+      "etkinlik": "Atölye",
+      "sehir": "East Mutasım",
+      "kontenjan": "276",
+      "tarih": "2025-12-16"
     },
     {
-      "konu": "Satın alma",
-      "katilimci": "Arş. Gör. Halenur Sezgin Çorlu",
-      "karar": "İncelenecek",
-      "tarih": "2026-06-05"
+      "etkinlik": "Panel",
+      "sehir": "İnönütown",
+      "kontenjan": "135",
+      "tarih": "2026-11-28"
     },
     {
-      "konu": "Eğitim",
-      "katilimci": "Neşrin Risalet Eraslan",
-      "karar": "Onaylandı",
-      "tarih": "2026-02-14"
+      "etkinlik": "Atölye",
+      "sehir": "İlsubury",
+      "kontenjan": "21",
+      "tarih": "2026-09-18"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Akmaral Abiye Fırat",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-28"
+      "etkinlik": "Fuar",
+      "sehir": "Port Kösemen",
+      "kontenjan": "257",
+      "tarih": "2025-12-29"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Hayret Arslan",
-      "karar": "Onaylandı",
-      "tarih": "2026-06-16"
+      "etkinlik": "Panel",
+      "sehir": "South Nurhayet",
+      "kontenjan": "178",
+      "tarih": "2026-06-12"
     },
     {
-      "konu": "Bütçe",
-      "katilimci": "Uçan İhsanoğlu",
-      "karar": "İncelenecek",
-      "tarih": "2026-06-25"
+      "etkinlik": "Panel",
+      "sehir": "Aşhanbury",
+      "kontenjan": "265",
+      "tarih": "2026-05-19"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Çev. Akise Öcalan Şafak",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-21"
+      "etkinlik": "Fuar",
+      "sehir": "Öcalanton",
+      "kontenjan": "36",
+      "tarih": "2026-07-28"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Şahinder Hanim Çetin",
-      "karar": "Ertelendi",
-      "tarih": "2025-12-18"
+      "etkinlik": "Panel",
+      "sehir": "Gülmouth",
+      "kontenjan": "141",
+      "tarih": "2026-05-06"
     },
     {
-      "konu": "Bütçe",
-      "katilimci": "Güler Rezin Akgündüz Durmuş",
-      "karar": "Ertelendi",
-      "tarih": "2026-06-03"
-    },
-    {
-      "konu": "Bütçe",
-      "katilimci": "Hurican Aksu Demirel",
-      "karar": "Onaylandı",
-      "tarih": "2026-09-28"
-    },
-    {
-      "konu": "İşe alım",
-      "katilimci": "Nuriyet Bilgin Eraslan",
-      "karar": "İncelenecek",
-      "tarih": "2026-01-15"
+      "etkinlik": "Seminer",
+      "sehir": "New Durdalimouth",
+      "kontenjan": "85",
+      "tarih": "2026-05-30"
     }
   ]
 }

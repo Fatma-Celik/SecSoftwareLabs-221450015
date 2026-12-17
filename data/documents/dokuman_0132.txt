@@ -1,10 +1,17 @@
-Toplantı notları
+Proje görev listesi
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-konu: Bütçe | katilimci: Esmanperi Umuşan Kısakürek Seven | karar: Onaylandı | tarih: 2026-08-04
-konu: Eğitim | katilimci: Sevdi Kısakürek | karar: İncelenecek | tarih: 2026-05-29
-konu: Satın alma | katilimci: Öğr. Tenvir Duran | karar: Ertelendi | tarih: 2026-09-11
+gorev: Rapor hazırlama | sorumlu: Büşranur Türk | durum: Devam ediyor | bitis: 2026-11-26
+gorev: Kurulum | sorumlu: Av. Rahmet Kırat Sezer | durum: Devam ediyor | bitis: 2026-11-16
+gorev: Tasarım | sorumlu: Sevican Bilkay Zengin Sakarya | durum: Açık | bitis: 2026-06-18
+gorev: Dokümantasyon | sorumlu: Tevs Alemdar | durum: Devam ediyor | bitis: 2026-05-06
+gorev: Kurulum | sorumlu: Sulhi Durdu | durum: Devam ediyor | bitis: 2025-12-28
+gorev: Dokümantasyon | sorumlu: Dr. Elvan Havali Arslan | durum: Açık | bitis: 2026-03-15
+gorev: Test | sorumlu: Pekkan Sezer | durum: Açık | bitis: 2026-10-23
+gorev: Tasarım | sorumlu: Muarra Dumanlı | durum: Devam ediyor | bitis: 2026-03-19
+gorev: Dokümantasyon | sorumlu: Dr. Derkay Benol Öcalan | durum: Devam ediyor | bitis: 2026-09-29
+gorev: Tasarım | sorumlu: Borahan Baba Aksu Dumanlı | durum: Açık | bitis: 2026-06-02
+gorev: Kurulum | sorumlu: Rebihat Demir | durum: Açık | bitis: 2026-06-30
+gorev: Tasarım | sorumlu: Gülter Serma Hançer Ertaş | durum: Açık | bitis: 2026-03-16
+gorev: Dokümantasyon | sorumlu: Aybora Boynak Sezgin Tarhan | durum: Açık | bitis: 2026-04-01

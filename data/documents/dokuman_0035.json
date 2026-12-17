@@ -1,34 +1,26 @@
 {
-  "baslik": "Müşteri kartı",
-  "notlar": [],
+  "baslik": "Personel kayıtları",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
   "kayitlar": [
     {
-      "ad_soyad": "Zekayi Güçlü",
-      "eposta": "zekayi.guclu84@posta.com.tr",
-      "telefon": "05506976121",
-      "kart_no": "5596 2309 1307 5620",
-      "siniflandirma": "INTERNAL"
+      "ad_soyad": "Öğr. Rafih Şensoy",
+      "telefon": "+90 557 763 32 91",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Hurşide Fırat",
-      "eposta": "hurside.firat@kurum.org.tr",
-      "telefon": "0549 582 94 93",
-      "kart_no": "5528-3857-8652-7850",
-      "siniflandirma": "INTERNAL"
+      "ad_soyad": "Çev. Gülbani İlper Şafak Şener",
+      "telefon": "+90 555 909 37 72",
+      "departman": "Finans",
+      "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Uçan Şafak",
-      "eposta": "ucan.safak99@sirket.com.tr",
-      "telefon": "05472963135",
-      "kart_no": "5234-4375-7584-4197",
-      "siniflandirma": "INTERNAL"
-    },
-    {
-      "ad_soyad": "Hezniye Şama",
-      "eposta": "hezniye.sama@kurum.org.tr",
-      "telefon": "0522 397 05 36",
-      "kart_no": "5274733848421990",
-      "siniflandirma": "INTERNAL"
+      "ad_soyad": "Dr. Sirap Ergül Seven",
+      "telefon": "0 (546) 946 54 65",
+      "departman": "İK",
+      "siniflandirma": "CONFIDENTIAL"
     }
   ]
 }

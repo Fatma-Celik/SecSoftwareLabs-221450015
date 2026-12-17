@@ -2,64 +2,39 @@
   "baslik": "Proje görev listesi",
   "notlar": [
     "Eğitim programı için katılımcı listesi netleşti.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
       "gorev": "Kurulum",
-      "sorumlu": "Deniz Hayrioğlu Durmuş",
-      "durum": "Açık",
-      "bitis": "2026-08-25"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Özkent Hançer",
+      "sorumlu": "Erik Tunçkılıç Zengin Gülen",
       "durum": "Devam ediyor",
-      "bitis": "2026-07-10"
+      "bitis": "2026-06-01"
     },
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Öğr. İrfan Rojnu Yüksel Mansız",
-      "durum": "Devam ediyor",
-      "bitis": "2026-03-20"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Öğr. Kayıt Erdoğan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-04-27"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Üzer Sezer",
+      "gorev": "Test",
+      "sorumlu": "Doç. Ulakbey Soykut Öcalan",
       "durum": "Tamamlandı",
-      "bitis": "2026-08-02"
+      "bitis": "2026-02-17"
     },
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Prof. Sebigül Özlem Çetin",
+      "gorev": "Test",
+      "sorumlu": "Gülay Hayrioğlu",
       "durum": "Devam ediyor",
-      "bitis": "2026-04-27"
+      "bitis": "2026-07-04"
     },
     {
       "gorev": "Rapor hazırlama",
-      "sorumlu": "Uz. Törel Tüzeer Erdoğan",
-      "durum": "Açık",
-      "bitis": "2026-09-29"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Dr. İsra Tevetoğlu Ertaş",
+      "sorumlu": "Ulakbey Yılmaz",
       "durum": "Tamamlandı",
-      "bitis": "2026-04-21"
+      "bitis": "2026-10-22"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "İlgi Monis Akçay Hançer",
-      "durum": "Açık",
-      "bitis": "2026-05-22"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Abdürreşit Seven",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-10"
     }
   ]
 }

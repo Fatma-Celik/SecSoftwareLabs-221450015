@@ -1,9 +1,12 @@
 Ödeme kayıtları
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Toplantıda haftalık hedefler gözden geçirildi.
 Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-musteri: Necva Şafak Hayrioğlu | kart_no: 5247-1462-7301-4715 | tutar: 24480.46 | tarih: 2026-10-19
-musteri: Erdogan Aslan | kart_no: 5479647158904291 | tutar: 4838.40 | tarih: 2026-08-23
-musteri: Erdursun Durmuş | kart_no: 5325-2045-6504-4810 | tutar: 6400.98 | tarih: 2026-08-06
+musteri: Çopur Durmuşali Durdu | kart_no: 5111150835354448 | tutar: 23172.77 | tarih: 2026-10-28
+musteri: Neptün İhsanoğlu Karadeniz | kart_no: 5184 0445 6690 7825 | tutar: 7507.29 | tarih: 2026-10-28
+musteri: Uz. Emirşan Zengin | kart_no: 5537-3898-7751-5369 | tutar: 13736.26 | tarih: 2026-04-06
+musteri: İslime Arıpınar Demirel Sezer | kart_no: 5378 0529 2407 5538 | tutar: 13999.87 | tarih: 2026-04-19
+musteri: Selatin Akça | kart_no: 5384-5909-0225-9998 | tutar: 12858.48 | tarih: 2026-02-15

@@ -1,13 +1,10 @@
 Telefon rehberi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
 
-ad_soyad: Muhiye Öcalan | sehir: Rakideville | telefon: 05333813694
-ad_soyad: Turcein Duran | sehir: Bilginfurt | telefon: 0556-782-48-66
-ad_soyad: Prof. Sezen Arslan Alemdar | sehir: Aksuburgh | telefon: 05377036878
-ad_soyad: Mahter Yılmaz Duran | sehir: Benekburgh | telefon: 0527 116 52 89
-ad_soyad: Kayrabay Sezginbaş Şensoy Seven | sehir: Sevenborough | telefon: 0530 993 55 74
-ad_soyad: Tatu Bilgin | sehir: New Nurtaç | telefon: 0504 736 56 10
-ad_soyad: Sümeyye Durdu | sehir: Akçatown | telefon: 0503-917-67-33
-ad_soyad: Şeref Yüksel | sehir: New Peren | telefon: 0505-501-61-45
-ad_soyad: Dr. Buşra Akça Arsoy | sehir: Lake Nazimetfurt | telefon: 0535 100 83 43
+ad_soyad: Nesip Akar | sehir: New Musaffaborough | telefon: 05527445725
+ad_soyad: Çev. Özyurt Yılmaz Zengin | sehir: Bilgeville | telefon: +90 538 642 46 78
+ad_soyad: Prof. Gülhisar İnsaf Sezgin Şener | sehir: Yılmazview | telefon: 05226387127
+ad_soyad: Yrd. Doç. Koncagül Tasvir Şener | sehir: West Ferhan | telefon: 05037175878

@@ -1,28 +1,20 @@
 {
-  "baslik": "Personel kayıtları",
-  "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
-  ],
+  "baslik": "Müşteri kartı",
+  "notlar": [],
   "kayitlar": [
     {
-      "ad_soyad": "İncifir Sanavber Hançer",
-      "telefon": "+90 525 523 05 72",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Hilayda Yılmaz",
+      "eposta": "hilayda.yilmaz@ornekmail.com",
+      "telefon": "0528-698-74-92",
+      "kart_no": "5223 5369 3785 4779",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "ad_soyad": "Tandoğdu Zeynelabidin Sakarya",
-      "telefon": "0504-666-74-74",
-      "departman": "Satış",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Teber Bilir",
-      "telefon": "05134372948",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Huban Seven",
+      "eposta": "huban.seven46@posta.com.tr",
+      "telefon": "0518 600 23 69",
+      "kart_no": "5401 0062 3120 3879",
+      "siniflandirma": "INTERNAL"
     }
   ]
 }

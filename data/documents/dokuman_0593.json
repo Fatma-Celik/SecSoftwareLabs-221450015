@@ -1,50 +1,21 @@
 {
-  "baslik": "Sipariş takip listesi",
+  "baslik": "Birim yazışma özeti",
   "notlar": [
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "siparis_no": "9982267312343889",
-      "kargo_takip": "048514202593",
-      "tutar": "13181.38",
-      "tarih": "2026-03-02"
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-03-31"
     },
     {
-      "siparis_no": "5028231342755762",
-      "kargo_takip": "299115490443",
-      "tutar": "2837.66",
-      "tarih": "2026-06-05"
-    },
-    {
-      "siparis_no": "3436953102977117",
-      "kargo_takip": "062917926517",
-      "tutar": "7050.20",
-      "tarih": "2026-05-05"
-    },
-    {
-      "siparis_no": "8162910873922195",
-      "kargo_takip": "369157376710",
-      "tutar": "11813.17",
-      "tarih": "2026-07-08"
-    },
-    {
-      "siparis_no": "9877074599153047",
-      "kargo_takip": "500202683878",
-      "tutar": "20134.04",
-      "tarih": "2026-03-01"
-    },
-    {
-      "siparis_no": "3450295867603041",
-      "kargo_takip": "934675418236",
-      "tutar": "17800.64",
-      "tarih": "2025-12-18"
-    },
-    {
-      "siparis_no": "1013827210513343",
-      "kargo_takip": "018422013882",
-      "tutar": "11900.30",
-      "tarih": "2026-07-31"
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-04-02"
     }
   ]
 }

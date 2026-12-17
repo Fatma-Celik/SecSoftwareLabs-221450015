@@ -1,12 +1,11 @@
 Müşteri iletişim listesi
 
-Toplantıda haftalık hedefler gözden geçirildi.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 Eğitim programı için katılımcı listesi netleşti.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-ad_soyad: Feden Aksu | eposta: feden.aksu92@posta.com.tr | telefon: 05211483646
-ad_soyad: Cabir Aslan | eposta: cabir.aslan@kurum.org.tr | telefon: 0523 920 51 22
-ad_soyad: Zülgarni Demirel | eposta: zulgarni.demirel@ornekmail.com | telefon: 05095452344
-ad_soyad: İnançlı Arsoy | eposta: inancli.arsoy@sirket.com.tr | telefon: 0 (536) 820 54 76
-ad_soyad: Rahiye Ülker | eposta: rahiye.ulker@posta.com.tr | telefon: +90 508 105 42 25
+ad_soyad: Serda Aksu | eposta: serda.aksu@kurum.org.tr | telefon: 0 (542) 766 98 37
+ad_soyad: Abdulbekir Yorulmaz | eposta: abdulbekir.yorulmaz@sirket.com.tr | telefon: 05005681866
+ad_soyad: Deryanur Aslan | eposta: deryanur.aslan@sirket.com.tr | telefon: 0 (542) 756 82 59
+ad_soyad: Nalân Eraslan | eposta: naln.eraslan54@ornekmail.com | telefon: 05398011492

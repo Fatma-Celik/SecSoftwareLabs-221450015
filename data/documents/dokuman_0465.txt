@@ -1,13 +1,12 @@
-Bülten abone listesi
+Telefon rehberi
 
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-ad_soyad: Şükri Fırat | eposta: sukri.firat@kurum.org.tr
-ad_soyad: İhsan Akgündüz | eposta: ihsan.akgunduz@sirket.com.tr
-ad_soyad: Müfit Hançer | eposta: mufit.hancer@posta.com.tr
-ad_soyad: Ruhide Akdeniz | eposta: ruhide.akdeniz82@sirket.com.tr
-ad_soyad: Cangür Akça | eposta: cangur.akca@sirket.com.tr
-ad_soyad: Tanhan Seven | eposta: tanhan.seven48@ornekmail.com
-ad_soyad: Teber Akdeniz | eposta: teber.akdeniz86@ornekmail.com
-ad_soyad: Celilay Şener | eposta: celilay.sener28@ornekmail.com
-ad_soyad: Bozbağ Erdoğan | eposta: bozbag.erdogan63@kurum.org.tr
-ad_soyad: Şefiye Yüksel | eposta: sefiye.yuksel18@ornekmail.com
+ad_soyad: Yazganalp Şafak | sehir: Odkanlıhaven | telefon: 05493474072
+ad_soyad: Tamaydın Muhyettin Aksu | sehir: East Biltaş | telefon: 0502-431-43-79
+ad_soyad: Emiş Vacibe Ergül Akça | sehir: South Enfesfurt | telefon: 05372555541
+ad_soyad: Okt. Barak Şama | sehir: Port Güzey | telefon: +90 536 403 03 70
+ad_soyad: Fetullah Geray Güçlü Arslan | sehir: Mecittown | telefon: 0 (545) 859 68 03

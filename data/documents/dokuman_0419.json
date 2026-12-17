@@ -1,66 +1,47 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
     "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "katilimci": "Güçyeter Akar",
-      "sehir": "Onatport",
-      "not": "",
-      "tarih": "2026-10-01"
+      "gorev": "Geliştirme",
+      "sorumlu": "Değmeer Yaman",
+      "aciklama": "",
+      "bitis": "2026-01-08"
     },
     {
-      "katilimci": "Gülfari Demirel",
-      "sehir": "Port Ünal",
-      "not": "",
-      "tarih": "2026-09-29"
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Sarıcabay Karadeniz",
+      "aciklama": "",
+      "bitis": "2026-10-08"
     },
     {
-      "katilimci": "Akgüneş Öcalan",
-      "sehir": "Selerstad",
-      "not": "",
-      "tarih": "2026-10-16"
+      "gorev": "Yayın",
+      "sorumlu": "Emin Zorlu",
+      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
+      "bitis": "2026-01-03"
     },
     {
-      "katilimci": "Rayla Alemdar Zengin",
-      "sehir": "South Sermahaven",
-      "not": "Ulaşım için 05529489443 aranacak",
-      "tarih": "2026-10-07"
+      "gorev": "Geliştirme",
+      "sorumlu": "Doç. Silanur Mezide Aksu",
+      "aciklama": "",
+      "bitis": "2026-09-10"
     },
     {
-      "katilimci": "Korkmazalp Bilgin",
-      "sehir": "Lake Lütfi",
-      "not": "",
-      "tarih": "2026-06-18"
+      "gorev": "Test",
+      "sorumlu": "Ercihan Şafak",
+      "aciklama": "",
+      "bitis": "2026-02-10"
     },
     {
-      "katilimci": "Arş. Gör. Soydaner Özdoğdu Durmuş",
-      "sehir": "Gülmouth",
-      "not": "",
-      "tarih": "2026-04-27"
-    },
-    {
-      "katilimci": "Gözel Akdeniz",
-      "sehir": "South Zerafet",
-      "not": "Ulaşım için 0555 372 86 19 aranacak",
-      "tarih": "2026-05-27"
-    },
-    {
-      "katilimci": "Mevlüt Dumanlı",
-      "sehir": "West Ezgütekinshire",
-      "not": "",
-      "tarih": "2026-11-20"
-    },
-    {
-      "katilimci": "Göknur Akça",
-      "sehir": "South Sevsevilstad",
-      "not": "",
-      "tarih": "2026-04-26"
+      "gorev": "Test",
+      "sorumlu": "Çev. Ferat Seydo Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-08-07"
     }
   ]
 }

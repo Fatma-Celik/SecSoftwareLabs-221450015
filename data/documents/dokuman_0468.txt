@@ -1,10 +1,10 @@
-Ödeme kayıtları
+Telefon rehberi
 
+Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-musteri: Uz. Arıel Kalgay Karadeniz | kart_no: 5107 0286 7202 0098 | tutar: 7797.50 | tarih: 2026-02-05
-musteri: Ayçan Sadiye Soylu Kısakürek | kart_no: 5321-9536-8900-5776 | tutar: 10306.03 | tarih: 2026-02-20
-musteri: Dilhuş Naide Çamurcuoğlu Tarhan | kart_no: 4173259007397131 | tutar: 21491.57 | tarih: 2026-03-22
-musteri: Fetullah Geray Güçlü Arslan | kart_no: 5121138690871679 | tutar: 6132.15 | tarih: 2026-03-28
-musteri: Abdulgazi Korutürk | kart_no: 4454 6171 9281 7074 | tutar: 10089.31 | tarih: 2026-08-18
-musteri: Günsel İhsanoğlu Hançer | kart_no: 5302 3442 2521 6023 | tutar: 5983.27 | tarih: 2026-12-11
-musteri: Müzekker Tartış Akdeniz | kart_no: 5441209447726905 | tutar: 22148.23 | tarih: 2026-06-23
+ad_soyad: Nihai Ülker | sehir: Emrullahchester | telefon: 0536-662-68-84
+ad_soyad: Arş. Gör. Teknaz Sezgin Tarhan | sehir: West Öztürk | telefon: 0 (528) 303 85 95
+ad_soyad: Emal Demir Sakarya | sehir: East Görgünaystad | telefon: +90 543 905 37 71
+ad_soyad: Çıvgın Tarhan | sehir: North Tomurcuk | telefon: +90 555 770 70 54
+ad_soyad: Sanavber Tevetoğlu | sehir: South Cuheynaport | telefon: 0 (537) 321 55 50

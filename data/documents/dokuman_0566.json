@@ -1,24 +1,70 @@
 {
-  "baslik": "Fatura listesi",
+  "baslik": "Birim yazışma özeti",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "fatura_no": "8423242348004170",
-      "firma": "Şener Korutürk Şti.",
-      "dahili_hat": "6043",
-      "vade": "2026-09-03",
-      "tarih_kodu": "20261013"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-04-17"
     },
     {
-      "fatura_no": "1553691585574900",
-      "firma": "Demirel Tic.",
-      "dahili_hat": "3852",
-      "vade": "2026-11-27",
-      "tarih_kodu": "20261210"
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-08-31"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-07"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-09-03"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-01-22"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-09-30"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-11-11"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-06-09"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-10-26"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-10-12"
     }
   ]
 }

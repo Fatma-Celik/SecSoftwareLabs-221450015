@@ -1,109 +1,51 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
     "Raporun güncel hali ekip klasörüne eklendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
+      "katilimci": "İmge Sakarya Şama",
+      "sehir": "Tolonbayberg",
       "not": "",
-      "tarih": "2026-07-01"
+      "tarih": "2026-02-03"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-02-27"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-10-02"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-05-17"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-04-09"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "Geri dönüş için sebl.yorulmaz@ornekmail.com adresine yazılacak",
+      "katilimci": "Prof. Tagangül Miyesser Akçay",
+      "sehir": "Muhammetshire",
+      "not": "Ulaşım için 0514-775-67-08 aranacak",
       "tarih": "2026-10-16"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-11-29"
+      "katilimci": "Öğr. Gökten Gül",
+      "sehir": "Ergünburgh",
+      "not": "Ulaşım için 0 (505) 630 01 21 aranacak",
+      "tarih": "2026-09-13"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
+      "katilimci": "Vâlâ Akça",
+      "sehir": "Akdenizshire",
       "not": "",
-      "tarih": "2026-10-20"
+      "tarih": "2025-12-16"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
+      "katilimci": "Yrd. Doç. Gülşahin Çamurcuoğlu",
+      "sehir": "Lake Kâzime",
       "not": "",
-      "tarih": "2026-03-18"
+      "tarih": "2026-01-13"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
+      "katilimci": "Uz. Müret Korutürk Erdoğan",
+      "sehir": "West Tezol",
       "not": "",
-      "tarih": "2026-06-26"
+      "tarih": "2026-02-07"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
+      "katilimci": "İlgi Demirel",
+      "sehir": "Aycagültown",
       "not": "",
-      "tarih": "2026-05-14"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-01-28"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-03-19"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "Geri dönüş için evde.sener@posta.com.tr adresine yazılacak",
-      "tarih": "2026-08-03"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-01-12"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-07-09"
+      "tarih": "2026-03-16"
     }
   ]
 }

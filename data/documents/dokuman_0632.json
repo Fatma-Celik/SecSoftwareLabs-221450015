@@ -1,60 +1,48 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Raporun güncel hali ekip klasörüne eklendi.",
-    "Ekip içi geri bildirimler olumlu yönde.",
     "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "gorev": "Yayın",
-      "sorumlu": "Yılma Erdoğan",
-      "aciklama": "",
-      "bitis": "2026-07-23"
+      "urun": "Cumque",
+      "tutar": "22367.72",
+      "aciklama": "İade 4682313799818103 numaralı karta yapıldı",
+      "tarih": "2026-06-24"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Sağıt Öcalan",
+      "urun": "Ipsa",
+      "tutar": "12595.19",
       "aciklama": "",
-      "bitis": "2026-01-28"
+      "tarih": "2026-06-25"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Prof. Oğurata Akdeniz",
+      "urun": "Corporis",
+      "tutar": "10232.20",
       "aciklama": "",
-      "bitis": "2026-11-11"
+      "tarih": "2026-09-29"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Server İhsanoğlu",
-      "aciklama": "Bu madde SECRET olarak işaretlendi",
-      "bitis": "2026-06-15"
+      "urun": "Sunt",
+      "tutar": "13432.44",
+      "aciklama": "",
+      "tarih": "2026-07-24"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Çavuldur Erdoğan",
+      "urun": "Optio",
+      "tutar": "15226.66",
       "aciklama": "",
-      "bitis": "2026-10-09"
+      "tarih": "2026-03-04"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Av. Kısmet Seçgül Dumanlı",
+      "urun": "Ut",
+      "tutar": "20253.96",
       "aciklama": "",
-      "bitis": "2026-11-26"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Tulun Şama",
-      "aciklama": "",
-      "bitis": "2026-01-13"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Dr. Sevindik Şama",
-      "aciklama": "",
-      "bitis": "2026-06-10"
+      "tarih": "2026-05-23"
     }
   ]
 }

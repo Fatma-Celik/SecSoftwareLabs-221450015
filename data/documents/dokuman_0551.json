@@ -1,26 +1,26 @@
 {
   "baslik": "Birim yazışma özeti",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
       "birim": "Genel secretariat",
-      "aciklama": "Reviewed internally",
+      "aciklama": "Secretariat approval pending",
       "iletisim": "destek@kurum",
-      "tarih": "2026-04-08"
-    },
-    {
-      "birim": "Destek",
-      "aciklama": "No confidentiality clause",
-      "iletisim": "destek@sirket",
-      "tarih": "2026-12-04"
+      "tarih": "2026-04-22"
     },
     {
       "birim": "Hukuk",
       "aciklama": "Reviewed internally",
       "iletisim": "destek@sirket",
-      "tarih": "2026-03-20"
+      "tarih": "2026-04-13"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-05-11"
     }
   ]
 }

@@ -1,115 +1,61 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Proje durum raporu",
   "notlar": [
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Eğitim programı için katılımcı listesi netleşti.",
     "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "urun": "Nihil",
-      "tutar": "4272.42",
+      "gorev": "Yayın",
+      "sorumlu": "Çev. Musaffa Nurveren Hayrioğlu",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-09-24"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Uz. Aköz Alemdar",
       "aciklama": "",
-      "tarih": "2026-06-30"
+      "bitis": "2026-09-15"
     },
     {
-      "urun": "Dignissimos",
-      "tutar": "24985.58",
+      "gorev": "Analiz",
+      "sorumlu": "Melihcan Fırat",
       "aciklama": "",
-      "tarih": "2026-07-27"
+      "bitis": "2026-03-22"
     },
     {
-      "urun": "Possimus",
-      "tutar": "1782.52",
+      "gorev": "Analiz",
+      "sorumlu": "Cedide Ergül",
       "aciklama": "",
-      "tarih": "2026-08-18"
+      "bitis": "2026-03-24"
     },
     {
-      "urun": "Eius",
-      "tutar": "21097.70",
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Ferihan Aslan",
       "aciklama": "",
-      "tarih": "2026-11-30"
+      "bitis": "2026-06-10"
     },
     {
-      "urun": "Ducimus",
-      "tutar": "21404.00",
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Ganiye Mahter Akça Çamurcuoğlu",
       "aciklama": "",
-      "tarih": "2026-11-21"
+      "bitis": "2026-03-14"
     },
     {
-      "urun": "Odit",
-      "tutar": "4728.54",
+      "gorev": "Geliştirme",
+      "sorumlu": "Ekmel Türabi Aslan Manço",
       "aciklama": "",
-      "tarih": "2025-12-22"
+      "bitis": "2026-01-10"
     },
     {
-      "urun": "Doloremque",
-      "tutar": "18996.84",
+      "gorev": "Yayın",
+      "sorumlu": "Savni Karadeniz",
       "aciklama": "",
-      "tarih": "2026-01-31"
-    },
-    {
-      "urun": "Nihil",
-      "tutar": "6535.31",
-      "aciklama": "",
-      "tarih": "2026-03-28"
-    },
-    {
-      "urun": "Quod",
-      "tutar": "23691.09",
-      "aciklama": "",
-      "tarih": "2026-09-18"
-    },
-    {
-      "urun": "Optio",
-      "tutar": "21251.88",
-      "aciklama": "İade 5242 3060 0230 2865 numaralı karta yapıldı",
-      "tarih": "2026-09-30"
-    },
-    {
-      "urun": "Consequuntur",
-      "tutar": "11031.89",
-      "aciklama": "",
-      "tarih": "2026-02-03"
-    },
-    {
-      "urun": "Aliquid",
-      "tutar": "668.86",
-      "aciklama": "",
-      "tarih": "2026-11-04"
-    },
-    {
-      "urun": "Non",
-      "tutar": "10746.17",
-      "aciklama": "",
-      "tarih": "2025-12-25"
-    },
-    {
-      "urun": "Voluptas",
-      "tutar": "10527.94",
-      "aciklama": "İade 5141 1420 6670 1516 numaralı karta yapıldı",
-      "tarih": "2026-02-18"
-    },
-    {
-      "urun": "Aut",
-      "tutar": "19344.72",
-      "aciklama": "",
-      "tarih": "2026-02-05"
-    },
-    {
-      "urun": "Quam",
-      "tutar": "4692.02",
-      "aciklama": "",
-      "tarih": "2026-11-17"
-    },
-    {
-      "urun": "Quia",
-      "tutar": "3177.51",
-      "aciklama": "",
-      "tarih": "2026-12-07"
+      "bitis": "2026-06-19"
     }
   ]
 }

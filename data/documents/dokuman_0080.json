@@ -1,12 +1,23 @@
 {
   "baslik": "Etkinlik takvimi",
-  "notlar": [],
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
   "kayitlar": [
     {
-      "etkinlik": "Seminer",
-      "sehir": "West Tomurcuk",
-      "kontenjan": "20",
-      "tarih": "2026-07-25"
+      "etkinlik": "Atölye",
+      "sehir": "East Nazıdil",
+      "kontenjan": "90",
+      "tarih": "2026-06-19"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Zorluton",
+      "kontenjan": "56",
+      "tarih": "2025-12-21"
     }
   ]
 }

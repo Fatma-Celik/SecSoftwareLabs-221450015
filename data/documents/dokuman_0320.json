@@ -1,39 +1,85 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "katilimci": "Mutasım Okyalaz Yüksel Çorlu",
-      "sehir": "Lake Şemsinisachester",
-      "not": "",
-      "tarih": "2026-03-10"
+      "urun": "Consequatur",
+      "tutar": "7476.54",
+      "aciklama": "",
+      "tarih": "2026-06-29"
     },
     {
-      "katilimci": "Idık Arslan",
-      "sehir": "Lake Cemalettin",
-      "not": "",
-      "tarih": "2025-12-22"
+      "urun": "Repellendus",
+      "tutar": "14036.11",
+      "aciklama": "",
+      "tarih": "2026-04-19"
     },
     {
-      "katilimci": "Dr. Merva Aksu Demirel",
-      "sehir": "Akdenizshire",
-      "not": "Ulaşım için +90 537 720 28 95 aranacak",
-      "tarih": "2026-10-02"
+      "urun": "Dicta",
+      "tutar": "4008.97",
+      "aciklama": "İade 5450 7610 8708 2690 numaralı karta yapıldı",
+      "tarih": "2025-12-09"
     },
     {
-      "katilimci": "Muvaffak Ertaş",
-      "sehir": "Port Zümre",
-      "not": "",
-      "tarih": "2026-05-22"
+      "urun": "Deserunt",
+      "tutar": "18343.86",
+      "aciklama": "İade 5423601071261583 numaralı karta yapıldı",
+      "tarih": "2026-06-23"
     },
     {
-      "katilimci": "Prof. Kapagan Şener",
-      "sehir": "Demireltown",
-      "not": "",
-      "tarih": "2026-11-15"
+      "urun": "Id",
+      "tutar": "18407.80",
+      "aciklama": "",
+      "tarih": "2026-04-27"
+    },
+    {
+      "urun": "Placeat",
+      "tutar": "6042.90",
+      "aciklama": "",
+      "tarih": "2026-05-13"
+    },
+    {
+      "urun": "Laboriosam",
+      "tutar": "2987.63",
+      "aciklama": "",
+      "tarih": "2026-11-26"
+    },
+    {
+      "urun": "Dolorem",
+      "tutar": "21880.80",
+      "aciklama": "",
+      "tarih": "2026-01-12"
+    },
+    {
+      "urun": "Esse",
+      "tutar": "14295.90",
+      "aciklama": "",
+      "tarih": "2026-02-02"
+    },
+    {
+      "urun": "Provident",
+      "tutar": "8639.68",
+      "aciklama": "",
+      "tarih": "2026-02-27"
+    },
+    {
+      "urun": "Eaque",
+      "tutar": "8513.99",
+      "aciklama": "",
+      "tarih": "2026-10-08"
+    },
+    {
+      "urun": "Ratione",
+      "tutar": "13240.61",
+      "aciklama": "",
+      "tarih": "2026-07-30"
     }
   ]
 }

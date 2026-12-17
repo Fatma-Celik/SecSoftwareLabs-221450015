@@ -1,8 +1,11 @@
 Telefon rehberi
 
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
 
-ad_soyad: Dr. Fitnat Dilhuş Yaman | sehir: Port Gümüştekinville | telefon: 0 (548) 659 82 10
-ad_soyad: Yrd. Doç. Süner Özyurt Tarhan | sehir: Akçayfurt | telefon: 0511 221 09 46
-ad_soyad: Şevketfeza Asiman Bilge Tarhan | sehir: South Dursadiye | telefon: 0 (543) 441 25 86
-ad_soyad: Kınel Mihin Türk Erdoğan | sehir: Servinazmouth | telefon: 0 (524) 863 98 87
-ad_soyad: Yalazabay Bilge | sehir: Lake Ulutay | telefon: 05192419691
+ad_soyad: Kayagün Kenter Seven | sehir: Hoşkademton | telefon: 05046808059
+ad_soyad: Züfer Eraslan | sehir: New Asliye | telefon: +90 516 901 55 12
+ad_soyad: Dr. Yalazabay Yankı Şensoy | sehir: Mujdeside | telefon: 0 (547) 810 40 64
+ad_soyad: Örik Gül | sehir: West Aykut | telefon: 0535-537-59-53
+ad_soyad: Dr. Arıel Akçay | sehir: Lake Gilman | telefon: 0530-672-03-98

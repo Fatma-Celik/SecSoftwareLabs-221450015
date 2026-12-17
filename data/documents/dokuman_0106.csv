@@ -1,8 +1,2 @@
-ad_soyad,eposta,telefon
-Okgüçlü Aslan,okguclu.aslan60@sirket.com.tr,+90 548 264 08 67
-Işın Hançer,isin.hancer@sirket.com.tr,05455640099
-Muktedir Akça,muktedir.akca24@ornekmail.com,0 (545) 894 79 30
-Sökmen Öcalan,sokmen.ocalan@kurum.org.tr,05187996398
-Seyfullah Demirel,seyfullah.demirel37@sirket.com.tr,0535 213 12 66
-Kıvılcım Sezer,kivilcim.sezer17@posta.com.tr,0503 209 62 24
-Çağlar Soylu,caglar.soylu83@kurum.org.tr,05576387989
+ad_soyad,eposta,telefon,kart_no,siniflandirma
+Kıvılcım Zengin,kivilcim.zengin@ornekmail.com,0538 503 61 89,5373 1806 3254 3102,SECRET

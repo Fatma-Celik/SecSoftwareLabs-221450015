@@ -1,11 +1,10 @@
 Toplantı notları
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Raporun güncel hali ekip klasörüne eklendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-konu: İşe alım | katilimci: Çokan Şafak | karar: İncelenecek | tarih: 2026-03-25
-konu: Pazarlama | katilimci: Ufukay Tan Şener Sezer | karar: Onaylandı | tarih: 2026-05-07
-konu: Satın alma | katilimci: Tulun Kaşif İhsanoğlu | karar: Ertelendi | tarih: 2026-05-29
-konu: İşe alım | katilimci: Öğr. Nezihi Akmaner Çamurcuoğlu | karar: Onaylandı | tarih: 2026-10-27
-konu: Bütçe | katilimci: Arıpınar Fadıla Eraslan Tevetoğlu | karar: Onaylandı | tarih: 2026-06-10
-konu: Eğitim | katilimci: Ergün Yüksel | karar: Onaylandı | tarih: 2026-08-06
-konu: Eğitim | katilimci: Bay Basım Öcalan | karar: İncelenecek | tarih: 2026-01-20
+konu: Satın alma | katilimci: Şehreban Şafak | karar: Onaylandı | tarih: 2026-04-13
+konu: İşe alım | katilimci: Naz Miray Alemdar Yüksel | karar: Onaylandı | tarih: 2026-12-04
+konu: İşe alım | katilimci: Piran Nuriyet Mansız Yorulmaz | karar: Ertelendi | tarih: 2026-04-21
+konu: İşe alım | katilimci: Cemiyle Yılmaz | karar: İncelenecek | tarih: 2026-05-30
+konu: Eğitim | katilimci: Ervaniye Yıldırım Tevetoğlu | karar: Onaylandı | tarih: 2026-01-20

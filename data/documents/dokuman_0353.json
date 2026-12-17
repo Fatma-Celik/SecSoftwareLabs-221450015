@@ -1,96 +1,93 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
+      "katilimci": "Aypar Durmuş",
+      "sehir": "North Tümkurtbury",
       "not": "",
-      "tarih": "2026-09-08"
+      "tarih": "2026-06-04"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
+      "katilimci": "Şelâle Şahnuray Demirel Korutürk",
+      "sehir": "North Ortakhaven",
       "not": "",
-      "tarih": "2026-08-06"
+      "tarih": "2026-08-01"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "Geri dönüş için necdat.gulen93@kurum.org.tr adresine yazılacak",
-      "tarih": "2026-03-18"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
+      "katilimci": "Menişan Gülen Ülker",
+      "sehir": "Erseçside",
       "not": "",
-      "tarih": "2026-01-29"
+      "tarih": "2025-12-19"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "Geri dönüş için ginyas.akar6@kurum.org.tr adresine yazılacak",
-      "tarih": "2025-12-26"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
+      "katilimci": "Çev. Bünyamün Zorlu",
+      "sehir": "İhsanoğlumouth",
       "not": "",
-      "tarih": "2026-03-21"
+      "tarih": "2026-11-09"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
+      "katilimci": "Uz. Bitül Miyesser Demirel Fırat",
+      "sehir": "Mançoview",
       "not": "",
-      "tarih": "2026-10-21"
+      "tarih": "2026-01-18"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
+      "katilimci": "Aynımah Yaman",
+      "sehir": "Bilgeview",
       "not": "",
-      "tarih": "2026-11-02"
+      "tarih": "2026-09-20"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-04-15"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-06-14"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
+      "katilimci": "Sanur Limon Akçay Akgündüz",
+      "sehir": "Nirgülview",
+      "not": "Ulaşım için 0 (502) 944 28 97 aranacak",
       "tarih": "2026-06-22"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
+      "katilimci": "Seblâ Akçay",
+      "sehir": "West Egenur",
       "not": "",
-      "tarih": "2026-07-21"
+      "tarih": "2026-09-26"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Açık",
+      "katilimci": "Sayın Akdeniz",
+      "sehir": "Yorulmazborough",
       "not": "",
-      "tarih": "2026-06-03"
+      "tarih": "2026-01-30"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Açık",
+      "katilimci": "Efser Cercis Türk",
+      "sehir": "Eraslanburgh",
       "not": "",
-      "tarih": "2026-05-28"
+      "tarih": "2026-09-04"
+    },
+    {
+      "katilimci": "Öğr. Divan Taçnur Türk Dumanlı",
+      "sehir": "Özayside",
+      "not": "",
+      "tarih": "2026-06-10"
+    },
+    {
+      "katilimci": "Öğr. Dilhuş Fadıla Demir Ergül",
+      "sehir": "East Sencarburgh",
+      "not": "",
+      "tarih": "2026-10-24"
+    },
+    {
+      "katilimci": "Doç. Oruç Alemdar",
+      "sehir": "Kitanshire",
+      "not": "",
+      "tarih": "2026-02-24"
+    },
+    {
+      "katilimci": "Remazan Öcalan",
+      "sehir": "South Birsen",
+      "not": "",
+      "tarih": "2026-03-09"
     }
   ]
 }

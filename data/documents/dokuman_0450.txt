@@ -1,6 +1,6 @@
-Müşteri iletişim listesi
+Abonelik ödemeleri
 
-Toplantıda haftalık hedefler gözden geçirildi.
 
-ad_soyad: Beyler Fırat | eposta: beyler.firat26@posta.com.tr | telefon: +90 545 298 69 50
-ad_soyad: Şahinder Arslan | eposta: sahinder.arslan@ornekmail.com | telefon: +90 520 434 22 34
+musteri: Aydınbey Akça | eposta: aydinbey.akca56@sirket.com.tr | kart_no: 5486-6932-7841-7831 | tutar: 16333.52
+musteri: Gülbeyan Akçay | eposta: gulbeyan.akcay10@sirket.com.tr | kart_no: 5182011406526646 | tutar: 14175.56
+musteri: Songurkan Ülker | eposta: songurkan.ulker@posta.com.tr | kart_no: 5212 7245 5337 5658 | tutar: 20156.60

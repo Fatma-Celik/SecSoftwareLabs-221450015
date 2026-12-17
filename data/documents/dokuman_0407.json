@@ -1,12 +1,24 @@
 {
-  "baslik": "İstanbul Altın Rafinerisi iç yazışma",
+  "baslik": "Aslan Şti. iç yazışma",
   "notlar": [],
   "kayitlar": [
     {
-      "konu": "Bütçe planı",
-      "sorumlu": "Bayan Salimet Ayülker Akdeniz Akça",
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Bediriye Günsel Çamurcuoğlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-06-13"
+    },
+    {
+      "konu": "Yol haritası",
+      "sorumlu": "Prof. Çağlar Döner Arsoy",
       "siniflandirma": "INTERNAL",
-      "tarih": "2026-04-20"
+      "tarih": "2026-01-02"
+    },
+    {
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Onursu Çıdal Öcalan Hayrioğlu",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-05-12"
     }
   ]
 }

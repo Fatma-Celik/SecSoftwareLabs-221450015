@@ -1,57 +1,39 @@
 {
   "baslik": "Personel kayıtları",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Korugan Şama",
-      "telefon": "0533-476-86-73",
-      "departman": "BT",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Belgizar Öcalan",
-      "telefon": "+90 526 614 67 53",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Necva Şensoy",
-      "telefon": "0542-993-32-06",
+      "ad_soyad": "Eskinalp Türk",
+      "telefon": "+90 537 308 43 77",
       "departman": "Satış",
       "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Zehranur Şama Akça",
-      "telefon": "0 (541) 828 66 15",
+      "ad_soyad": "Saydam Feza Sezer",
+      "telefon": "+90 555 851 44 51",
+      "departman": "Satış",
+      "siniflandirma": "CONFIDENTIAL"
+    },
+    {
+      "ad_soyad": "Tezcan Bilge",
+      "telefon": "0548-208-40-30",
       "departman": "İK",
       "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Barışcan Akgündüz",
-      "telefon": "0514-560-65-18",
-      "departman": "İK",
+      "ad_soyad": "Dr. Akyıldız Durdu Arslan",
+      "telefon": "0527 353 18 12",
+      "departman": "Satış",
       "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Gözem Zengin",
-      "telefon": "0517 457 03 53",
-      "departman": "BT",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Ayduru Sakarya",
-      "telefon": "0 (545) 341 49 10",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Okt. Minibe Seblâ Tevetoğlu",
-      "telefon": "0 (505) 201 91 83",
-      "departman": "Finans",
+      "ad_soyad": "Öğr. Selcen Şama Akçay",
+      "telefon": "0 (539) 528 31 20",
+      "departman": "Satış",
       "siniflandirma": "CONFIDENTIAL"
     }
   ]

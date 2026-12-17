@@ -1,49 +1,51 @@
 {
-  "baslik": "Telefon rehberi",
+  "baslik": "Ödeme kayıtları",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Özkutlu Kızıl Akça Soylu",
-      "sehir": "Nayilborough",
-      "telefon": "+90 518 606 35 07"
+      "musteri": "Gülbani Yıldırım",
+      "kart_no": "4435-6605-0337-4694",
+      "tutar": "8099.27",
+      "tarih": "2026-09-07"
     },
     {
-      "ad_soyad": "Adasal Idık Akgündüz",
-      "sehir": "Yazganalpburgh",
-      "telefon": "0549 162 56 92"
+      "musteri": "Gençay Kibar Sakarya",
+      "kart_no": "4677 3067 1822 2669",
+      "tutar": "18879.82",
+      "tarih": "2026-04-07"
     },
     {
-      "ad_soyad": "Av. Onurcan Türk",
-      "sehir": "West Adviyeville",
-      "telefon": "0536-982-75-02"
+      "musteri": "Kırat Akçay",
+      "kart_no": "5219087886538597",
+      "tutar": "12738.60",
+      "tarih": "2026-04-08"
     },
     {
-      "ad_soyad": "Dr. Selaheddin Eba Soylu",
-      "sehir": "Uraltaystad",
-      "telefon": "0512 229 36 67"
+      "musteri": "Nurey Akça",
+      "kart_no": "5196342898760557",
+      "tutar": "22028.81",
+      "tarih": "2026-10-21"
     },
     {
-      "ad_soyad": "Öktürk Sağcan Aslan",
-      "sehir": "Port Yazgül",
-      "telefon": "0525 367 20 87"
+      "musteri": "Alkor Derkay Yüksel İnönü",
+      "kart_no": "5292217048618678",
+      "tutar": "13390.50",
+      "tarih": "2026-07-23"
     },
     {
-      "ad_soyad": "Yaltırak Aliihsan İhsanoğlu Akça",
-      "sehir": "Sezginmouth",
-      "telefon": "0514 133 31 07"
+      "musteri": "Öğr. Oruç Çağa Zorlu",
+      "kart_no": "5120-1629-0739-9283",
+      "tutar": "2674.86",
+      "tarih": "2026-05-02"
     },
     {
-      "ad_soyad": "Baba Özbay Mansız Mansız",
-      "sehir": "Port Kezbanton",
-      "telefon": "05094715163"
-    },
-    {
-      "ad_soyad": "Börteçin Teksoy Demir Bilge",
-      "sehir": "West Gücal",
-      "telefon": "05574775439"
+      "musteri": "Eryıldız Altınkaya Hayrioğlu Ertaş",
+      "kart_no": "5482-7182-6533-7173",
+      "tutar": "249.68",
+      "tarih": "2026-07-06"
     }
   ]
 }

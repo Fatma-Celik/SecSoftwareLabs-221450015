@@ -1,16 +1,15 @@
-Proje görev listesi
+Etkinlik takvimi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Raporun güncel hali ekip klasörüne eklendi.
-Stok durumu her hafta güncellenmektedir.
-Eğitim programı için katılımcı listesi netleşti.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-gorev: Dokümantasyon | sorumlu: Abdurrahman Yılmaz | durum: Tamamlandı | bitis: 2026-02-23
-gorev: Kurulum | sorumlu: Yaltırak Şensoy | durum: Açık | bitis: 2026-08-03
-gorev: Rapor hazırlama | sorumlu: Rumeysa Sultane Sezer | durum: Devam ediyor | bitis: 2026-02-03
-gorev: Tasarım | sorumlu: Beyda Şener | durum: Açık | bitis: 2026-03-31
-gorev: Dokümantasyon | sorumlu: Öğr. Hayel Gökperi Mansız Sezer | durum: Devam ediyor | bitis: 2025-12-30
-gorev: Kurulum | sorumlu: Doç. Omaca Mansız | durum: Devam ediyor | bitis: 2026-01-19
-gorev: Dokümantasyon | sorumlu: Nazıdil Rıfkıye Yılmaz | durum: Açık | bitis: 2026-07-20
-gorev: Tasarım | sorumlu: Öğr. Baturay Rohat Sakarya | durum: Tamamlandı | bitis: 2026-08-13
-gorev: Tasarım | sorumlu: Zerafet Türknur Bilgin Ertaş | durum: Tamamlandı | bitis: 2026-10-11
+etkinlik: Fuar | sehir: Akçayton | kontenjan: 250 | tarih: 2026-01-27
+etkinlik: Atölye | sehir: West Aliabbasfurt | kontenjan: 58 | tarih: 2026-07-31
+etkinlik: Fuar | sehir: South Yazganalp | kontenjan: 294 | tarih: 2026-01-08
+etkinlik: Seminer | sehir: Balatekinborough | kontenjan: 35 | tarih: 2026-07-18
+etkinlik: Panel | sehir: Port Sayın | kontenjan: 131 | tarih: 2026-02-18
+etkinlik: Fuar | sehir: North Gürtenmouth | kontenjan: 283 | tarih: 2026-08-23
+etkinlik: Atölye | sehir: New Özertemborough | kontenjan: 44 | tarih: 2026-06-12
+etkinlik: Fuar | sehir: Necilalhaven | kontenjan: 89 | tarih: 2025-12-25
+etkinlik: Fuar | sehir: Özokçuberg | kontenjan: 98 | tarih: 2026-09-08
+etkinlik: Panel | sehir: Arsoyfurt | kontenjan: 179 | tarih: 2026-04-27

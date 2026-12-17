@@ -1,98 +1,33 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Toplantı notları",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Alaz Korutürk",
-      "durum": "Devam ediyor",
-      "bitis": "2026-01-28"
+      "konu": "Bütçe",
+      "katilimci": "Safet Cansin Aksu",
+      "karar": "Onaylandı",
+      "tarih": "2026-10-05"
     },
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Yrd. Doç. Zennun Manço",
-      "durum": "Açık",
-      "bitis": "2026-08-28"
+      "konu": "İşe alım",
+      "katilimci": "Nurkan Zorlu",
+      "karar": "Onaylandı",
+      "tarih": "2026-01-18"
     },
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Okt. Gökçe Kader Çetin Sezer",
-      "durum": "Tamamlandı",
-      "bitis": "2026-03-17"
+      "konu": "Eğitim",
+      "katilimci": "Elöve Gül",
+      "karar": "Ertelendi",
+      "tarih": "2026-05-25"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Uz. Yeşil Bilge Türk",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-28"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Beyzade Tevetoğlu",
-      "durum": "Açık",
-      "bitis": "2026-12-13"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Şabettin Soylu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-10-04"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Prof. Nurtaç Havse Ülker",
-      "durum": "Tamamlandı",
-      "bitis": "2026-06-04"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Öğr. Seyfullah Gül",
-      "durum": "Tamamlandı",
-      "bitis": "2026-11-07"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Ayşenur Kardelen İnönü Alemdar",
-      "durum": "Devam ediyor",
-      "bitis": "2026-01-30"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Börteçin Nabil Gülen",
-      "durum": "Devam ediyor",
-      "bitis": "2026-06-18"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Sultane Yıldız Bilgin",
-      "durum": "Açık",
-      "bitis": "2026-05-12"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Soykan Eraslan Manço",
-      "durum": "Açık",
-      "bitis": "2026-07-10"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Bayan Mahter Seniha Kısakürek",
-      "durum": "Açık",
-      "bitis": "2026-09-05"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Yurdaser Tarhan",
-      "durum": "Açık",
-      "bitis": "2025-12-31"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Rüknettin Tevs Ergül Akdeniz",
-      "durum": "Devam ediyor",
-      "bitis": "2026-06-01"
+      "konu": "Eğitim",
+      "katilimci": "Sabihe Akar",
+      "karar": "İncelenecek",
+      "tarih": "2026-09-20"
     }
   ]
 }

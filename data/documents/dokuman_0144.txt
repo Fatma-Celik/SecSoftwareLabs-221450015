@@ -1,23 +1,10 @@
-Manço A.Ş. ürün listesi
+Etkinlik takvimi
 
 
-urun: Aspernatur Seti | sehir: Sultaneburgh | stok: 498 | fiyat: 23818.12 | tarih: 2026-01-31
-urun: Accusantium Seti | sehir: Lake Ahsen | stok: 471 | fiyat: 16571.90 | tarih: 2026-02-17
-urun: Praesentium Paketi | sehir: Gülevhaven | stok: 187 | fiyat: 22926.75 | tarih: 2026-10-16
-urun: Facilis Seti | sehir: West Ergönül | stok: 225 | fiyat: 22120.13 | tarih: 2026-10-03
-urun: Fugiat Seti | sehir: Port Altoğanmouth | stok: 427 | fiyat: 11676.48 | tarih: 2026-10-25
-urun: Nobis Paketi | sehir: Gülfariland | stok: 109 | fiyat: 16900.29 | tarih: 2026-03-28
-urun: Repellat Paketi | sehir: South Ayşenurhaven | stok: 57 | fiyat: 24999.40 | tarih: 2026-05-04
-urun: Aspernatur Seti | sehir: Akdenizshire | stok: 238 | fiyat: 3664.66 | tarih: 2026-02-18
-urun: Maxime Seti | sehir: West Diken | stok: 253 | fiyat: 11887.90 | tarih: 2026-11-28
-urun: Rem Paketi | sehir: East Feyhatown | stok: 285 | fiyat: 23712.05 | tarih: 2026-01-02
-urun: Accusantium Seti | sehir: North Birgül | stok: 167 | fiyat: 16227.14 | tarih: 2026-05-06
-urun: Molestiae Paketi | sehir: East Arkut | stok: 145 | fiyat: 15023.76 | tarih: 2026-07-18
-urun: Ullam Modeli | sehir: Bilginmouth | stok: 159 | fiyat: 22563.56 | tarih: 2026-03-22
-urun: Nesciunt Seti | sehir: Salurbayland | stok: 283 | fiyat: 13395.37 | tarih: 2026-07-25
-urun: Minima Paketi | sehir: New Tangülton | stok: 96 | fiyat: 2330.60 | tarih: 2026-02-23
-urun: Et Modeli | sehir: South Berkalmouth | stok: 188 | fiyat: 5925.01 | tarih: 2026-11-17
-urun: Id Modeli | sehir: Tunçkılıçland | stok: 251 | fiyat: 22073.13 | tarih: 2026-07-18
-urun: Odit Paketi | sehir: West Koçakport | stok: 224 | fiyat: 17176.84 | tarih: 2026-07-22
-urun: Incidunt Modeli | sehir: South Zamir | stok: 43 | fiyat: 3956.18 | tarih: 2026-08-02
-urun: Possimus Paketi | sehir: Lake Havali | stok: 205 | fiyat: 22824.75 | tarih: 2026-10-07
+etkinlik: Atölye | sehir: Akçaystad | kontenjan: 180 | tarih: 2026-11-12
+etkinlik: Atölye | sehir: Arsoyburgh | kontenjan: 172 | tarih: 2026-05-26
+etkinlik: Fuar | sehir: West Anargülmouth | kontenjan: 44 | tarih: 2026-03-16
+etkinlik: Panel | sehir: Port Safet | kontenjan: 19 | tarih: 2026-07-11
+etkinlik: Fuar | sehir: East Zehranurville | kontenjan: 205 | tarih: 2026-01-06
+etkinlik: Atölye | sehir: Hafızachester | kontenjan: 267 | tarih: 2026-09-23
+etkinlik: Seminer | sehir: New Bayman | kontenjan: 129 | tarih: 2026-10-26

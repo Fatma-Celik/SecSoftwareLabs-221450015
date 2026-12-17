@@ -1,131 +1,100 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "Proje durum raporu",
   "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
     "Ekip içi geri bildirimler olumlu yönde.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-10-01"
+      "gorev": "Analiz",
+      "sorumlu": "Günsel İhsanoğlu Hançer",
+      "aciklama": "",
+      "bitis": "2026-11-29"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2025-12-18"
+      "gorev": "Test",
+      "sorumlu": "Müzekker Tartış Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-06-11"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-09-19"
+      "gorev": "Test",
+      "sorumlu": "Hüryaşar Abdurrahman Mansız",
+      "aciklama": "",
+      "bitis": "2026-05-31"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "Geri dönüş için senkal.sezer62@sirket.com.tr adresine yazılacak",
-      "tarih": "2026-07-11"
+      "gorev": "Yayın",
+      "sorumlu": "Meleknur Ergül",
+      "aciklama": "",
+      "bitis": "2026-01-14"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-10-03"
+      "gorev": "Test",
+      "sorumlu": "Hiçsönmez Akgündüz",
+      "aciklama": "",
+      "bitis": "2026-09-10"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-04-29"
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Hürdoğan Yılmaz",
+      "aciklama": "",
+      "bitis": "2026-01-12"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-03-20"
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Güllühan Bilkay Fırat",
+      "aciklama": "",
+      "bitis": "2026-06-21"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-09-28"
+      "gorev": "Analiz",
+      "sorumlu": "Kılıçbay Demir",
+      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
+      "bitis": "2026-11-23"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-29"
+      "gorev": "Yayın",
+      "sorumlu": "Bayan Ferahdiba Öcalan Ülker",
+      "aciklama": "",
+      "bitis": "2026-03-11"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-12-08"
+      "gorev": "Yayın",
+      "sorumlu": "Öğr. Konguralp Karakucak Hançer",
+      "aciklama": "",
+      "bitis": "2026-04-24"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-10-31"
+      "gorev": "Geliştirme",
+      "sorumlu": "Uz. Zehranur Kifaye Sakarya",
+      "aciklama": "",
+      "bitis": "2026-05-23"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-11-22"
+      "gorev": "Test",
+      "sorumlu": "Uz. Esengün Nejdet Korutürk Şafak",
+      "aciklama": "",
+      "bitis": "2025-12-06"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-07-09"
+      "gorev": "Test",
+      "sorumlu": "Gülmisal Dilcan Akar Arslan",
+      "aciklama": "",
+      "bitis": "2025-12-19"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-09-07"
+      "gorev": "Test",
+      "sorumlu": "Konguralp Seven",
+      "aciklama": "",
+      "bitis": "2026-09-18"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-09"
-    },
-    {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-01-01"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-08-08"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-06-08"
-    },
-    {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "Geri dönüş için haluk.tarhan@ornekmail.com adresine yazılacak",
-      "tarih": "2026-12-12"
-    },
-    {
-      "talep": "Fatura sorusu",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-11-23"
+      "gorev": "Test",
+      "sorumlu": "Atanur Aksu",
+      "aciklama": "",
+      "bitis": "2026-08-19"
     }
   ]
 }

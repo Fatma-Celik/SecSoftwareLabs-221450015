@@ -1,101 +1,34 @@
 {
-  "baslik": "Proje görev listesi",
-  "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
-  ],
+  "baslik": "Akça San. ürün listesi",
+  "notlar": [],
   "kayitlar": [
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Müfit Sakarya",
-      "durum": "Devam ediyor",
-      "bitis": "2026-02-06"
+      "urun": "Aut Paketi",
+      "sehir": "West Temizkalberg",
+      "stok": "409",
+      "fiyat": "15029.96",
+      "tarih": "2026-05-03"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Ahter Perinur Şama",
-      "durum": "Tamamlandı",
-      "bitis": "2026-11-07"
+      "urun": "Reiciendis Seti",
+      "sehir": "Arsoyside",
+      "stok": "499",
+      "fiyat": "3519.78",
+      "tarih": "2026-08-26"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Mümtaze Dumanlı Şama",
-      "durum": "Tamamlandı",
-      "bitis": "2026-06-01"
+      "urun": "Doloribus Modeli",
+      "sehir": "Öcalanland",
+      "stok": "400",
+      "fiyat": "3388.71",
+      "tarih": "2025-12-10"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Ginyas Hayrioğlu",
-      "durum": "Açık",
-      "bitis": "2026-08-07"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Nihai Hayrioğlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-22"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Mufide Arslan Korutürk",
-      "durum": "Açık",
-      "bitis": "2026-09-11"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Yrd. Doç. Henife Hayrioğlu Kısakürek",
-      "durum": "Açık",
-      "bitis": "2026-04-03"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Nezize Demir İhsanoğlu",
-      "durum": "Açık",
-      "bitis": "2026-07-22"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Sulhi Duran",
-      "durum": "Devam ediyor",
-      "bitis": "2026-02-23"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Yunt Ertaş",
-      "durum": "Devam ediyor",
-      "bitis": "2026-09-17"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Metinkaya Sezgin",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-08"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "İlalmış Akdeniz",
-      "durum": "Açık",
-      "bitis": "2026-10-21"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Dr. Ticen Ervaniye Şener",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-12"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Çev. Tuyuğ Birsen Demirel",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-29"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Beray Dumanlı Tevetoğlu",
-      "durum": "Açık",
-      "bitis": "2026-06-20"
+      "urun": "Repudiandae Seti",
+      "sehir": "North Recepaliborough",
+      "stok": "259",
+      "fiyat": "3504.21",
+      "tarih": "2025-12-19"
     }
   ]
 }

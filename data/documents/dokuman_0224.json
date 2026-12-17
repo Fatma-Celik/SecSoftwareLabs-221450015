@@ -1,88 +1,68 @@
 {
-  "baslik": "Cihaz envanteri",
+  "baslik": "Sipariş takip listesi",
   "notlar": [
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.188.171",
-      "surum": "v5.12.6",
-      "referans_kodu": "0669 526 54 18",
-      "seri_no": "5415100359"
+      "siparis_no": "0314998250800463",
+      "kargo_takip": "580688285031",
+      "tutar": "15032.23",
+      "tarih": "2026-03-23"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.61.145",
-      "surum": "v7.0.9",
-      "referans_kodu": "0814 760 83 84",
-      "seri_no": "7957316436"
+      "siparis_no": "3513739900631400",
+      "kargo_takip": "526356022939",
+      "tutar": "21956.33",
+      "tarih": "2026-03-18"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.181.247",
-      "surum": "v3.14.7",
-      "referans_kodu": "0811 262 45 64",
-      "seri_no": "3161251707"
+      "siparis_no": "6943460666437490",
+      "kargo_takip": "607231112712",
+      "tutar": "17644.41",
+      "tarih": "2026-01-21"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.199.132",
-      "surum": "v2.5.2",
-      "referans_kodu": "0893 836 72 43",
-      "seri_no": "5896431504"
+      "siparis_no": "2464844941163184",
+      "kargo_takip": "328077113062",
+      "tutar": "2789.97",
+      "tarih": "2026-09-07"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.201.18",
-      "surum": "v8.12.7",
-      "referans_kodu": "0783 825 64 99",
-      "seri_no": "2113367267"
+      "siparis_no": "1369572790833505",
+      "kargo_takip": "254257306624",
+      "tutar": "16617.08",
+      "tarih": "2026-05-23"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.178.150",
-      "surum": "v7.2.0",
-      "referans_kodu": "0630 337 12 85",
-      "seri_no": "5751180577"
+      "siparis_no": "3235707139848220",
+      "kargo_takip": "501168809255",
+      "tutar": "1309.18",
+      "tarih": "2026-09-12"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.165.195",
-      "surum": "v4.7.1",
-      "referans_kodu": "0759 873 53 08",
-      "seri_no": "9855907492"
+      "siparis_no": "1306090691309810",
+      "kargo_takip": "796496737945",
+      "tutar": "20913.58",
+      "tarih": "2025-12-07"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.58.10",
-      "surum": "v2.14.5",
-      "referans_kodu": "0632 428 13 89",
-      "seri_no": "7225596472"
+      "siparis_no": "7278532426425069",
+      "kargo_takip": "207683625366",
+      "tutar": "13738.58",
+      "tarih": "2026-03-04"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.102.51",
-      "surum": "v5.15.7",
-      "referans_kodu": "0838 306 94 20",
-      "seri_no": "4393042281"
+      "siparis_no": "7767555628333390",
+      "kargo_takip": "957865436271",
+      "tutar": "17837.83",
+      "tarih": "2026-01-08"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.12.162",
-      "surum": "v2.6.0",
-      "referans_kodu": "0710 468 99 52",
-      "seri_no": "4712961266"
-    },
-    {
-      "cihaz": "Modem",
-      "ip": "192.168.94.175",
-      "surum": "v9.15.3",
-      "referans_kodu": "0783 947 60 64",
-      "seri_no": "6807251282"
+      "siparis_no": "7496033582686273",
+      "kargo_takip": "369249269326",
+      "tutar": "10420.59",
+      "tarih": "2026-01-31"
     }
   ]
 }

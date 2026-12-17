@@ -1,10 +1,7 @@
 Müşteri kartı
 
 Ekip içi geri bildirimler olumlu yönde.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Stok durumu her hafta güncellenmektedir.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-ad_soyad: Abuzar Ülker | eposta: abuzar.ulker@kurum.org.tr | telefon: 0 (556) 353 38 42 | kart_no: 5234414916999394 | siniflandirma: CONFIDENTIAL
-ad_soyad: Meveddet Çetin | eposta: meveddet.cetin@sirket.com.tr | telefon: 05295613628 | kart_no: 5264088223095865 | siniflandirma: CONFIDENTIAL
-ad_soyad: Atatöre Sakarya | eposta: atatore.sakarya@kurum.org.tr | telefon: 05536898568 | kart_no: 5441321097202176 | siniflandirma: CONFIDENTIAL
+ad_soyad: Ekmel Durdu | eposta: ekmel.durdu11@ornekmail.com | telefon: 0557-408-78-14 | kart_no: 4942 3215 4013 1532 | siniflandirma: INTERNAL

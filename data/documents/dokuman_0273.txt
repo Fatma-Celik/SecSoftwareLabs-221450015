@@ -1,13 +1,12 @@
 Etkinlik takvimi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
 
-etkinlik: Atölye | sehir: North Safura | kontenjan: 109 | tarih: 2026-03-04
-etkinlik: Seminer | sehir: Otayland | kontenjan: 128 | tarih: 2026-04-14
-etkinlik: Atölye | sehir: Ferayeside | kontenjan: 167 | tarih: 2026-04-20
-etkinlik: Panel | sehir: North Varlıkmouth | kontenjan: 173 | tarih: 2026-04-27
-etkinlik: Fuar | sehir: Gülshire | kontenjan: 62 | tarih: 2026-08-12
-etkinlik: Panel | sehir: Port Hudaventborough | kontenjan: 117 | tarih: 2026-04-23
-etkinlik: Atölye | sehir: Tanfort | kontenjan: 175 | tarih: 2026-12-06
-etkinlik: Atölye | sehir: Sezginton | kontenjan: 108 | tarih: 2026-08-23
-etkinlik: Fuar | sehir: South Görgünay | kontenjan: 97 | tarih: 2026-08-16
+etkinlik: Fuar | sehir: Mansızshire | kontenjan: 30 | tarih: 2026-05-26
+etkinlik: Fuar | sehir: East Türcan | kontenjan: 249 | tarih: 2026-11-09
+etkinlik: Seminer | sehir: Sümeyyeshire | kontenjan: 32 | tarih: 2026-10-08
+etkinlik: Seminer | sehir: Alabezekstad | kontenjan: 11 | tarih: 2026-01-07
+etkinlik: Panel | sehir: New Fildanfurt | kontenjan: 135 | tarih: 2026-10-29
+etkinlik: Fuar | sehir: Port Soykut | kontenjan: 186 | tarih: 2025-12-28
+etkinlik: Panel | sehir: Hekimeton | kontenjan: 55 | tarih: 2025-12-04

@@ -1,15 +1,10 @@
-Birim yazışma özeti
+Sipariş takip listesi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-06-11
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-08-03
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-07-27
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-09-11
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-06-02
-birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-09-25
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-05-20
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-06-17
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-11-04
-birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-03-20
+siparis_no: 9963066700599461 | kargo_takip: 693233700715 | tutar: 17184.01 | tarih: 2026-07-26
+siparis_no: 0971408633234304 | kargo_takip: 587448883923 | tutar: 15389.42 | tarih: 2026-10-13
+siparis_no: 9097228582585459 | kargo_takip: 139196034823 | tutar: 14086.63 | tarih: 2026-10-11
+siparis_no: 8838736932380045 | kargo_takip: 647584664867 | tutar: 23371.34 | tarih: 2026-11-21
+siparis_no: 1637120631755298 | kargo_takip: 760145840811 | tutar: 24602.99 | tarih: 2026-05-27

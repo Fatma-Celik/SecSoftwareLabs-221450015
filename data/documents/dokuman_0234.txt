@@ -1,13 +1,7 @@
-Sezer Şti. ürün listesi
+Etkinlik takvimi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
 
-urun: Expedita Seti | sehir: Görklüville | stok: 446 | fiyat: 20298.83 | tarih: 2026-01-31
-urun: Beatae Seti | sehir: Mansıztown | stok: 119 | fiyat: 3800.83 | tarih: 2026-10-08
-urun: Quis Seti | sehir: Port Deryanurstad | stok: 94 | fiyat: 22477.64 | tarih: 2026-08-14
-urun: Ipsam Paketi | sehir: Akçayshire | stok: 296 | fiyat: 10448.05 | tarih: 2026-11-18
-urun: Harum Modeli | sehir: Akçayhaven | stok: 367 | fiyat: 7519.07 | tarih: 2026-04-03
-urun: Nam Modeli | sehir: Port Melaha | stok: 132 | fiyat: 8485.02 | tarih: 2026-02-03
-urun: Asperiores Modeli | sehir: Güçlüside | stok: 432 | fiyat: 11628.69 | tarih: 2025-12-28
-urun: Provident Modeli | sehir: Özerdinçburgh | stok: 22 | fiyat: 19729.30 | tarih: 2026-06-11
+etkinlik: Panel | sehir: New Übeydullah | kontenjan: 202 | tarih: 2026-06-18
+etkinlik: Seminer | sehir: Sevicanburgh | kontenjan: 232 | tarih: 2026-06-29
+etkinlik: Panel | sehir: İhsanoğlustad | kontenjan: 212 | tarih: 2026-11-19

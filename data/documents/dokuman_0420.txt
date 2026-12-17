@@ -1,15 +1,8 @@
 Etkinlik takvimi
 
-Raporun güncel hali ekip klasörüne eklendi.
-Stok durumu her hafta güncellenmektedir.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 Toplantıda haftalık hedefler gözden geçirildi.
 
-etkinlik: Seminer | sehir: South Şerafeddin | kontenjan: 283 | tarih: 2026-09-08
-etkinlik: Fuar | sehir: İnönüside | kontenjan: 60 | tarih: 2026-04-11
-etkinlik: Fuar | sehir: Muarratown | kontenjan: 85 | tarih: 2026-07-24
-etkinlik: Atölye | sehir: East Göktenmouth | kontenjan: 169 | tarih: 2026-07-24
-etkinlik: Seminer | sehir: Kısakürekborough | kontenjan: 204 | tarih: 2026-05-16
-etkinlik: Panel | sehir: New Önelborough | kontenjan: 122 | tarih: 2026-06-18
-etkinlik: Atölye | sehir: West Limonmouth | kontenjan: 296 | tarih: 2026-08-21
-etkinlik: Panel | sehir: Cihandideburgh | kontenjan: 132 | tarih: 2026-01-25
-etkinlik: Atölye | sehir: North Yalın | kontenjan: 154 | tarih: 2026-08-07
+etkinlik: Panel | sehir: West Deha | kontenjan: 198 | tarih: 2026-01-04

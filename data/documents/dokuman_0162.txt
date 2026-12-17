@@ -1,13 +1,11 @@
 Cihaz envanteri
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
 
-cihaz: Modem | ip: 192.168.174.201 | surum: v6.1.8 | referans_kodu: 0829 973 88 65 | seri_no: 9359156230
-cihaz: Kamera | ip: 192.168.56.250 | surum: v2.19.9 | referans_kodu: 0681 142 64 13 | seri_no: 2553225274
-cihaz: Modem | ip: 192.168.226.196 | surum: v9.15.1 | referans_kodu: 0792 472 42 17 | seri_no: 6162079678
-cihaz: Kamera | ip: 192.168.3.63 | surum: v8.10.4 | referans_kodu: 0720 372 47 91 | seri_no: 8537002793
-cihaz: Modem | ip: 192.168.125.39 | surum: v9.13.3 | referans_kodu: 0764 523 52 58 | seri_no: 8224988156
-cihaz: Yazıcı | ip: 192.168.226.38 | surum: v1.16.1 | referans_kodu: 0653 422 51 98 | seri_no: 6000736427
-cihaz: Yazıcı | ip: 192.168.201.195 | surum: v1.20.2 | referans_kodu: 0690 830 84 66 | seri_no: 9472515108
-cihaz: Kamera | ip: 192.168.205.227 | surum: v9.9.5 | referans_kodu: 0811 946 35 67 | seri_no: 7029868098
-cihaz: Sunucu | ip: 192.168.226.179 | surum: v6.20.6 | referans_kodu: 0748 186 04 68 | seri_no: 6731603476
+cihaz: Kamera | ip: 192.168.118.187 | surum: v7.11.2 | referans_kodu: 0921 607 23 58 | seri_no: 4703774386
+cihaz: Sunucu | ip: 192.168.251.242 | surum: v3.20.4 | referans_kodu: 0649 266 22 50 | seri_no: 1806801100
+cihaz: Sunucu | ip: 192.168.36.110 | surum: v4.14.6 | referans_kodu: 0677 240 93 96 | seri_no: 4470302359
+cihaz: Yazıcı | ip: 192.168.193.99 | surum: v1.3.0 | referans_kodu: 0626 354 98 10 | seri_no: 2149575829

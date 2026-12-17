@@ -1,11 +1,5 @@
-Müşteri iletişim listesi
+Müşteri kartı
 
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-ad_soyad: Nüdret Şama | eposta: nudret.sama11@posta.com.tr | telefon: 0506 598 01 64
-ad_soyad: Şevket Dumanlı | eposta: sevket.dumanli72@sirket.com.tr | telefon: 0536-571-96-05
-ad_soyad: Beste Şafak | eposta: beste.safak51@posta.com.tr | telefon: 0 (509) 624 50 46
-ad_soyad: İkiz Arsoy | eposta: ikiz.arsoy75@sirket.com.tr | telefon: 0524-771-04-56
+ad_soyad: İldeş Bilgin | eposta: ildes.bilgin@ornekmail.com | telefon: 05571075149 | kart_no: 4107923729826898 | siniflandirma: INTERNAL
+ad_soyad: Nevgin Bilge | eposta: nevgin.bilge91@kurum.org.tr | telefon: +90 554 722 58 05 | kart_no: 5550 6757 8968 3358 | siniflandirma: INTERNAL

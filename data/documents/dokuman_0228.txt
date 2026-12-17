@@ -1,11 +1,13 @@
-Toplantı notları
+Proje görev listesi
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 Bir sonraki değerlendirme ay sonunda yapılacak.
-Stok durumu her hafta güncellenmektedir.
-Eğitim programı için katılımcı listesi netleşti.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-konu: İşe alım | katilimci: Zümre Mansız | karar: Onaylandı | tarih: 2026-09-12
-konu: Satın alma | katilimci: Boztaş Kete Şener | karar: Onaylandı | tarih: 2025-12-18
-konu: Pazarlama | katilimci: İlkim Manço | karar: İncelenecek | tarih: 2026-06-17
+gorev: Tasarım | sorumlu: Prof. Evrimer Zengin | durum: Açık | bitis: 2026-01-19
+gorev: Tasarım | sorumlu: Henife Yılmaz Türk | durum: Tamamlandı | bitis: 2026-07-17
+gorev: Tasarım | sorumlu: Doç. Şahdiye Manço Arsoy | durum: Tamamlandı | bitis: 2026-09-29
+gorev: Test | sorumlu: Erdursun Aksu | durum: Devam ediyor | bitis: 2026-06-16
+gorev: Tasarım | sorumlu: Uzbay Mansız | durum: Devam ediyor | bitis: 2026-04-14
+gorev: Rapor hazırlama | sorumlu: Altuğ Hüryaşar Şensoy | durum: Devam ediyor | bitis: 2026-02-01
+gorev: Rapor hazırlama | sorumlu: Bağdaş N˜zamett˜n Bilgin Hayrioğlu | durum: Tamamlandı | bitis: 2026-07-08
+gorev: Tasarım | sorumlu: Sehel Gülgen Yıldırım Sezer | durum: Tamamlandı | bitis: 2026-04-29
+gorev: Rapor hazırlama | sorumlu: Enfes Hurşide Akçay Türk | durum: Açık | bitis: 2026-06-10

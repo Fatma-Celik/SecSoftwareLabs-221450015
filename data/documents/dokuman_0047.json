@@ -1,40 +1,56 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "konu": "Eğitim",
-      "katilimci": "Teksoy Tevetoğlu",
-      "karar": "İncelenecek",
-      "tarih": "2026-10-22"
+      "gorev": "Kurulum",
+      "sorumlu": "Zöhrehan Ferhan Erdoğan",
+      "durum": "Açık",
+      "bitis": "2026-05-24"
     },
     {
-      "konu": "Satın alma",
-      "katilimci": "Doç. Bozbağ Görgünay Durmuş",
-      "karar": "Onaylandı",
-      "tarih": "2025-12-21"
+      "gorev": "Kurulum",
+      "sorumlu": "İmrihan Melikkan Şener Şafak",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-29"
     },
     {
-      "konu": "Eğitim",
-      "katilimci": "Dr. Hadrey Dilsitan Ertaş",
-      "karar": "Onaylandı",
-      "tarih": "2026-01-30"
+      "gorev": "Kurulum",
+      "sorumlu": "Sevgen Akdeniz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-03-31"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Oliver İhsanoğlu",
-      "karar": "Ertelendi",
-      "tarih": "2026-09-20"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Kayıt Akdeniz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-09"
     },
     {
-      "konu": "Bütçe",
-      "katilimci": "Ufukay Kutgün Seven",
-      "karar": "Ertelendi",
-      "tarih": "2026-11-05"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Emirşan Kayagün Durdu Ergül",
+      "durum": "Tamamlandı",
+      "bitis": "2026-07-15"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Mehdiye Amre Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-08-16"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Kâzime Yılmaz Durdu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-11-04"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Tali Âdem Soylu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-23"
     }
   ]
 }

@@ -1,107 +1,120 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "Destek talepleri",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Rüknettin Sakarya",
-      "aciklama": "",
-      "bitis": "2026-04-01"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-09"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Yrd. Doç. Verim Yağızkurt Gülen",
-      "aciklama": "",
-      "bitis": "2026-05-17"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-12"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Cevale Bilgin Gül",
-      "aciklama": "",
-      "bitis": "2026-11-01"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-30"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Teknaz Bilir",
-      "aciklama": "",
-      "bitis": "2026-02-20"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-12"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Heyvetullah Şener",
-      "aciklama": "",
-      "bitis": "2026-04-06"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için mihin.ulker21@sirket.com.tr adresine yazılacak",
+      "tarih": "2026-01-28"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Adila Canan Akçay",
-      "aciklama": "",
-      "bitis": "2026-06-29"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-21"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Doç. Merva Akdeniz Çamurcuoğlu",
-      "aciklama": "",
-      "bitis": "2026-09-09"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-06-15"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Uz. Gülağa Urhan Erdoğan",
-      "aciklama": "",
-      "bitis": "2026-02-18"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2025-12-16"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Okt. Möhsim Manço",
-      "aciklama": "",
-      "bitis": "2025-12-20"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-03-08"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Öğr. Müğber Yıldırım Akçay",
-      "aciklama": "",
-      "bitis": "2026-03-28"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-16"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Cabir Tarhan",
-      "aciklama": "",
-      "bitis": "2026-10-07"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-17"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Suphi Ergül",
-      "aciklama": "",
-      "bitis": "2026-06-18"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-31"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Odkanlı Bilge",
-      "aciklama": "",
-      "bitis": "2026-03-22"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-05-20"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Dr. Aysema Alemdar Yıldırım",
-      "aciklama": "",
-      "bitis": "2026-07-24"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-22"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Haliye Yaşar Zorlu",
-      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
-      "bitis": "2026-02-18"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-22"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Önsal Sakarya",
-      "aciklama": "",
-      "bitis": "2026-01-23"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-19"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-07"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-17"
     }
   ]
 }

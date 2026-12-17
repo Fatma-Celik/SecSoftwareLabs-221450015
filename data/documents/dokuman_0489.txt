@@ -1,11 +1,11 @@
-Gülen Şti. ürün listesi
+Etkinlik takvimi
 
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
 Ekip içi geri bildirimler olumlu yönde.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-urun: Accusantium Seti | sehir: Dölensoyberg | stok: 235 | fiyat: 6720.07 | tarih: 2026-01-08
-urun: Temporibus Modeli | sehir: New Heyvetullahhaven | stok: 237 | fiyat: 4064.46 | tarih: 2026-02-16
-urun: Accusamus Paketi | sehir: Karadenizchester | stok: 412 | fiyat: 8686.96 | tarih: 2026-09-06
-urun: Odit Modeli | sehir: Mahnazhaven | stok: 246 | fiyat: 17468.82 | tarih: 2026-04-13
-urun: Voluptatum Seti | sehir: South Gücal | stok: 246 | fiyat: 21826.92 | tarih: 2026-03-31
-urun: Consectetur Seti | sehir: Akçaberg | stok: 110 | fiyat: 3251.62 | tarih: 2026-09-30
+etkinlik: Atölye | sehir: Güçlüshire | kontenjan: 291 | tarih: 2026-11-06
+etkinlik: Fuar | sehir: West Güneriberg | kontenjan: 118 | tarih: 2026-08-26
+etkinlik: Panel | sehir: Çorluland | kontenjan: 155 | tarih: 2026-09-09
+etkinlik: Fuar | sehir: East Türcan | kontenjan: 203 | tarih: 2026-08-15
+etkinlik: Fuar | sehir: Port İhsan | kontenjan: 230 | tarih: 2026-02-04

@@ -1,4 +1,9 @@
-firma,sehir,eposta,santral
-Aygaz,Akçayside,iletisim@corluyilmazsan.com.tr,0232 609 15 82
-Akçay San.,Hüdafort,destek@demireldurdultd.com.tr,0242 554 90 26
-Otokoç,Durmuşmouth,iletisim@alemdartic.com.tr,0212 586 20 50
+birim,aciklama,iletisim,tarih
+Hukuk,Reviewed internally,destek@ofis,2026-01-30
+Genel secretariat,Secretariat approval pending,destek@ofis,2026-09-28
+Hukuk,Reviewed internally,destek@kurum,2026-05-29
+Hukuk,Reviewed internally,destek@kurum,2026-01-14
+Hukuk,Secretariat approval pending,destek@ofis,2026-01-20
+Hukuk,Reviewed internally,destek@kurum,2026-03-11
+Destek,Secretariat approval pending,destek@ofis,2026-06-12
+Destek,Reviewed internally,destek@kurum,2026-06-15

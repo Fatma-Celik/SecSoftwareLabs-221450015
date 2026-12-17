@@ -1,92 +1,32 @@
 {
-  "baslik": "Fatura listesi",
+  "baslik": "Cihaz envanteri",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "fatura_no": "5670789775542613",
-      "firma": "Arsoy Şti.",
-      "dahili_hat": "4952",
-      "vade": "2026-10-14",
-      "tarih_kodu": "20261109"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.13.247",
+      "surum": "v4.16.4",
+      "referans_kodu": "0923 444 50 61",
+      "seri_no": "8856651742"
     },
     {
-      "fatura_no": "8422736273202226",
-      "firma": "Yıldırım Yüksel Tic.",
-      "dahili_hat": "2692",
-      "vade": "2026-02-17",
-      "tarih_kodu": "20260714"
+      "cihaz": "Kamera",
+      "ip": "192.168.221.187",
+      "surum": "v6.0.5",
+      "referans_kodu": "0679 845 64 54",
+      "seri_no": "5053086749"
     },
     {
-      "fatura_no": "1175769171620426",
-      "firma": "Erdoğan Ltd.",
-      "dahili_hat": "7094",
-      "vade": "2026-08-04",
-      "tarih_kodu": "20251220"
-    },
-    {
-      "fatura_no": "1448698305216908",
-      "firma": "Akar Durmuş Ltd.",
-      "dahili_hat": "3935",
-      "vade": "2026-08-20",
-      "tarih_kodu": "20261211"
-    },
-    {
-      "fatura_no": "2026980142647102",
-      "firma": "Yüksel Tic.",
-      "dahili_hat": "9951",
-      "vade": "2026-01-18",
-      "tarih_kodu": "20260725"
-    },
-    {
-      "fatura_no": "0177031637050044",
-      "firma": "BİM Birleşik Mağazalar",
-      "dahili_hat": "4418",
-      "vade": "2026-07-22",
-      "tarih_kodu": "20261018"
-    },
-    {
-      "fatura_no": "2672446931729474",
-      "firma": "Türk Yorulmaz Tic.",
-      "dahili_hat": "4959",
-      "vade": "2026-01-21",
-      "tarih_kodu": "20260414"
-    },
-    {
-      "fatura_no": "8083906540259980",
-      "firma": "Ergül Tic.",
-      "dahili_hat": "2781",
-      "vade": "2026-05-19",
-      "tarih_kodu": "20260628"
-    },
-    {
-      "fatura_no": "9393272728129169",
-      "firma": "Hayrioğlu San.",
-      "dahili_hat": "6702",
-      "vade": "2026-09-23",
-      "tarih_kodu": "20260503"
-    },
-    {
-      "fatura_no": "0496026676527287",
-      "firma": "Sezer A.Ş.",
-      "dahili_hat": "6831",
-      "vade": "2026-04-23",
-      "tarih_kodu": "20260523"
-    },
-    {
-      "fatura_no": "3974995070886407",
-      "firma": "Kardemir",
-      "dahili_hat": "9112",
-      "vade": "2026-01-24",
-      "tarih_kodu": "20260629"
-    },
-    {
-      "fatura_no": "5602080192902210",
-      "firma": "Yıldırım Şti.",
-      "dahili_hat": "5903",
-      "vade": "2026-10-21",
-      "tarih_kodu": "20260513"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.196.126",
+      "surum": "v5.8.9",
+      "referans_kodu": "0736 390 88 26",
+      "seri_no": "9518563947"
     }
   ]
 }

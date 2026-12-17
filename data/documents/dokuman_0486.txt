@@ -1,8 +1,10 @@
 Bülten abone listesi
 
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Bilgen Güçlü | eposta: bilgen.guclu@kurum.org.tr
-ad_soyad: Müret Bilge | eposta: muret.bilge@ornekmail.com
-ad_soyad: Gülel Yıldırım | eposta: gulel.yildirim@sirket.com.tr
-ad_soyad: Filit Arsoy | eposta: filit.arsoy@ornekmail.com
-ad_soyad: Fazul Çorlu | eposta: fazul.corlu48@ornekmail.com
+ad_soyad: Metinkaya Gülen | eposta: metinkaya.gulen@ornekmail.com
+ad_soyad: Kamar Alemdar | eposta: kamar.alemdar@ornekmail.com
+ad_soyad: Kadınana Tevetoğlu | eposta: kadinana.tevetoglu@posta.com.tr
+ad_soyad: Bişar Alemdar | eposta: bisar.alemdar10@ornekmail.com
+ad_soyad: Yosma Ertaş | eposta: yosma.ertas26@sirket.com.tr

@@ -1,15 +1,10 @@
-Sipariş takip listesi
+Birim yazışma özeti
 
-Ekip içi geri bildirimler olumlu yönde.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-siparis_no: 1607360776336914 | kargo_takip: 289812317955 | tutar: 13652.24 | tarih: 2025-12-28
-siparis_no: 3185748170066618 | kargo_takip: 541643167045 | tutar: 1536.18 | tarih: 2026-04-26
-siparis_no: 3290282270093457 | kargo_takip: 262282251207 | tutar: 6737.39 | tarih: 2026-05-10
-siparis_no: 6549500507026087 | kargo_takip: 982210531611 | tutar: 15637.59 | tarih: 2026-08-16
-siparis_no: 6872904774258591 | kargo_takip: 779323822311 | tutar: 23553.51 | tarih: 2026-07-11
-siparis_no: 4913342457988944 | kargo_takip: 565290603202 | tutar: 20845.04 | tarih: 2026-11-08
-siparis_no: 3265097753967376 | kargo_takip: 871485524578 | tutar: 15002.84 | tarih: 2026-02-18
-siparis_no: 1584156082137119 | kargo_takip: 425476818268 | tutar: 6435.18 | tarih: 2026-07-25
-siparis_no: 3035892988085835 | kargo_takip: 252129328963 | tutar: 9173.06 | tarih: 2026-08-08
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-03-01
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-02-14
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-05-17
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-07-26
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2025-12-06
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-07-16
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-06-15

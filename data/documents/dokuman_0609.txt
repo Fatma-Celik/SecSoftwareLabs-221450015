@@ -1,11 +1,10 @@
-Ödeme kayıtları
+Bülten abone listesi
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
 Toplantıda haftalık hedefler gözden geçirildi.
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Stok durumu her hafta güncellenmektedir.
 
-musteri: Özkutlu Dalkılıç Durdu Eraslan | kart_no: 5136-5401-8144-4242 | tutar: 8921.19 | tarih: 2026-04-12
-musteri: Doç. Öztürk Aliabbas Arsoy | kart_no: 5502-4350-9476-5112 | tutar: 24161.65 | tarih: 2026-07-26
-musteri: Öğr. Sedife Aslan Korutürk | kart_no: 5315-6409-9414-7538 | tutar: 17716.79 | tarih: 2026-09-09
-musteri: Çev. Ongay Ülker | kart_no: 5513705424519083 | tutar: 12683.09 | tarih: 2026-01-02
+ad_soyad: Şadıman Yorulmaz | eposta: sadiman.yorulmaz56@sirket.com.tr
+ad_soyad: Sonad Sezgin | eposta: sonad.sezgin20@sirket.com.tr
+ad_soyad: Özpınar Karadeniz | eposta: ozpinar.karadeniz@kurum.org.tr
+ad_soyad: İçimbike Öcalan | eposta: icimbike.ocalan17@sirket.com.tr

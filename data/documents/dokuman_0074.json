@@ -1,51 +1,80 @@
 {
-  "baslik": "Fatura listesi",
+  "baslik": "Sipariş takip listesi",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "fatura_no": "8709986162299910",
-      "firma": "Konya Şeker Fabrikası",
-      "dahili_hat": "2654",
-      "vade": "2026-07-29",
-      "tarih_kodu": "20260608"
+      "siparis_no": "3651777392603025",
+      "kargo_takip": "280920242869",
+      "tutar": "18518.81",
+      "tarih": "2026-03-28"
     },
     {
-      "fatura_no": "4856467997024620",
-      "firma": "Gediz Elektrik Perakende Satış",
-      "dahili_hat": "1635",
-      "vade": "2026-08-22",
-      "tarih_kodu": "20260819"
+      "siparis_no": "0413797723692928",
+      "kargo_takip": "425799136621",
+      "tutar": "592.25",
+      "tarih": "2026-04-02"
     },
     {
-      "fatura_no": "6530745054447130",
-      "firma": "Limak İnşaat",
-      "dahili_hat": "5923",
-      "vade": "2026-11-16",
-      "tarih_kodu": "20260816"
+      "siparis_no": "8862912799088111",
+      "kargo_takip": "298068650863",
+      "tutar": "15848.98",
+      "tarih": "2026-05-26"
     },
     {
-      "fatura_no": "7546913736785083",
-      "firma": "Manço Dumanlı A.Ş.",
-      "dahili_hat": "2075",
-      "vade": "2026-06-16",
-      "tarih_kodu": "20260605"
+      "siparis_no": "6599162473149869",
+      "kargo_takip": "300981806356",
+      "tutar": "11920.13",
+      "tarih": "2026-07-26"
     },
     {
-      "fatura_no": "4862890233030708",
-      "firma": "Otokoç",
-      "dahili_hat": "4262",
-      "vade": "2026-10-21",
-      "tarih_kodu": "20260401"
+      "siparis_no": "2694486959463685",
+      "kargo_takip": "725887449562",
+      "tutar": "21653.15",
+      "tarih": "2026-09-08"
     },
     {
-      "fatura_no": "4578610357972792",
-      "firma": "Shell&Turcas Petrol",
-      "dahili_hat": "6730",
-      "vade": "2026-05-01",
-      "tarih_kodu": "20260701"
+      "siparis_no": "3721386589026010",
+      "kargo_takip": "796114351906",
+      "tutar": "13178.78",
+      "tarih": "2026-05-18"
+    },
+    {
+      "siparis_no": "8490277038430982",
+      "kargo_takip": "392053021465",
+      "tutar": "21993.50",
+      "tarih": "2026-02-06"
+    },
+    {
+      "siparis_no": "6938011848955436",
+      "kargo_takip": "769042681818",
+      "tutar": "9692.43",
+      "tarih": "2026-08-28"
+    },
+    {
+      "siparis_no": "1848947697357793",
+      "kargo_takip": "714163356588",
+      "tutar": "368.89",
+      "tarih": "2026-05-25"
+    },
+    {
+      "siparis_no": "4341651827553945",
+      "kargo_takip": "373334333395",
+      "tutar": "5161.99",
+      "tarih": "2026-04-19"
+    },
+    {
+      "siparis_no": "1117908075957944",
+      "kargo_takip": "284639208678",
+      "tutar": "1117.64",
+      "tarih": "2026-05-26"
+    },
+    {
+      "siparis_no": "5627187500369155",
+      "kargo_takip": "942843479552",
+      "tutar": "16393.54",
+      "tarih": "2025-12-20"
     }
   ]
 }

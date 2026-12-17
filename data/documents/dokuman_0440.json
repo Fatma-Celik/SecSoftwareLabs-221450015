@@ -1,65 +1,27 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Sırriye Güçlü",
-      "durum": "Açık",
-      "bitis": "2026-10-05"
+      "etkinlik": "Seminer",
+      "sehir": "Baytalshire",
+      "kontenjan": "224",
+      "tarih": "2026-06-30"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Şehreban Şafak",
-      "durum": "Açık",
-      "bitis": "2026-04-25"
+      "etkinlik": "Fuar",
+      "sehir": "Port Örik",
+      "kontenjan": "300",
+      "tarih": "2026-05-17"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Naz Miray Alemdar Yüksel",
-      "durum": "Açık",
-      "bitis": "2026-12-16"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Piran Nuriyet Mansız Yorulmaz",
-      "durum": "Açık",
-      "bitis": "2026-05-03"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Cemiyle Yılmaz",
-      "durum": "Açık",
-      "bitis": "2026-06-11"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Ervaniye Yıldırım Tevetoğlu",
-      "durum": "Açık",
-      "bitis": "2026-02-01"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Huban Arsoy",
-      "durum": "Tamamlandı",
-      "bitis": "2026-06-09"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Arş. Gör. Rojnu Ülker Akar",
-      "durum": "Devam ediyor",
-      "bitis": "2025-12-17"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Almast Şener",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-04"
+      "etkinlik": "Seminer",
+      "sehir": "Yurttaşberg",
+      "kontenjan": "162",
+      "tarih": "2026-06-23"
     }
   ]
 }

@@ -1,15 +1,10 @@
-Cihaz envanteri
+Birim yazışma özeti
 
-Toplantıda haftalık hedefler gözden geçirildi.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-cihaz: Kamera | ip: 192.168.253.254 | surum: v9.4.3 | referans_kodu: 0632 691 76 45 | seri_no: 8739161742
-cihaz: Kamera | ip: 192.168.69.184 | surum: v7.8.2 | referans_kodu: 0919 250 93 14 | seri_no: 4949315853
-cihaz: Yazıcı | ip: 192.168.104.136 | surum: v5.7.7 | referans_kodu: 0839 540 44 89 | seri_no: 5501528110
-cihaz: Modem | ip: 192.168.86.95 | surum: v5.16.2 | referans_kodu: 0826 226 85 71 | seri_no: 6382529470
-cihaz: Modem | ip: 192.168.24.9 | surum: v7.8.4 | referans_kodu: 0846 767 59 43 | seri_no: 4177277293
-cihaz: Sunucu | ip: 192.168.39.29 | surum: v3.6.2 | referans_kodu: 0946 888 68 78 | seri_no: 5223195646
-cihaz: Kamera | ip: 192.168.224.231 | surum: v7.6.3 | referans_kodu: 0892 756 86 95 | seri_no: 6009467923
-cihaz: Sunucu | ip: 192.168.15.50 | surum: v9.17.6 | referans_kodu: 0719 586 45 91 | seri_no: 9644118134
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-07-26
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-04-16
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-03-27
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-04-26
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2025-12-07
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-06-23
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-07-19

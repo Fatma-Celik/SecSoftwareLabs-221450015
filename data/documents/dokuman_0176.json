@@ -1,35 +1,16 @@
 {
-  "baslik": "Ödeme kayıtları",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "musteri": "Bali Karadeniz",
-      "kart_no": "5531 5377 9599 5941",
-      "tutar": "10818.20",
-      "tarih": "2026-07-26"
+      "ad_soyad": "Hükümdar Sezer",
+      "eposta": "hukumdar.sezer@kurum.org.tr"
     },
     {
-      "musteri": "Uz. Burcuhan Öcalan Zorlu",
-      "kart_no": "4707303379337567",
-      "tutar": "13167.23",
-      "tarih": "2026-01-14"
-    },
-    {
-      "musteri": "Erinçer Toköz Bilgin Ertaş",
-      "kart_no": "4501508124739507",
-      "tutar": "6574.25",
-      "tarih": "2026-04-09"
-    },
-    {
-      "musteri": "Sezen Yorulmaz",
-      "kart_no": "5223425832302417",
-      "tutar": "22248.17",
-      "tarih": "2026-01-23"
+      "ad_soyad": "Melûl Akçay",
+      "eposta": "mell.akcay@posta.com.tr"
     }
   ]
 }

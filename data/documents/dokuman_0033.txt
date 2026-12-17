@@ -1,19 +1,6 @@
-Soylu Durmuş Ltd. ürün listesi
+Toplantı notları
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Toplantıda haftalık hedefler gözden geçirildi.
 Eğitim programı için katılımcı listesi netleşti.
 
-urun: Recusandae Paketi | sehir: West Gülçechester | stok: 305 | fiyat: 21488.86 | tarih: 2026-08-29
-urun: Maxime Paketi | sehir: New Sehelmouth | stok: 146 | fiyat: 17636.01 | tarih: 2025-12-20
-urun: Nihil Seti | sehir: Sakaryachester | stok: 220 | fiyat: 4438.33 | tarih: 2026-05-05
-urun: Tempora Modeli | sehir: Demirelberg | stok: 187 | fiyat: 13263.46 | tarih: 2026-06-03
-urun: Dolorum Seti | sehir: Nureyside | stok: 205 | fiyat: 1726.72 | tarih: 2026-10-12
-urun: Perspiciatis Modeli | sehir: Şafakshire | stok: 99 | fiyat: 11929.70 | tarih: 2026-03-30
-urun: Iste Paketi | sehir: Port Candeniz | stok: 37 | fiyat: 12709.64 | tarih: 2026-04-03
-urun: Odio Paketi | sehir: Port Benice | stok: 391 | fiyat: 18067.35 | tarih: 2026-07-25
-urun: Similique Modeli | sehir: Şamatown | stok: 348 | fiyat: 20072.15 | tarih: 2026-06-25
-urun: Itaque Seti | sehir: South Masar | stok: 499 | fiyat: 3218.50 | tarih: 2026-05-02
-urun: Facilis Paketi | sehir: Sebattinview | stok: 406 | fiyat: 11161.71 | tarih: 2026-07-19
-urun: Accusamus Paketi | sehir: North Nurcan | stok: 386 | fiyat: 4777.25 | tarih: 2026-09-21
+konu: Satın alma | katilimci: Erten Alemdar | karar: İncelenecek | tarih: 2026-01-28
+konu: Bütçe | katilimci: Altuğ Aksu | karar: Onaylandı | tarih: 2026-10-07

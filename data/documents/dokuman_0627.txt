@@ -1,12 +1,9 @@
-Bülten abone listesi
+İçtaş İnşaat iç yazışma
 
+Toplantıda haftalık hedefler gözden geçirildi.
 Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-ad_soyad: Bilginur Akça | eposta: bilginur.akca45@sirket.com.tr
-ad_soyad: Aydınbey Öcalan | eposta: aydinbey.ocalan@posta.com.tr
-ad_soyad: Seyhan Kısakürek | eposta: seyhan.kisakurek@kurum.org.tr
-ad_soyad: Vezrife Çamurcuoğlu | eposta: vezrife.camurcuoglu91@kurum.org.tr
-ad_soyad: Çisem Soylu | eposta: cisem.soylu@ornekmail.com
-ad_soyad: Omaca Aslan | eposta: omaca.aslan@ornekmail.com
-ad_soyad: Nesfe Zengin | eposta: nesfe.zengin@sirket.com.tr
-ad_soyad: Çapkan Yorulmaz | eposta: capkan.yorulmaz@kurum.org.tr
+konu: Tedarikçi sözleşmesi | sorumlu: Nafile Akçay | siniflandirma: SECRET | tarih: 2026-02-14
+konu: Tedarikçi sözleşmesi | sorumlu: Nasiba Sezgin | siniflandirma: INTERNAL | tarih: 2026-11-07
+konu: Tedarikçi sözleşmesi | sorumlu: Prof. Zülfüye Ertaş Ülker | siniflandirma: INTERNAL | tarih: 2026-01-10

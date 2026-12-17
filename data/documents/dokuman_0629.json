@@ -1,53 +1,57 @@
 {
-  "baslik": "Sipariş takip listesi",
+  "baslik": "Birim yazışma özeti",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "siparis_no": "6419678963009356",
-      "kargo_takip": "201630159722",
-      "tutar": "9250.18",
-      "tarih": "2026-01-11"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-07-07"
     },
     {
-      "siparis_no": "2848349276680988",
-      "kargo_takip": "601804033480",
-      "tutar": "2408.42",
-      "tarih": "2026-11-19"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-08-20"
     },
     {
-      "siparis_no": "3735866715544603",
-      "kargo_takip": "392609674627",
-      "tutar": "4507.06",
-      "tarih": "2026-10-17"
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-04-04"
     },
     {
-      "siparis_no": "5364991192856720",
-      "kargo_takip": "502155383077",
-      "tutar": "11197.40",
-      "tarih": "2026-09-13"
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-02-23"
     },
     {
-      "siparis_no": "8212626439567847",
-      "kargo_takip": "607890751991",
-      "tutar": "19945.64",
-      "tarih": "2026-09-18"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-11-27"
     },
     {
-      "siparis_no": "1775512944149250",
-      "kargo_takip": "164982838597",
-      "tutar": "8966.56",
-      "tarih": "2026-09-29"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-09-14"
     },
     {
-      "siparis_no": "7656590705549431",
-      "kargo_takip": "368771569220",
-      "tutar": "19129.34",
-      "tarih": "2026-04-16"
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-07-30"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-07-22"
     }
   ]
 }

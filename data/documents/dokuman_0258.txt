@@ -1,10 +1,14 @@
-Personel kayıtları
+Abonelik ödemeleri
 
+Ekip içi geri bildirimler olumlu yönde.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Toplantıda haftalık hedefler gözden geçirildi.
-Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Yolal Ekber Duran Kısakürek | telefon: 0 (525) 763 12 23 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Danış Fırat | telefon: 0517 659 23 96 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Yrd. Doç. Teber Cebesoy Durmuş | telefon: 0547-707-73-88 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Doç. Deha Ünsever Ergül | telefon: 05333589247 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Doç. Salimet Cuheyna Aksu Çetin | telefon: 05364070529 | departman: İK | siniflandirma: CONFIDENTIAL
+musteri: Elvan Yüksel | eposta: elvan.yuksel75@sirket.com.tr | kart_no: 5340 8303 7360 6019 | tutar: 17589.69
+musteri: Merdi Zengin | eposta: merdi.zengin@ornekmail.com | kart_no: 5449-0793-8841-3686 | tutar: 10817.22
+musteri: Seyhan Güçlü | eposta: seyhan.guclu@posta.com.tr | kart_no: 4615 3701 2424 4621 | tutar: 6737.93
+musteri: Ayçan Seven | eposta: aycan.seven13@sirket.com.tr | kart_no: 5288 1121 0314 2175 | tutar: 4029.64
+musteri: Arziye Çorlu | eposta: arziye.corlu@kurum.org.tr | kart_no: 5417-9415-1526-3847 | tutar: 647.79
+musteri: Nazimet Tevetoğlu | eposta: nazimet.tevetoglu@ornekmail.com | kart_no: 4225-2883-7505-6613 | tutar: 13237.27
+musteri: Abid Yüksel | eposta: abid.yuksel80@kurum.org.tr | kart_no: 5413787655300731 | tutar: 18758.45
+musteri: Havse Aslan | eposta: havse.aslan86@sirket.com.tr | kart_no: 5556057121988197 | tutar: 15563.63

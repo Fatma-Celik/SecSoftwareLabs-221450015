@@ -1,28 +1,29 @@
 {
-  "baslik": "Müşteri iletişim listesi",
+  "baslik": "Abonelik ödemeleri",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir."
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Algış Arslan",
-      "eposta": "algis.arslan@ornekmail.com",
-      "telefon": "0 (512) 349 93 76"
+      "musteri": "Ayçan Arslan",
+      "eposta": "aycan.arslan14@kurum.org.tr",
+      "kart_no": "5503-3530-0499-9268",
+      "tutar": "13295.44"
     },
     {
-      "ad_soyad": "Canur Sezer",
-      "eposta": "canur.sezer53@sirket.com.tr",
-      "telefon": "05223213823"
+      "musteri": "Durmuşali Demirel",
+      "eposta": "durmusali.demirel50@ornekmail.com",
+      "kart_no": "5597 7317 3946 2487",
+      "tutar": "23566.92"
     },
     {
-      "ad_soyad": "Eryıldız Gül",
-      "eposta": "eryildiz.gul99@sirket.com.tr",
-      "telefon": "0 (547) 538 00 22"
-    },
-    {
-      "ad_soyad": "Kalgay Gül",
-      "eposta": "kalgay.gul@kurum.org.tr",
-      "telefon": "0533 374 22 95"
+      "musteri": "Çisem Çamurcuoğlu",
+      "eposta": "cisem.camurcuoglu26@sirket.com.tr",
+      "kart_no": "5465 3927 6871 4139",
+      "tutar": "18940.25"
     }
   ]
 }

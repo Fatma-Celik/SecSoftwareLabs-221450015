@@ -1,20 +1,12 @@
 Toplantı notları
 
-Stok durumu her hafta güncellenmektedir.
-Raporun güncel hali ekip klasörüne eklendi.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
-Toplantıda haftalık hedefler gözden geçirildi.
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-konu: Pazarlama | katilimci: Zaliha Zorlu İhsanoğlu | karar: İncelenecek | tarih: 2026-12-08
-konu: Bütçe | katilimci: Arş. Gör. Aycagül Nevgin Sezer | karar: Onaylandı | tarih: 2026-11-28
-konu: Satın alma | katilimci: Baki Öcalan | karar: İncelenecek | tarih: 2026-03-22
-konu: Pazarlama | katilimci: Fitnat Şeyda Türk Durdu | karar: Ertelendi | tarih: 2026-08-23
-konu: Satın alma | katilimci: Müret Çetin Şafak | karar: İncelenecek | tarih: 2026-01-26
-konu: Pazarlama | katilimci: Aytuna Eraslan | karar: Ertelendi | tarih: 2026-03-12
-konu: Pazarlama | katilimci: Öğr. Karakucak Kiramettin Ertaş | karar: Ertelendi | tarih: 2026-10-11
-konu: Bütçe | katilimci: Hazrat Yıldırım | karar: Ertelendi | tarih: 2026-06-21
-konu: Satın alma | katilimci: Galip Kızıl Çamurcuoğlu Çorlu | karar: Ertelendi | tarih: 2026-01-30
-konu: Eğitim | katilimci: Hidir Hançer | karar: İncelenecek | tarih: 2026-04-28
-konu: İşe alım | katilimci: Prof. Gülsü Yahşi Güçlü Ergül | karar: İncelenecek | tarih: 2026-06-18
-konu: Satın alma | katilimci: Metinkaya Yetişal Sezer Dumanlı | karar: Onaylandı | tarih: 2026-04-18
+konu: İşe alım | katilimci: Tule Ruhugül Şafak | karar: İncelenecek | tarih: 2026-09-02
+konu: Pazarlama | katilimci: Bilay Şener Duran | karar: İncelenecek | tarih: 2026-06-30
+konu: Eğitim | katilimci: Ezgütekin Çorlu | karar: İncelenecek | tarih: 2026-04-03
+konu: Eğitim | katilimci: Ozansü Çamurcuoğlu | karar: İncelenecek | tarih: 2026-02-20
+konu: Bütçe | katilimci: Sadittin Hayrioğlu | karar: Onaylandı | tarih: 2026-05-04
+konu: Pazarlama | katilimci: Gönen Sezer | karar: Ertelendi | tarih: 2026-05-22
+konu: İşe alım | katilimci: Bay Ercihan Atnan İhsanoğlu | karar: Onaylandı | tarih: 2026-05-21

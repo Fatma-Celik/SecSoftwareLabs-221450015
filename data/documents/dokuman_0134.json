@@ -1,133 +1,48 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Destek talepleri",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "katilimci": "Mazlum Sakarya",
-      "sehir": "West Annak",
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
       "not": "",
-      "tarih": "2026-06-08"
+      "tarih": "2026-10-19"
     },
     {
-      "katilimci": "Nazıdil Bilge",
-      "sehir": "South Elövebury",
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
       "not": "",
-      "tarih": "2026-03-07"
+      "tarih": "2026-09-11"
     },
     {
-      "katilimci": "Şeref Samahat Aksu Mansız",
-      "sehir": "Port Kırgız",
-      "not": "",
-      "tarih": "2026-10-27"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için ozger.soylu77@ornekmail.com adresine yazılacak",
+      "tarih": "2025-12-15"
     },
     {
-      "katilimci": "Ülküdeş Yorulmaz",
-      "sehir": "Gülzadiyeview",
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
       "not": "",
-      "tarih": "2026-08-04"
+      "tarih": "2026-05-01"
     },
     {
-      "katilimci": "Okt. Yahşikan Arslan",
-      "sehir": "Mahterview",
+      "talep": "Kurulum",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-11-14"
+      "tarih": "2026-08-26"
     },
     {
-      "katilimci": "Bengibay Çapkan Çetin Seven",
-      "sehir": "West Sevdinarberg",
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-09-14"
-    },
-    {
-      "katilimci": "Erenalp Manço",
-      "sehir": "Oktüremişfurt",
-      "not": "",
-      "tarih": "2026-06-24"
-    },
-    {
-      "katilimci": "Seyfullah Şener",
-      "sehir": "Piranchester",
-      "not": "",
-      "tarih": "2026-05-10"
-    },
-    {
-      "katilimci": "Dr. Büşranur Rahiye Zorlu Korutürk",
-      "sehir": "Yıldızstad",
-      "not": "",
-      "tarih": "2026-06-10"
-    },
-    {
-      "katilimci": "Okt. İklim Yılmaz Bilge",
-      "sehir": "Lake Badegülstad",
-      "not": "",
-      "tarih": "2026-11-11"
-    },
-    {
-      "katilimci": "Özokçu Duran",
-      "sehir": "Bilirchester",
-      "not": "",
-      "tarih": "2026-11-01"
-    },
-    {
-      "katilimci": "Oktüremiş Aslan",
-      "sehir": "Semendermouth",
-      "not": "",
-      "tarih": "2026-07-16"
-    },
-    {
-      "katilimci": "Selâtin Akdeniz",
-      "sehir": "Çetinmouth",
-      "not": "",
-      "tarih": "2026-11-28"
-    },
-    {
-      "katilimci": "Alattin Ayvas Şener",
-      "sehir": "Yıldırımville",
-      "not": "",
-      "tarih": "2026-12-11"
-    },
-    {
-      "katilimci": "Öğr. Mücellib Yılmaz",
-      "sehir": "Akarberg",
-      "not": "",
-      "tarih": "2026-11-23"
-    },
-    {
-      "katilimci": "Ferinaz Kutun Çorlu",
-      "sehir": "Onatland",
-      "not": "",
-      "tarih": "2026-05-09"
-    },
-    {
-      "katilimci": "Bay Kopan Şener",
-      "sehir": "Şadımanbury",
-      "not": "",
-      "tarih": "2026-05-31"
-    },
-    {
-      "katilimci": "Yahşikan Sakarya",
-      "sehir": "East Cansevenland",
-      "not": "",
-      "tarih": "2026-02-05"
-    },
-    {
-      "katilimci": "Arş. Gör. Uraltay Monis Yılmaz",
-      "sehir": "Lake Uzsoyville",
-      "not": "Ulaşım için 0537-385-01-93 aranacak",
-      "tarih": "2026-11-15"
-    },
-    {
-      "katilimci": "Doç. Emine. Susam Erdoğan",
-      "sehir": "South Cavit",
-      "not": "",
-      "tarih": "2026-09-25"
+      "tarih": "2026-05-18"
     }
   ]
 }

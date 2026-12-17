@@ -1,13 +1,11 @@
-Toplantı notları
+Proje görev listesi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Raporun güncel hali ekip klasörüne eklendi.
-Ekip içi geri bildirimler olumlu yönde.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Toplantıda haftalık hedefler gözden geçirildi.
 
-konu: Eğitim | katilimci: Akboğa Arslan | karar: İncelenecek | tarih: 2026-06-11
-konu: Satın alma | katilimci: Seler Kete Yılmaz Zengin | karar: Ertelendi | tarih: 2026-04-12
-konu: Pazarlama | katilimci: Tolonbay Tulun Akçay | karar: Ertelendi | tarih: 2026-08-28
-konu: Eğitim | katilimci: Bayan Neptün Ervaniye Ertaş Akgündüz | karar: İncelenecek | tarih: 2026-09-22
-konu: Satın alma | katilimci: Çev. Akise Ferinaz Ergül Zorlu | karar: Ertelendi | tarih: 2026-11-13
-konu: Pazarlama | katilimci: Hindal Akçay | karar: Ertelendi | tarih: 2026-09-16
-konu: Pazarlama | katilimci: Uğur Erdoğan Akçay | karar: Ertelendi | tarih: 2026-08-27
+gorev: Dokümantasyon | sorumlu: Baturay Oliver Bilgin Yorulmaz | durum: Tamamlandı | bitis: 2026-07-25
+gorev: Rapor hazırlama | sorumlu: Anargül Bilgin | durum: Devam ediyor | bitis: 2026-10-18
+gorev: Dokümantasyon | sorumlu: Hüda Orçin Demirel | durum: Devam ediyor | bitis: 2026-04-21
+gorev: Dokümantasyon | sorumlu: Boynak Arslan | durum: Tamamlandı | bitis: 2026-01-02
+gorev: Tasarım | sorumlu: Av. Rabih Tanhan Zorlu | durum: Açık | bitis: 2026-04-04
+gorev: Dokümantasyon | sorumlu: Açılay Duran Sezer | durum: Tamamlandı | bitis: 2026-11-15

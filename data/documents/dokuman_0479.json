@@ -1,62 +1,63 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Atölye",
-      "sehir": "Lake Seler",
-      "kontenjan": "292",
-      "tarih": "2025-12-24"
+      "gorev": "Kurulum",
+      "sorumlu": "Dr. Fatih Yıldırım",
+      "durum": "Açık",
+      "bitis": "2026-04-03"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "Günserburgh",
-      "kontenjan": "64",
-      "tarih": "2026-10-29"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Uz. İkiz Gülen",
+      "durum": "Açık",
+      "bitis": "2026-08-27"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Tarhanborough",
-      "kontenjan": "224",
-      "tarih": "2026-01-11"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Arifcan Manço",
+      "durum": "Devam ediyor",
+      "bitis": "2025-12-31"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "North Şide",
-      "kontenjan": "100",
-      "tarih": "2026-03-21"
+      "gorev": "Test",
+      "sorumlu": "Öğr. Sevcan Rahiye Sakarya",
+      "durum": "Açık",
+      "bitis": "2026-09-11"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "Çamurcuoğlufurt",
-      "kontenjan": "187",
-      "tarih": "2026-01-23"
+      "gorev": "Tasarım",
+      "sorumlu": "Yunt İnönü",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-13"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Lake Akalan",
-      "kontenjan": "156",
-      "tarih": "2026-08-07"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Taciddin Sakarya",
+      "durum": "Açık",
+      "bitis": "2026-04-29"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "South Ögetown",
-      "kontenjan": "68",
-      "tarih": "2026-01-27"
+      "gorev": "Kurulum",
+      "sorumlu": "Alışık Demir Alemdar",
+      "durum": "Açık",
+      "bitis": "2025-12-09"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Port Satıaton",
-      "kontenjan": "41",
-      "tarih": "2026-02-05"
+      "gorev": "Kurulum",
+      "sorumlu": "Bekbay Erdursun Öcalan",
+      "durum": "Açık",
+      "bitis": "2026-01-05"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Port Börteçin",
-      "kontenjan": "98",
-      "tarih": "2026-03-29"
+      "gorev": "Kurulum",
+      "sorumlu": "Evde Akça",
+      "durum": "Açık",
+      "bitis": "2026-08-04"
     }
   ]
 }

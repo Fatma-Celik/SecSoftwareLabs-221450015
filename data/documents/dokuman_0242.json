@@ -1,27 +1,47 @@
 {
-  "baslik": "Korutürk Şama Tic. iç yazışma",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
     "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "konu": "Birleşme görüşmesi",
-      "sorumlu": "Nevgin Örfiye Durmuş İhsanoğlu",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-10-26"
+      "ad_soyad": "Bişar Gül",
+      "eposta": "bisar.gul34@kurum.org.tr"
     },
     {
-      "konu": "Yol haritası",
-      "sorumlu": "Nazende Yıldırım",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-05-24"
+      "ad_soyad": "Toy Çetin",
+      "eposta": "toy.cetin85@posta.com.tr"
     },
     {
-      "konu": "Tedarikçi sözleşmesi",
-      "sorumlu": "Hudavent Umutcan Tevetoğlu Akar",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-07-28"
+      "ad_soyad": "Değer Akçay",
+      "eposta": "deger.akcay@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Dursadiye Alemdar",
+      "eposta": "dursadiye.alemdar@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Yasemen Sezer",
+      "eposta": "yasemen.sezer39@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Mehrigül Alemdar",
+      "eposta": "mehrigul.alemdar@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Dalan Tevetoğlu",
+      "eposta": "dalan.tevetoglu8@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Samahat Hançer",
+      "eposta": "samahat.hancer86@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Arıel Gül",
+      "eposta": "ariel.gul@ornekmail.com"
     }
   ]
 }

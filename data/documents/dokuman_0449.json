@@ -1,59 +1,23 @@
 {
-  "baslik": "Müşteri iletişim listesi",
+  "baslik": "Personel kayıtları",
   "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Hıfzullah Akdeniz",
-      "eposta": "hifzullah.akdeniz40@sirket.com.tr",
-      "telefon": "05101434922"
+      "ad_soyad": "Nezengül Zinnure Aksu",
+      "telefon": "0522 720 39 24",
+      "departman": "İK",
+      "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Durgadin Gül",
-      "eposta": "durgadin.gul@kurum.org.tr",
-      "telefon": "05385913140"
-    },
-    {
-      "ad_soyad": "Özdal Hançer",
-      "eposta": "ozdal.hancer95@kurum.org.tr",
-      "telefon": "0 (556) 388 51 95"
-    },
-    {
-      "ad_soyad": "Seyhan Çamurcuoğlu",
-      "eposta": "seyhan.camurcuoglu@ornekmail.com",
-      "telefon": "0 (546) 841 16 27"
-    },
-    {
-      "ad_soyad": "Gümüştekin Yıldırım",
-      "eposta": "gumustekin.yildirim@ornekmail.com",
-      "telefon": "+90 542 832 55 18"
-    },
-    {
-      "ad_soyad": "Hayrünnisa Gülen",
-      "eposta": "hayrunnisa.gulen24@ornekmail.com",
-      "telefon": "05211463620"
-    },
-    {
-      "ad_soyad": "Uluman Şafak",
-      "eposta": "uluman.safak28@ornekmail.com",
-      "telefon": "0527 623 72 98"
-    },
-    {
-      "ad_soyad": "Ticen Güçlü",
-      "eposta": "ticen.guclu79@kurum.org.tr",
-      "telefon": "05167027876"
-    },
-    {
-      "ad_soyad": "Vedat İnönü",
-      "eposta": "vedat.inonu89@ornekmail.com",
-      "telefon": "0552 626 89 25"
-    },
-    {
-      "ad_soyad": "Özbilek Gülen",
-      "eposta": "ozbilek.gulen@ornekmail.com",
-      "telefon": "0503-996-55-54"
+      "ad_soyad": "Dr. Abiye Huban Hançer",
+      "telefon": "+90 503 564 43 98",
+      "departman": "Finans",
+      "siniflandirma": "SECRET"
     }
   ]
 }

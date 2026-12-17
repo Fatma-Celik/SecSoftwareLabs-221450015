@@ -1,14 +1,17 @@
-Destek talepleri
+Etkinlik katılım listesi
 
 Stok durumu her hafta güncellenmektedir.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Toplantıda haftalık hedefler gözden geçirildi.
-Eğitim programı için katılımcı listesi netleşti.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Raporun güncel hali ekip klasörüne eklendi.
 
-talep: Fatura sorusu | durum: Açık | not: Geri dönüş için kasif.aslan@ornekmail.com adresine yazılacak | tarih: 2026-04-05
-talep: Fatura sorusu | durum: Açık | tarih: 2026-10-30
-talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için sevket.zengin@posta.com.tr adresine yazılacak | tarih: 2026-09-25
-talep: Kurulum | durum: Açık | tarih: 2026-04-13
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-05-07
+katilimci: Yrd. Doç. Sevcan Soylu Akçay | sehir: Korutürkside | tarih: 2026-10-13
+katilimci: Akver Kanpulat Yıldırım Mansız | sehir: Lake Şöhret | tarih: 2026-02-10
+katilimci: Atasagun Seven | sehir: North Asuton | tarih: 2026-04-05
+katilimci: Samurtay Ezgütekin Akdeniz Akar | sehir: West Talibemouth | tarih: 2026-11-17
+katilimci: Yrd. Doç. Yetişal Akça | sehir: Gölitown | tarih: 2026-12-04
+katilimci: Rumeysa Karadeniz Ülker | sehir: North Kelâmihaven | tarih: 2026-01-30
+katilimci: Bilginur Akçay | sehir: Türkview | tarih: 2026-07-28
+katilimci: Uçbeyi Zorlu | sehir: Akçaytown | not: Ulaşım için +90 530 157 32 42 aranacak | tarih: 2026-04-03
+katilimci: Övün Ergül | sehir: West Beriyeshire | tarih: 2026-10-24
+katilimci: Selâtin İhsanoğlu | sehir: Çorluville | tarih: 2026-11-25
+katilimci: Cenan Gül | sehir: East Tenvirshire | tarih: 2026-08-04

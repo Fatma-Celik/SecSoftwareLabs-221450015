@@ -1,131 +1,40 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "urun": "Debitis",
-      "tutar": "23010.96",
-      "aciklama": "",
-      "tarih": "2026-11-21"
+      "katilimci": "Fehmiye Kübran Akar İhsanoğlu",
+      "sehir": "North Sezenchester",
+      "not": "",
+      "tarih": "2026-07-30"
     },
     {
-      "urun": "Quod",
-      "tutar": "12249.46",
-      "aciklama": "",
-      "tarih": "2026-08-21"
+      "katilimci": "Ensari Bilir",
+      "sehir": "North Müretton",
+      "not": "",
+      "tarih": "2026-05-26"
     },
     {
-      "urun": "Repudiandae",
-      "tutar": "13176.35",
-      "aciklama": "",
-      "tarih": "2026-02-24"
+      "katilimci": "Ercihan Zihni Türk",
+      "sehir": "Dumanlıbury",
+      "not": "",
+      "tarih": "2026-07-01"
     },
     {
-      "urun": "Delectus",
-      "tutar": "14819.23",
-      "aciklama": "",
-      "tarih": "2026-06-02"
+      "katilimci": "Çağlasın Bilge",
+      "sehir": "East Fatinurport",
+      "not": "Ulaşım için 0 (531) 911 69 82 aranacak",
+      "tarih": "2026-03-04"
     },
     {
-      "urun": "Provident",
-      "tutar": "18773.16",
-      "aciklama": "",
-      "tarih": "2026-12-04"
-    },
-    {
-      "urun": "Aspernatur",
-      "tutar": "18920.87",
-      "aciklama": "",
-      "tarih": "2026-11-03"
-    },
-    {
-      "urun": "Cupiditate",
-      "tutar": "4456.80",
-      "aciklama": "İade 5114 3866 3227 0265 numaralı karta yapıldı",
-      "tarih": "2026-07-05"
-    },
-    {
-      "urun": "Dolor",
-      "tutar": "16991.68",
-      "aciklama": "",
-      "tarih": "2026-04-13"
-    },
-    {
-      "urun": "Doloremque",
-      "tutar": "23661.40",
-      "aciklama": "",
-      "tarih": "2026-02-16"
-    },
-    {
-      "urun": "Iste",
-      "tutar": "15995.38",
-      "aciklama": "",
-      "tarih": "2026-12-14"
-    },
-    {
-      "urun": "Voluptatum",
-      "tutar": "8273.71",
-      "aciklama": "",
-      "tarih": "2026-03-13"
-    },
-    {
-      "urun": "Laborum",
-      "tutar": "18656.06",
-      "aciklama": "",
-      "tarih": "2026-12-16"
-    },
-    {
-      "urun": "Quas",
-      "tutar": "13104.12",
-      "aciklama": "",
-      "tarih": "2026-11-28"
-    },
-    {
-      "urun": "Id",
-      "tutar": "11326.02",
-      "aciklama": "İade 5520 3471 7545 5885 numaralı karta yapıldı",
+      "katilimci": "Ürper Tevetoğlu",
+      "sehir": "Nehipport",
+      "not": "",
       "tarih": "2026-11-09"
-    },
-    {
-      "urun": "Beatae",
-      "tutar": "13542.15",
-      "aciklama": "",
-      "tarih": "2026-03-23"
-    },
-    {
-      "urun": "Eius",
-      "tutar": "11554.86",
-      "aciklama": "",
-      "tarih": "2026-08-19"
-    },
-    {
-      "urun": "Quod",
-      "tutar": "19893.25",
-      "aciklama": "",
-      "tarih": "2026-04-01"
-    },
-    {
-      "urun": "Debitis",
-      "tutar": "18952.73",
-      "aciklama": "",
-      "tarih": "2026-08-15"
-    },
-    {
-      "urun": "Incidunt",
-      "tutar": "21344.83",
-      "aciklama": "",
-      "tarih": "2026-08-11"
-    },
-    {
-      "urun": "Quibusdam",
-      "tutar": "17693.22",
-      "aciklama": "",
-      "tarih": "2026-01-21"
     }
   ]
 }

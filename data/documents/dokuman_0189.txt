@@ -1,18 +1,18 @@
-İade işlemleri
+Etkinlik katılım listesi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ekip içi geri bildirimler olumlu yönde.
 
-urun: Perspiciatis | tutar: 6064.56 | tarih: 2026-12-09
-urun: Quaerat | tutar: 20686.00 | tarih: 2026-10-15
-urun: Dolorum | tutar: 2167.62 | tarih: 2026-09-10
-urun: Repellendus | tutar: 2343.24 | tarih: 2026-02-21
-urun: Debitis | tutar: 1757.81 | tarih: 2026-01-25
-urun: Molestias | tutar: 23697.25 | aciklama: İade 5132129833816744 numaralı karta yapıldı | tarih: 2026-08-28
-urun: Sapiente | tutar: 8075.54 | tarih: 2026-08-08
-urun: Iste | tutar: 5831.77 | tarih: 2026-06-29
-urun: Molestiae | tutar: 13900.64 | aciklama: İade 5144 9734 7156 6277 numaralı karta yapıldı | tarih: 2026-05-27
-urun: Sequi | tutar: 20018.94 | tarih: 2026-12-06
-urun: Voluptate | tutar: 14252.97 | tarih: 2026-10-08
-urun: Expedita | tutar: 5157.61 | tarih: 2026-04-01
+katilimci: Selâtin Durdu | sehir: Temirhanchester | tarih: 2026-02-07
+katilimci: Gözel Yüksel | sehir: Lake Sahil | tarih: 2026-05-22
+katilimci: Nevgin Yaman | sehir: Cihanmouth | tarih: 2026-05-25
+katilimci: Merva Tagangül Durmuş Sakarya | sehir: Lake Nesfe | tarih: 2026-01-04
+katilimci: Esengün Akçay | sehir: West Şerman | tarih: 2026-11-13
+katilimci: Yunt Erdoğan | sehir: Port Ferhantown | tarih: 2026-10-15
+katilimci: İrfan Bilir Çamurcuoğlu | sehir: New Ramadanside | not: Ulaşım için +90 507 671 78 26 aranacak | tarih: 2026-11-16
+katilimci: Dr. Faize Arsoy Gülen | sehir: Port Musaffa | tarih: 2026-09-14
+katilimci: Enfes Sezen Zorlu | sehir: South Yurdanurhaven | tarih: 2025-12-08
+katilimci: Av. Ümmet Tansığ Tarhan | sehir: Port Gilman | tarih: 2026-01-27
+katilimci: Uz. Gül Özgün Akça Durdu | sehir: Lake Şendoğan | tarih: 2026-06-09

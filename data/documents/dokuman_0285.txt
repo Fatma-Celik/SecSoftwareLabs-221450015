@@ -1,16 +1,17 @@
-Doğuş Otomotiv ürün listesi
+Proje görev listesi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Stok durumu her hafta güncellenmektedir.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Eğitim programı için katılımcı listesi netleşti.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-urun: Nostrum Modeli | sehir: Cavitshire | stok: 158 | fiyat: 16634.89 | tarih: 2025-12-19
-urun: Similique Modeli | sehir: Akdenizberg | stok: 286 | fiyat: 9756.96 | tarih: 2026-11-12
-urun: Impedit Modeli | sehir: West Hekimeton | stok: 275 | fiyat: 5879.50 | tarih: 2025-12-16
-urun: Voluptatibus Modeli | sehir: Durmuşaliport | stok: 356 | fiyat: 2538.25 | tarih: 2026-11-17
-urun: Aliquam Seti | sehir: South Zülbiye | stok: 46 | fiyat: 23369.76 | tarih: 2026-08-02
-urun: Mollitia Modeli | sehir: Özlemfurt | stok: 207 | fiyat: 8680.18 | tarih: 2026-05-22
-urun: Modi Modeli | sehir: Duranborough | stok: 174 | fiyat: 17509.45 | tarih: 2026-08-30
-urun: Doloribus Paketi | sehir: Yamanborough | stok: 68 | fiyat: 12673.13 | tarih: 2026-07-19
-urun: Molestiae Modeli | sehir: İyiyürekberg | stok: 417 | fiyat: 9680.78 | tarih: 2026-04-07
+gorev: Dokümantasyon | sorumlu: Öğr. Seblâ Gülen Akdeniz | durum: Açık | bitis: 2026-09-12
+gorev: Test | sorumlu: Salami Bilgin | durum: Açık | bitis: 2025-12-05
+gorev: Rapor hazırlama | sorumlu: Sümerya Demir Durdu | durum: Açık | bitis: 2026-06-29
+gorev: Rapor hazırlama | sorumlu: Müveddet Merba Gülen Yorulmaz | durum: Devam ediyor | bitis: 2026-08-06
+gorev: Dokümantasyon | sorumlu: Kahir Duran | durum: Tamamlandı | bitis: 2026-10-31
+gorev: Test | sorumlu: Bezek Karadeniz | durum: Açık | bitis: 2026-05-31
+gorev: Test | sorumlu: Gülselin Göli Durmuş | durum: Devam ediyor | bitis: 2025-12-19
+gorev: Dokümantasyon | sorumlu: Gülfari Hançer Sezer | durum: Devam ediyor | bitis: 2026-05-04
+gorev: Test | sorumlu: Teksoy Uçbeyi Ergül Soylu | durum: Tamamlandı | bitis: 2026-01-05
+gorev: Dokümantasyon | sorumlu: Doç. Gülev Esengün Türk Akar | durum: Devam ediyor | bitis: 2025-12-13
+gorev: Kurulum | sorumlu: Öğr. Kete Amaç Çetin | durum: Tamamlandı | bitis: 2026-07-01
+gorev: Dokümantasyon | sorumlu: Ticen Zahfer Karadeniz | durum: Devam ediyor | bitis: 2026-10-15
+gorev: Test | sorumlu: Bayan Aycagül Nalân Yorulmaz Şama | durum: Devam ediyor | bitis: 2026-10-05

@@ -1,25 +1,20 @@
 Proje durum raporu
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Bir sonraki değerlendirme ay sonunda yapılacak.
-Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-gorev: Analiz | sorumlu: Hatem Akçay | bitis: 2026-06-24
-gorev: Yayın | sorumlu: Gülenay Fildan Akça Çamurcuoğlu | bitis: 2026-12-07
-gorev: Yayın | sorumlu: Altınbike Bilgin Bilgin | bitis: 2026-09-24
-gorev: Yayın | sorumlu: Dirlik Gül | bitis: 2025-12-24
-gorev: Yayın | sorumlu: Dr. Kalgay Demirel | bitis: 2026-08-25
-gorev: Analiz | sorumlu: Karanbay Timurtaş Eraslan | bitis: 2026-10-11
-gorev: Test | sorumlu: Suphi Alexandru Ülker | bitis: 2026-01-26
-gorev: Analiz | sorumlu: Alexandru Sezer | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-01-29
-gorev: Yayın | sorumlu: Öğr. Nurseda Ecegül Durmuş | bitis: 2026-03-24
-gorev: Test | sorumlu: Doç. Fayize Bilir Sezer | bitis: 2026-09-08
-gorev: Geliştirme | sorumlu: Giz Seven | bitis: 2026-08-29
-gorev: Analiz | sorumlu: Törel Rahmet Aslan Mansız | bitis: 2026-08-08
-gorev: Analiz | sorumlu: Lutfi Karadeniz | bitis: 2026-11-29
-gorev: Analiz | sorumlu: Ozansü Yelesen Mansız Demir | bitis: 2026-04-04
-gorev: Analiz | sorumlu: Özdil Baba Soylu Akar | bitis: 2026-08-09
-gorev: Geliştirme | sorumlu: Över Eraslan | bitis: 2026-11-03
-gorev: Geliştirme | sorumlu: Hıfzullah Demirel | bitis: 2026-05-24
-gorev: Test | sorumlu: Feryas Aygönenç Durmuş | bitis: 2026-06-26
+gorev: Geliştirme | sorumlu: Arş. Gör. Toktuğ Karlukhan Gülen | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-10-17
+gorev: Yayın | sorumlu: Dr. Mülâyim Mishat Sezgin | bitis: 2026-07-14
+gorev: Yayın | sorumlu: Dr. Teybet Semine Hayrioğlu Demir | bitis: 2026-06-15
+gorev: Geliştirme | sorumlu: Ağakişi Gülen | bitis: 2026-05-13
+gorev: Yayın | sorumlu: Sağcan Sarıcabay Yılmaz | bitis: 2026-10-20
+gorev: Analiz | sorumlu: Özinal Tevetoğlu | bitis: 2026-08-01
+gorev: Test | sorumlu: Tüzenur Özay Bilir | bitis: 2026-08-15
+gorev: Geliştirme | sorumlu: Okt. Nezengül Ayşenur Alemdar Bilgin | bitis: 2026-10-27
+gorev: Test | sorumlu: Okt. Örfiye Şamiha Güçlü Demirel | bitis: 2026-08-16
+gorev: Test | sorumlu: Sernur Dilsitan Sakarya İnönü | bitis: 2026-08-16
+gorev: Yayın | sorumlu: Bay Hasbek Hürdoğan Karadeniz | bitis: 2026-08-07

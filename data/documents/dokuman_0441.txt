@@ -1,11 +1,9 @@
-Etkinlik takvimi
+Proje görev listesi
 
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Eğitim programı için katılımcı listesi netleşti.
 
-etkinlik: Seminer | sehir: Port Şirivanmouth | kontenjan: 294 | tarih: 2026-09-05
-etkinlik: Fuar | sehir: Bilginfort | kontenjan: 50 | tarih: 2026-05-20
-etkinlik: Atölye | sehir: West Şükrifort | kontenjan: 45 | tarih: 2026-08-28
-etkinlik: Panel | sehir: Lake Öktürkport | kontenjan: 194 | tarih: 2026-08-08
-etkinlik: Panel | sehir: Lake Feremez | kontenjan: 106 | tarih: 2026-11-18
-etkinlik: Panel | sehir: East Ervaniyeland | kontenjan: 177 | tarih: 2026-04-12
-etkinlik: Fuar | sehir: Aksumouth | kontenjan: 208 | tarih: 2026-01-29
-etkinlik: Atölye | sehir: Ülkerside | kontenjan: 53 | tarih: 2026-03-19
+gorev: Kurulum | sorumlu: Dr. Konguralp Abdülhadi Duran | durum: Açık | bitis: 2026-10-31
+gorev: Rapor hazırlama | sorumlu: Okt. Ezgin Mehrigül Karadeniz Bilgin | durum: Devam ediyor | bitis: 2026-06-16
+gorev: Tasarım | sorumlu: Uz. Şayan Lâle Manço Korutürk | durum: Devam ediyor | bitis: 2026-08-19

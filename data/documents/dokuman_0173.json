@@ -1,76 +1,69 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Çev. Gülçe Gabel Durdu İnönü",
-      "durum": "Açık",
-      "bitis": "2026-02-15"
+      "etkinlik": "Fuar",
+      "sehir": "South Dursadiye",
+      "kontenjan": "148",
+      "tarih": "2026-01-16"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Prof. Birsan Yaman Mansız",
-      "durum": "Tamamlandı",
-      "bitis": "2026-06-02"
+      "etkinlik": "Atölye",
+      "sehir": "Dumanlıton",
+      "kontenjan": "80",
+      "tarih": "2025-12-28"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Öğr. Sanavber Sunay Kısakürek",
-      "durum": "Açık",
-      "bitis": "2025-12-17"
+      "etkinlik": "Fuar",
+      "sehir": "Servinazmouth",
+      "kontenjan": "71",
+      "tarih": "2025-12-08"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Saba Demiryürek Gül",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-09"
+      "etkinlik": "Atölye",
+      "sehir": "Lake Ulutay",
+      "kontenjan": "173",
+      "tarih": "2026-06-23"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Gündüzalp İnönü",
-      "durum": "Açık",
-      "bitis": "2026-11-04"
+      "etkinlik": "Atölye",
+      "sehir": "South Silanurbury",
+      "kontenjan": "221",
+      "tarih": "2026-06-09"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Adasal Tarhan",
-      "durum": "Açık",
-      "bitis": "2025-12-17"
+      "etkinlik": "Fuar",
+      "sehir": "Sitifurt",
+      "kontenjan": "72",
+      "tarih": "2026-01-30"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Öğr. Vahittin Hayret Hançer",
-      "durum": "Devam ediyor",
-      "bitis": "2026-02-04"
+      "etkinlik": "Atölye",
+      "sehir": "North Sanurburgh",
+      "kontenjan": "254",
+      "tarih": "2026-06-18"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Kayrabay Onurcan Zengin Hançer",
-      "durum": "Açık",
-      "bitis": "2026-02-18"
+      "etkinlik": "Fuar",
+      "sehir": "Akdenizfort",
+      "kontenjan": "153",
+      "tarih": "2026-11-06"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "İlkim Türk",
-      "durum": "Devam ediyor",
-      "bitis": "2026-04-10"
+      "etkinlik": "Panel",
+      "sehir": "North Egenur",
+      "kontenjan": "257",
+      "tarih": "2026-04-07"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Sevdinar Vildane Tevetoğlu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-07-07"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Saçı Akgündüz",
-      "durum": "Tamamlandı",
-      "bitis": "2026-09-08"
+      "etkinlik": "Atölye",
+      "sehir": "West Sayın",
+      "kontenjan": "57",
+      "tarih": "2025-12-23"
     }
   ]
 }

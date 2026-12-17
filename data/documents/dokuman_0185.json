@@ -1,41 +1,87 @@
 {
-  "baslik": "Sipariş takip listesi",
+  "baslik": "Fatura listesi",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Stok durumu her hafta güncellenmektedir.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "siparis_no": "4672994938743029",
-      "kargo_takip": "169385977790",
-      "tutar": "24209.11",
-      "tarih": "2025-12-16"
+      "fatura_no": "0310287950830447",
+      "firma": "Sezer A.Ş.",
+      "dahili_hat": "6789",
+      "vade": "2026-04-21",
+      "tarih_kodu": "20261129"
     },
     {
-      "siparis_no": "4754692632967622",
-      "kargo_takip": "603248413768",
-      "tutar": "4022.47",
-      "tarih": "2026-11-01"
+      "fatura_no": "8093511871813351",
+      "firma": "Oyak Renault",
+      "dahili_hat": "7815",
+      "vade": "2026-03-26",
+      "tarih_kodu": "20261005"
     },
     {
-      "siparis_no": "1185672438070177",
-      "kargo_takip": "563600412577",
-      "tutar": "15167.08",
-      "tarih": "2026-01-20"
+      "fatura_no": "1642059556574904",
+      "firma": "Otokoç",
+      "dahili_hat": "7034",
+      "vade": "2026-07-27",
+      "tarih_kodu": "20260106"
     },
     {
-      "siparis_no": "1837274220912411",
-      "kargo_takip": "621042752308",
-      "tutar": "7133.56",
-      "tarih": "2026-10-19"
+      "fatura_no": "0429019358895369",
+      "firma": "İnönü İhsanoğlu San.",
+      "dahili_hat": "3458",
+      "vade": "2026-05-01",
+      "tarih_kodu": "20260506"
     },
     {
-      "siparis_no": "0816470900633531",
-      "kargo_takip": "106005313122",
-      "tutar": "1492.53",
-      "tarih": "2026-08-07"
+      "fatura_no": "6113989868180971",
+      "firma": "Opet Petrolcülük",
+      "dahili_hat": "9525",
+      "vade": "2026-06-06",
+      "tarih_kodu": "20260202"
+    },
+    {
+      "fatura_no": "7543943535375131",
+      "firma": "Enka İnşaat",
+      "dahili_hat": "7716",
+      "vade": "2026-01-25",
+      "tarih_kodu": "20260920"
+    },
+    {
+      "fatura_no": "5158815793763920",
+      "firma": "Çetin Sezgin Şti.",
+      "dahili_hat": "5013",
+      "vade": "2026-03-28",
+      "tarih_kodu": "20260807"
+    },
+    {
+      "fatura_no": "6929445511668295",
+      "firma": "Hançer Tic.",
+      "dahili_hat": "4245",
+      "vade": "2025-12-08",
+      "tarih_kodu": "20260706"
+    },
+    {
+      "fatura_no": "2702164871206028",
+      "firma": "LC Waikiki Mağazacılık",
+      "dahili_hat": "3168",
+      "vade": "2026-01-20",
+      "tarih_kodu": "20251220"
+    },
+    {
+      "fatura_no": "8866526834155998",
+      "firma": "Durdu Şti.",
+      "dahili_hat": "1741",
+      "vade": "2026-05-06",
+      "tarih_kodu": "20260630"
+    },
+    {
+      "fatura_no": "1576764722981205",
+      "firma": "Toyota Otomotiv",
+      "dahili_hat": "8430",
+      "vade": "2026-04-01",
+      "tarih_kodu": "20260223"
     }
   ]
 }

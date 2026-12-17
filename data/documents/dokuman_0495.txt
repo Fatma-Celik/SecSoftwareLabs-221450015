@@ -1,15 +1,9 @@
-Müşteri iletişim listesi
+Müşteri kartı
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Toplantıda haftalık hedefler gözden geçirildi.
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Bir sonraki değerlendirme ay sonunda yapılacak.
 
-ad_soyad: Burcuhan Eraslan | eposta: burcuhan.eraslan@sirket.com.tr | telefon: +90 522 167 01 49
-ad_soyad: Arıpınar Şensoy | eposta: aripinar.sensoy@sirket.com.tr | telefon: 0 (551) 679 26 57
-ad_soyad: Fami Akça | eposta: fami.akca@ornekmail.com | telefon: 0542 285 50 57
-ad_soyad: Erdogan Durdu | eposta: erdogan.durdu@ornekmail.com | telefon: +90 535 337 92 51
-ad_soyad: Dursadiye Türk | eposta: dursadiye.turk@sirket.com.tr | telefon: 0535-254-85-65
-ad_soyad: Yunt Akdeniz | eposta: yunt.akdeniz14@posta.com.tr | telefon: 0550-735-54-15
-ad_soyad: Server Gülen | eposta: server.gulen@posta.com.tr | telefon: 05006847520
-ad_soyad: İkiz Akdeniz | eposta: ikiz.akdeniz@sirket.com.tr | telefon: 0514 162 24 21
-ad_soyad: Nurtaç Çamurcuoğlu | eposta: nurtac.camurcuoglu89@posta.com.tr | telefon: 0 (525) 110 40 12
+ad_soyad: Ünübol Çorlu | eposta: unubol.corlu@kurum.org.tr | telefon: 0520-371-19-02 | kart_no: 5375149753411579 | siniflandirma: CONFIDENTIAL
+ad_soyad: Sözer Bilge | eposta: sozer.bilge@posta.com.tr | telefon: 0509 702 07 04 | kart_no: 5440-6565-8234-4533 | siniflandirma: CONFIDENTIAL
+ad_soyad: Özpetek Dumanlı | eposta: ozpetek.dumanli@sirket.com.tr | telefon: +90 556 474 31 43 | kart_no: 5126-6000-4709-1108 | siniflandirma: CONFIDENTIAL
+ad_soyad: Şahat Fırat | eposta: sahat.firat40@sirket.com.tr | telefon: 05311807688 | kart_no: 5499 6511 8158 3748 | siniflandirma: CONFIDENTIAL

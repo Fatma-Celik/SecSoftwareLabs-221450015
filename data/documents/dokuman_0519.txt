@@ -1,10 +1,10 @@
-Personel kayıtları
+Müşteri kartı
 
 Ofis taşınma planı ikinci çeyreğe ertelendi.
-Toplantıda haftalık hedefler gözden geçirildi.
-Raporun güncel hali ekip klasörüne eklendi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-ad_soyad: Yrd. Doç. Nezihi Tuğtaş Soylu | telefon: 0545-192-48-36 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Mukbile Öcalan | telefon: +90 513 450 92 53 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Öğr. Büreyre Eraslan Öcalan | telefon: 0 (503) 719 59 38 | departman: İK | siniflandirma: CONFIDENTIAL
+ad_soyad: Mefharet Aslan | eposta: mefharet.aslan@kurum.org.tr | telefon: 0537 986 85 55 | kart_no: 4643459731730332 | siniflandirma: INTERNAL
+ad_soyad: Nevsal Erdoğan | eposta: nevsal.erdogan54@kurum.org.tr | telefon: 0527 370 43 14 | kart_no: 5284809473181568 | siniflandirma: INTERNAL
+ad_soyad: Gülter Sakarya | eposta: gulter.sakarya@sirket.com.tr | telefon: 05171525876 | kart_no: 5294 7611 1079 7645 | siniflandirma: INTERNAL
+ad_soyad: Savak Bilgin | eposta: savak.bilgin87@sirket.com.tr | telefon: 05355721965 | kart_no: 5322-6934-8540-3903 | siniflandirma: INTERNAL

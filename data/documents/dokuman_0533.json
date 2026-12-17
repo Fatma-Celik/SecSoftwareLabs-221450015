@@ -1,35 +1,90 @@
 {
-  "baslik": "Şirket içi duyuru panosu",
-  "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Raporun güncel hali ekip klasörüne eklendi."
-  ],
+  "baslik": "Fatura listesi",
+  "notlar": [],
   "kayitlar": [
     {
-      "birim": "İnsan Kaynakları",
-      "duyuru": "Ofis taşınma tarihi açıklandı",
-      "tarih": "2026-07-22"
+      "fatura_no": "5966771539022626",
+      "firma": "Türk Telekom",
+      "dahili_hat": "8618",
+      "vade": "2026-05-24",
+      "tarih_kodu": "20260926"
     },
     {
-      "birim": "Satın Alma",
-      "duyuru": "Yeni eğitim takvimi yayımlandı",
-      "tarih": "2026-09-29"
+      "fatura_no": "3650032990900647",
+      "firma": "Tevetoğlu Şener A.Ş.",
+      "dahili_hat": "7661",
+      "vade": "2026-11-27",
+      "tarih_kodu": "20260209"
     },
     {
-      "birim": "Internal Audit",
-      "duyuru": "Yeni eğitim takvimi yayımlandı",
-      "tarih": "2026-06-26"
+      "fatura_no": "1442787355404235",
+      "firma": "Sakarya Sezer San.",
+      "dahili_hat": "7562",
+      "vade": "2026-04-29",
+      "tarih_kodu": "20260124"
     },
     {
-      "birim": "Bilgi İşlem",
-      "duyuru": "Ofis taşınma tarihi açıklandı",
-      "tarih": "2026-02-06"
+      "fatura_no": "9792067549393436",
+      "firma": "BASF Türkiye",
+      "dahili_hat": "1314",
+      "vade": "2026-07-08",
+      "tarih_kodu": "20260219"
     },
     {
-      "birim": "İnsan Kaynakları",
-      "duyuru": "Yeni eğitim takvimi yayımlandı",
-      "tarih": "2026-03-12"
+      "fatura_no": "4539252878357332",
+      "firma": "Eraslan San.",
+      "dahili_hat": "2615",
+      "vade": "2026-05-22",
+      "tarih_kodu": "20260824"
+    },
+    {
+      "fatura_no": "3307345330236411",
+      "firma": "Bilgin Akar Ltd.",
+      "dahili_hat": "3499",
+      "vade": "2026-05-21",
+      "tarih_kodu": "20261016"
+    },
+    {
+      "fatura_no": "4740985372033501",
+      "firma": "İÇDAŞ Çelik Enerji",
+      "dahili_hat": "2189",
+      "vade": "2026-01-06",
+      "tarih_kodu": "20260718"
+    },
+    {
+      "fatura_no": "6023251071555874",
+      "firma": "Şener A.Ş.",
+      "dahili_hat": "5370",
+      "vade": "2026-02-21",
+      "tarih_kodu": "20251216"
+    },
+    {
+      "fatura_no": "0422456411992551",
+      "firma": "Akçay A.Ş.",
+      "dahili_hat": "3156",
+      "vade": "2026-04-22",
+      "tarih_kodu": "20260930"
+    },
+    {
+      "fatura_no": "5380781913505342",
+      "firma": "Durdu Duran A.Ş.",
+      "dahili_hat": "2120",
+      "vade": "2026-04-15",
+      "tarih_kodu": "20260213"
+    },
+    {
+      "fatura_no": "9715755716632824",
+      "firma": "Borusan Otomotiv",
+      "dahili_hat": "7710",
+      "vade": "2026-11-22",
+      "tarih_kodu": "20260912"
+    },
+    {
+      "fatura_no": "3061621856352001",
+      "firma": "Vestel Beyaz Eşya",
+      "dahili_hat": "8140",
+      "vade": "2026-06-14",
+      "tarih_kodu": "20260215"
     }
   ]
 }

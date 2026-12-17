@@ -1,8 +1,5 @@
-musteri,eposta,kart_no,tutar
-İzgü Türk,izgu.turk@posta.com.tr,5342049561213771,236.49
-Atagün Güçlü,atagun.guclu@posta.com.tr,5304235973711223,24309.77
-Şerman Öcalan,serman.ocalan@kurum.org.tr,5356-0858-1670-4688,13886.08
-Fatmanur Türk,fatmanur.turk34@sirket.com.tr,5368 3210 2192 3789,18313.33
-Şerafeddin Fırat,serafeddin.firat@posta.com.tr,5461-8033-2426-0502,448.14
-Özertem Güçlü,ozertem.guclu@sirket.com.tr,5480425373377735,5699.49
-Zehranur Alemdar,zehranur.alemdar@ornekmail.com,5128 2178 1923 6536,13366.07
+ad_soyad,eposta,telefon,kart_no,siniflandirma
+Uğur Sezgin,ugur.sezgin21@ornekmail.com,+90 558 520 43 94,5177729665633707,SECRET
+Sıylıhan Aslan,siylihan.aslan8@ornekmail.com,05559341956,4055 8000 2722 1422,SECRET
+Vacibe Sezer,vacibe.sezer@posta.com.tr,+90 506 127 77 38,5413 6817 2031 3698,SECRET
+Vildane Arsoy,vildane.arsoy20@kurum.org.tr,05107158223,5573525953322270,SECRET

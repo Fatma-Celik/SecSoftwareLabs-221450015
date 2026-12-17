@@ -1,41 +1,53 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Toplantı notları",
   "notlar": [
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
     "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Eryıldız Durmuş",
-      "durum": "Tamamlandı",
-      "bitis": "2026-07-31"
+      "konu": "Eğitim",
+      "katilimci": "Ülküm Aksu İhsanoğlu",
+      "karar": "İncelenecek",
+      "tarih": "2026-10-27"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Erdibay Çokan Durmuş Şensoy",
-      "durum": "Devam ediyor",
-      "bitis": "2026-10-16"
+      "konu": "Eğitim",
+      "katilimci": "Hürüyet Zümre Çorlu Yaman",
+      "karar": "Onaylandı",
+      "tarih": "2026-09-21"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Göken Durdu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-22"
+      "konu": "İşe alım",
+      "katilimci": "Galip Dumanlı",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-23"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Dr. Tomurcuk Gülseren Çetin Manço",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-09"
+      "konu": "Satın alma",
+      "katilimci": "Hanbiken İlkbahar Türk Ertaş",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-20"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Prof. Erdemer Duran",
-      "durum": "Açık",
-      "bitis": "2026-05-29"
+      "konu": "Bütçe",
+      "katilimci": "Saire Dumanlı",
+      "karar": "Ertelendi",
+      "tarih": "2026-06-03"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Öğr. Nilcan Tercan Hayrioğlu",
+      "karar": "Ertelendi",
+      "tarih": "2026-03-20"
+    },
+    {
+      "konu": "İşe alım",
+      "katilimci": "Aral Akçay Dumanlı",
+      "karar": "Onaylandı",
+      "tarih": "2026-03-04"
     }
   ]
 }

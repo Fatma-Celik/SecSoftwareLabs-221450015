@@ -1,13 +1,7 @@
-Sezgin Yüksel Şti. ürün listesi
+Akdeniz Tic. ürün listesi
 
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Raporun güncel hali ekip klasörüne eklendi.
 
-urun: Magni Paketi | sehir: Karakucakside | stok: 134 | fiyat: 18222.91 | tarih: 2026-03-28
-urun: Ex Paketi | sehir: Birbenmouth | stok: 380 | fiyat: 3359.16 | tarih: 2026-05-07
-urun: Ea Seti | sehir: Şafakborough | stok: 426 | fiyat: 14186.03 | tarih: 2026-05-27
-urun: Voluptates Modeli | sehir: Yurttaşfurt | stok: 85 | fiyat: 2442.16 | tarih: 2026-04-03
-urun: Odio Modeli | sehir: New Eroğul | stok: 443 | fiyat: 17394.49 | tarih: 2026-07-27
-urun: Vitae Paketi | sehir: Port Demiryürek | stok: 181 | fiyat: 4226.51 | tarih: 2026-09-21
+urun: Odio Paketi | sehir: Gülentown | stok: 476 | fiyat: 50.38 | tarih: 2026-09-12
+urun: Aliquid Paketi | sehir: Müşüretown | stok: 195 | fiyat: 23929.72 | tarih: 2026-06-23
+urun: Deleniti Seti | sehir: Abidport | stok: 49 | fiyat: 1804.47 | tarih: 2026-02-28

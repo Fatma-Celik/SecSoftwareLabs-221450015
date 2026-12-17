@@ -1,96 +1,51 @@
 {
-  "baslik": "Proje görev listesi",
-  "notlar": [],
+  "baslik": "Sezer San. ürün listesi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Duruöz Şensoy",
-      "durum": "Tamamlandı",
-      "bitis": "2026-03-13"
+      "urun": "Accusamus Seti",
+      "sehir": "Şahmettinville",
+      "stok": "185",
+      "fiyat": "19815.99",
+      "tarih": "2026-08-18"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Eryıldız Şensoy",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-24"
+      "urun": "Quasi Paketi",
+      "sehir": "Oluşberg",
+      "stok": "14",
+      "fiyat": "7898.36",
+      "tarih": "2026-05-15"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Özaslan Öcalan",
-      "durum": "Açık",
-      "bitis": "2026-09-06"
+      "urun": "Corporis Seti",
+      "sehir": "West Efeville",
+      "stok": "277",
+      "fiyat": "3538.08",
+      "tarih": "2026-06-15"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Nehip Çamurcuoğlu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-02-05"
+      "urun": "Eius Seti",
+      "sehir": "Port Remazan",
+      "stok": "305",
+      "fiyat": "409.96",
+      "tarih": "2026-10-22"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Yrd. Doç. Özüdoğru Yılmaz",
-      "durum": "Devam ediyor",
-      "bitis": "2026-03-12"
+      "urun": "Quasi Paketi",
+      "sehir": "West Zümre",
+      "stok": "96",
+      "fiyat": "18127.25",
+      "tarih": "2026-05-12"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Şendoğan Sezgin",
-      "durum": "Açık",
-      "bitis": "2026-04-13"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Safinaz Akçay",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-11"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Sevim Hümeyra Bilir Ertaş",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-12"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "İlklima Sakarya Yılmaz",
-      "durum": "Tamamlandı",
-      "bitis": "2026-07-02"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Övün İçimbike Tevetoğlu Arslan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-04-10"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Nural Andiç Şama Aslan",
-      "durum": "Tamamlandı",
-      "bitis": "2026-08-21"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Kısmet Eraslan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-08-27"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Gülenay Fatigül Fırat",
-      "durum": "Açık",
-      "bitis": "2026-10-09"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Bay Ülküdeş Öğet Sezgin",
-      "durum": "Tamamlandı",
-      "bitis": "2026-08-06"
-    },
-    {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Muhiye Tarhan Yaman",
-      "durum": "Devam ediyor",
-      "bitis": "2026-09-22"
+      "urun": "Impedit Modeli",
+      "sehir": "North Hayrünnisa",
+      "stok": "475",
+      "fiyat": "1110.30",
+      "tarih": "2026-06-14"
     }
   ]
 }

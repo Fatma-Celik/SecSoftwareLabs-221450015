@@ -1,10 +1,13 @@
-Ödeme kayıtları
+Bülten abone listesi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Ekip içi geri bildirimler olumlu yönde.
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
 
-musteri: Bengibay Şide Erdoğan Dumanlı | kart_no: 5494769735779078 | tutar: 8498.08 | tarih: 2026-02-21
-musteri: Dr. Muhiye Nazlihan Demirel Erdoğan | kart_no: 5333-5658-8043-4161 | tutar: 24586.43 | tarih: 2026-07-17
-musteri: Melûl Ferhan Demirel | kart_no: 4827 5539 4237 3334 | tutar: 6825.29 | tarih: 2026-09-17
-musteri: Prof. Işıkay Zorlu | kart_no: 5139 5211 1790 8077 | tutar: 20388.40 | tarih: 2026-03-13
-musteri: Denizalp Özkent Yaman Yüksel | kart_no: 5394 7284 6392 0867 | tutar: 17769.04 | tarih: 2026-10-18
+ad_soyad: Berkal İhsanoğlu | eposta: berkal.ihsanoglu@kurum.org.tr
+ad_soyad: Birgül Türk | eposta: birgul.turk@kurum.org.tr
+ad_soyad: Server Seven | eposta: server.seven@ornekmail.com
+ad_soyad: Ilgı Öcalan | eposta: ilgi.ocalan@ornekmail.com
+ad_soyad: Erşat Öcalan | eposta: ersat.ocalan89@kurum.org.tr
+ad_soyad: Saire Gül | eposta: saire.gul69@sirket.com.tr
+ad_soyad: Sebigül Seven | eposta: sebigul.seven39@kurum.org.tr

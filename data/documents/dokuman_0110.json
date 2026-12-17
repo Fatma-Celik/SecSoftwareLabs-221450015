@@ -1,65 +1,72 @@
 {
   "baslik": "Fatura listesi",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "fatura_no": "2251790864168621",
-      "firma": "Çamurcuoğlu Ltd.",
-      "dahili_hat": "8879",
-      "vade": "2026-05-27",
-      "tarih_kodu": "20261123"
+      "fatura_no": "1162411241272386",
+      "firma": "Sezer Akçay Şti.",
+      "dahili_hat": "5803",
+      "vade": "2026-07-22",
+      "tarih_kodu": "20260808"
     },
     {
-      "fatura_no": "8376938983314651",
-      "firma": "İhsanoğlu A.Ş.",
-      "dahili_hat": "2843",
-      "vade": "2026-11-05",
-      "tarih_kodu": "20260519"
+      "fatura_no": "6827567043103855",
+      "firma": "Sakarya Ltd.",
+      "dahili_hat": "6616",
+      "vade": "2026-08-16",
+      "tarih_kodu": "20260819"
     },
     {
-      "fatura_no": "6655355904259799",
-      "firma": "Akçay İhsanoğlu Tic.",
-      "dahili_hat": "8216",
-      "vade": "2026-11-21",
-      "tarih_kodu": "20251230"
+      "fatura_no": "5798877492424371",
+      "firma": "Aksu Şensoy Şti.",
+      "dahili_hat": "5720",
+      "vade": "2025-12-21",
+      "tarih_kodu": "20260710"
     },
     {
-      "fatura_no": "0335211039240514",
-      "firma": "Hançer Şti.",
-      "dahili_hat": "8373",
-      "vade": "2026-08-07",
-      "tarih_kodu": "20260126"
+      "fatura_no": "0254729284222238",
+      "firma": "Assan Alüminyum",
+      "dahili_hat": "1674",
+      "vade": "2026-08-12",
+      "tarih_kodu": "20260508"
     },
     {
-      "fatura_no": "7053833884879208",
-      "firma": "Arslan Ertaş Şti.",
-      "dahili_hat": "9631",
-      "vade": "2026-07-07",
-      "tarih_kodu": "20260625"
+      "fatura_no": "5927452380552571",
+      "firma": "Çetin Şafak A.Ş.",
+      "dahili_hat": "3663",
+      "vade": "2025-12-08",
+      "tarih_kodu": "20260111"
     },
     {
-      "fatura_no": "0420439407016454",
-      "firma": "Akdeniz Şti.",
-      "dahili_hat": "1312",
-      "vade": "2026-06-15",
-      "tarih_kodu": "20260331"
+      "fatura_no": "8410672752088543",
+      "firma": "Bilgin Zorlu Şti.",
+      "dahili_hat": "5748",
+      "vade": "2026-07-08",
+      "tarih_kodu": "20260717"
     },
     {
-      "fatura_no": "4636815798123877",
-      "firma": "Sezgin A.Ş.",
-      "dahili_hat": "1352",
-      "vade": "2026-04-23",
-      "tarih_kodu": "20260217"
+      "fatura_no": "9297517028140697",
+      "firma": "BASF Türkiye",
+      "dahili_hat": "8306",
+      "vade": "2026-02-27",
+      "tarih_kodu": "20260526"
     },
     {
-      "fatura_no": "0384576205554389",
-      "firma": "CarrefourSA",
-      "dahili_hat": "2015",
-      "vade": "2026-08-24",
-      "tarih_kodu": "20260325"
+      "fatura_no": "5150939834301879",
+      "firma": "Gülen Ertaş Şti.",
+      "dahili_hat": "9385",
+      "vade": "2026-08-29",
+      "tarih_kodu": "20260616"
+    },
+    {
+      "fatura_no": "6375998056265655",
+      "firma": "Ergül A.Ş.",
+      "dahili_hat": "5663",
+      "vade": "2026-06-09",
+      "tarih_kodu": "20260113"
     }
   ]
 }

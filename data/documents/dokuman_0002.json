@@ -1,39 +1,45 @@
 {
-  "baslik": "Şirket içi duyuru panosu",
+  "baslik": "Fatura listesi",
   "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "birim": "Internal Audit",
-      "duyuru": "Ofis taşınma tarihi açıklandı",
-      "tarih": "2026-04-25"
+      "fatura_no": "2719374529912410",
+      "firma": "Sezer San.",
+      "dahili_hat": "6111",
+      "vade": "2026-04-15",
+      "tarih_kodu": "20260321"
     },
     {
-      "birim": "İnsan Kaynakları",
-      "duyuru": "Çalışma saatleri güncellendi",
-      "tarih": "2026-01-24"
+      "fatura_no": "9663193149190588",
+      "firma": "Bilir Tic.",
+      "dahili_hat": "7071",
+      "vade": "2026-01-12",
+      "tarih_kodu": "20260109"
     },
     {
-      "birim": "İnsan Kaynakları",
-      "duyuru": "Ofis taşınma tarihi açıklandı",
-      "tarih": "2026-01-21"
+      "fatura_no": "1850671657262842",
+      "firma": "Sakarya Ergül Tic.",
+      "dahili_hat": "8921",
+      "vade": "2026-07-26",
+      "tarih_kodu": "20260316"
     },
     {
-      "birim": "Bilgi İşlem",
-      "duyuru": "Yeni eğitim takvimi yayımlandı",
-      "tarih": "2026-05-12"
+      "fatura_no": "7694531473799659",
+      "firma": "Gül San.",
+      "dahili_hat": "9098",
+      "vade": "2026-06-30",
+      "tarih_kodu": "20260121"
     },
     {
-      "birim": "Satın Alma",
-      "duyuru": "Çalışma saatleri güncellendi",
-      "tarih": "2026-01-22"
-    },
-    {
-      "birim": "Satın Alma",
-      "duyuru": "Yeni eğitim takvimi yayımlandı",
-      "tarih": "2026-05-04"
+      "fatura_no": "5273545494808311",
+      "firma": "Çorlu Durmuş Tic.",
+      "dahili_hat": "7658",
+      "vade": "2026-10-22",
+      "tarih_kodu": "20260805"
     }
   ]
 }

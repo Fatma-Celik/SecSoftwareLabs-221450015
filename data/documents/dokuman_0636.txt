@@ -1,10 +1,9 @@
-Toplantı notları
+Etkinlik takvimi
 
 Stok durumu her hafta güncellenmektedir.
+Eğitim programı için katılımcı listesi netleşti.
 
-konu: Pazarlama | katilimci: Dr. Dinçkol Denkel Hançer | karar: Ertelendi | tarih: 2026-02-17
-konu: Pazarlama | katilimci: Çev. Harbinaz Günsel Öcalan | karar: İncelenecek | tarih: 2026-05-03
-konu: Eğitim | katilimci: Beren Akgündüz | karar: Ertelendi | tarih: 2026-11-30
-konu: Pazarlama | katilimci: Dr. Nurey Armahan Dumanlı Bilge | karar: Onaylandı | tarih: 2026-09-30
-konu: Satın alma | katilimci: Kavurt Yorulmaz | karar: İncelenecek | tarih: 2026-06-07
-konu: Bütçe | katilimci: Öğr. Gülmisal Gülsiye Öcalan Kısakürek | karar: Ertelendi | tarih: 2026-08-02
+etkinlik: Atölye | sehir: Bilginshire | kontenjan: 39 | tarih: 2026-05-21
+etkinlik: Panel | sehir: Dincerfort | kontenjan: 270 | tarih: 2026-07-09
+etkinlik: Fuar | sehir: Tevetoğluhaven | kontenjan: 300 | tarih: 2026-11-07
+etkinlik: Fuar | sehir: Türkville | kontenjan: 91 | tarih: 2026-07-21

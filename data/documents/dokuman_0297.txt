@@ -1,10 +1,13 @@
-Etkinlik takvimi
+Toplantı notları
 
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Eğitim programı için katılımcı listesi netleşti.
 
-etkinlik: Panel | sehir: Port Benoltown | kontenjan: 114 | tarih: 2026-05-24
-etkinlik: Panel | sehir: New Dincermouth | kontenjan: 219 | tarih: 2026-05-01
-etkinlik: Seminer | sehir: Lake Semender | kontenjan: 222 | tarih: 2026-03-23
-etkinlik: Fuar | sehir: North Alcan | kontenjan: 203 | tarih: 2026-08-13
-etkinlik: Panel | sehir: North Müretborough | kontenjan: 107 | tarih: 2026-08-05
-etkinlik: Fuar | sehir: Lake Enginizland | kontenjan: 139 | tarih: 2026-11-13
-etkinlik: Seminer | sehir: South Sevgen | kontenjan: 212 | tarih: 2026-10-08
+konu: Pazarlama | katilimci: Yrd. Doç. Saydam Akdeniz | karar: Ertelendi | tarih: 2026-03-03
+konu: Bütçe | katilimci: Kınel Akdeniz | karar: Onaylandı | tarih: 2026-06-24
+konu: Pazarlama | katilimci: Av. Güngören Zengin Güçlü | karar: Ertelendi | tarih: 2026-10-25
+konu: Eğitim | katilimci: Çev. Alaz Samahat Korutürk Bilge | karar: Onaylandı | tarih: 2026-03-09
+konu: Bütçe | katilimci: Okt. Merdi Sezal Bilgin | karar: Onaylandı | tarih: 2026-11-15

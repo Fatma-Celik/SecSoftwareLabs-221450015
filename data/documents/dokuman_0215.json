@@ -1,127 +1,133 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
     "Raporun güncel hali ekip klasörüne eklendi.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Stok durumu her hafta güncellenmektedir.",
-    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Esengün Akçay",
+      "urun": "Voluptas",
+      "tutar": "13276.80",
       "aciklama": "",
-      "bitis": "2026-07-13"
+      "tarih": "2026-02-05"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Ersel Gül",
+      "urun": "Assumenda",
+      "tutar": "12278.33",
       "aciklama": "",
-      "bitis": "2026-11-25"
+      "tarih": "2026-02-25"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Yunt Erdoğan",
+      "urun": "Facere",
+      "tutar": "20428.41",
       "aciklama": "",
-      "bitis": "2026-11-27"
+      "tarih": "2026-06-07"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Şendoğan Zorlu",
+      "urun": "Suscipit",
+      "tutar": "983.03",
       "aciklama": "",
-      "bitis": "2026-08-18"
+      "tarih": "2026-01-10"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Üstün Zengin",
+      "urun": "Odio",
+      "tutar": "10915.03",
       "aciklama": "",
-      "bitis": "2026-07-28"
+      "tarih": "2026-09-19"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "İrfan Bilir Çamurcuoğlu",
+      "urun": "Iusto",
+      "tutar": "15467.04",
       "aciklama": "",
-      "bitis": "2025-12-30"
+      "tarih": "2026-03-14"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Zilfa Akçay",
+      "urun": "Magni",
+      "tutar": "24132.18",
       "aciklama": "",
-      "bitis": "2026-07-13"
+      "tarih": "2026-04-22"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Dr. Faize Arsoy Gülen",
+      "urun": "Ratione",
+      "tutar": "13408.05",
       "aciklama": "",
-      "bitis": "2026-03-12"
+      "tarih": "2026-07-08"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Enfes Sezen Zorlu",
+      "urun": "Facere",
+      "tutar": "17727.48",
       "aciklama": "",
-      "bitis": "2026-07-02"
+      "tarih": "2026-04-16"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Koray Arsoy",
-      "aciklama": "",
-      "bitis": "2026-06-29"
+      "urun": "Adipisci",
+      "tutar": "17637.56",
+      "aciklama": "İade 5482 2105 3161 1771 numaralı karta yapıldı",
+      "tarih": "2026-05-12"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Törel Yüksel",
+      "urun": "Cupiditate",
+      "tutar": "4454.77",
       "aciklama": "",
-      "bitis": "2026-11-10"
+      "tarih": "2026-04-19"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Prof. Oğuzman Yaman",
+      "urun": "Veritatis",
+      "tutar": "20918.00",
       "aciklama": "",
-      "bitis": "2026-06-07"
+      "tarih": "2026-07-27"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Uz. Selâtin Akça",
+      "urun": "Eius",
+      "tutar": "10254.60",
       "aciklama": "",
-      "bitis": "2026-07-23"
+      "tarih": "2026-07-16"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Zahid Gül",
-      "aciklama": "Bu madde INTERNAL olarak işaretlendi",
-      "bitis": "2026-06-21"
+      "urun": "Repellat",
+      "tutar": "15434.32",
+      "aciklama": "",
+      "tarih": "2026-08-13"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Ayhan Gürcüye İnönü Soylu",
+      "urun": "Totam",
+      "tutar": "4250.41",
       "aciklama": "",
-      "bitis": "2026-03-16"
+      "tarih": "2026-07-01"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Erseç Arsoy",
+      "urun": "Doloribus",
+      "tutar": "21558.69",
       "aciklama": "",
-      "bitis": "2026-03-16"
+      "tarih": "2026-10-03"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Türkmen Dilder Fırat",
+      "urun": "Id",
+      "tutar": "12029.78",
       "aciklama": "",
-      "bitis": "2026-12-03"
+      "tarih": "2026-04-20"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Oguş Simten Çamurcuoğlu Ertaş",
+      "urun": "Itaque",
+      "tutar": "21953.91",
       "aciklama": "",
-      "bitis": "2026-11-23"
+      "tarih": "2026-08-22"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Akçabay Toy Hayrioğlu",
+      "urun": "Quaerat",
+      "tutar": "3208.61",
       "aciklama": "",
-      "bitis": "2026-01-25"
+      "tarih": "2026-06-11"
+    },
+    {
+      "urun": "Occaecati",
+      "tutar": "16198.95",
+      "aciklama": "",
+      "tarih": "2026-11-14"
     }
   ]
 }

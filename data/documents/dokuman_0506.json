@@ -1,73 +1,37 @@
 {
   "baslik": "Fatura listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "fatura_no": "8844370661875648",
-      "firma": "Ertaş Tic.",
-      "dahili_hat": "8657",
-      "vade": "2026-02-26",
-      "tarih_kodu": "20260319"
+      "fatura_no": "3530688568467678",
+      "firma": "Borusan Otomotiv",
+      "dahili_hat": "1302",
+      "vade": "2026-01-23",
+      "tarih_kodu": "20260529"
     },
     {
-      "fatura_no": "2636815418589909",
-      "firma": "Enka İnşaat",
-      "dahili_hat": "3443",
-      "vade": "2026-04-10",
-      "tarih_kodu": "20260301"
+      "fatura_no": "9645837449597524",
+      "firma": "Yücel Boru ve Profil",
+      "dahili_hat": "4785",
+      "vade": "2026-10-01",
+      "tarih_kodu": "20260422"
     },
     {
-      "fatura_no": "7729108450786041",
+      "fatura_no": "5317555928974877",
+      "firma": "Yüksel Ltd.",
+      "dahili_hat": "2425",
+      "vade": "2026-03-29",
+      "tarih_kodu": "20260217"
+    },
+    {
+      "fatura_no": "1486267511997647",
       "firma": "Şok Marketler",
-      "dahili_hat": "6952",
-      "vade": "2026-09-24",
-      "tarih_kodu": "20261014"
-    },
-    {
-      "fatura_no": "6605033746983307",
-      "firma": "Öcalan Eraslan A.Ş.",
-      "dahili_hat": "8914",
-      "vade": "2026-04-01",
-      "tarih_kodu": "20260117"
-    },
-    {
-      "fatura_no": "7306718222667946",
-      "firma": "Şener A.Ş.",
-      "dahili_hat": "1264",
-      "vade": "2026-08-20",
-      "tarih_kodu": "20260728"
-    },
-    {
-      "fatura_no": "8788653859067393",
-      "firma": "Demir San.",
-      "dahili_hat": "4348",
-      "vade": "2026-12-11",
-      "tarih_kodu": "20260804"
-    },
-    {
-      "fatura_no": "4289876055049224",
-      "firma": "Sakarya Ltd.",
-      "dahili_hat": "8461",
-      "vade": "2026-04-04",
-      "tarih_kodu": "20260327"
-    },
-    {
-      "fatura_no": "0486186706632012",
-      "firma": "Çorlu A.Ş.",
-      "dahili_hat": "3668",
-      "vade": "2026-06-25",
-      "tarih_kodu": "20261109"
-    },
-    {
-      "fatura_no": "9073992891982712",
-      "firma": "Çamurcuoğlu Karadeniz Ltd.",
-      "dahili_hat": "3521",
-      "vade": "2026-05-16",
-      "tarih_kodu": "20260124"
+      "dahili_hat": "4670",
+      "vade": "2026-09-12",
+      "tarih_kodu": "20261002"
     }
   ]
 }

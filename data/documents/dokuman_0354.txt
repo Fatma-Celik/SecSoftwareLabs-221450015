@@ -1,11 +1,9 @@
 Birim yazışma özeti
 
-Stok durumu her hafta güncellenmektedir.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 Raporun güncel hali ekip klasörüne eklendi.
 
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-08-24
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-12-02
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2025-12-30
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-03-04
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-02-15
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-03-31
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-09-28
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-06-15
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-08-23
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-01-09

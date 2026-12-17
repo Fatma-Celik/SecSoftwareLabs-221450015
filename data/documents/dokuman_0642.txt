@@ -1,17 +1,17 @@
-Etkinlik katılım listesi
+İade işlemleri
 
-Eğitim programı için katılımcı listesi netleşti.
-Toplantıda haftalık hedefler gözden geçirildi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-Ekip içi geri bildirimler olumlu yönde.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-katilimci: Asiman Akgündüz | sehir: Türkberg | not: Ulaşım için 0530-296-04-44 aranacak | tarih: 2026-12-05
-katilimci: Bayan Zerafet Nurhayet İnönü | sehir: East Denizalp | tarih: 2025-12-21
-katilimci: Habibe Büreyre Seven Erdoğan | sehir: South Benicechester | tarih: 2026-11-13
-katilimci: Uz. Şefiye Abiye Hançer Güçlü | sehir: Akçayview | tarih: 2026-02-03
-katilimci: Zerafet Arsoy | sehir: South Elifnurshire | tarih: 2026-03-02
-katilimci: Durmuşali Zorlu | sehir: Port Ferat | tarih: 2026-03-13
-katilimci: Züfer Sakarya | sehir: Arslanville | tarih: 2026-03-23
-katilimci: Çev. Cezayir Yurttaş Ülker | sehir: Tutkunmouth | not: Ulaşım için 0547 158 73 38 aranacak | tarih: 2026-09-01
+urun: Dolores | tutar: 4010.31 | tarih: 2025-12-12
+urun: Ratione | tutar: 13389.76 | tarih: 2026-05-27
+urun: Ratione | tutar: 12494.38 | tarih: 2026-08-13
+urun: Aspernatur | tutar: 24309.67 | tarih: 2026-11-16
+urun: Laborum | tutar: 1455.89 | tarih: 2026-06-07
+urun: Voluptatibus | tutar: 9116.99 | tarih: 2026-01-30
+urun: At | tutar: 1006.60 | tarih: 2026-08-25
+urun: Libero | tutar: 7305.58 | tarih: 2025-12-29
+urun: Harum | tutar: 6899.07 | tarih: 2026-07-13
+urun: Explicabo | tutar: 16975.29 | aciklama: İade 5215 0632 4051 0261 numaralı karta yapıldı | tarih: 2026-11-17
+urun: Aliquam | tutar: 17514.57 | tarih: 2026-09-07
