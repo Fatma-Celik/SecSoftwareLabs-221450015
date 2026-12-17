@@ -1,84 +1,95 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
     "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Ekip içi geri bildirimler olumlu yönde.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "katilimci": "Dr. Günkurt Şanlı Öcalan",
-      "sehir": "East Andiçmouth",
-      "not": "Ulaşım için +90 557 822 48 49 aranacak",
-      "tarih": "2026-05-08"
+      "gorev": "Yayın",
+      "sorumlu": "Doç. Seha Sahir Eraslan",
+      "aciklama": "",
+      "bitis": "2026-10-02"
     },
     {
-      "katilimci": "Bağdat Bilir",
-      "sehir": "Mazlumfort",
-      "not": "",
-      "tarih": "2026-05-06"
+      "gorev": "Analiz",
+      "sorumlu": "Yrd. Doç. Piran Nevsale Bilgin",
+      "aciklama": "",
+      "bitis": "2026-02-07"
     },
     {
-      "katilimci": "Uz. Kaver Ervaniye Yüksel Korutürk",
-      "sehir": "Mihriyechester",
-      "not": "",
-      "tarih": "2026-11-17"
+      "gorev": "Geliştirme",
+      "sorumlu": "Dr. Aysuna Bilge Demir",
+      "aciklama": "",
+      "bitis": "2026-02-13"
     },
     {
-      "katilimci": "Nevsale Bilgin Yaman",
-      "sehir": "Çorluton",
-      "not": "",
-      "tarih": "2026-11-03"
+      "gorev": "Test",
+      "sorumlu": "Prof. Uraltay Şafak",
+      "aciklama": "",
+      "bitis": "2026-08-04"
     },
     {
-      "katilimci": "Birgit Tekbay Aksu Çetin",
-      "sehir": "Tevetoğluland",
-      "not": "",
-      "tarih": "2026-05-02"
+      "gorev": "Geliştirme",
+      "sorumlu": "Kaşif Kısakürek",
+      "aciklama": "",
+      "bitis": "2026-08-04"
     },
     {
-      "katilimci": "Şahdiye Ertaş Fırat",
-      "sehir": "Hurşidetown",
-      "not": "Ulaşım için 0 (530) 229 64 75 aranacak",
-      "tarih": "2026-08-25"
+      "gorev": "Yayın",
+      "sorumlu": "Arş. Gör. Hüda Çağlar Bilge Akça",
+      "aciklama": "",
+      "bitis": "2025-12-20"
     },
     {
-      "katilimci": "Us Sadittin İnönü Aslan",
-      "sehir": "Dündaralpport",
-      "not": "",
-      "tarih": "2026-05-21"
+      "gorev": "Analiz",
+      "sorumlu": "Us Sadittin İnönü Aslan",
+      "aciklama": "",
+      "bitis": "2026-10-10"
     },
     {
-      "katilimci": "Öğr. Abdulkadir Gül",
-      "sehir": "Ezginburgh",
-      "not": "",
-      "tarih": "2026-06-19"
+      "gorev": "Geliştirme",
+      "sorumlu": "Dilfeza Arslan",
+      "aciklama": "",
+      "bitis": "2026-06-02"
     },
     {
-      "katilimci": "Teber Gençay Karadeniz Şener",
-      "sehir": "East Çakırca",
-      "not": "",
-      "tarih": "2026-09-26"
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Abdulkadir Gül",
+      "aciklama": "",
+      "bitis": "2026-11-21"
     },
     {
-      "katilimci": "Arş. Gör. Özakan İhsanoğlu",
-      "sehir": "New Torhanfort",
-      "not": "",
-      "tarih": "2025-12-11"
+      "gorev": "Test",
+      "sorumlu": "Tomurcuk İnönü",
+      "aciklama": "",
+      "bitis": "2026-02-23"
     },
     {
-      "katilimci": "Işıman İsak Sezgin Hançer",
-      "sehir": "North Nural",
-      "not": "",
-      "tarih": "2026-11-09"
+      "gorev": "Geliştirme",
+      "sorumlu": "Teber Gençay Karadeniz Şener",
+      "aciklama": "",
+      "bitis": "2026-07-01"
     },
     {
-      "katilimci": "Atilhan Gül",
-      "sehir": "Alemdarland",
-      "not": "",
-      "tarih": "2026-09-25"
+      "gorev": "Analiz",
+      "sorumlu": "Birgit Arsoy",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-10-08"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Arş. Gör. Özakan İhsanoğlu",
+      "aciklama": "",
+      "bitis": "2026-07-09"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Sümeyye Hayrioğlu",
+      "aciklama": "",
+      "bitis": "2026-06-23"
     }
   ]
 }

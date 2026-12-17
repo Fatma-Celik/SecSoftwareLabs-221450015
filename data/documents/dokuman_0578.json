@@ -1,59 +1,48 @@
 {
   "baslik": "İade işlemleri",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "urun": "Laborum",
-      "tutar": "2552.31",
-      "aciklama": "İade 5585184668985934 numaralı karta yapıldı",
-      "tarih": "2026-08-05"
+      "urun": "Mollitia",
+      "tutar": "1269.19",
+      "aciklama": "",
+      "tarih": "2026-03-01"
     },
     {
-      "urun": "Accusantium",
-      "tutar": "11747.73",
+      "urun": "Sequi",
+      "tutar": "15208.84",
       "aciklama": "",
-      "tarih": "2026-11-29"
+      "tarih": "2026-11-14"
     },
     {
-      "urun": "Earum",
-      "tutar": "13552.15",
+      "urun": "Ipsa",
+      "tutar": "3415.51",
       "aciklama": "",
-      "tarih": "2026-03-20"
+      "tarih": "2026-10-16"
     },
     {
-      "urun": "Id",
-      "tutar": "16436.85",
+      "urun": "Iste",
+      "tutar": "19917.67",
       "aciklama": "",
-      "tarih": "2026-10-18"
+      "tarih": "2026-05-30"
     },
     {
-      "urun": "Nobis",
-      "tutar": "6919.06",
-      "aciklama": "",
-      "tarih": "2026-07-18"
+      "urun": "Quam",
+      "tutar": "2841.72",
+      "aciklama": "İade 5583716115866860 numaralı karta yapıldı",
+      "tarih": "2026-09-30"
     },
     {
-      "urun": "Inventore",
-      "tutar": "21646.58",
+      "urun": "Adipisci",
+      "tutar": "18769.60",
       "aciklama": "",
-      "tarih": "2026-04-25"
-    },
-    {
-      "urun": "Soluta",
-      "tutar": "23748.88",
-      "aciklama": "",
-      "tarih": "2026-09-27"
-    },
-    {
-      "urun": "Necessitatibus",
-      "tutar": "6556.83",
-      "aciklama": "",
-      "tarih": "2026-12-01"
+      "tarih": "2026-04-12"
     }
   ]
 }

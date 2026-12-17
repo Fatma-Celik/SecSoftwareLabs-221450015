@@ -1,5 +1,3 @@
-ad_soyad,telefon,departman,siniflandirma
-Çev. Nuyan Arslan,0516-797-87-73,Satış,SECRET
-Öztürk Arslan,0522-945-06-29,İK,SECRET
-Mutluhan Türk,05388854337,Finans,SECRET
-Fazul Alemdar,0510-686-47-64,Finans,SECRET
+ad_soyad,eposta,telefon,kart_no,siniflandirma
+Menişan Fırat,menisan.firat@sirket.com.tr,0511 605 78 63,5266036162486072,CONFIDENTIAL
+Züheyla Şama,zuheyla.sama82@posta.com.tr,0 (536) 116 16 25,4585015301731678,CONFIDENTIAL

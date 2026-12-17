@@ -1,15 +1,12 @@
-Birim yazışma özeti
+Fatura listesi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-09-02
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-10-30
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-02-07
-birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2025-12-23
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-05-08
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-08-01
-birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-05-19
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-07-25
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-03-15
+fatura_no: 4493699951679332 | firma: Şensoy Tic. | dahili_hat: 1750 | vade: 2026-08-03 | tarih_kodu: 20260117
+fatura_no: 5573857368011923 | firma: Ereğli Demir Çelik | dahili_hat: 7729 | vade: 2026-11-18 | tarih_kodu: 20260413
+fatura_no: 0376811872333510 | firma: Şama Ltd. | dahili_hat: 5201 | vade: 2025-12-23 | tarih_kodu: 20260713
+fatura_no: 0961497315391148 | firma: Türk Ertaş San. | dahili_hat: 4951 | vade: 2026-07-24 | tarih_kodu: 20260703
+fatura_no: 0748207365118937 | firma: Aslan Yıldırım San. | dahili_hat: 1001 | vade: 2026-08-01 | tarih_kodu: 20251224
+fatura_no: 6557820190432233 | firma: Kısakürek Durdu San. | dahili_hat: 3939 | vade: 2026-04-20 | tarih_kodu: 20260726
+fatura_no: 3332470739201351 | firma: Sezgin San. | dahili_hat: 8074 | vade: 2026-01-23 | tarih_kodu: 20260910
+fatura_no: 2127602508261121 | firma: Selçuk Ecza | dahili_hat: 2199 | vade: 2026-04-25 | tarih_kodu: 20260626

@@ -1,13 +1,60 @@
 {
-  "baslik": "Müşteri kartı",
-  "notlar": [],
+  "baslik": "Müşteri iletişim listesi",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
   "kayitlar": [
     {
-      "ad_soyad": "Adlan Akçay",
-      "eposta": "adlan.akcay@sirket.com.tr",
-      "telefon": "0552 567 98 35",
-      "kart_no": "5533445056658836",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Aynımah Şama",
+      "eposta": "aynimah.sama30@kurum.org.tr",
+      "telefon": "+90 514 194 66 48"
+    },
+    {
+      "ad_soyad": "Nurgil Ülker",
+      "eposta": "nurgil.ulker@kurum.org.tr",
+      "telefon": "05403245023"
+    },
+    {
+      "ad_soyad": "Tanpınar Sezer",
+      "eposta": "tanpinar.sezer@ornekmail.com",
+      "telefon": "0557-588-40-83"
+    },
+    {
+      "ad_soyad": "Mihrab Manço",
+      "eposta": "mihrab.manco@posta.com.tr",
+      "telefon": "0 (505) 762 54 24"
+    },
+    {
+      "ad_soyad": "Kâzime Durdu",
+      "eposta": "kzime.durdu10@sirket.com.tr",
+      "telefon": "+90 545 128 30 36"
+    },
+    {
+      "ad_soyad": "Yurtgüven Sezgin",
+      "eposta": "yurtguven.sezgin@ornekmail.com",
+      "telefon": "+90 519 111 96 39"
+    },
+    {
+      "ad_soyad": "Temirhan Şafak",
+      "eposta": "temirhan.safak@ornekmail.com",
+      "telefon": "0514 187 72 72"
+    },
+    {
+      "ad_soyad": "Haluk Yılmaz",
+      "eposta": "haluk.yilmaz@kurum.org.tr",
+      "telefon": "0500 422 11 39"
+    },
+    {
+      "ad_soyad": "Tecimer Yüksel",
+      "eposta": "tecimer.yuksel@sirket.com.tr",
+      "telefon": "0538-299-40-96"
+    },
+    {
+      "ad_soyad": "Mirbadin Demirel",
+      "eposta": "mirbadin.demirel@posta.com.tr",
+      "telefon": "05514395294"
     }
   ]
 }

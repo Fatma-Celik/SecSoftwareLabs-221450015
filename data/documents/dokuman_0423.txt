@@ -1,11 +1,5 @@
-Bülten abone listesi
+Gülen Aksu A.Ş. iç yazışma
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Deryanur Yıldırım | eposta: deryanur.yildirim@ornekmail.com
-ad_soyad: Çokan Şafak | eposta: cokan.safak98@sirket.com.tr
-ad_soyad: Buyrukhan İnönü | eposta: buyrukhan.inonu@kurum.org.tr
-ad_soyad: Süvari Tevetoğlu | eposta: suvari.tevetoglu8@sirket.com.tr
-ad_soyad: Günver Manço | eposta: gunver.manco@posta.com.tr
+konu: Yol haritası | sorumlu: Sadittin Seven | siniflandirma: SECRET | tarih: 2026-06-19

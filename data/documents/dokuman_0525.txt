@@ -1,13 +1,17 @@
-Petkim ürün listesi
+Proje görev listesi
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Raporun güncel hali ekip klasörüne eklendi.
-Eğitim programı için katılımcı listesi netleşti.
+Ekip içi geri bildirimler olumlu yönde.
 
-urun: Minus Seti | sehir: West Permunside | stok: 75 | fiyat: 22368.20 | tarih: 2026-11-18
-urun: Odio Modeli | sehir: West Tule | stok: 360 | fiyat: 21548.96 | tarih: 2026-04-18
-urun: Iure Seti | sehir: Zenginchester | stok: 42 | fiyat: 23746.62 | tarih: 2026-03-21
-urun: Ipsa Paketi | sehir: North Menişan | stok: 152 | fiyat: 12061.34 | tarih: 2026-06-23
-urun: Voluptates Seti | sehir: Niliville | stok: 203 | fiyat: 9075.67 | tarih: 2026-05-21
-urun: Odit Paketi | sehir: Seydoville | stok: 317 | fiyat: 4555.84 | tarih: 2025-12-07
-urun: Praesentium Modeli | sehir: South Tülin | stok: 34 | fiyat: 1870.34 | tarih: 2026-01-31
+gorev: Dokümantasyon | sorumlu: Müşüre Sernur Soylu | durum: Açık | bitis: 2026-09-27
+gorev: Rapor hazırlama | sorumlu: Zubeyde Irıs Ülker Soylu | durum: Devam ediyor | bitis: 2026-03-24
+gorev: Tasarım | sorumlu: Sevican Alabezek Alemdar Ergül | durum: Tamamlandı | bitis: 2026-04-11
+gorev: Dokümantasyon | sorumlu: Verde Öcalan | durum: Tamamlandı | bitis: 2026-08-30
+gorev: Tasarım | sorumlu: Dr. Kitan Tarhan Fırat | durum: Tamamlandı | bitis: 2026-09-24
+gorev: Tasarım | sorumlu: Bilgen Seven | durum: Devam ediyor | bitis: 2026-11-13
+gorev: Test | sorumlu: Dr. Besin Hüsmen Soylu | durum: Tamamlandı | bitis: 2025-12-28
+gorev: Rapor hazırlama | sorumlu: Yrd. Doç. Zihni Vaysal Şafak | durum: Açık | bitis: 2026-05-04
+gorev: Dokümantasyon | sorumlu: Zülgarni Çorlu | durum: Açık | bitis: 2026-03-01
+gorev: Dokümantasyon | sorumlu: Deryanur Aslan Akgündüz | durum: Açık | bitis: 2026-08-16
+gorev: Dokümantasyon | sorumlu: Arş. Gör. Gökçe Kaver Çamurcuoğlu Tarhan | durum: Tamamlandı | bitis: 2026-04-30
+gorev: Kurulum | sorumlu: Paksu Zengin | durum: Devam ediyor | bitis: 2026-05-27
+gorev: Tasarım | sorumlu: Mevlüdiye Akar | durum: Tamamlandı | bitis: 2025-12-31

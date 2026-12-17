@@ -1,44 +1,44 @@
 {
   "baslik": "Müşteri kartı",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Uluğbey Sezgin",
-      "eposta": "ulugbey.sezgin50@kurum.org.tr",
-      "telefon": "05249586640",
-      "kart_no": "4932426877418659",
+      "ad_soyad": "Özbilge İhsanoğlu",
+      "eposta": "ozbilge.ihsanoglu@kurum.org.tr",
+      "telefon": "+90 535 889 46 86",
+      "kart_no": "5499-3160-8752-4374",
       "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Hezniye Mansız",
-      "eposta": "hezniye.mansiz47@kurum.org.tr",
-      "telefon": "05558455427",
-      "kart_no": "5436 5203 7583 0940",
+      "ad_soyad": "Gönen Türk",
+      "eposta": "gonen.turk@sirket.com.tr",
+      "telefon": "05107134039",
+      "kart_no": "5514-9737-4605-2337",
       "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Zelha Tarhan",
-      "eposta": "zelha.tarhan48@sirket.com.tr",
-      "telefon": "0 (540) 721 34 04",
-      "kart_no": "5576 0440 9079 7722",
+      "ad_soyad": "Gökten İhsanoğlu",
+      "eposta": "gokten.ihsanoglu@posta.com.tr",
+      "telefon": "0536 406 84 20",
+      "kart_no": "5465 6756 6184 4387",
       "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Çolpan Yorulmaz",
-      "eposta": "colpan.yorulmaz@ornekmail.com",
-      "telefon": "+90 505 129 78 91",
-      "kart_no": "5522-1610-7051-8434",
+      "ad_soyad": "Tolonbay Tevetoğlu",
+      "eposta": "tolonbay.tevetoglu42@ornekmail.com",
+      "telefon": "05545688320",
+      "kart_no": "5177 4233 3059 1264",
       "siniflandirma": "SECRET"
     },
     {
-      "ad_soyad": "Gündüzalp Kısakürek",
-      "eposta": "gunduzalp.kisakurek@ornekmail.com",
-      "telefon": "0 (525) 826 21 75",
-      "kart_no": "5406 6013 8241 2702",
+      "ad_soyad": "Açıkel Öcalan",
+      "eposta": "acikel.ocalan@posta.com.tr",
+      "telefon": "0501 464 60 22",
+      "kart_no": "4859626301367492",
       "siniflandirma": "SECRET"
     }
   ]

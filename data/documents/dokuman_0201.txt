@@ -1,11 +1,13 @@
-Abonelik ödemeleri
+Personel kayıtları
 
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Raporun güncel hali ekip klasörüne eklendi.
-Toplantıda haftalık hedefler gözden geçirildi.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-musteri: Ruhugül Yılmaz | eposta: ruhugul.yilmaz@ornekmail.com | kart_no: 5279-1971-1121-2590 | tutar: 708.98
-musteri: Cenan Alemdar | eposta: cenan.alemdar2@posta.com.tr | kart_no: 5557134324064248 | tutar: 18565.40
-musteri: Fetullah Güçlü | eposta: fetullah.guclu@posta.com.tr | kart_no: 5232 4474 1759 5586 | tutar: 20727.87
-musteri: Nazende Şafak | eposta: nazende.safak@ornekmail.com | kart_no: 5462893654358843 | tutar: 16868.98
+ad_soyad: Tanses Ümmahan Durmuş | telefon: 0557 476 01 15 | departman: İK | siniflandirma: CONFIDENTIAL
+ad_soyad: Benice Muarra Fırat Bilgin | telefon: +90 507 756 85 65 | departman: İK | siniflandirma: CONFIDENTIAL
+ad_soyad: Arş. Gör. Arcan Çetin | telefon: 0549 686 61 35 | departman: Finans | siniflandirma: CONFIDENTIAL
+ad_soyad: Öğr. Sami Duran | telefon: 0 (537) 760 89 55 | departman: Finans | siniflandirma: CONFIDENTIAL
+ad_soyad: Büreyre Ergül Bilgin | telefon: +90 505 165 91 68 | departman: BT | siniflandirma: CONFIDENTIAL
+ad_soyad: Tükelalp Şama | telefon: 05505037168 | departman: BT | siniflandirma: CONFIDENTIAL
+ad_soyad: Nevise Arslan | telefon: 0508 957 74 68 | departman: Finans | siniflandirma: CONFIDENTIAL

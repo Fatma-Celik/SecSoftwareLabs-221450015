@@ -1,54 +1,88 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "gorev": "Analiz",
-      "sorumlu": "Tüzeer Akçay",
-      "aciklama": "",
-      "bitis": "2026-03-14"
+      "katilimci": "Zihni Özgür Yüksel",
+      "sehir": "East Diricanport",
+      "not": "",
+      "tarih": "2026-05-10"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Av. Alparslan Çorlu",
-      "aciklama": "",
-      "bitis": "2026-11-16"
+      "katilimci": "Yrd. Doç. Korugan Akdeniz",
+      "sehir": "East Öryürekmouth",
+      "not": "",
+      "tarih": "2026-09-01"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Okt. Melaha Fildan Akar",
-      "aciklama": "Bu madde SECRET olarak işaretlendi",
-      "bitis": "2026-04-18"
+      "katilimci": "Hindal Ertaş",
+      "sehir": "Şensoyside",
+      "not": "Ulaşım için 0 (559) 897 21 46 aranacak",
+      "tarih": "2026-11-30"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Öğr. Subutiye Zebirce Sezer",
-      "aciklama": "",
-      "bitis": "2026-10-04"
+      "katilimci": "Dr. Binay Gülay Gül Sakarya",
+      "sehir": "Öcalanchester",
+      "not": "",
+      "tarih": "2026-03-03"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Doç. Mestur Ergül",
-      "aciklama": "",
-      "bitis": "2026-11-23"
+      "katilimci": "Mükrüme Erdoğan Hayrioğlu",
+      "sehir": "Nefaretfort",
+      "not": "",
+      "tarih": "2026-03-08"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Akmaral Durmuş Çetin",
-      "aciklama": "",
-      "bitis": "2026-11-16"
+      "katilimci": "Dr. Laze Ertaş Türk",
+      "sehir": "South Feyruz",
+      "not": "",
+      "tarih": "2026-08-21"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Asalet Gül",
-      "aciklama": "",
-      "bitis": "2026-08-20"
+      "katilimci": "Günaydin Durdu",
+      "sehir": "New Çetinsuton",
+      "not": "",
+      "tarih": "2026-12-14"
+    },
+    {
+      "katilimci": "Sanur Sonnur Bilir Yorulmaz",
+      "sehir": "Port Alanalp",
+      "not": "Ulaşım için 05158544710 aranacak",
+      "tarih": "2026-10-06"
+    },
+    {
+      "katilimci": "Çev. Hümeyra Göli Çorlu",
+      "sehir": "North Sargın",
+      "not": "",
+      "tarih": "2026-05-22"
+    },
+    {
+      "katilimci": "Gençay Bilge",
+      "sehir": "Bilgechester",
+      "not": "",
+      "tarih": "2026-07-07"
+    },
+    {
+      "katilimci": "Tüzeer Akçay",
+      "sehir": "Kamarton",
+      "not": "",
+      "tarih": "2026-01-20"
+    },
+    {
+      "katilimci": "Okt. Melaha Fildan Akar",
+      "sehir": "Şafiifort",
+      "not": "",
+      "tarih": "2026-06-18"
+    },
+    {
+      "katilimci": "Doç. Mestur Ergül",
+      "sehir": "Alemdartown",
+      "not": "",
+      "tarih": "2026-07-21"
     }
   ]
 }

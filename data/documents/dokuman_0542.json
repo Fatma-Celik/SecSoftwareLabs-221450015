@@ -1,146 +1,129 @@
 {
-  "baslik": "Çetin Şensoy Şti. ürün listesi",
-  "notlar": [],
+  "baslik": "Erdoğan Tic. ürün listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
   "kayitlar": [
     {
-      "urun": "Asperiores Paketi",
-      "sehir": "İlgifort",
-      "stok": "390",
-      "fiyat": "16152.12",
-      "tarih": "2026-03-22"
+      "urun": "Assumenda Seti",
+      "sehir": "East Havse",
+      "stok": "358",
+      "fiyat": "131.49",
+      "tarih": "2026-10-29"
     },
     {
-      "urun": "Beatae Seti",
-      "sehir": "East Güldam",
-      "stok": "217",
-      "fiyat": "10022.45",
-      "tarih": "2026-03-03"
+      "urun": "Iure Paketi",
+      "sehir": "East Elvanland",
+      "stok": "93",
+      "fiyat": "19394.27",
+      "tarih": "2026-10-24"
     },
     {
-      "urun": "Inventore Paketi",
-      "sehir": "North Zülgarni",
-      "stok": "23",
-      "fiyat": "11554.85",
-      "tarih": "2026-09-11"
+      "urun": "Recusandae Modeli",
+      "sehir": "West Berranchester",
+      "stok": "494",
+      "fiyat": "21094.87",
+      "tarih": "2026-08-05"
     },
     {
-      "urun": "Dicta Modeli",
-      "sehir": "East Zeridemouth",
-      "stok": "407",
-      "fiyat": "12024.51",
-      "tarih": "2026-08-13"
+      "urun": "Similique Seti",
+      "sehir": "New Cevaleberg",
+      "stok": "190",
+      "fiyat": "3073.67",
+      "tarih": "2026-03-31"
     },
     {
-      "urun": "Odit Seti",
-      "sehir": "North Esmanperiton",
-      "stok": "155",
-      "fiyat": "8207.96",
-      "tarih": "2026-03-18"
+      "urun": "Animi Seti",
+      "sehir": "North Ergülhaven",
+      "stok": "239",
+      "fiyat": "17773.64",
+      "tarih": "2026-03-13"
     },
     {
-      "urun": "Hic Seti",
-      "sehir": "Hançerland",
-      "stok": "257",
-      "fiyat": "1649.80",
-      "tarih": "2025-12-27"
+      "urun": "Totam Seti",
+      "sehir": "Ahterfort",
+      "stok": "150",
+      "fiyat": "4856.48",
+      "tarih": "2026-04-12"
     },
     {
-      "urun": "Hic Modeli",
-      "sehir": "Soylutown",
-      "stok": "224",
-      "fiyat": "6915.75",
-      "tarih": "2026-11-04"
+      "urun": "Eum Paketi",
+      "sehir": "North Alkorborough",
+      "stok": "420",
+      "fiyat": "11187.72",
+      "tarih": "2026-07-11"
     },
     {
-      "urun": "Modi Seti",
-      "sehir": "Dumanlıton",
-      "stok": "8",
-      "fiyat": "23635.04",
+      "urun": "Sequi Paketi",
+      "sehir": "Tarhantown",
+      "stok": "212",
+      "fiyat": "20459.70",
+      "tarih": "2026-07-18"
+    },
+    {
+      "urun": "Perspiciatis Modeli",
+      "sehir": "South Çağlasınberg",
+      "stok": "428",
+      "fiyat": "816.53",
+      "tarih": "2026-05-31"
+    },
+    {
+      "urun": "Voluptates Seti",
+      "sehir": "Durmuşberg",
+      "stok": "120",
+      "fiyat": "4425.58",
+      "tarih": "2026-01-29"
+    },
+    {
+      "urun": "Nulla Modeli",
+      "sehir": "New Zahidstad",
+      "stok": "73",
+      "fiyat": "7261.83",
       "tarih": "2026-03-01"
     },
     {
-      "urun": "Enim Seti",
-      "sehir": "Akçaychester",
-      "stok": "178",
-      "fiyat": "17392.44",
-      "tarih": "2026-06-28"
+      "urun": "Laboriosam Paketi",
+      "sehir": "Çamurcuoğluton",
+      "stok": "60",
+      "fiyat": "14805.79",
+      "tarih": "2026-03-18"
     },
     {
-      "urun": "Asperiores Paketi",
-      "sehir": "Amaçside",
-      "stok": "169",
-      "fiyat": "24901.27",
-      "tarih": "2026-09-26"
+      "urun": "Eveniet Modeli",
+      "sehir": "New Adıgünbury",
+      "stok": "484",
+      "fiyat": "19031.03",
+      "tarih": "2026-05-25"
     },
     {
-      "urun": "Laudantium Seti",
-      "sehir": "New Ulakbeyview",
-      "stok": "394",
-      "fiyat": "15441.90",
-      "tarih": "2026-10-14"
-    },
-    {
-      "urun": "Rerum Paketi",
-      "sehir": "Port Alpcan",
-      "stok": "246",
-      "fiyat": "7978.02",
-      "tarih": "2026-04-15"
-    },
-    {
-      "urun": "Soluta Modeli",
-      "sehir": "Bilgechester",
-      "stok": "102",
-      "fiyat": "3307.48",
-      "tarih": "2026-10-03"
+      "urun": "Quidem Seti",
+      "sehir": "Port Akdorabury",
+      "stok": "452",
+      "fiyat": "5661.29",
+      "tarih": "2026-10-27"
     },
     {
       "urun": "Aspernatur Paketi",
-      "sehir": "New Örikport",
-      "stok": "352",
-      "fiyat": "18308.61",
-      "tarih": "2026-11-02"
+      "sehir": "North Ergönülmouth",
+      "stok": "347",
+      "fiyat": "18832.07",
+      "tarih": "2026-02-24"
     },
     {
-      "urun": "Quibusdam Seti",
-      "sehir": "Şafakshire",
-      "stok": "303",
-      "fiyat": "5321.53",
-      "tarih": "2026-09-09"
+      "urun": "Id Seti",
+      "sehir": "West Verimbury",
+      "stok": "362",
+      "fiyat": "14088.40",
+      "tarih": "2026-04-08"
     },
     {
-      "urun": "Reiciendis Seti",
-      "sehir": "Günkurtfurt",
-      "stok": "190",
-      "fiyat": "9328.70",
-      "tarih": "2026-06-03"
-    },
-    {
-      "urun": "Ex Paketi",
-      "sehir": "North Seha",
-      "stok": "344",
-      "fiyat": "5086.01",
-      "tarih": "2026-10-10"
-    },
-    {
-      "urun": "Vero Seti",
-      "sehir": "Canalbury",
-      "stok": "73",
-      "fiyat": "8655.85",
-      "tarih": "2026-09-29"
-    },
-    {
-      "urun": "Quis Seti",
-      "sehir": "Ulumanshire",
-      "stok": "70",
-      "fiyat": "12336.37",
-      "tarih": "2026-05-06"
-    },
-    {
-      "urun": "Amet Paketi",
-      "sehir": "Yigitview",
-      "stok": "164",
-      "fiyat": "829.84",
-      "tarih": "2026-08-17"
+      "urun": "Delectus Paketi",
+      "sehir": "Güçlüville",
+      "stok": "446",
+      "fiyat": "23461.69",
+      "tarih": "2026-08-27"
     }
   ]
 }

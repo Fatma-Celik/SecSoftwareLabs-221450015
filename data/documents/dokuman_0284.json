@@ -1,53 +1,34 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Toplantı notları",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Raporun güncel hali ekip klasörüne eklendi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Dr. Okbay Sakarya",
-      "durum": "Açık",
-      "bitis": "2026-01-28"
+      "konu": "Eğitim",
+      "katilimci": "Mutasım Duran",
+      "karar": "Onaylandı",
+      "tarih": "2026-04-08"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Öğr. Şilan Deha Çamurcuoğlu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-24"
+      "konu": "Pazarlama",
+      "katilimci": "Şöhret Durdu Dumanlı",
+      "karar": "İncelenecek",
+      "tarih": "2026-03-01"
     },
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Cihan Türk",
-      "durum": "Devam ediyor",
-      "bitis": "2026-01-01"
+      "konu": "Eğitim",
+      "katilimci": "Urhan Akgündüz",
+      "karar": "Ertelendi",
+      "tarih": "2026-04-17"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Serhatmehmet Gül",
-      "durum": "Açık",
-      "bitis": "2026-03-11"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Bayan Tercan Faize Şensoy Şener",
-      "durum": "Açık",
-      "bitis": "2025-12-04"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Tümer Kibar Aslan",
-      "durum": "Açık",
-      "bitis": "2026-01-31"
-    },
-    {
-      "gorev": "Kurulum",
-      "sorumlu": "Paksu Durdu",
-      "durum": "Devam ediyor",
-      "bitis": "2025-12-05"
+      "konu": "Pazarlama",
+      "katilimci": "Üge Merim Çamurcuoğlu",
+      "karar": "Ertelendi",
+      "tarih": "2026-12-14"
     }
   ]
 }

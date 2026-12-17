@@ -1,23 +1,121 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Korutürk Karadeniz A.Ş. ürün listesi",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ekip içi geri bildirimler olumlu yönde.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "konu": "İşe alım",
-      "katilimci": "Kızıltunç Mishat Kısakürek Demir",
-      "karar": "Onaylandı",
-      "tarih": "2026-07-04"
+      "urun": "Natus Seti",
+      "sehir": "South Törelbury",
+      "stok": "479",
+      "fiyat": "10049.36",
+      "tarih": "2026-01-04"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Soykan Sezer",
-      "karar": "Ertelendi",
-      "tarih": "2026-02-01"
+      "urun": "Pariatur Seti",
+      "sehir": "Zülgarnitown",
+      "stok": "93",
+      "fiyat": "24287.62",
+      "tarih": "2026-04-26"
+    },
+    {
+      "urun": "Incidunt Seti",
+      "sehir": "Sehafort",
+      "stok": "62",
+      "fiyat": "17991.44",
+      "tarih": "2026-11-14"
+    },
+    {
+      "urun": "Voluptatem Seti",
+      "sehir": "Port Möhsimberg",
+      "stok": "445",
+      "fiyat": "1514.53",
+      "tarih": "2026-04-11"
+    },
+    {
+      "urun": "Numquam Paketi",
+      "sehir": "Sahirchester",
+      "stok": "293",
+      "fiyat": "10198.72",
+      "tarih": "2026-08-07"
+    },
+    {
+      "urun": "Tenetur Paketi",
+      "sehir": "East Arziyeborough",
+      "stok": "460",
+      "fiyat": "11119.48",
+      "tarih": "2026-12-05"
+    },
+    {
+      "urun": "Nemo Paketi",
+      "sehir": "İnönühaven",
+      "stok": "427",
+      "fiyat": "23644.77",
+      "tarih": "2026-11-17"
+    },
+    {
+      "urun": "Minima Seti",
+      "sehir": "New Gülşahinland",
+      "stok": "390",
+      "fiyat": "4589.64",
+      "tarih": "2026-04-15"
+    },
+    {
+      "urun": "Voluptatum Modeli",
+      "sehir": "Yamanhaven",
+      "stok": "235",
+      "fiyat": "14793.85",
+      "tarih": "2026-11-22"
+    },
+    {
+      "urun": "Reiciendis Paketi",
+      "sehir": "East Kaşifborough",
+      "stok": "76",
+      "fiyat": "23900.41",
+      "tarih": "2026-11-06"
+    },
+    {
+      "urun": "Aspernatur Seti",
+      "sehir": "North Azize",
+      "stok": "409",
+      "fiyat": "20522.85",
+      "tarih": "2026-01-04"
+    },
+    {
+      "urun": "Magni Modeli",
+      "sehir": "West Zamir",
+      "stok": "209",
+      "fiyat": "12738.29",
+      "tarih": "2026-10-31"
+    },
+    {
+      "urun": "Officiis Paketi",
+      "sehir": "Şenerville",
+      "stok": "173",
+      "fiyat": "17777.05",
+      "tarih": "2026-09-06"
+    },
+    {
+      "urun": "Aliquam Modeli",
+      "sehir": "West Döner",
+      "stok": "455",
+      "fiyat": "14569.94",
+      "tarih": "2026-08-03"
+    },
+    {
+      "urun": "Occaecati Paketi",
+      "sehir": "Port Büreyre",
+      "stok": "330",
+      "fiyat": "2950.21",
+      "tarih": "2026-07-31"
+    },
+    {
+      "urun": "Quod Modeli",
+      "sehir": "Uçbeyiburgh",
+      "stok": "12",
+      "fiyat": "18793.80",
+      "tarih": "2026-11-06"
     }
   ]
 }

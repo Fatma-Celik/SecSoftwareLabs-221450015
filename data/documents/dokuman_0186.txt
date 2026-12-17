@@ -1,5 +1,15 @@
 Etkinlik takvimi
 
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
 
-etkinlik: Atölye | sehir: Mansuralichester | kontenjan: 162 | tarih: 2026-11-20
-etkinlik: Fuar | sehir: East Kamar | kontenjan: 184 | tarih: 2026-02-27
+etkinlik: Atölye | sehir: Feryasside | kontenjan: 287 | tarih: 2026-03-06
+etkinlik: Fuar | sehir: Akçamouth | kontenjan: 229 | tarih: 2026-05-06
+etkinlik: Seminer | sehir: Port Mucahitmouth | kontenjan: 128 | tarih: 2026-04-23
+etkinlik: Atölye | sehir: Demirelstad | kontenjan: 64 | tarih: 2026-09-20
+etkinlik: Panel | sehir: Demirville | kontenjan: 175 | tarih: 2026-10-06
+etkinlik: Atölye | sehir: North Ushan | kontenjan: 17 | tarih: 2026-05-02
+etkinlik: Fuar | sehir: Hayelhaven | kontenjan: 171 | tarih: 2026-05-10
+etkinlik: Seminer | sehir: North Gürardafort | kontenjan: 209 | tarih: 2026-02-08
+etkinlik: Atölye | sehir: Sakaryaview | kontenjan: 244 | tarih: 2026-08-10
+etkinlik: Atölye | sehir: East Eral | kontenjan: 43 | tarih: 2026-12-12

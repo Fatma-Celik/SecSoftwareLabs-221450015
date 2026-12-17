@@ -1,70 +1,85 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "Etkinlik katılım listesi",
   "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
     "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "gorev": "Yayın",
-      "sorumlu": "Prof. Çerçi Akar",
-      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
-      "bitis": "2026-03-14"
+      "katilimci": "Gülbiye Dumanlı",
+      "sehir": "North Egenurland",
+      "not": "",
+      "tarih": "2026-02-28"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Öğr. Değer Fitnat Çorlu",
-      "aciklama": "",
-      "bitis": "2026-03-27"
+      "katilimci": "Temuçin Berran Akça",
+      "sehir": "East Cercis",
+      "not": "Ulaşım için 0551-644-07-34 aranacak",
+      "tarih": "2026-02-21"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Karcan Demir",
-      "aciklama": "",
-      "bitis": "2026-03-21"
+      "katilimci": "Emin Zorlu",
+      "sehir": "South İzelmouth",
+      "not": "",
+      "tarih": "2026-04-15"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Hatem Yıldırım",
-      "aciklama": "",
-      "bitis": "2026-07-19"
+      "katilimci": "Doç. Demiriz Yüksel",
+      "sehir": "Akçaybury",
+      "not": "Ulaşım için 0557 382 13 30 aranacak",
+      "tarih": "2026-04-12"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Öğr. Nurkan Ulakbey İnönü",
-      "aciklama": "",
-      "bitis": "2026-01-12"
+      "katilimci": "Ünsever Seniha Şener",
+      "sehir": "West Deha",
+      "not": "",
+      "tarih": "2026-01-16"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Altınkaya Aslan",
-      "aciklama": "",
-      "bitis": "2026-09-21"
+      "katilimci": "Pesent Nurhayet Aksu Güçlü",
+      "sehir": "Şafakhaven",
+      "not": "",
+      "tarih": "2026-08-09"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Tümkurt Zengin",
-      "aciklama": "",
-      "bitis": "2026-10-06"
+      "katilimci": "Prof. Ferahdiba Sümerya Yıldırım",
+      "sehir": "Şafakland",
+      "not": "",
+      "tarih": "2026-10-06"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Aytek Dirlik Fırat",
-      "aciklama": "",
-      "bitis": "2026-10-07"
+      "katilimci": "Şadıman Zelha Manço",
+      "sehir": "West Çeviköz",
+      "not": "",
+      "tarih": "2026-06-14"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Karanbay Tevetoğlu",
-      "aciklama": "",
-      "bitis": "2026-06-23"
+      "katilimci": "Servinaz Lâle Kısakürek",
+      "sehir": "Erdoğanmouth",
+      "not": "",
+      "tarih": "2026-02-07"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Sırriye Güçlü",
-      "aciklama": "",
-      "bitis": "2026-09-23"
+      "katilimci": "Öğr. Fehmiye Çamurcuoğlu Akar",
+      "sehir": "North Ezginstad",
+      "not": "",
+      "tarih": "2026-06-24"
+    },
+    {
+      "katilimci": "Ruhugül Akça Gülen",
+      "sehir": "Ögefort",
+      "not": "",
+      "tarih": "2026-04-14"
+    },
+    {
+      "katilimci": "Kösemen Akgündüz",
+      "sehir": "North Öktürkshire",
+      "not": "",
+      "tarih": "2026-02-17"
     }
   ]
 }

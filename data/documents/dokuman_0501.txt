@@ -1,7 +1,14 @@
 Toplantı notları
 
-Ekip içi geri bildirimler olumlu yönde.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Eğitim programı için katılımcı listesi netleşti.
 
-konu: İşe alım | katilimci: Öğr. Lüfen Sedife Şener | karar: Ertelendi | tarih: 2026-03-24
-konu: Satın alma | katilimci: Atılgan Ümmet Karadeniz Sakarya | karar: Ertelendi | tarih: 2026-01-07
+konu: Bütçe | katilimci: Dilşat Akar Akdeniz | karar: Onaylandı | tarih: 2026-06-16
+konu: İşe alım | katilimci: Hudavent Özkutlu Çamurcuoğlu Ertaş | karar: İncelenecek | tarih: 2026-05-25
+konu: Bütçe | katilimci: Akay Akça Arsoy | karar: Onaylandı | tarih: 2026-10-15
+konu: Bütçe | katilimci: Arş. Gör. Fehim Ertün Akgündüz | karar: İncelenecek | tarih: 2026-08-28
+konu: İşe alım | katilimci: Mesude Karadeniz | karar: Onaylandı | tarih: 2026-12-01
+konu: Pazarlama | katilimci: Dr. Hekime Adviye Akçay | karar: Onaylandı | tarih: 2026-12-04

@@ -1,9 +1,13 @@
-Cihaz envanteri
+Şirket içi duyuru panosu
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 Stok durumu her hafta güncellenmektedir.
 
-cihaz: Kamera | ip: 192.168.26.170 | surum: v5.1.8 | referans_kodu: 0813 723 96 43 | seri_no: 9192433568
-cihaz: Sunucu | ip: 192.168.14.88 | surum: v7.13.0 | referans_kodu: 0680 497 92 86 | seri_no: 7591749938
-cihaz: Kamera | ip: 192.168.133.42 | surum: v7.14.3 | referans_kodu: 0711 387 87 35 | seri_no: 7626295106
-cihaz: Modem | ip: 192.168.202.10 | surum: v5.11.4 | referans_kodu: 0893 929 98 77 | seri_no: 1052996109
+birim: Bilgi İşlem | duyuru: Ofis taşınma tarihi açıklandı | tarih: 2026-11-10
+birim: Bilgi İşlem | duyuru: Çalışma saatleri güncellendi | tarih: 2026-06-16
+birim: Bilgi İşlem | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-11-11
+birim: Internal Audit | duyuru: Ofis taşınma tarihi açıklandı | tarih: 2026-06-26
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-11-18
+birim: İnsan Kaynakları | duyuru: Ofis taşınma tarihi açıklandı | tarih: 2026-02-18
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-01-14
+birim: Satın Alma | duyuru: Çalışma saatleri güncellendi | tarih: 2026-10-03

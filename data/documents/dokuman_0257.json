@@ -1,65 +1,73 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Turkcell ürün listesi",
   "notlar": [
     "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Fuar",
-      "sehir": "Gülhaven",
-      "kontenjan": "280",
-      "tarih": "2026-07-29"
+      "urun": "Consequatur Modeli",
+      "sehir": "North Erksoyburgh",
+      "stok": "222",
+      "fiyat": "11417.82",
+      "tarih": "2026-11-20"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "South Hezniye",
-      "kontenjan": "232",
-      "tarih": "2026-04-30"
+      "urun": "Aliquid Modeli",
+      "sehir": "North Dilşat",
+      "stok": "407",
+      "fiyat": "9509.26",
+      "tarih": "2026-02-28"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Port Hasbekmouth",
-      "kontenjan": "242",
-      "tarih": "2026-07-11"
+      "urun": "Consequuntur Paketi",
+      "sehir": "New Salimetfurt",
+      "stok": "358",
+      "fiyat": "16557.70",
+      "tarih": "2026-08-28"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "East Ferzi",
-      "kontenjan": "285",
-      "tarih": "2026-02-11"
+      "urun": "Porro Modeli",
+      "sehir": "Aytunastad",
+      "stok": "406",
+      "fiyat": "8862.11",
+      "tarih": "2026-03-11"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "South Tanırport",
-      "kontenjan": "32",
-      "tarih": "2026-09-13"
+      "urun": "Sequi Modeli",
+      "sehir": "North Ledünfort",
+      "stok": "395",
+      "fiyat": "6954.33",
+      "tarih": "2026-12-11"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "Arslanburgh",
-      "kontenjan": "180",
-      "tarih": "2026-01-18"
+      "urun": "Beatae Seti",
+      "sehir": "Sezginton",
+      "stok": "239",
+      "fiyat": "8597.04",
+      "tarih": "2026-05-05"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "East Abdülahat",
-      "kontenjan": "218",
-      "tarih": "2026-08-02"
+      "urun": "Quos Seti",
+      "sehir": "Alemdarstad",
+      "stok": "264",
+      "fiyat": "21622.80",
+      "tarih": "2026-10-20"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Akarmouth",
-      "kontenjan": "252",
-      "tarih": "2026-06-15"
+      "urun": "Voluptatum Seti",
+      "sehir": "Port Nurhayetview",
+      "stok": "243",
+      "fiyat": "4631.59",
+      "tarih": "2026-07-09"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Durantown",
-      "kontenjan": "247",
-      "tarih": "2026-07-28"
+      "urun": "Animi Modeli",
+      "sehir": "Port Tanakland",
+      "stok": "165",
+      "fiyat": "12248.72",
+      "tarih": "2026-03-09"
     }
   ]
 }

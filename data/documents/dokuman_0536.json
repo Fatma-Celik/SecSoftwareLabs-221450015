@@ -1,22 +1,30 @@
 {
-  "baslik": "Bülten abone listesi",
-  "notlar": [],
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+  ],
   "kayitlar": [
     {
-      "ad_soyad": "Pembesin Kısakürek",
-      "eposta": "pembesin.kisakurek@kurum.org.tr"
+      "ad_soyad": "Av. Şüküfe Ecegül Şafak Manço",
+      "sehir": "East Fehimbury",
+      "telefon": "0558-347-00-79"
     },
     {
-      "ad_soyad": "Besin Durdu",
-      "eposta": "besin.durdu@ornekmail.com"
+      "ad_soyad": "Arş. Gör. Ziyaettin Sezer",
+      "sehir": "South Cuheyna",
+      "telefon": "05135041506"
     },
     {
-      "ad_soyad": "Borataş Yaman",
-      "eposta": "boratas.yaman@posta.com.tr"
+      "ad_soyad": "Maksüde Cemiyle Zengin",
+      "sehir": "Arsoyview",
+      "telefon": "0509-244-53-10"
     },
     {
-      "ad_soyad": "Gözem Hançer",
-      "eposta": "gozem.hancer51@ornekmail.com"
+      "ad_soyad": "Nüdret Sezer Sezgin",
+      "sehir": "South İvecenchester",
+      "telefon": "0 (532) 107 12 53"
     }
   ]
 }

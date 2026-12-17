@@ -1,4 +1,6 @@
-ad_soyad,telefon,departman,siniflandirma
-Karanbay Timurtaş Eraslan,0 (539) 554 20 39,BT,SECRET
-Suphi Alexandru Ülker,0 (513) 157 69 88,İK,SECRET
-Tunçboğa İşcan Yıldırım Yorulmaz,0500 205 69 37,BT,SECRET
+ad_soyad,eposta,telefon,kart_no,siniflandirma
+Bitül Türk,bitul.turk44@posta.com.tr,0 (500) 915 69 75,5146 8105 4851 0177,INTERNAL
+Hayret Aslan,hayret.aslan@ornekmail.com,05353419574,5589-3544-9268-3155,INTERNAL
+Ümmet Manço,ummet.manco@sirket.com.tr,0531-250-91-54,4106 2737 1586 9887,INTERNAL
+Nurseda Tevetoğlu,nurseda.tevetoglu@kurum.org.tr,0556-550-88-62,5128-2772-8813-7706,INTERNAL
+Tülin Sezer,tulin.sezer72@sirket.com.tr,0509 972 52 14,5294082154544706,INTERNAL

@@ -1,9 +1,11 @@
-Birim yazışma özeti
+Sipariş takip listesi
 
-Stok durumu her hafta güncellenmektedir.
-Ekip içi geri bildirimler olumlu yönde.
-Toplantıda haftalık hedefler gözden geçirildi.
 
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-02-01
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-03-06
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-01-22
+siparis_no: 8117758917839087 | kargo_takip: 700766177115 | tutar: 19982.18 | tarih: 2026-01-01
+siparis_no: 1249985698478966 | kargo_takip: 183673657661 | tutar: 10291.54 | tarih: 2026-04-14
+siparis_no: 5452711116152805 | kargo_takip: 851656049451 | tutar: 18987.64 | tarih: 2026-05-06
+siparis_no: 3273158514936896 | kargo_takip: 094024455022 | tutar: 18607.84 | tarih: 2026-11-30
+siparis_no: 6120183667525453 | kargo_takip: 022901476797 | tutar: 13621.34 | tarih: 2026-12-13
+siparis_no: 3815614978403697 | kargo_takip: 034324451076 | tutar: 5807.16 | tarih: 2026-10-21
+siparis_no: 6838851606071593 | kargo_takip: 966416052975 | tutar: 2937.55 | tarih: 2026-11-15
+siparis_no: 1369681645352180 | kargo_takip: 883552312432 | tutar: 19789.19 | tarih: 2025-12-31

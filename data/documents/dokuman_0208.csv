@@ -1,7 +1,5 @@
-birim,aciklama,iletisim,tarih
-Hukuk,Secretariat approval pending,destek@sirket,2026-09-21
-Destek,Secretariat approval pending,destek@kurum,2026-07-15
-Hukuk,Secretariat approval pending,destek@kurum,2026-01-22
-Destek,No confidentiality clause,destek@sirket,2025-12-25
-Destek,Secretariat approval pending,destek@sirket,2026-06-26
-Genel secretariat,Secretariat approval pending,destek@kurum,2026-10-10
+cihaz,ip,surum,referans_kodu,seri_no
+Kamera,192.168.171.154,v3.13.2,0889 937 36 44,4759823710
+Modem,192.168.255.170,v6.8.1,0629 896 83 18,2375489059
+Kamera,192.168.228.185,v8.2.1,0945 248 11 41,5272511859
+Sunucu,192.168.197.91,v6.15.6,0998 523 77 81,2432221894

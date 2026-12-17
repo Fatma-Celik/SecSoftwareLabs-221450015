@@ -1,56 +1,69 @@
 {
   "baslik": "Proje görev listesi",
   "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
     "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "gorev": "Test",
-      "sorumlu": "Sarya Arsoy",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-24"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Okt. Salami Hüsmen Erdoğan",
+      "gorev": "Tasarım",
+      "sorumlu": "Aysema Manço",
       "durum": "Devam ediyor",
-      "bitis": "2026-08-30"
+      "bitis": "2026-11-10"
     },
     {
       "gorev": "Tasarım",
-      "sorumlu": "Gündüzalp Bilge",
-      "durum": "Açık",
-      "bitis": "2026-10-21"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Prof. Sahir Seyithan Yaman",
+      "sorumlu": "Uz. Selvi Abdülhadi Yaman",
       "durum": "Devam ediyor",
-      "bitis": "2026-01-10"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Arş. Gör. Minibe Sakarya Sezgin",
-      "durum": "Devam ediyor",
-      "bitis": "2026-10-20"
+      "bitis": "2026-07-05"
     },
     {
       "gorev": "Dokümantasyon",
-      "sorumlu": "Doç. Hidir Yaşattin Sezer",
+      "sorumlu": "Berksay Sezer",
       "durum": "Açık",
-      "bitis": "2026-08-11"
+      "bitis": "2026-06-16"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Öğr. Eryıldız Sevdi Karadeniz",
-      "durum": "Tamamlandı",
-      "bitis": "2025-12-24"
+      "gorev": "Tasarım",
+      "sorumlu": "Altınkaya Sözer Sezgin",
+      "durum": "Açık",
+      "bitis": "2026-03-07"
     },
     {
       "gorev": "Rapor hazırlama",
-      "sorumlu": "Yrd. Doç. Sefer Tercan Zengin Şafak",
+      "sorumlu": "Nura Ruhide Alemdar",
+      "durum": "Açık",
+      "bitis": "2026-02-15"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Uz. Gökperi Vezrife Manço",
       "durum": "Devam ediyor",
-      "bitis": "2025-12-29"
+      "bitis": "2026-09-30"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Okt. Balatekin Çetin",
+      "durum": "Açık",
+      "bitis": "2026-02-17"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Oldağ Bilir",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-13"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Nurda Çamurcuoğlu Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-03-28"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Asiman Çetin",
+      "durum": "Tamamlandı",
+      "bitis": "2025-12-26"
     }
   ]
 }

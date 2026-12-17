@@ -1,19 +1,16 @@
-Destek talepleri
+İade işlemleri
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Toplantıda haftalık hedefler gözden geçirildi.
 
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-07-10
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-04-11
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-08-21
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-01-20
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-05-12
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-04-20
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-08
-talep: Fatura sorusu | durum: Açık | not: Geri dönüş için soykan.akca57@kurum.org.tr adresine yazılacak | tarih: 2026-09-21
-talep: Fatura sorusu | durum: Açık | tarih: 2026-05-17
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-11-06
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-24
-talep: Kurulum | durum: Kapalı | tarih: 2026-09-10
-talep: Kurulum | durum: Açık | tarih: 2025-12-23
-talep: Kurulum | durum: Açık | tarih: 2026-03-25
+urun: Architecto | tutar: 19503.28 | tarih: 2026-12-04
+urun: Sequi | tutar: 10317.47 | aciklama: İade 5470051627136115 numaralı karta yapıldı | tarih: 2026-10-01
+urun: Praesentium | tutar: 24569.19 | aciklama: İade 5226-2218-9092-7535 numaralı karta yapıldı | tarih: 2026-11-04
+urun: Illo | tutar: 13540.78 | tarih: 2026-10-13
+urun: Eum | tutar: 22547.56 | tarih: 2026-08-08
+urun: Libero | tutar: 7168.11 | tarih: 2026-03-11
+urun: Tempora | tutar: 3342.17 | tarih: 2026-02-27
+urun: Sit | tutar: 24706.15 | tarih: 2026-03-23
+urun: Veritatis | tutar: 19369.93 | tarih: 2026-10-05
+urun: Unde | tutar: 12633.44 | tarih: 2026-09-06
+urun: Deserunt | tutar: 14120.40 | tarih: 2026-08-16

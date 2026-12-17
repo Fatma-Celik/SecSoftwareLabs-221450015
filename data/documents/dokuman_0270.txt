@@ -1,7 +1,10 @@
-Müşteri iletişim listesi
+Müşteri kartı
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
 
-ad_soyad: Ürfettin Alemdar | eposta: urfettin.alemdar@posta.com.tr | telefon: 05288307186
-ad_soyad: Ülküm Çetin | eposta: ulkum.cetin@sirket.com.tr | telefon: 05329487668
-ad_soyad: Doğanalp Hayrioğlu | eposta: doganalp.hayrioglu58@kurum.org.tr | telefon: 0 (519) 956 56 35
+ad_soyad: Nurtaç Şener | eposta: nurtac.sener75@ornekmail.com | telefon: 05258386595 | kart_no: 5379-2529-8585-6722 | siniflandirma: SECRET
+ad_soyad: Işin Alemdar | eposta: isin.alemdar@kurum.org.tr | telefon: +90 530 784 08 43 | kart_no: 5233249135779081 | siniflandirma: SECRET
+ad_soyad: Kızıl Yorulmaz | eposta: kizil.yorulmaz@sirket.com.tr | telefon: 0 (550) 508 80 12 | kart_no: 5414-8881-0798-3345 | siniflandirma: SECRET
+ad_soyad: Kanpulat Manço | eposta: kanpulat.manco84@posta.com.tr | telefon: 0 (517) 281 05 77 | kart_no: 5441 3128 4033 3996 | siniflandirma: SECRET
+ad_soyad: Balatekin Şensoy | eposta: balatekin.sensoy@ornekmail.com | telefon: 0521-301-61-14 | kart_no: 4731-8939-7490-9612 | siniflandirma: SECRET

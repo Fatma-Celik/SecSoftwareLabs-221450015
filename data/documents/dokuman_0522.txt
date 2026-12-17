@@ -1,19 +1,22 @@
-İade işlemleri
+Proje durum raporu
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
 
-urun: Voluptas | tutar: 12888.41 | aciklama: İade 5506-9430-6952-3578 numaralı karta yapıldı | tarih: 2026-03-06
-urun: Dolores | tutar: 4656.76 | tarih: 2026-04-05
-urun: Vero | tutar: 10061.11 | tarih: 2025-12-30
-urun: Doloremque | tutar: 4524.64 | tarih: 2026-02-14
-urun: Iusto | tutar: 11310.31 | tarih: 2026-11-18
-urun: Odit | tutar: 15857.91 | tarih: 2026-01-28
-urun: Accusantium | tutar: 20751.96 | aciklama: İade 4064-4885-4875-3112 numaralı karta yapıldı | tarih: 2026-08-19
-urun: Pariatur | tutar: 17098.01 | tarih: 2026-05-19
-urun: Iusto | tutar: 8436.21 | tarih: 2025-12-12
-urun: Dolorum | tutar: 11915.44 | tarih: 2026-03-16
-urun: Autem | tutar: 10241.18 | tarih: 2026-02-08
-urun: Veritatis | tutar: 17397.00 | tarih: 2026-09-25
-urun: Accusamus | tutar: 10666.31 | tarih: 2026-07-22
+gorev: Analiz | sorumlu: Abid Ülker | bitis: 2026-03-09
+gorev: Yayın | sorumlu: Av. Nurşan Gülenay Soylu Sakarya | bitis: 2026-04-27
+gorev: Yayın | sorumlu: Üzer Zengin | bitis: 2026-10-07
+gorev: Geliştirme | sorumlu: Mihrab Demirel | bitis: 2026-06-10
+gorev: Yayın | sorumlu: Şemsettin Zorlu | bitis: 2026-01-26
+gorev: Analiz | sorumlu: Durmuşali Çamurcuoğlu | bitis: 2026-05-06
+gorev: Test | sorumlu: Sernur Bilge Mansız | bitis: 2026-07-03
+gorev: Geliştirme | sorumlu: Özalpsan Gülen | aciklama: Bu madde SECRET olarak işaretlendi | bitis: 2026-02-26
+gorev: Analiz | sorumlu: Ezgütekin Şafak | bitis: 2026-02-17
+gorev: Yayın | sorumlu: Ürper Ceyhun Manço | bitis: 2026-06-13
+gorev: Test | sorumlu: Zülgarni Balatekin Yüksel Yıldırım | bitis: 2026-11-28
+gorev: Analiz | sorumlu: Uz. Kerime Asiman Güçlü Ülker | bitis: 2026-07-10
+gorev: Analiz | sorumlu: Okt. Kaver Durgadin İhsanoğlu Durmuş | bitis: 2026-01-17
+gorev: Analiz | sorumlu: Sarya Gülşa Manço Gülen | bitis: 2026-06-29
+gorev: Geliştirme | sorumlu: Arş. Gör. Müveddet Ayşeana Dumanlı | bitis: 2026-03-31
+gorev: Analiz | sorumlu: Canur Aytöz Şensoy Kısakürek | bitis: 2026-09-26
+gorev: Analiz | sorumlu: Öğr. Mefharet Güler Gülen | bitis: 2026-02-22

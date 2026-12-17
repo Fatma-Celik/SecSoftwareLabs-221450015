@@ -1,9 +1,11 @@
 Fatura listesi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Ekip içi geri bildirimler olumlu yönde.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-fatura_no: 3822311649133424 | firma: Kısakürek Şti. | dahili_hat: 6384 | vade: 2026-03-25 | tarih_kodu: 20260602
-fatura_no: 7988942565290606 | firma: LC Waikiki Mağazacılık | dahili_hat: 3984 | vade: 2026-11-06 | tarih_kodu: 20260207
-fatura_no: 0203265097753968 | firma: Limak Yatırım | dahili_hat: 4519 | vade: 2026-05-16 | tarih_kodu: 20260806
-fatura_no: 7948714855245787 | firma: BASF Türkiye | dahili_hat: 2581 | vade: 2026-05-10 | tarih_kodu: 20261029
+fatura_no: 6253135525105051 | firma: Zorlu Enerji | dahili_hat: 8624 | vade: 2026-08-19 | tarih_kodu: 20261103
+fatura_no: 9538164938318498 | firma: Karadeniz Korutürk Tic. | dahili_hat: 7909 | vade: 2026-07-28 | tarih_kodu: 20260715
+fatura_no: 6553307704611725 | firma: Mercedes-Benz Türk | dahili_hat: 7272 | vade: 2026-05-11 | tarih_kodu: 20260826
+fatura_no: 3904090742608803 | firma: Arsoy Zengin A.Ş. | dahili_hat: 1266 | vade: 2026-07-04 | tarih_kodu: 20260323
+fatura_no: 1716445561857902 | firma: Çamurcuoğlu Bilgin Şti. | dahili_hat: 5889 | vade: 2026-05-22 | tarih_kodu: 20260502
+fatura_no: 7715910300215633 | firma: Soylu Çetin San. | dahili_hat: 2442 | vade: 2026-11-25 | tarih_kodu: 20260807
+fatura_no: 3580040104145969 | firma: Zorlu Ltd. | dahili_hat: 3790 | vade: 2026-06-04 | tarih_kodu: 20260218

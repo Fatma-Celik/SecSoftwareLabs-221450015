@@ -1,8 +1,10 @@
-Ergül Ltd. iç yazışma
+Ödeme kayıtları
 
-Stok durumu her hafta güncellenmektedir.
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Toplantıda haftalık hedefler gözden geçirildi.
 
-konu: Bütçe planı | sorumlu: Çev. Fahrullah Dumanlı | siniflandirma: INTERNAL | tarih: 2026-11-12
+musteri: Ağakişi Gözel Arsoy Akgündüz | kart_no: 5393-9290-6007-8064 | tutar: 12971.61 | tarih: 2026-04-11
+musteri: Kaygusuz Öcalan | kart_no: 5517-7318-0632-5432 | tutar: 3023.02 | tarih: 2026-10-27
+musteri: Tiğin Tarhan | kart_no: 5342-7990-7726-2577 | tutar: 20805.00 | tarih: 2026-02-09
+musteri: Ruhsat Durdu | kart_no: 5516-5804-6498-9315 | tutar: 11050.94 | tarih: 2025-12-19
+musteri: Öğr. Hudavent Gül | kart_no: 4850-1657-9055-2818 | tutar: 23293.99 | tarih: 2026-03-08
+musteri: Kınel Mansız | kart_no: 5125-3817-9335-5481 | tutar: 13908.35 | tarih: 2026-09-08

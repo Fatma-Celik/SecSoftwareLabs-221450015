@@ -2,39 +2,64 @@
   "baslik": "Proje görev listesi",
   "notlar": [
     "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
       "gorev": "Kurulum",
-      "sorumlu": "Erik Tunçkılıç Zengin Gülen",
-      "durum": "Devam ediyor",
-      "bitis": "2026-06-01"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Doç. Ulakbey Soykut Öcalan",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-17"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Gülay Hayrioğlu",
-      "durum": "Devam ediyor",
-      "bitis": "2026-07-04"
+      "sorumlu": "Deniz Hayrioğlu Durmuş",
+      "durum": "Açık",
+      "bitis": "2026-08-25"
     },
     {
       "gorev": "Rapor hazırlama",
-      "sorumlu": "Ulakbey Yılmaz",
+      "sorumlu": "Özkent Hançer",
+      "durum": "Devam ediyor",
+      "bitis": "2026-07-10"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Öğr. İrfan Rojnu Yüksel Mansız",
+      "durum": "Devam ediyor",
+      "bitis": "2026-03-20"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Öğr. Kayıt Erdoğan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-27"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Üzer Sezer",
       "durum": "Tamamlandı",
-      "bitis": "2026-10-22"
+      "bitis": "2026-08-02"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Prof. Sebigül Özlem Çetin",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-27"
     },
     {
       "gorev": "Rapor hazırlama",
-      "sorumlu": "Abdürreşit Seven",
+      "sorumlu": "Uz. Törel Tüzeer Erdoğan",
+      "durum": "Açık",
+      "bitis": "2026-09-29"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Dr. İsra Tevetoğlu Ertaş",
       "durum": "Tamamlandı",
-      "bitis": "2026-01-10"
+      "bitis": "2026-04-21"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "İlgi Monis Akçay Hançer",
+      "durum": "Açık",
+      "bitis": "2026-05-22"
     }
   ]
 }

@@ -1,8 +1,11 @@
-Birim yazışma özeti
+Fatura listesi
 
-Ekip içi geri bildirimler olumlu yönde.
+Eğitim programı için katılımcı listesi netleşti.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Stok durumu her hafta güncellenmektedir.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-07-14
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-06-04
-birim: Destek | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-06-06
-birim: Destek | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-07-10
+fatura_no: 6325144881121035 | firma: Şişecam | dahili_hat: 5424 | vade: 2026-10-08 | tarih_kodu: 20260121
+fatura_no: 2175188781794151 | firma: TAV Tepe Akfen | dahili_hat: 6787 | vade: 2026-02-18 | tarih_kodu: 20260715
+fatura_no: 2638409112252880 | firma: Bilge Hayrioğlu Tic. | dahili_hat: 8842 | vade: 2026-03-31 | tarih_kodu: 20260908
+fatura_no: 5056618632397910 | firma: Honda Türkiye | dahili_hat: 9099 | vade: 2026-05-05 | tarih_kodu: 20260122
