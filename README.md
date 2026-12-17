@@ -164,12 +164,11 @@ Eğitim/test ayrımında `template_id` gruplaması kullanılır; aynı şablonda
 
 ### Sentetik veri setindeki sonuçlar
 
-<!-- Tahir: zor örnekler eklendikten sonra güncellenecek -->
-
-- Toplam **650** sentetik doküman; eğitimde **510**, testte **140** doküman.
-- Accuracy, Precision, Recall ve F1-score: **Rule-Based %100 / Random Forest %100** (140 sentetik test belgesi).
-- Yöntemler arasında farklı tahmin sayısı: **0** (140 test belgesinde).
-- **Farklı karar verilen örnek (test kümesinin dışında):** `toplanti_notlari_ornegi.txt` — `Toplantı notları. İletişim: ali@ornek.com`. **Kural:** 10 puan, LOW, ALLOW → SAFE. **Random Forest:** SENSITIVE. Modelin girdisinde `email_count=1` ve `finding_type_count=1` bulunur; bu özelliklerin modeldeki genel önemleri sırasıyla yaklaşık **%10,23** ve **%50,97** düzeyindedir. E-posta çıkarılan alternatif cümlede tahmin SAFE'dir; bu, e-posta örüntüsünün önemli olabileceğini düşündürür ancak tek başına kesin neden kanıtı değildir. Bu örnek 140 test belgesinin metriklerine dahil değildir.
+- Güncel veri seti: toplam **650** sentetik doküman (325 SAFE, 325 SENSITIVE); **23 şablon**. `template_id` bazlı ayrımla eğitimde **508**, testte **142** doküman kullanıldı (seed=42, 100 ağaç).
+- **Rule-Based:** Accuracy, Precision, Recall, F1-score **%100** (142 sentetik test belgesi).
+- **Random Forest:** Accuracy **%92,96**, Precision **%100**, Recall **%88,64**, F1-score **%93,98**. Model 88 hassas test belgesinin 10'unu `SAFE` olarak sınıflandırdı.
+- Yöntemler arasında farklı tahmin sayısı: **10** (142 test belgesinde). Bu 10 fark, bu değerlendirmede modelin hassas belgeleri kaçırmasından kaynaklanıyor.
+- **Farklı karar verilen ek örnek (test kümesinin dışında):** `toplanti_notlari_ornegi.txt` — `Toplantı notları. İletişim: ali@ornek.com`. **Kural:** 10 puan, LOW, ALLOW → SAFE. **Random Forest:** SENSITIVE. `email_count=1` ve `finding_type_count=1`; yeni modelde genel önem değerleri sırasıyla yaklaşık **%7,87** ve **%38,27**. E-posta çıkarılan alternatif cümlede tahmin SAFE'dir. Bu, olası bir açıklamadır; tek örneğin kesin nedeni değildir. Bu örnek 142 test belgesinin metriklerine dahil değildir.
 - **Model dosyası:** `models/dlp_random_forest.joblib` Git'e eklenmiştir; API varsayılan olarak buradan yükler. `python -m src.ml_model` komutu modeli yeniden eğitir. Güvenilmeyen `.joblib` dosyaları yüklenmemelidir. Modellerin uyumluluğu için aynı scikit-learn sürümü kullanılmalıdır.
 
 Bu sonuçlar yalnızca mevcut sentetik veri seti için geçerlidir; gerçek dünya performansını kanıtlamaz.
