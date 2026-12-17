@@ -1,12 +1,15 @@
-Etkinlik takvimi
+Toplantı notları
 
-Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-etkinlik: Panel | sehir: West Solma | kontenjan: 240 | tarih: 2026-10-19
-etkinlik: Atölye | sehir: Akcivanberg | kontenjan: 119 | tarih: 2026-11-17
-etkinlik: Seminer | sehir: İhsanoğluberg | kontenjan: 139 | tarih: 2026-06-15
-etkinlik: Fuar | sehir: Edgübaychester | kontenjan: 266 | tarih: 2026-03-16
-etkinlik: Panel | sehir: South Ergenermouth | kontenjan: 95 | tarih: 2026-08-09
-etkinlik: Panel | sehir: North Mesturborough | kontenjan: 243 | tarih: 2026-05-16
-etkinlik: Panel | sehir: New Çağveren | kontenjan: 164 | tarih: 2026-02-25
-etkinlik: Atölye | sehir: Lütfiborough | kontenjan: 11 | tarih: 2026-08-24
+konu: İşe alım | katilimci: Asalet Gül | karar: Onaylandı | tarih: 2026-09-01
+konu: İşe alım | katilimci: Güngördü Ülker | karar: Ertelendi | tarih: 2026-10-31
+konu: Bütçe | katilimci: Alaz Manço | karar: Onaylandı | tarih: 2026-11-29
+konu: Satın alma | katilimci: Uz. Ticen Miyesser Demir Çetin | karar: Onaylandı | tarih: 2026-09-03
+konu: Pazarlama | katilimci: Çev. Yahşi Adila Dumanlı | karar: İncelenecek | tarih: 2026-11-04
+konu: Eğitim | katilimci: Temuçin Dumanlı | karar: Onaylandı | tarih: 2026-08-21
+konu: Pazarlama | katilimci: Aksöğüt Durdali Korutürk Akar | karar: Ertelendi | tarih: 2026-05-28
+konu: İşe alım | katilimci: Yrd. Doç. Karcan Bilir | karar: İncelenecek | tarih: 2026-04-30
+konu: Eğitim | katilimci: Dalan Tarhan | karar: Onaylandı | tarih: 2026-07-28
+konu: Satın alma | katilimci: Kapagan Alemdar | karar: Ertelendi | tarih: 2026-05-06

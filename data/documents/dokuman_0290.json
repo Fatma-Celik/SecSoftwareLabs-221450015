@@ -1,22 +1,36 @@
 {
-  "baslik": "Abonelik ödemeleri",
+  "baslik": "Müşteri kartı",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Stok durumu her hafta güncellenmektedir.",
     "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "musteri": "Vacibe Akdeniz",
-      "eposta": "vacibe.akdeniz@sirket.com.tr",
-      "kart_no": "5114 1052 7698 1981",
-      "tutar": "18448.07"
+      "ad_soyad": "Ağakişi Ülker",
+      "eposta": "agakisi.ulker@ornekmail.com",
+      "telefon": "0527 988 90 18",
+      "kart_no": "5551 4940 9762 6375",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "musteri": "Büreyre Soylu",
-      "eposta": "bureyre.soylu@posta.com.tr",
-      "kart_no": "5304-5238-8856-2256",
-      "tutar": "14079.53"
+      "ad_soyad": "Siper Sezgin",
+      "eposta": "siper.sezgin@sirket.com.tr",
+      "telefon": "+90 523 683 65 52",
+      "kart_no": "5495-0905-9119-1863",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Paye Yıldırım",
+      "eposta": "paye.yildirim25@posta.com.tr",
+      "telefon": "0542-955-23-03",
+      "kart_no": "5515116966672520",
+      "siniflandirma": "INTERNAL"
+    },
+    {
+      "ad_soyad": "Server Soylu",
+      "eposta": "server.soylu23@kurum.org.tr",
+      "telefon": "0527-192-23-33",
+      "kart_no": "5135-1571-8409-0806",
+      "siniflandirma": "INTERNAL"
     }
   ]
 }

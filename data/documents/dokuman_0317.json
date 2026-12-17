@@ -1,41 +1,22 @@
 {
-  "baslik": "Cihaz envanteri",
-  "notlar": [],
+  "baslik": "Sipariş takip listesi",
+  "notlar": [
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde."
+  ],
   "kayitlar": [
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.86.99",
-      "surum": "v3.13.1",
-      "referans_kodu": "0647 250 32 27",
-      "seri_no": "8670083448"
+      "siparis_no": "4132114716560949",
+      "kargo_takip": "653469979907",
+      "tutar": "1082.63",
+      "tarih": "2026-12-11"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.175.241",
-      "surum": "v9.10.4",
-      "referans_kodu": "0722 795 65 65",
-      "seri_no": "5101521037"
-    },
-    {
-      "cihaz": "Kamera",
-      "ip": "192.168.50.190",
-      "surum": "v7.4.3",
-      "referans_kodu": "0820 773 76 73",
-      "seri_no": "8227134108"
-    },
-    {
-      "cihaz": "Modem",
-      "ip": "192.168.112.52",
-      "surum": "v9.10.3",
-      "referans_kodu": "0746 571 23 46",
-      "seri_no": "3863499558"
-    },
-    {
-      "cihaz": "Modem",
-      "ip": "192.168.120.58",
-      "surum": "v4.8.3",
-      "referans_kodu": "0698 346 09 10",
-      "seri_no": "7440338880"
+      "siparis_no": "5504768169957068",
+      "kargo_takip": "717481131765",
+      "tutar": "7959.77",
+      "tarih": "2026-08-02"
     }
   ]
 }

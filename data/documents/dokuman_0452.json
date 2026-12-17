@@ -1,41 +1,58 @@
 {
-  "baslik": "Fatura listesi",
-  "notlar": [],
+  "baslik": "Birim yazışma özeti",
+  "notlar": [
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Eğitim programı için katılımcı listesi netleşti."
+  ],
   "kayitlar": [
     {
-      "fatura_no": "9821478233720947",
-      "firma": "Güneş Ekspres Havacılık",
-      "dahili_hat": "2049",
-      "vade": "2026-01-27",
-      "tarih_kodu": "20260716"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-05-17"
     },
     {
-      "fatura_no": "6767063632863015",
-      "firma": "Sezer Hayrioğlu Şti.",
-      "dahili_hat": "3266",
-      "vade": "2026-11-22",
-      "tarih_kodu": "20260419"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-01-22"
     },
     {
-      "fatura_no": "2008484264833361",
-      "firma": "Aksa Enerji Üretim",
-      "dahili_hat": "7242",
-      "vade": "2026-06-20",
-      "tarih_kodu": "20260223"
+      "birim": "Destek",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-02-04"
     },
     {
-      "fatura_no": "0828967136054944",
-      "firma": "Turkcell",
-      "dahili_hat": "3180",
-      "vade": "2026-08-18",
-      "tarih_kodu": "20261018"
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-04-20"
     },
     {
-      "fatura_no": "0856490132495195",
-      "firma": "Yüksel A.Ş.",
-      "dahili_hat": "7130",
-      "vade": "2026-02-15",
-      "tarih_kodu": "20260128"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-10-04"
+    },
+    {
+      "birim": "Hukuk",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-10-19"
+    },
+    {
+      "birim": "Destek",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-07-29"
+    },
+    {
+      "birim": "Genel secretariat",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-11-17"
     }
   ]
 }

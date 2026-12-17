@@ -1,18 +1,31 @@
 {
-  "baslik": "Demirel Manço San. iç yazışma",
-  "notlar": [],
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
+  ],
   "kayitlar": [
     {
-      "konu": "Birleşme görüşmesi",
-      "sorumlu": "Öğr. Hurşide Duyguhan Durmuş Akçay",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-05-22"
+      "ad_soyad": "Aşir Şafak",
+      "sehir": "South Ergüntown",
+      "telefon": "05085782400"
     },
     {
-      "konu": "Yol haritası",
-      "sorumlu": "Gözem Aral Bilge Arsoy",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-11-01"
+      "ad_soyad": "Arş. Gör. Çaltı Demir",
+      "sehir": "East Altınbike",
+      "telefon": "0547-228-92-01"
+    },
+    {
+      "ad_soyad": "Akver Masar Soylu Aksu",
+      "sehir": "Yamanside",
+      "telefon": "0518-985-91-21"
+    },
+    {
+      "ad_soyad": "Öğr. Akise Mehrigül Demir",
+      "sehir": "Arslanview",
+      "telefon": "0537 566 95 96"
     }
   ]
 }

@@ -1,9 +1,12 @@
-Müşteri kartı
+Abonelik ödemeleri
 
-Stok durumu her hafta güncellenmektedir.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
 
-ad_soyad: Sücaettin Alemdar | eposta: sucaettin.alemdar@sirket.com.tr | telefon: 0 (522) 527 27 98 | kart_no: 5488 2372 5442 2536 | siniflandirma: CONFIDENTIAL
-ad_soyad: Erenalp Duran | eposta: erenalp.duran60@posta.com.tr | telefon: 0 (540) 439 05 31 | kart_no: 5253 8828 7204 7679 | siniflandirma: CONFIDENTIAL
-ad_soyad: Nezengül Ertaş | eposta: nezengul.ertas49@ornekmail.com | telefon: 0 (542) 653 69 63 | kart_no: 5287-1207-5313-6851 | siniflandirma: CONFIDENTIAL
-ad_soyad: Gökten Erdoğan | eposta: gokten.erdogan48@posta.com.tr | telefon: 0532 197 84 83 | kart_no: 5341443010614450 | siniflandirma: CONFIDENTIAL
-ad_soyad: İlkbahar Şama | eposta: ilkbahar.sama@kurum.org.tr | telefon: 0 (525) 824 59 39 | kart_no: 5131 9971 1533 3492 | siniflandirma: CONFIDENTIAL
+musteri: Gülmisal Öcalan | eposta: gulmisal.ocalan@sirket.com.tr | kart_no: 5579-7341-8559-5083 | tutar: 7152.63
+musteri: Yosma Korutürk | eposta: yosma.koruturk@sirket.com.tr | kart_no: 5560-1703-9610-1752 | tutar: 22260.03
+musteri: Akgüneş Akgündüz | eposta: akgunes.akgunduz@ornekmail.com | kart_no: 4706 7949 0786 9280 | tutar: 10333.87
+musteri: Akınal Gülen | eposta: akinal.gulen91@posta.com.tr | kart_no: 4593 8967 6353 6733 | tutar: 22129.45
+musteri: Mecide Arslan | eposta: mecide.arslan@kurum.org.tr | kart_no: 4707228834133519 | tutar: 20107.00
+musteri: Abid Mansız | eposta: abid.mansiz25@ornekmail.com | kart_no: 5474 2749 3663 5793 | tutar: 14521.98
+musteri: Özalpsan Yıldırım | eposta: ozalpsan.yildirim@ornekmail.com | kart_no: 5548 0300 7356 5827 | tutar: 875.65

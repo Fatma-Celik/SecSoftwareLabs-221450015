@@ -1,25 +1,36 @@
 {
   "baslik": "Fatura listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "fatura_no": "8196954487615043",
-      "firma": "Demirel San.",
-      "dahili_hat": "5615",
-      "vade": "2026-11-10",
-      "tarih_kodu": "20260311"
+      "fatura_no": "8972269348540393",
+      "firma": "Otokoç",
+      "dahili_hat": "9314",
+      "vade": "2025-12-16",
+      "tarih_kodu": "20260114"
     },
     {
-      "fatura_no": "9150892446403500",
-      "firma": "Çorlu Akçay Tic.",
-      "dahili_hat": "7766",
-      "vade": "2026-05-08",
-      "tarih_kodu": "20260219"
+      "fatura_no": "4685606699261385",
+      "firma": "Demirel Durmuş Tic.",
+      "dahili_hat": "7713",
+      "vade": "2026-03-07",
+      "tarih_kodu": "20261209"
+    },
+    {
+      "fatura_no": "8709777795703997",
+      "firma": "Tiryaki Agro Gıda",
+      "dahili_hat": "3364",
+      "vade": "2026-08-03",
+      "tarih_kodu": "20260110"
+    },
+    {
+      "fatura_no": "6377927110735128",
+      "firma": "İnönü San.",
+      "dahili_hat": "7872",
+      "vade": "2026-02-08",
+      "tarih_kodu": "20260209"
     }
   ]
 }

@@ -1,31 +1,29 @@
 {
-  "baslik": "Müşteri iletişim listesi",
-  "notlar": [],
+  "baslik": "Müşteri kartı",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
   "kayitlar": [
     {
-      "ad_soyad": "Asalet Akdeniz",
-      "eposta": "asalet.akdeniz28@posta.com.tr",
-      "telefon": "0524-435-15-00"
+      "ad_soyad": "Ayşeana Arslan",
+      "eposta": "ayseana.arslan89@kurum.org.tr",
+      "telefon": "05519724286",
+      "kart_no": "5357 8091 3431 6118",
+      "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Bilkay Bilgin",
-      "eposta": "bilkay.bilgin@posta.com.tr",
-      "telefon": "05166459029"
+      "ad_soyad": "Şehamet Sezer",
+      "eposta": "sehamet.sezer39@ornekmail.com",
+      "telefon": "0 (505) 915 07 37",
+      "kart_no": "5262-3869-2221-9691",
+      "siniflandirma": "CONFIDENTIAL"
     },
     {
-      "ad_soyad": "Korugan Alemdar",
-      "eposta": "korugan.alemdar@sirket.com.tr",
-      "telefon": "0506-982-94-05"
-    },
-    {
-      "ad_soyad": "Banü Ergül",
-      "eposta": "banu.ergul10@sirket.com.tr",
-      "telefon": "0546-687-51-90"
-    },
-    {
-      "ad_soyad": "Tanhan Alemdar",
-      "eposta": "tanhan.alemdar52@ornekmail.com",
-      "telefon": "0 (522) 920 79 58"
+      "ad_soyad": "Şehza Çetin",
+      "eposta": "sehza.cetin75@posta.com.tr",
+      "telefon": "0 (517) 753 32 58",
+      "kart_no": "5507 4821 7594 6471",
+      "siniflandirma": "CONFIDENTIAL"
     }
   ]
 }

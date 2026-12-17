@@ -1,20 +1,11 @@
-Proje görev listesi
+Etkinlik takvimi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Toplantıda haftalık hedefler gözden geçirildi.
 Bir sonraki değerlendirme ay sonunda yapılacak.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Raporun güncel hali ekip klasörüne eklendi.
 
-gorev: Test | sorumlu: Gürelcem Türk | durum: Açık | bitis: 2026-08-15
-gorev: Tasarım | sorumlu: Okt. Özyurt Elifnur Bilir Bilge | durum: Devam ediyor | bitis: 2025-12-22
-gorev: Rapor hazırlama | sorumlu: Musaffa Azade Korutürk | durum: Açık | bitis: 2025-12-31
-gorev: Test | sorumlu: Büreyre Gülen Eraslan | durum: Açık | bitis: 2026-02-11
-gorev: Rapor hazırlama | sorumlu: Prof. Korugan Ayaydın Yıldırım | durum: Açık | bitis: 2026-10-31
-gorev: Rapor hazırlama | sorumlu: Buhari Kısakürek | durum: Tamamlandı | bitis: 2026-10-02
-gorev: Dokümantasyon | sorumlu: Lüfen Şensoy İnönü | durum: Devam ediyor | bitis: 2026-08-15
-gorev: Test | sorumlu: Baykan Hançer | durum: Devam ediyor | bitis: 2026-06-12
-gorev: Kurulum | sorumlu: Doç. Meyhanim Şefiye Yaman | durum: Devam ediyor | bitis: 2026-04-22
-gorev: Test | sorumlu: İsmet Kamar Zorlu Akar | durum: Tamamlandı | bitis: 2026-06-12
-gorev: Rapor hazırlama | sorumlu: Öğr. Sultane Kezban Durdu Tevetoğlu | durum: Tamamlandı | bitis: 2026-05-17
-gorev: Rapor hazırlama | sorumlu: Çelem Şafak | durum: Açık | bitis: 2026-10-14
-gorev: Dokümantasyon | sorumlu: Şilan Gülder Şafak Şener | durum: Tamamlandı | bitis: 2026-05-18
+etkinlik: Atölye | sehir: East Nazville | kontenjan: 276 | tarih: 2026-10-12
+etkinlik: Fuar | sehir: Tuyuğshire | kontenjan: 31 | tarih: 2026-09-28
+etkinlik: Panel | sehir: Sezginbury | kontenjan: 20 | tarih: 2026-12-14
+etkinlik: Panel | sehir: Bilirberg | kontenjan: 131 | tarih: 2026-01-26
+etkinlik: Fuar | sehir: East Sarıcabay | kontenjan: 212 | tarih: 2026-06-04

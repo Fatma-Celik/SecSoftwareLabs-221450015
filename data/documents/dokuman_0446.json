@@ -1,28 +1,29 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Atölye",
-      "sehir": "North Tulun",
-      "kontenjan": "77",
-      "tarih": "2025-12-28"
+      "gorev": "Tasarım",
+      "sorumlu": "Dr. Konguralp Abdülhadi Duran",
+      "durum": "Tamamlandı",
+      "bitis": "2026-11-12"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "South Zubeyde",
-      "kontenjan": "164",
-      "tarih": "2025-12-11"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Okt. Ezgin Mehrigül Karadeniz Bilgin",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-28"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Durmuşside",
-      "kontenjan": "218",
-      "tarih": "2026-10-04"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Uz. Şayan Lâle Manço Korutürk",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-31"
     }
   ]
 }

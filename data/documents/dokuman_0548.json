@@ -1,67 +1,108 @@
 {
-  "baslik": "Destek talepleri",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-07-25"
+      "gorev": "Analiz",
+      "sorumlu": "Eyyüp Akçay",
+      "aciklama": "",
+      "bitis": "2026-08-10"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-03-05"
+      "gorev": "Yayın",
+      "sorumlu": "Banü Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-02-23"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-04-18"
+      "gorev": "Test",
+      "sorumlu": "Kübran Eraslan",
+      "aciklama": "",
+      "bitis": "2026-11-18"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-01-15"
+      "gorev": "Analiz",
+      "sorumlu": "Uz. Halenur Şener Akçay",
+      "aciklama": "",
+      "bitis": "2026-02-11"
     },
     {
-      "talep": "Fatura sorusu",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-01-03"
+      "gorev": "Yayın",
+      "sorumlu": "Elhan Barsen Şensoy",
+      "aciklama": "",
+      "bitis": "2025-12-30"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Açık",
-      "not": "",
-      "tarih": "2026-06-18"
+      "gorev": "Analiz",
+      "sorumlu": "Dr. Orgün Bilge",
+      "aciklama": "",
+      "bitis": "2026-06-04"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "Geri dönüş için asu.demir@ornekmail.com adresine yazılacak",
-      "tarih": "2026-06-20"
+      "gorev": "Yayın",
+      "sorumlu": "Aykut Durmuş",
+      "aciklama": "",
+      "bitis": "2026-09-20"
     },
     {
-      "talep": "Kurulum",
-      "durum": "Açık",
-      "not": "Geri dönüş için bisar.yuksel44@ornekmail.com adresine yazılacak",
-      "tarih": "2026-02-21"
+      "gorev": "Analiz",
+      "sorumlu": "Bay Yazganalp Erksoy Eraslan",
+      "aciklama": "",
+      "bitis": "2025-12-22"
     },
     {
-      "talep": "Şifre sıfırlama",
-      "durum": "Kapalı",
-      "not": "",
-      "tarih": "2026-04-09"
+      "gorev": "Test",
+      "sorumlu": "Zeride Aynımah Tevetoğlu Yüksel",
+      "aciklama": "",
+      "bitis": "2026-04-30"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Asalet Ortak Dumanlı Demir",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-07-02"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Emirşan Bilir",
+      "aciklama": "",
+      "bitis": "2026-04-21"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Ruhugül Benek Şensoy Şafak",
+      "aciklama": "",
+      "bitis": "2026-11-21"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Evde Aral Hayrioğlu",
+      "aciklama": "",
+      "bitis": "2026-08-08"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Müşüre Refet Akçay Şensoy",
+      "aciklama": "",
+      "bitis": "2026-05-10"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Çev. Asu Aksu Arsoy",
+      "aciklama": "",
+      "bitis": "2026-01-02"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Fatigül İslime Yıldırım",
+      "aciklama": "",
+      "bitis": "2026-01-26"
     }
   ]
 }

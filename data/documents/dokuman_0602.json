@@ -1,143 +1,100 @@
 {
-  "baslik": "Türk Hava Yolları ürün listesi",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "urun": "Nam Modeli",
-      "sehir": "East Büget",
-      "stok": "85",
-      "fiyat": "13146.95",
-      "tarih": "2026-06-29"
+      "gorev": "Tasarım",
+      "sorumlu": "Ayşenur Çorlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-15"
     },
     {
-      "urun": "Consequatur Modeli",
-      "sehir": "Lake Ferzi",
-      "stok": "11",
-      "fiyat": "10956.43",
-      "tarih": "2026-08-06"
+      "gorev": "Tasarım",
+      "sorumlu": "Özüdoğru Ergül",
+      "durum": "Tamamlandı",
+      "bitis": "2026-06-12"
     },
     {
-      "urun": "Possimus Paketi",
-      "sehir": "Akçayview",
-      "stok": "363",
-      "fiyat": "20713.34",
-      "tarih": "2026-04-17"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Firdevis Ertaş Yılmaz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-28"
     },
     {
-      "urun": "Officia Paketi",
-      "sehir": "Port Şennur",
-      "stok": "497",
-      "fiyat": "11539.33",
-      "tarih": "2026-10-18"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Denizalp Akgündüz",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-20"
     },
     {
-      "urun": "Qui Seti",
-      "sehir": "Türkland",
-      "stok": "379",
-      "fiyat": "13099.64",
-      "tarih": "2026-04-09"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Mesude Bezek Akçay",
+      "durum": "Açık",
+      "bitis": "2026-03-17"
     },
     {
-      "urun": "Minima Seti",
-      "sehir": "East Nevsaleville",
-      "stok": "194",
-      "fiyat": "16648.96",
-      "tarih": "2026-05-01"
+      "gorev": "Kurulum",
+      "sorumlu": "Mestur Çorlu",
+      "durum": "Açık",
+      "bitis": "2026-09-23"
     },
     {
-      "urun": "Quam Paketi",
-      "sehir": "West Rümeysaport",
-      "stok": "473",
-      "fiyat": "7634.63",
-      "tarih": "2026-05-17"
+      "gorev": "Kurulum",
+      "sorumlu": "Uz. Uygun Sayrak Akdeniz",
+      "durum": "Açık",
+      "bitis": "2026-10-13"
     },
     {
-      "urun": "Natus Paketi",
-      "sehir": "East Oğuzmanland",
-      "stok": "45",
-      "fiyat": "8796.03",
-      "tarih": "2026-10-25"
+      "gorev": "Tasarım",
+      "sorumlu": "Afife Sunay Aksu Ergül",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-23"
     },
     {
-      "urun": "Non Seti",
-      "sehir": "Port Kayrabayshire",
-      "stok": "148",
-      "fiyat": "22222.34",
-      "tarih": "2026-03-15"
+      "gorev": "Test",
+      "sorumlu": "Arş. Gör. Pembesin Sezer Bilir",
+      "durum": "Açık",
+      "bitis": "2026-12-05"
     },
     {
-      "urun": "Incidunt Modeli",
-      "sehir": "Lake Aytuna",
-      "stok": "351",
-      "fiyat": "10364.35",
-      "tarih": "2026-04-28"
+      "gorev": "Kurulum",
+      "sorumlu": "Dr. Nurgil Karadeniz Ertaş",
+      "durum": "Açık",
+      "bitis": "2026-09-16"
     },
     {
-      "urun": "Rem Paketi",
-      "sehir": "Bilirchester",
-      "stok": "433",
-      "fiyat": "18616.45",
-      "tarih": "2026-03-20"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Prof. Aysoy Kenter Yaman",
+      "durum": "Açık",
+      "bitis": "2026-04-18"
     },
     {
-      "urun": "Voluptas Modeli",
-      "sehir": "West Fadile",
-      "stok": "210",
-      "fiyat": "13943.03",
-      "tarih": "2026-08-21"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Kotuz Öcalan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-22"
     },
     {
-      "urun": "Aperiam Seti",
-      "sehir": "Çamurcuoğluburgh",
-      "stok": "118",
-      "fiyat": "277.11",
-      "tarih": "2026-08-24"
+      "gorev": "Tasarım",
+      "sorumlu": "Safura Şahinder Gülen",
+      "durum": "Devam ediyor",
+      "bitis": "2026-07-11"
     },
     {
-      "urun": "Id Seti",
-      "sehir": "Abdülkerimchester",
-      "stok": "307",
-      "fiyat": "13604.82",
-      "tarih": "2026-02-22"
+      "gorev": "Kurulum",
+      "sorumlu": "Heyvetullah Soylu",
+      "durum": "Açık",
+      "bitis": "2026-09-02"
     },
     {
-      "urun": "Ad Seti",
-      "sehir": "Ülkerberg",
-      "stok": "77",
-      "fiyat": "16320.99",
-      "tarih": "2026-03-20"
-    },
-    {
-      "urun": "Fugiat Seti",
-      "sehir": "Tevetoğlumouth",
-      "stok": "489",
-      "fiyat": "7276.66",
-      "tarih": "2026-01-10"
-    },
-    {
-      "urun": "Est Paketi",
-      "sehir": "North Özay",
-      "stok": "409",
-      "fiyat": "19286.60",
-      "tarih": "2026-04-09"
-    },
-    {
-      "urun": "Est Paketi",
-      "sehir": "New Sevindikmouth",
-      "stok": "351",
-      "fiyat": "4169.88",
-      "tarih": "2026-07-20"
-    },
-    {
-      "urun": "Nihil Seti",
-      "sehir": "Hafızafurt",
-      "stok": "333",
-      "fiyat": "23865.98",
-      "tarih": "2026-06-06"
+      "gorev": "Kurulum",
+      "sorumlu": "Dölensoy Akgündüz",
+      "durum": "Açık",
+      "bitis": "2026-08-09"
     }
   ]
 }

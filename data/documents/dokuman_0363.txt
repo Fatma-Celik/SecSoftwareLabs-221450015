@@ -1,24 +1,25 @@
-Proje durum raporu
+Destek talepleri
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Eğitim programı için katılımcı listesi netleşti.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 Stok durumu her hafta güncellenmektedir.
+Raporun güncel hali ekip klasörüne eklendi.
+Eğitim programı için katılımcı listesi netleşti.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-gorev: Test | sorumlu: Bayan Feyha Mahnaz Gül | bitis: 2026-02-16
-gorev: Geliştirme | sorumlu: Okt. Sefer Bilgin Zorlu | bitis: 2026-02-27
-gorev: Test | sorumlu: Şazime Akdeniz | bitis: 2026-10-27
-gorev: Analiz | sorumlu: Uz. Mecide Orçin Seven Karadeniz | bitis: 2026-12-04
-gorev: Test | sorumlu: Solma Feyha Mansız Bilir | bitis: 2026-03-23
-gorev: Yayın | sorumlu: Türkalp Güçlü | bitis: 2026-01-23
-gorev: Yayın | sorumlu: Öğr. Borataş Tevetoğlu | bitis: 2026-06-13
-gorev: Geliştirme | sorumlu: Özkutlu Kızıl Akça Soylu | bitis: 2026-03-31
-gorev: Analiz | sorumlu: Öğr. Sağcan Alcan Yıldırım | bitis: 2026-04-22
-gorev: Geliştirme | sorumlu: Nesfe Tarhan | bitis: 2026-02-03
-gorev: Analiz | sorumlu: Av. Onurcan Türk | bitis: 2026-10-13
-gorev: Test | sorumlu: Haluk Şafak | bitis: 2026-01-17
-gorev: Yayın | sorumlu: Dr. Selaheddin Eba Soylu | bitis: 2026-03-14
-gorev: Test | sorumlu: Neptün Öcalan | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2025-12-22
-gorev: Geliştirme | sorumlu: Fatinur Akdeniz | bitis: 2026-08-29
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-13
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-03-06
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-08-06
+talep: Kurulum | durum: Kapalı | not: Geri dönüş için memili.alemdar@posta.com.tr adresine yazılacak | tarih: 2026-04-04
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-09-24
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-09-04
+talep: Kurulum | durum: Açık | tarih: 2026-02-27
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-05-27
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-02-24
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-05-23
+talep: Fatura sorusu | durum: Açık | tarih: 2026-10-19
+talep: Kurulum | durum: Kapalı | tarih: 2026-02-10
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2025-12-27
+talep: Fatura sorusu | durum: Açık | tarih: 2026-04-07
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-03-27
+talep: Kurulum | durum: Açık | not: Geri dönüş için nebih.mansiz@kurum.org.tr adresine yazılacak | tarih: 2026-06-09

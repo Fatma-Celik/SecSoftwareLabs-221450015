@@ -1,18 +1,19 @@
-Fatura listesi
+Cihaz envanteri
 
-Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Toplantıda haftalık hedefler gözden geçirildi.
+Eğitim programı için katılımcı listesi netleşti.
 Bir sonraki değerlendirme ay sonunda yapılacak.
-Raporun güncel hali ekip klasörüne eklendi.
 
-fatura_no: 2250142576270231 | firma: Er-Bakır Elektrolitik Bakır | dahili_hat: 5936 | vade: 2026-04-18 | tarih_kodu: 20260417
-fatura_no: 4123361328507258 | firma: Bilgin Tevetoğlu Ltd. | dahili_hat: 8713 | vade: 2026-05-29 | tarih_kodu: 20261130
-fatura_no: 8637673162526540 | firma: Durdu Yılmaz Tic. | dahili_hat: 7452 | vade: 2026-02-09 | tarih_kodu: 20260511
-fatura_no: 8157903923555805 | firma: Oyak Renault | dahili_hat: 2265 | vade: 2026-07-08 | tarih_kodu: 20260101
-fatura_no: 3273034615626247 | firma: Petkim | dahili_hat: 7337 | vade: 2026-04-15 | tarih_kodu: 20260118
-fatura_no: 7046226817151603 | firma: İstanbul Altın Rafinerisi | dahili_hat: 6226 | vade: 2026-11-09 | tarih_kodu: 20260630
-fatura_no: 2986707660464191 | firma: İstanbul Altın Rafinerisi | dahili_hat: 9225 | vade: 2026-08-30 | tarih_kodu: 20260524
-fatura_no: 5758512686120595 | firma: Durdu Güçlü Ltd. | dahili_hat: 4237 | vade: 2026-09-24 | tarih_kodu: 20260414
-fatura_no: 8976074017750954 | firma: Tarhan Ertaş Şti. | dahili_hat: 7974 | vade: 2026-11-03 | tarih_kodu: 20251214
-fatura_no: 5408424560754096 | firma: Demir Eraslan A.Ş. | dahili_hat: 6853 | vade: 2026-05-01 | tarih_kodu: 20260807
-fatura_no: 0863218122764572 | firma: Tarhan Ltd. | dahili_hat: 9577 | vade: 2026-10-10 | tarih_kodu: 20260405
+cihaz: Yazıcı | ip: 192.168.121.10 | surum: v4.4.4 | referans_kodu: 0727 716 70 27 | seri_no: 7836656538
+cihaz: Modem | ip: 192.168.65.187 | surum: v7.2.8 | referans_kodu: 0843 490 83 20 | seri_no: 7013209218
+cihaz: Yazıcı | ip: 192.168.130.174 | surum: v7.4.8 | referans_kodu: 0719 744 93 34 | seri_no: 3598217672
+cihaz: Kamera | ip: 192.168.78.81 | surum: v7.12.0 | referans_kodu: 0719 376 15 68 | seri_no: 7650193311
+cihaz: Yazıcı | ip: 192.168.168.164 | surum: v2.11.5 | referans_kodu: 0828 989 28 35 | seri_no: 1042362717
+cihaz: Kamera | ip: 192.168.113.97 | surum: v2.3.2 | referans_kodu: 0885 941 62 12 | seri_no: 7566833700
+cihaz: Modem | ip: 192.168.138.156 | surum: v2.1.2 | referans_kodu: 0859 285 44 94 | seri_no: 7024341290
+cihaz: Sunucu | ip: 192.168.132.3 | surum: v9.4.2 | referans_kodu: 0758 681 94 34 | seri_no: 9480412265
+cihaz: Sunucu | ip: 192.168.214.181 | surum: v8.5.7 | referans_kodu: 0869 614 36 35 | seri_no: 9386423260
+cihaz: Sunucu | ip: 192.168.156.163 | surum: v2.9.6 | referans_kodu: 0821 749 10 09 | seri_no: 4135124384
+cihaz: Yazıcı | ip: 192.168.84.148 | surum: v1.2.4 | referans_kodu: 0911 534 86 65 | seri_no: 5880922736
+cihaz: Kamera | ip: 192.168.63.104 | surum: v1.19.3 | referans_kodu: 0664 819 68 95 | seri_no: 2482024096

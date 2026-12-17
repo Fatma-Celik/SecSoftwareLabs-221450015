@@ -1,10 +1,29 @@
 {
-  "baslik": "Bülten abone listesi",
-  "notlar": [],
+  "baslik": "Ödeme kayıtları",
+  "notlar": [
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
   "kayitlar": [
     {
-      "ad_soyad": "Rezin Demir",
-      "eposta": "rezin.demir89@kurum.org.tr"
+      "musteri": "Cemiyle Akçay",
+      "kart_no": "5146 1446 6276 3309",
+      "tutar": "22331.14",
+      "tarih": "2026-12-05"
+    },
+    {
+      "musteri": "Meryeme Feyzin Ertaş Duran",
+      "kart_no": "4761-4215-2483-1962",
+      "tutar": "24204.53",
+      "tarih": "2026-02-26"
+    },
+    {
+      "musteri": "Mevlüt Sezgin",
+      "kart_no": "5164 7046 5689 6980",
+      "tutar": "765.27",
+      "tarih": "2026-08-12"
     }
   ]
 }

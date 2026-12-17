@@ -1,79 +1,76 @@
 {
-  "baslik": "Yorulmaz A.Ş. ürün listesi",
-  "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
-  ],
+  "baslik": "Fırat Şti. ürün listesi",
+  "notlar": [],
   "kayitlar": [
     {
-      "urun": "Culpa Paketi",
-      "sehir": "North Basriye",
-      "stok": "413",
-      "fiyat": "24900.77",
-      "tarih": "2026-02-14"
+      "urun": "Odit Seti",
+      "sehir": "Akdenizville",
+      "stok": "367",
+      "fiyat": "10256.40",
+      "tarih": "2026-11-08"
     },
     {
-      "urun": "Fugiat Paketi",
-      "sehir": "South Silanurhaven",
-      "stok": "51",
-      "fiyat": "16197.63",
-      "tarih": "2026-05-28"
+      "urun": "Minima Paketi",
+      "sehir": "North Muhipton",
+      "stok": "60",
+      "fiyat": "17730.35",
+      "tarih": "2026-11-01"
     },
     {
-      "urun": "Libero Seti",
-      "sehir": "Emirşanside",
-      "stok": "438",
-      "fiyat": "15973.89",
-      "tarih": "2026-01-05"
+      "urun": "Accusamus Seti",
+      "sehir": "North Tonguç",
+      "stok": "389",
+      "fiyat": "8197.77",
+      "tarih": "2026-11-15"
     },
     {
-      "urun": "Libero Seti",
-      "sehir": "Bilirberg",
-      "stok": "98",
-      "fiyat": "1120.44",
-      "tarih": "2026-05-07"
+      "urun": "Voluptas Modeli",
+      "sehir": "Bilginburgh",
+      "stok": "279",
+      "fiyat": "4952.22",
+      "tarih": "2026-01-19"
     },
     {
-      "urun": "Provident Paketi",
-      "sehir": "Zorlumouth",
-      "stok": "256",
-      "fiyat": "14857.07",
-      "tarih": "2025-12-24"
+      "urun": "Eaque Seti",
+      "sehir": "Günvertown",
+      "stok": "411",
+      "fiyat": "17732.03",
+      "tarih": "2026-12-13"
     },
     {
-      "urun": "Nulla Modeli",
-      "sehir": "Zeynelabidinville",
-      "stok": "155",
-      "fiyat": "2465.16",
-      "tarih": "2025-12-23"
+      "urun": "Voluptas Modeli",
+      "sehir": "West Atnanville",
+      "stok": "107",
+      "fiyat": "19336.48",
+      "tarih": "2026-01-03"
     },
     {
-      "urun": "Totam Paketi",
-      "sehir": "Gülchester",
-      "stok": "465",
-      "fiyat": "22943.48",
-      "tarih": "2026-02-17"
+      "urun": "Incidunt Paketi",
+      "sehir": "West Tuyuğfurt",
+      "stok": "393",
+      "fiyat": "5303.98",
+      "tarih": "2026-03-30"
     },
     {
-      "urun": "Impedit Seti",
-      "sehir": "South Huzuri",
-      "stok": "168",
-      "fiyat": "3104.50",
-      "tarih": "2026-07-22"
+      "urun": "Voluptatem Modeli",
+      "sehir": "East Meyhanim",
+      "stok": "374",
+      "fiyat": "1357.30",
+      "tarih": "2026-06-12"
     },
     {
-      "urun": "Harum Paketi",
-      "sehir": "Fıratchester",
-      "stok": "276",
-      "fiyat": "7647.97",
-      "tarih": "2026-01-15"
+      "urun": "Cumque Modeli",
+      "sehir": "West Gazel",
+      "stok": "190",
+      "fiyat": "17875.70",
+      "tarih": "2026-10-04"
     },
     {
-      "urun": "Vero Modeli",
-      "sehir": "Lake Oldağville",
-      "stok": "323",
-      "fiyat": "18245.75",
-      "tarih": "2026-02-27"
+      "urun": "Reprehenderit Paketi",
+      "sehir": "Şenermouth",
+      "stok": "350",
+      "fiyat": "9182.80",
+      "tarih": "2026-09-01"
     }
   ]
 }

@@ -1,9 +1,9 @@
-Müşteri iletişim listesi
+Abonelik ödemeleri
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
 
-ad_soyad: Gülter Sezgin | eposta: gulter.sezgin63@posta.com.tr | telefon: 05304660761
-ad_soyad: Safet Seven | eposta: safet.seven67@ornekmail.com | telefon: 05556397273
-ad_soyad: Karataş Akdeniz | eposta: karatas.akdeniz@posta.com.tr | telefon: +90 525 238 57 97
-ad_soyad: Beren Akçay | eposta: beren.akcay81@kurum.org.tr | telefon: 0536 486 10 62
+musteri: Mengüç Dumanlı | eposta: menguc.dumanli@sirket.com.tr | kart_no: 5416 7954 1072 7285 | tutar: 20490.71
+musteri: Nesfe Güçlü | eposta: nesfe.guclu@sirket.com.tr | kart_no: 5341407034910749 | tutar: 14150.45
+musteri: Deniz Aksu | eposta: deniz.aksu@ornekmail.com | kart_no: 4425 4882 1423 6917 | tutar: 7221.04
+musteri: Mevlüt Karadeniz | eposta: mevlut.karadeniz@sirket.com.tr | kart_no: 5166614494296590 | tutar: 22441.98
+musteri: İlgi Tevetoğlu | eposta: ilgi.tevetoglu18@kurum.org.tr | kart_no: 5434-4149-7826-6128 | tutar: 14530.88
+musteri: Ferat Çetin | eposta: ferat.cetin88@sirket.com.tr | kart_no: 5356 7667 0806 1291 | tutar: 8001.74

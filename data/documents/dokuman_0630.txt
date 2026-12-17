@@ -1,14 +1,21 @@
-Proje durum raporu
+Destek talepleri
 
+Stok durumu her hafta güncellenmektedir.
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Raporun güncel hali ekip klasörüne eklendi.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-gorev: Analiz | sorumlu: Altoğan İnönü | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-05-12
-gorev: Geliştirme | sorumlu: Beyler Güçlü | bitis: 2026-10-19
-gorev: Test | sorumlu: Prof. Ünek Akça | bitis: 2026-03-08
-gorev: Test | sorumlu: Fermuta Şensoy Seven | bitis: 2026-05-04
-gorev: Geliştirme | sorumlu: Erdursun Karadeniz | bitis: 2026-04-19
-gorev: Analiz | sorumlu: Ecemiş Akça | bitis: 2026-03-21
-gorev: Test | sorumlu: Koçkan Demir | bitis: 2026-09-11
-gorev: Analiz | sorumlu: Diken Dumanlı | bitis: 2026-01-28
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-11-12
+talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için yetisal.akcay43@sirket.com.tr adresine yazılacak | tarih: 2026-10-12
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-06-07
+talep: Kurulum | durum: Kapalı | tarih: 2026-10-02
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-11-24
+talep: Kurulum | durum: Kapalı | tarih: 2026-03-09
+talep: Kurulum | durum: Kapalı | tarih: 2026-02-25
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-04-19
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-06-15
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-03-14
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-06-12
+talep: Şifre sıfırlama | durum: Açık | tarih: 2026-05-05
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-04-24
+talep: Kurulum | durum: Kapalı | tarih: 2026-03-03
+talep: Kurulum | durum: Kapalı | not: Geri dönüş için teybet.demirel51@sirket.com.tr adresine yazılacak | tarih: 2026-03-26
+talep: Fatura sorusu | durum: Açık | tarih: 2026-03-25

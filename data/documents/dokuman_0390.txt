@@ -1,12 +1,14 @@
-Telefon rehberi
+Bülten abone listesi
 
+Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Eğitim programı için katılımcı listesi netleşti.
 
-ad_soyad: Bayan Akise Tarhan Akçay | sehir: Durmuşfort | telefon: 05134442903
-ad_soyad: Zemzem Çorlu Çetin | sehir: New Altınışınmouth | telefon: 05365387713
-ad_soyad: Huzuri Üstün Kısakürek Alemdar | sehir: Öngenburgh | telefon: 05287355116
-ad_soyad: Bayzettin Ertaş | sehir: Kelâmimouth | telefon: 05407644751
-ad_soyad: Duruöz Korutürk | sehir: Port Selaheddinstad | telefon: 0 (510) 187 60 84
-ad_soyad: Aybora Alemdar | sehir: İdebury | telefon: 0510-559-78-52
-ad_soyad: Öğr. Işıman Aksöğüt Aslan | sehir: Akçayborough | telefon: 0508-540-73-42
-ad_soyad: Delil Alemdar | sehir: Demirview | telefon: +90 514 969 00 39
-ad_soyad: Uz. Çalım Akar Ülker | sehir: North Muhiye | telefon: +90 527 363 15 90
+ad_soyad: Filit Sezer | eposta: filit.sezer@posta.com.tr
+ad_soyad: Ünlen Dumanlı | eposta: unlen.dumanli23@sirket.com.tr
+ad_soyad: Sarya Bilir | eposta: sarya.bilir@posta.com.tr
+ad_soyad: Hansultan Mansız | eposta: hansultan.mansiz@sirket.com.tr
+ad_soyad: Nurseda Şensoy | eposta: nurseda.sensoy@ornekmail.com
+ad_soyad: Arıpınar Sezer | eposta: aripinar.sezer@kurum.org.tr
+ad_soyad: Uğurkan Akgündüz | eposta: ugurkan.akgunduz@ornekmail.com
+ad_soyad: Selcen Gülen | eposta: selcen.gulen@sirket.com.tr

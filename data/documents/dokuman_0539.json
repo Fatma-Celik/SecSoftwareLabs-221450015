@@ -1,40 +1,133 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "katilimci": "Arş. Gör. Eriş Divan Dumanlı",
-      "sehir": "New Zahidstad",
-      "not": "",
-      "tarih": "2026-02-17"
+      "urun": "Necessitatibus",
+      "tutar": "11080.19",
+      "aciklama": "",
+      "tarih": "2026-01-11"
     },
     {
-      "katilimci": "Sedife Çamurcuoğlu",
-      "sehir": "East Nabilland",
-      "not": "Ulaşım için 0550-646-28-06 aranacak",
-      "tarih": "2026-07-20"
+      "urun": "Aperiam",
+      "tutar": "18244.34",
+      "aciklama": "",
+      "tarih": "2025-12-27"
     },
     {
-      "katilimci": "Edgübay Seven",
-      "sehir": "Port Akdorabury",
-      "not": "",
-      "tarih": "2026-10-15"
+      "urun": "Dolore",
+      "tutar": "3638.26",
+      "aciklama": "",
+      "tarih": "2026-03-15"
     },
     {
-      "katilimci": "Arısoy Alpsü Yaman",
-      "sehir": "Akçayport",
-      "not": "",
-      "tarih": "2025-12-20"
+      "urun": "Consequatur",
+      "tutar": "11930.49",
+      "aciklama": "",
+      "tarih": "2026-08-31"
     },
     {
-      "katilimci": "Necilal Tevetoğlu",
-      "sehir": "West Erksoy",
-      "not": "Ulaşım için 05476329776 aranacak",
-      "tarih": "2026-07-27"
+      "urun": "Corrupti",
+      "tutar": "18827.41",
+      "aciklama": "İade 5448045073567483 numaralı karta yapıldı",
+      "tarih": "2026-06-27"
+    },
+    {
+      "urun": "Veritatis",
+      "tutar": "16377.81",
+      "aciklama": "",
+      "tarih": "2026-06-19"
+    },
+    {
+      "urun": "Iste",
+      "tutar": "20993.28",
+      "aciklama": "",
+      "tarih": "2026-10-07"
+    },
+    {
+      "urun": "Eveniet",
+      "tutar": "18827.32",
+      "aciklama": "",
+      "tarih": "2026-10-11"
+    },
+    {
+      "urun": "Ex",
+      "tutar": "1501.29",
+      "aciklama": "İade 5505-9802-6029-4428 numaralı karta yapıldı",
+      "tarih": "2026-01-25"
+    },
+    {
+      "urun": "Doloribus",
+      "tutar": "2999.45",
+      "aciklama": "",
+      "tarih": "2026-09-24"
+    },
+    {
+      "urun": "Molestiae",
+      "tutar": "17431.76",
+      "aciklama": "",
+      "tarih": "2026-10-05"
+    },
+    {
+      "urun": "Nihil",
+      "tutar": "4634.42",
+      "aciklama": "",
+      "tarih": "2026-12-09"
+    },
+    {
+      "urun": "At",
+      "tutar": "17108.35",
+      "aciklama": "",
+      "tarih": "2026-01-09"
+    },
+    {
+      "urun": "Similique",
+      "tutar": "20055.02",
+      "aciklama": "",
+      "tarih": "2026-03-23"
+    },
+    {
+      "urun": "Cum",
+      "tutar": "15406.24",
+      "aciklama": "",
+      "tarih": "2025-12-30"
+    },
+    {
+      "urun": "Aut",
+      "tutar": "10279.19",
+      "aciklama": "",
+      "tarih": "2026-06-05"
+    },
+    {
+      "urun": "Minima",
+      "tutar": "1389.29",
+      "aciklama": "",
+      "tarih": "2026-08-08"
+    },
+    {
+      "urun": "Suscipit",
+      "tutar": "3207.72",
+      "aciklama": "",
+      "tarih": "2026-11-07"
+    },
+    {
+      "urun": "Aliquam",
+      "tutar": "24432.56",
+      "aciklama": "",
+      "tarih": "2026-12-09"
+    },
+    {
+      "urun": "Doloribus",
+      "tutar": "21840.58",
+      "aciklama": "",
+      "tarih": "2026-04-19"
     }
   ]
 }

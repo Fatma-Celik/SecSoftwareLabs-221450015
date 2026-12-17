@@ -1,91 +1,123 @@
 {
   "baslik": "İade işlemleri",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "urun": "Rerum",
-      "tutar": "5080.29",
+      "urun": "Similique",
+      "tutar": "4275.22",
       "aciklama": "",
-      "tarih": "2026-01-20"
-    },
-    {
-      "urun": "Asperiores",
-      "tutar": "4459.51",
-      "aciklama": "",
-      "tarih": "2026-06-11"
-    },
-    {
-      "urun": "Inventore",
-      "tutar": "15956.09",
-      "aciklama": "",
-      "tarih": "2025-12-05"
+      "tarih": "2026-02-01"
     },
     {
       "urun": "Non",
-      "tutar": "8828.94",
+      "tutar": "8427.38",
       "aciklama": "",
-      "tarih": "2026-04-19"
+      "tarih": "2026-10-20"
     },
     {
-      "urun": "Ut",
-      "tutar": "21796.68",
+      "urun": "Odit",
+      "tutar": "2509.26",
       "aciklama": "",
-      "tarih": "2026-10-23"
+      "tarih": "2026-07-24"
     },
     {
-      "urun": "A",
-      "tutar": "11264.64",
+      "urun": "Laborum",
+      "tutar": "8087.75",
       "aciklama": "",
-      "tarih": "2025-12-23"
+      "tarih": "2026-04-07"
     },
     {
-      "urun": "Explicabo",
-      "tutar": "23108.12",
+      "urun": "Culpa",
+      "tutar": "10745.39",
       "aciklama": "",
-      "tarih": "2026-01-26"
+      "tarih": "2025-12-19"
     },
     {
-      "urun": "Laudantium",
-      "tutar": "4281.44",
-      "aciklama": "İade 5470-1501-9679-7206 numaralı karta yapıldı",
-      "tarih": "2026-11-10"
-    },
-    {
-      "urun": "Id",
-      "tutar": "2462.73",
+      "urun": "Praesentium",
+      "tutar": "14544.72",
       "aciklama": "",
-      "tarih": "2026-10-04"
+      "tarih": "2026-12-11"
     },
     {
-      "urun": "Provident",
-      "tutar": "18903.82",
-      "aciklama": "İade 5101 8285 2332 9705 numaralı karta yapıldı",
-      "tarih": "2026-08-19"
-    },
-    {
-      "urun": "Ratione",
-      "tutar": "6528.96",
+      "urun": "Vitae",
+      "tutar": "8744.07",
       "aciklama": "",
-      "tarih": "2026-02-02"
+      "tarih": "2026-02-11"
     },
     {
-      "urun": "Commodi",
-      "tutar": "15667.74",
+      "urun": "Omnis",
+      "tutar": "23303.48",
       "aciklama": "",
       "tarih": "2026-09-06"
     },
     {
-      "urun": "Fugit",
-      "tutar": "11206.64",
+      "urun": "Distinctio",
+      "tutar": "8707.93",
       "aciklama": "",
-      "tarih": "2026-01-28"
+      "tarih": "2026-07-07"
+    },
+    {
+      "urun": "Illum",
+      "tutar": "24473.46",
+      "aciklama": "",
+      "tarih": "2026-08-15"
+    },
+    {
+      "urun": "Quos",
+      "tutar": "7055.12",
+      "aciklama": "",
+      "tarih": "2026-08-30"
+    },
+    {
+      "urun": "Dolorem",
+      "tutar": "24416.38",
+      "aciklama": "İade 5557 9057 1918 9868 numaralı karta yapıldı",
+      "tarih": "2026-04-12"
+    },
+    {
+      "urun": "Placeat",
+      "tutar": "23593.51",
+      "aciklama": "",
+      "tarih": "2026-04-06"
+    },
+    {
+      "urun": "At",
+      "tutar": "19079.27",
+      "aciklama": "",
+      "tarih": "2026-10-22"
+    },
+    {
+      "urun": "Impedit",
+      "tutar": "14129.42",
+      "aciklama": "",
+      "tarih": "2025-12-22"
+    },
+    {
+      "urun": "Odit",
+      "tutar": "12775.15",
+      "aciklama": "",
+      "tarih": "2025-12-31"
+    },
+    {
+      "urun": "Esse",
+      "tutar": "18194.30",
+      "aciklama": "",
+      "tarih": "2026-04-04"
+    },
+    {
+      "urun": "Rerum",
+      "tutar": "6433.41",
+      "aciklama": "",
+      "tarih": "2026-02-01"
+    },
+    {
+      "urun": "Asperiores",
+      "tutar": "23429.77",
+      "aciklama": "",
+      "tarih": "2026-06-23"
     }
   ]
 }

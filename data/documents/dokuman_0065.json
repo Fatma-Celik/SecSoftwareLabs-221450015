@@ -1,29 +1,44 @@
 {
-  "baslik": "Mansız Şti. iç yazışma",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "konu": "Bütçe planı",
-      "sorumlu": "Seyhan Zengin Durmuş",
-      "siniflandirma": "INTERNAL",
-      "tarih": "2026-10-07"
+      "ad_soyad": "Semat Akgündüz",
+      "eposta": "semat.akgunduz@ornekmail.com"
     },
     {
-      "konu": "Birleşme görüşmesi",
-      "sorumlu": "Muktedir Ünübol Durdu",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-08-14"
+      "ad_soyad": "Hinet Gül",
+      "eposta": "hinet.gul@posta.com.tr"
     },
     {
-      "konu": "Tedarikçi sözleşmesi",
-      "sorumlu": "Gündüzalp Tevetoğlu",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-06-06"
+      "ad_soyad": "Melihcan Şafak",
+      "eposta": "melihcan.safak@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Aysevim Akgündüz",
+      "eposta": "aysevim.akgunduz23@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Mücellib Seven",
+      "eposta": "mucellib.seven41@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Umman Alemdar",
+      "eposta": "umman.alemdar@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Ayyaruk Gülen",
+      "eposta": "ayyaruk.gulen@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "İsak Gül",
+      "eposta": "isak.gul@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Cüneyit Hayrioğlu",
+      "eposta": "cuneyit.hayrioglu@posta.com.tr"
     }
   ]
 }

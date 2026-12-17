@@ -1,14 +1,16 @@
 Birim yazışma özeti
 
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Ekip içi geri bildirimler olumlu yönde.
+Eğitim programı için katılımcı listesi netleşti.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Raporun güncel hali ekip klasörüne eklendi.
 
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-02-08
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-06-29
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-09-13
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-03-09
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-02-05
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-06-01
-birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-04-30
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-03-18
-birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-11-28
+birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-03-07
+birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-12-05
+birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-07-24
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-11-21
+birim: Destek | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-09-20
+birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-04-17
+birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-03-08
+birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-08-27
+birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-06-27

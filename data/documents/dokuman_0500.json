@@ -1,18 +1,50 @@
 {
   "baslik": "Etkinlik takvimi",
-  "notlar": [],
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
+  ],
   "kayitlar": [
     {
-      "etkinlik": "Atölye",
-      "sehir": "South Abiye",
-      "kontenjan": "56",
-      "tarih": "2026-04-27"
+      "etkinlik": "Fuar",
+      "sehir": "Kısakürekport",
+      "kontenjan": "97",
+      "tarih": "2026-11-09"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Şenerport",
+      "kontenjan": "30",
+      "tarih": "2026-09-14"
     },
     {
       "etkinlik": "Atölye",
-      "sehir": "New Müveddet",
-      "kontenjan": "197",
-      "tarih": "2026-02-05"
+      "sehir": "North Dincerland",
+      "kontenjan": "219",
+      "tarih": "2026-08-25"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "New İlimville",
+      "kontenjan": "10",
+      "tarih": "2026-06-26"
+    },
+    {
+      "etkinlik": "Panel",
+      "sehir": "Lake Atanurhaven",
+      "kontenjan": "185",
+      "tarih": "2026-07-29"
+    },
+    {
+      "etkinlik": "Seminer",
+      "sehir": "Lake Sezalchester",
+      "kontenjan": "194",
+      "tarih": "2026-03-08"
+    },
+    {
+      "etkinlik": "Fuar",
+      "sehir": "Port Ayşeana",
+      "kontenjan": "109",
+      "tarih": "2026-07-18"
     }
   ]
 }

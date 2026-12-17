@@ -1,27 +1,12 @@
 {
-  "baslik": "Birim yazışma özeti",
-  "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
-  ],
+  "baslik": "Ödeme ekranı test senaryoları",
+  "notlar": [],
   "kayitlar": [
     {
-      "birim": "Hukuk",
-      "aciklama": "No confidentiality clause",
-      "iletisim": "destek@kurum",
-      "tarih": "2026-10-07"
-    },
-    {
-      "birim": "Hukuk",
-      "aciklama": "No confidentiality clause",
-      "iletisim": "destek@sirket",
-      "tarih": "2026-05-14"
-    },
-    {
-      "birim": "Genel secretariat",
-      "aciklama": "Reviewed internally",
-      "iletisim": "destek@kurum",
-      "tarih": "2026-08-12"
+      "senaryo": "Başarılı ödeme",
+      "test_karti": "5105 1051 0510 5100",
+      "beklenen_sonuc": "Ret",
+      "tarih": "2026-11-23"
     }
   ]
 }

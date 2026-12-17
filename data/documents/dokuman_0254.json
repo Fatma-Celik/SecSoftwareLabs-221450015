@@ -1,37 +1,90 @@
 {
-  "baslik": "JTI Tütün Ürünleri Pazarlama ürün listesi",
-  "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Raporun güncel hali ekip klasörüne eklendi."
-  ],
+  "baslik": "Proje görev listesi",
+  "notlar": [],
   "kayitlar": [
     {
-      "urun": "Impedit Paketi",
-      "sehir": "Lake Görsevberg",
-      "stok": "199",
-      "fiyat": "6163.63",
-      "tarih": "2026-06-02"
+      "gorev": "Tasarım",
+      "sorumlu": "Lüfen Şensoy",
+      "durum": "Devam ediyor",
+      "bitis": "2026-09-30"
     },
     {
-      "urun": "Tenetur Paketi",
-      "sehir": "Çorluhaven",
-      "stok": "337",
-      "fiyat": "13074.90",
-      "tarih": "2026-01-16"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Risalet Akar",
+      "durum": "Tamamlandı",
+      "bitis": "2026-11-12"
     },
     {
-      "urun": "Ducimus Paketi",
-      "sehir": "South İlteriş",
-      "stok": "230",
-      "fiyat": "4404.41",
-      "tarih": "2026-04-08"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Cenan Yaman",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-07"
     },
     {
-      "urun": "Odio Modeli",
-      "sehir": "East Ayçanshire",
-      "stok": "494",
-      "fiyat": "23229.54",
-      "tarih": "2026-11-17"
+      "gorev": "Kurulum",
+      "sorumlu": "Tevs Möhsim Mansız Dumanlı",
+      "durum": "Tamamlandı",
+      "bitis": "2026-03-31"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Öğr. Mujde Yıldırım Manço",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-04"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Cihandide Sakarya",
+      "durum": "Devam ediyor",
+      "bitis": "2026-04-04"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Efil Demirel",
+      "durum": "Açık",
+      "bitis": "2026-06-04"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Elhan Çorlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-02-12"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Okseven Bilir",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-27"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Çev. Teybet Nura Ertaş",
+      "durum": "Tamamlandı",
+      "bitis": "2026-09-12"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Gürsal Atagün Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-10-03"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Alpin Aslan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-10-13"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Benek Duran Güçlü",
+      "durum": "Açık",
+      "bitis": "2026-02-24"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Şahmettin Eraslan",
+      "durum": "Tamamlandı",
+      "bitis": "2026-10-29"
     }
   ]
 }

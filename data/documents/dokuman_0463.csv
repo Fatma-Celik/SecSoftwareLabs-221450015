@@ -1,5 +1,10 @@
-birim,aciklama,iletisim,tarih
-Destek,No confidentiality clause,destek@ofis,2026-08-23
-Genel secretariat,No confidentiality clause,destek@kurum,2026-06-19
-Destek,No confidentiality clause,destek@ofis,2026-12-01
-Genel secretariat,Secretariat approval pending,destek@sirket,2026-09-13
+cihaz,ip,surum,referans_kodu,seri_no
+Yazıcı,192.168.140.242,v6.18.0,0689 772 92 73,5747511450
+Kamera,192.168.24.95,v6.4.8,0964 699 26 28,2604895370
+Modem,192.168.10.194,v8.0.5,0726 789 50 02,1522001184
+Sunucu,192.168.40.3,v4.17.2,0949 237 82 40,2501356239
+Sunucu,192.168.218.11,v1.16.5,0674 834 15 05,6512191373
+Yazıcı,192.168.69.77,v4.14.3,0918 451 89 67,3131117034
+Kamera,192.168.205.36,v8.2.3,0875 837 76 51,3441044403
+Sunucu,192.168.180.62,v1.0.5,0865 192 46 81,9399351344
+Kamera,192.168.126.23,v6.12.6,0784 599 72 23,6828564206

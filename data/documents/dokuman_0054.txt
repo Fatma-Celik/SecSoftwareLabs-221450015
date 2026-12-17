@@ -1,6 +1,9 @@
-Bülten abone listesi
+Telefon rehberi
 
 Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-ad_soyad: Torhan Yıldırım | eposta: torhan.yildirim57@kurum.org.tr
+ad_soyad: Öğr. Siper Beyda Bilgin | sehir: Şenerview | telefon: 0 (551) 512 65 95
+ad_soyad: Çev. Akise Seçgül Akçay Arslan | sehir: North Arziye | telefon: 05555656241

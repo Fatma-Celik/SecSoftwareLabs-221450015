@@ -1,13 +1,19 @@
-Destek talepleri
+Proje durum raporu
 
-Toplantıda haftalık hedefler gözden geçirildi.
 Ekip içi geri bildirimler olumlu yönde.
-Stok durumu her hafta güncellenmektedir.
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
 
-talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için oget.turk@sirket.com.tr adresine yazılacak | tarih: 2026-03-20
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-02-16
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-11-29
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-01-29
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-05-18
-talep: Fatura sorusu | durum: Açık | not: Geri dönüş için aksay.mansiz@kurum.org.tr adresine yazılacak | tarih: 2026-02-19
+gorev: Analiz | sorumlu: Günkurt İnönü | bitis: 2026-10-08
+gorev: Analiz | sorumlu: Tule Gül İhsanoğlu | bitis: 2026-09-30
+gorev: Analiz | sorumlu: Emal Demir Sakarya | bitis: 2026-10-19
+gorev: Yayın | sorumlu: Başay Manço | bitis: 2026-04-28
+gorev: Test | sorumlu: Çıvgın Tarhan | bitis: 2026-03-17
+gorev: Geliştirme | sorumlu: Umman İnançlı Şama | bitis: 2026-05-31
+gorev: Analiz | sorumlu: Merdi Güçlü | bitis: 2026-04-07
+gorev: Test | sorumlu: Sırriye Bilay İnönü | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2026-05-31
+gorev: Analiz | sorumlu: Yrd. Doç. Birgit Yurtgüven Zorlu | bitis: 2026-02-26
+gorev: Analiz | sorumlu: Çev. Çıvgın Barsen Bilge | bitis: 2026-03-28
+gorev: Yayın | sorumlu: Dr. İldem Mehmetzahir Akar | bitis: 2026-06-18
+gorev: Geliştirme | sorumlu: Vezat Yurttaş Zorlu Mansız | bitis: 2026-02-24

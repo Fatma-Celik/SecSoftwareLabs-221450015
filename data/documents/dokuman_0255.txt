@@ -1,11 +1,13 @@
-Bülten abone listesi
+Telefon rehberi
 
 Ekip içi geri bildirimler olumlu yönde.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Ayşeana Çorlu | eposta: ayseana.corlu43@posta.com.tr
-ad_soyad: Onat Hayrioğlu | eposta: onat.hayrioglu18@posta.com.tr
-ad_soyad: Yepelek Şensoy | eposta: yepelek.sensoy@kurum.org.tr
-ad_soyad: Özlem Çetin | eposta: ozlem.cetin@posta.com.tr
-ad_soyad: Günşen Demirel | eposta: gunsen.demirel@kurum.org.tr
-ad_soyad: Şeref Demir | eposta: seref.demir2@sirket.com.tr
-ad_soyad: Cenan Demir | eposta: cenan.demir@sirket.com.tr
+ad_soyad: Akyıldız Demir Öcalan | sehir: South Asliye | telefon: 05527009246
+ad_soyad: Doç. Akkerman Demirok Ertaş | sehir: New Subutiyeborough | telefon: 0506 526 85 85
+ad_soyad: Öğr. Mihrab İhsanoğlu Hayrioğlu | sehir: Lake Şamiha | telefon: +90 503 944 97 64
+ad_soyad: Zülgarni Sarıcabay Fırat | sehir: West Dehaport | telefon: 0554 185 22 56
+ad_soyad: Ismık Akgündüz | sehir: Port Sunayborough | telefon: 0529-303-88-64
+ad_soyad: Emin Temizkal Şafak Hayrioğlu | sehir: East Savnishire | telefon: 0 (510) 418 35 71

@@ -1,76 +1,75 @@
 {
-  "baslik": "Pegasus Hava Taşımacılığı ürün listesi",
-  "notlar": [],
+  "baslik": "Toplantı notları",
+  "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
+  ],
   "kayitlar": [
     {
-      "urun": "Saepe Seti",
-      "sehir": "Port Fahrullahberg",
-      "stok": "367",
-      "fiyat": "15501.98",
-      "tarih": "2026-06-24"
+      "konu": "Eğitim",
+      "katilimci": "Köker Bilir",
+      "karar": "İncelenecek",
+      "tarih": "2025-12-23"
     },
     {
-      "urun": "Illo Modeli",
-      "sehir": "East Ziyaettinshire",
-      "stok": "357",
-      "fiyat": "23458.06",
-      "tarih": "2026-04-23"
+      "konu": "İşe alım",
+      "katilimci": "Dr. Elifnur Kâzime Aslan",
+      "karar": "Onaylandı",
+      "tarih": "2026-06-13"
     },
     {
-      "urun": "Illum Seti",
-      "sehir": "Ünalburgh",
-      "stok": "278",
-      "fiyat": "22755.74",
-      "tarih": "2026-07-12"
+      "konu": "Satın alma",
+      "katilimci": "Canseven Bilgin",
+      "karar": "Ertelendi",
+      "tarih": "2026-03-13"
     },
     {
-      "urun": "Tempora Paketi",
-      "sehir": "Cananmouth",
-      "stok": "72",
-      "fiyat": "21512.26",
-      "tarih": "2026-08-22"
+      "konu": "İşe alım",
+      "katilimci": "Yankı Hayrioğlu",
+      "karar": "Onaylandı",
+      "tarih": "2026-03-11"
     },
     {
-      "urun": "Impedit Paketi",
-      "sehir": "Lake Zahfer",
-      "stok": "479",
-      "fiyat": "1165.26",
-      "tarih": "2026-01-22"
+      "konu": "Satın alma",
+      "katilimci": "Tanpınar Arslan",
+      "karar": "Ertelendi",
+      "tarih": "2026-09-24"
     },
     {
-      "urun": "Dignissimos Modeli",
-      "sehir": "Ögeview",
-      "stok": "228",
-      "fiyat": "415.34",
-      "tarih": "2026-08-08"
+      "konu": "Bütçe",
+      "katilimci": "Yrd. Doç. Sabır Şadıman Şama Duran",
+      "karar": "İncelenecek",
+      "tarih": "2026-05-16"
     },
     {
-      "urun": "Eum Seti",
-      "sehir": "Port Mansuralishire",
-      "stok": "97",
-      "fiyat": "7692.97",
-      "tarih": "2026-03-31"
+      "konu": "Pazarlama",
+      "katilimci": "Arş. Gör. Akyıldız Şama Şama",
+      "karar": "Onaylandı",
+      "tarih": "2026-04-19"
     },
     {
-      "urun": "Dignissimos Seti",
-      "sehir": "West Yurdanurhaven",
-      "stok": "349",
-      "fiyat": "4106.80",
-      "tarih": "2026-09-19"
+      "konu": "Bütçe",
+      "katilimci": "Selçuk Fatmanur Ertaş Akdeniz",
+      "karar": "İncelenecek",
+      "tarih": "2026-09-30"
     },
     {
-      "urun": "Quas Modeli",
-      "sehir": "Güçlüburgh",
-      "stok": "275",
-      "fiyat": "16913.26",
-      "tarih": "2026-04-16"
+      "konu": "Satın alma",
+      "katilimci": "Öğr. Yıldız Sezer Aksu",
+      "karar": "Onaylandı",
+      "tarih": "2026-09-03"
     },
     {
-      "urun": "Temporibus Modeli",
-      "sehir": "New Eşim",
-      "stok": "143",
-      "fiyat": "12080.51",
-      "tarih": "2026-04-05"
+      "konu": "Satın alma",
+      "katilimci": "Hüsnühâl Gülen Türk",
+      "karar": "İncelenecek",
+      "tarih": "2026-08-29"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Telim Soylu",
+      "karar": "İncelenecek",
+      "tarih": "2026-07-21"
     }
   ]
 }

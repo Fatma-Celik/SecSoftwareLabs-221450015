@@ -1,27 +1,21 @@
 {
-  "baslik": "Türk Şti. iç yazışma",
+  "baslik": "Hyundai Assan Otomotiv iç yazışma",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "konu": "Tedarikçi sözleşmesi",
-      "sorumlu": "Fami Benol Demir",
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Rahmet Şama",
       "siniflandirma": "INTERNAL",
-      "tarih": "2026-10-30"
+      "tarih": "2026-09-05"
     },
     {
-      "konu": "Yol haritası",
-      "sorumlu": "Öğr. Rıfkıye Gilman İnönü Şama",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-02-27"
-    },
-    {
-      "konu": "Yol haritası",
-      "sorumlu": "Şehreban Feraye Çetin",
-      "siniflandirma": "CONFIDENTIAL",
-      "tarih": "2026-10-08"
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Okt. Sargın Yılmaz",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-09-03"
     }
   ]
 }

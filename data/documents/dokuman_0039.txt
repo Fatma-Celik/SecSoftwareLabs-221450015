@@ -1,5 +1,12 @@
-Abonelik ödemeleri
+Personel kayıtları
 
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Ekip içi geri bildirimler olumlu yönde.
 
-musteri: Sevindik Dumanlı | eposta: sevindik.dumanli@kurum.org.tr | kart_no: 5403 3119 0790 3069 | tutar: 7728.69
-musteri: Zeride Soylu | eposta: zeride.soylu8@posta.com.tr | kart_no: 5443 9599 5342 8365 | tutar: 9066.07
+ad_soyad: Eskinalp Türk | telefon: 0543 523 38 35 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Saydam Feza Sezer | telefon: 0 (556) 669 63 06 | departman: BT | siniflandirma: SECRET
+ad_soyad: Tezcan Bilge | telefon: +90 545 813 53 52 | departman: Satış | siniflandirma: SECRET
+ad_soyad: Dr. Akyıldız Durdu Arslan | telefon: +90 532 872 68 60 | departman: Finans | siniflandirma: SECRET
+ad_soyad: Öğr. Selcen Şama Akçay | telefon: 05229255907 | departman: BT | siniflandirma: SECRET
+ad_soyad: Erginel Nezihi Demir | telefon: +90 538 642 17 49 | departman: Satış | siniflandirma: SECRET
+ad_soyad: Koçak Soylu | telefon: 0 (515) 762 10 57 | departman: İK | siniflandirma: SECRET

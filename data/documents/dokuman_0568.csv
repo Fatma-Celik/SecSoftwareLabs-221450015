@@ -1,10 +1,5 @@
-birim,aciklama,iletisim,tarih
-Hukuk,Reviewed internally,destek@kurum,2026-02-23
-Destek,Secretariat approval pending,destek@sirket,2026-04-23
-Destek,No confidentiality clause,destek@sirket,2026-06-29
-Genel secretariat,Reviewed internally,destek@sirket,2026-02-19
-Hukuk,Reviewed internally,destek@kurum,2026-02-02
-Hukuk,Secretariat approval pending,destek@ofis,2026-10-25
-Hukuk,Reviewed internally,destek@kurum,2026-06-30
-Hukuk,Secretariat approval pending,destek@ofis,2026-05-06
-Destek,Secretariat approval pending,destek@sirket,2026-11-02
+fatura_no,firma,dahili_hat,vade,tarih_kodu
+9220416782153928,Akça A.Ş.,7266,2026-03-21,20260207
+9370632503139283,TUSAŞ-Türk Havacılık ve Uzay,5949,2026-11-19,20260311
+8502206190193339,JTI Tütün Ürünleri Pazarlama,4697,2026-03-29,20260616
+7971900002956161,Soylu Ltd.,4018,2026-09-26,20260626

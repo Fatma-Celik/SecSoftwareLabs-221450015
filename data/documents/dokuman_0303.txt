@@ -1,15 +1,18 @@
-Fatura listesi
+Sipariş takip listesi
 
-Toplantıda haftalık hedefler gözden geçirildi.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
 
-fatura_no: 8621750801963040 | firma: Duran A.Ş. | dahili_hat: 4184 | vade: 2026-08-13 | tarih_kodu: 20260607
-fatura_no: 0693588249353407 | firma: TAV Tepe Akfen | dahili_hat: 2701 | vade: 2026-07-17 | tarih_kodu: 20261107
-fatura_no: 8167784816524448 | firma: Selçuk Ecza | dahili_hat: 5286 | vade: 2026-09-22 | tarih_kodu: 20260919
-fatura_no: 4608385179937812 | firma: Hayrioğlu Tic. | dahili_hat: 6251 | vade: 2026-11-17 | tarih_kodu: 20260317
-fatura_no: 3912878848699962 | firma: Tepe İnşaat | dahili_hat: 9429 | vade: 2026-05-17 | tarih_kodu: 20260321
-fatura_no: 2904579271472466 | firma: Erdoğan Tic. | dahili_hat: 1596 | vade: 2026-04-17 | tarih_kodu: 20260528
-fatura_no: 1986424238397287 | firma: Zorlu Fırat A.Ş. | dahili_hat: 4903 | vade: 2026-06-04 | tarih_kodu: 20260905
-fatura_no: 9121870629328808 | firma: Assan Alüminyum | dahili_hat: 4474 | vade: 2026-10-20 | tarih_kodu: 20260628
-fatura_no: 2210102320018677 | firma: Dumanlı Mansız Tic. | dahili_hat: 7216 | vade: 2026-10-10 | tarih_kodu: 20260822
-fatura_no: 1008987610814357 | firma: Ereğli Demir Çelik | dahili_hat: 2522 | vade: 2026-02-15 | tarih_kodu: 20261115
+siparis_no: 2642506420768367 | kargo_takip: 536667776755 | tutar: 10732.85 | tarih: 2026-03-08
+siparis_no: 6283333939578659 | kargo_takip: 362718749603 | tutar: 7166.43 | tarih: 2026-10-25
+siparis_no: 8268627036924923 | kargo_takip: 932657327599 | tutar: 17436.94 | tarih: 2026-08-26
+siparis_no: 0111000515532347 | kargo_takip: 595977524418 | tutar: 5286.19 | tarih: 2026-09-01
+siparis_no: 2618962887431271 | kargo_takip: 026767209579 | tutar: 18790.23 | tarih: 2026-07-07
+siparis_no: 7079551512294625 | kargo_takip: 354159709962 | tutar: 12017.32 | tarih: 2026-06-12
+siparis_no: 3848075203447654 | kargo_takip: 471580290904 | tutar: 12523.25 | tarih: 2026-12-16
+siparis_no: 7660465586652547 | kargo_takip: 374417158102 | tutar: 3557.31 | tarih: 2026-09-05
+siparis_no: 1251293110059121 | kargo_takip: 519102312110 | tutar: 14237.87 | tarih: 2026-11-18
+siparis_no: 3301658373792742 | kargo_takip: 728012342893 | tutar: 22986.15 | tarih: 2026-11-20
+siparis_no: 1325326949684369 | kargo_takip: 538044210175 | tutar: 24066.07 | tarih: 2026-07-12
+siparis_no: 9617015959194572 | kargo_takip: 757475833920 | tutar: 22688.45 | tarih: 2026-02-11

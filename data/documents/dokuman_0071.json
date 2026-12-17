@@ -1,66 +1,59 @@
 {
-  "baslik": "Cihaz envanteri",
+  "baslik": "Birim yazışma özeti",
   "notlar": [
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
     "Raporun güncel hali ekip klasörüne eklendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
   ],
   "kayitlar": [
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.140.102",
-      "surum": "v6.9.7",
-      "referans_kodu": "0727 522 77 89",
-      "seri_no": "7495255966"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2025-12-19"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.111.52",
-      "surum": "v4.19.4",
-      "referans_kodu": "0896 235 90 83",
-      "seri_no": "8030335064"
+      "birim": "Destek",
+      "aciklama": "Secretariat approval pending",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-06-27"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.180.144",
-      "surum": "v8.18.9",
-      "referans_kodu": "0996 865 68 36",
-      "seri_no": "9644783539"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@sirket",
+      "tarih": "2026-10-02"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.12.98",
-      "surum": "v3.1.0",
-      "referans_kodu": "0744 868 20 36",
-      "seri_no": "8230106415"
+      "birim": "Genel secretariat",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-06-01"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.31.177",
-      "surum": "v5.6.8",
-      "referans_kodu": "0655 933 57 13",
-      "seri_no": "2670255496"
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-02-22"
     },
     {
-      "cihaz": "Modem",
-      "ip": "192.168.24.238",
-      "surum": "v7.12.6",
-      "referans_kodu": "0880 155 01 95",
-      "seri_no": "2079501936"
+      "birim": "Genel secretariat",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@kurum",
+      "tarih": "2026-02-04"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.115.234",
-      "surum": "v6.18.8",
-      "referans_kodu": "0734 401 57 22",
-      "seri_no": "1319841893"
+      "birim": "Hukuk",
+      "aciklama": "No confidentiality clause",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-05-12"
     },
     {
-      "cihaz": "Sunucu",
-      "ip": "192.168.61.97",
-      "surum": "v1.13.4",
-      "referans_kodu": "0826 264 74 32",
-      "seri_no": "5319212967"
+      "birim": "Hukuk",
+      "aciklama": "Reviewed internally",
+      "iletisim": "destek@ofis",
+      "tarih": "2026-07-10"
     }
   ]
 }

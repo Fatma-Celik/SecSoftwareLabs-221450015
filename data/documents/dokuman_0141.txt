@@ -1,14 +1,14 @@
 Proje görev listesi
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-gorev: Test | sorumlu: Erenalp Sezer | durum: Açık | bitis: 2025-12-30
-gorev: Test | sorumlu: Ildız Deryanur Gül Yılmaz | durum: Tamamlandı | bitis: 2025-12-22
-gorev: Kurulum | sorumlu: Sefer Gül Seven | durum: Devam ediyor | bitis: 2026-02-06
-gorev: Rapor hazırlama | sorumlu: Öğr. Nuriyet Necva Duran | durum: Devam ediyor | bitis: 2026-04-28
-gorev: Test | sorumlu: İmren Nihai Çetin Bilge | durum: Açık | bitis: 2026-07-16
-gorev: Test | sorumlu: Uz. Musafet Aru Sezgin | durum: Devam ediyor | bitis: 2026-10-28
-gorev: Kurulum | sorumlu: Fuzuli Adıgün Hayrioğlu | durum: Tamamlandı | bitis: 2026-03-15
-gorev: Kurulum | sorumlu: Aru Hatem Aksu Akgündüz | durum: Açık | bitis: 2026-04-28
-gorev: Dokümantasyon | sorumlu: Doç. Arıel Durmuş | durum: Tamamlandı | bitis: 2026-12-04
+gorev: Rapor hazırlama | sorumlu: Ismık İhsanoğlu | durum: Açık | bitis: 2026-04-17
+gorev: Rapor hazırlama | sorumlu: Kenter Bilge | durum: Devam ediyor | bitis: 2026-11-06
+gorev: Kurulum | sorumlu: Okt. Zöhrehan Goncafer İnönü | durum: Açık | bitis: 2026-06-16
+gorev: Test | sorumlu: Adak Zengin | durum: Açık | bitis: 2026-01-11
+gorev: Rapor hazırlama | sorumlu: Eroğul Bilir | durum: Tamamlandı | bitis: 2025-12-31
+gorev: Dokümantasyon | sorumlu: Özger Korkmazalp Zorlu | durum: Tamamlandı | bitis: 2026-04-06
+gorev: Rapor hazırlama | sorumlu: Öğr. Rafia Bilay Şener | durum: Devam ediyor | bitis: 2026-07-12
+gorev: Rapor hazırlama | sorumlu: Ezgütekin Çorlu | durum: Devam ediyor | bitis: 2026-04-15
+gorev: Rapor hazırlama | sorumlu: Ozansü Çamurcuoğlu | durum: Açık | bitis: 2026-03-04
