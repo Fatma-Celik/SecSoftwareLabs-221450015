@@ -122,7 +122,7 @@ def evaluate_disagreement_example(model) -> dict[str, object]:
     )
     return {
         "example_id": "toplanti_notlari_tek_eposta",
-        "evaluation_scope": "held_out_manual_example_not_in_140_test_documents",
+        "evaluation_scope": "held_out_manual_example_outside_standard_test_set",
         "rule_score": rule_result.risk_score,
         "rule_risk_level": rule_result.risk_level,
         "rule_decision": rule_result.decision,
@@ -213,7 +213,7 @@ def save_comparison_report(
         "confusion_matrix_labels": list(LABELS),
         "rule_label_mapping": {"ALLOW": "SAFE", "REVIEW": "SENSITIVE", "QUARANTINE": "SENSITIVE"},
         "note": (
-            "Test sablonlari egitimden ayridir. Ek farkli karar ornegi 140 test "
+            f"Test sablonlari egitimden ayridir. Ek farkli karar ornegi {result.test_size} test "
             "belgesinden ayridir; metriklere veya disagreement_count'a dahil degildir."
         ),
         **asdict(result),
@@ -243,9 +243,9 @@ def main() -> None:
     print("Ortak train/test sablonlari var mi?:", bool(set(result.train_template_ids) & set(result.test_template_ids)))
     print("Test etiket sayilari:", result.class_counts)
     print("Kural tabanli karar sayilari:", result.rule_decision_counts)
-    print("Kural-ML farkli tahmin sayisi (140 test belgesinde):", result.disagreement_count)
+    print(f"Kural-ML farkli tahmin sayisi ({result.test_size} test belgesinde):", result.disagreement_count)
     example = result.supplemental_example
-    print("Ek farkli tahmin ornegi (140 test belgesinden ayri):")
+    print(f"Ek farkli tahmin ornegi ({result.test_size} test belgesinden ayri):")
     print(f"  Kural: {example['rule_score']}/100, {example['rule_risk_level']}, "
           f"{example['rule_decision']} -> {example['rule_label']}")
     print(f"  ML: {example['ml_prediction']} | farkli mi?: {example['disagreement']}")
