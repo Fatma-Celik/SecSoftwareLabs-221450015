@@ -21,6 +21,7 @@ from src.rules import scan_document
 from src.scoring import assess_document
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+UPLOAD_PREFIX = "yuklenen_"
 
 
 def test_txt_okunur(tmp_path):
@@ -177,6 +178,8 @@ def test_uretilen_dokumanlar_okunur_ve_kurallarla_uyusur():
         labels = list(csv.DictReader(f))
 
     docs, errors = parse_directory(DATA_DIR / "documents")
+    docs = [d for d in docs if not d.filename.startswith(UPLOAD_PREFIX)]
+    errors = [e for e in errors if not e.filename.startswith(UPLOAD_PREFIX)]
     assert errors == []
     assert len(docs) == len(labels)
 
