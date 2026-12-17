@@ -1,17 +1,17 @@
-İade işlemleri
+Destek talepleri
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Stok durumu her hafta güncellenmektedir.
-Ekip içi geri bildirimler olumlu yönde.
 Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
+Toplantıda haftalık hedefler gözden geçirildi.
+Eğitim programı için katılımcı listesi netleşti.
 Raporun güncel hali ekip klasörüne eklendi.
 
-urun: Voluptate | tutar: 18162.29 | aciklama: İade 5221-7762-5349-2927 numaralı karta yapıldı | tarih: 2026-11-13
-urun: Reiciendis | tutar: 2883.52 | tarih: 2026-06-06
-urun: Fugit | tutar: 17147.62 | tarih: 2025-12-22
-urun: Autem | tutar: 7142.75 | tarih: 2026-08-26
-urun: Hic | tutar: 15565.59 | tarih: 2026-11-18
-urun: Quisquam | tutar: 9197.01 | tarih: 2026-07-10
-urun: Unde | tutar: 23971.54 | tarih: 2025-12-16
-urun: Dolorum | tutar: 24173.31 | tarih: 2026-11-29
-urun: Ipsam | tutar: 8170.41 | tarih: 2025-12-10
+talep: Fatura sorusu | durum: Açık | tarih: 2026-10-11
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-11-17
+talep: Kurulum | durum: Açık | not: Geri dönüş için ilper.tarhan@kurum.org.tr adresine yazılacak | tarih: 2026-08-22
+talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-10-24
+talep: Fatura sorusu | durum: Açık | tarih: 2026-09-11
+talep: Fatura sorusu | durum: Açık | tarih: 2026-03-28
+talep: Fatura sorusu | durum: Kapalı | tarih: 2026-08-09
+talep: Kurulum | durum: Kapalı | tarih: 2026-06-22
+talep: Kurulum | durum: Kapalı | tarih: 2026-02-28

@@ -1,17 +1,51 @@
 {
-  "baslik": "Bilir San. iç yazışma",
+  "baslik": "Bülten abone listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "konu": "Bütçe planı",
-      "sorumlu": "Bekbay Zengin",
-      "siniflandirma": "SECRET",
-      "tarih": "2026-03-01"
+      "ad_soyad": "Cindoruk Gülen",
+      "eposta": "cindoruk.gulen@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Çelikyürek Kısakürek",
+      "eposta": "celikyurek.kisakurek@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Huban Güçlü",
+      "eposta": "huban.guclu74@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Baltaş Şener",
+      "eposta": "baltas.sener@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Adlan Sezer",
+      "eposta": "adlan.sezer@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Hatem Çorlu",
+      "eposta": "hatem.corlu@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Evde Akdeniz",
+      "eposta": "evde.akdeniz@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Aksoy Şensoy",
+      "eposta": "aksoy.sensoy@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Törel Durdu",
+      "eposta": "torel.durdu4@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Dalan Akçay",
+      "eposta": "dalan.akcay@ornekmail.com"
     }
   ]
 }

@@ -1,26 +1,53 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Toplantı notları",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Fuar",
-      "sehir": "Port Özyurt",
-      "kontenjan": "22",
-      "tarih": "2026-10-18"
+      "konu": "İşe alım",
+      "katilimci": "Süheyda Ergül",
+      "karar": "İncelenecek",
+      "tarih": "2026-07-21"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "İhsanoğluland",
-      "kontenjan": "247",
-      "tarih": "2026-03-30"
+      "konu": "Bütçe",
+      "katilimci": "Mahnaz Demir",
+      "karar": "Onaylandı",
+      "tarih": "2026-07-26"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "New Noman",
-      "kontenjan": "217",
-      "tarih": "2026-07-12"
+      "konu": "İşe alım",
+      "katilimci": "Peren Alemdar Ergül",
+      "karar": "İncelenecek",
+      "tarih": "2026-10-12"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Fetullah Türk",
+      "karar": "Onaylandı",
+      "tarih": "2026-04-06"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Hekmet İhsanoğlu",
+      "karar": "İncelenecek",
+      "tarih": "2026-06-05"
+    },
+    {
+      "konu": "Bütçe",
+      "katilimci": "Söyler Bilir",
+      "karar": "Ertelendi",
+      "tarih": "2026-03-04"
+    },
+    {
+      "konu": "Satın alma",
+      "katilimci": "Özay Sezer",
+      "karar": "İncelenecek",
+      "tarih": "2026-03-31"
     }
   ]
 }

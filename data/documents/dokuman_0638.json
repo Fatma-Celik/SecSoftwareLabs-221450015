@@ -1,58 +1,35 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Eğitim programı için katılımcı listesi netleşti."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "konu": "Pazarlama",
-      "katilimci": "Ertan Akdeniz",
-      "karar": "Ertelendi",
-      "tarih": "2026-09-04"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Öztürk Zorlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-04"
     },
     {
-      "konu": "Eğitim",
-      "katilimci": "Okt. Nafile Sezgin Dumanlı",
-      "karar": "Onaylandı",
-      "tarih": "2026-11-16"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Çev. Tüzenur Demir Akça",
+      "durum": "Açık",
+      "bitis": "2026-06-11"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Fermuta Gabel Hayrioğlu Yıldırım",
-      "karar": "Ertelendi",
-      "tarih": "2026-01-16"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Abdülahat Kısakürek",
+      "durum": "Açık",
+      "bitis": "2026-10-24"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Seçme Hançer",
-      "karar": "Onaylandı",
-      "tarih": "2026-11-21"
-    },
-    {
-      "konu": "Eğitim",
-      "katilimci": "Örfiye Zemzem Akçay",
-      "karar": "Ertelendi",
-      "tarih": "2026-05-07"
-    },
-    {
-      "konu": "Eğitim",
-      "katilimci": "Demirok Çorlu",
-      "karar": "İncelenecek",
-      "tarih": "2026-01-08"
-    },
-    {
-      "konu": "Eğitim",
-      "katilimci": "Kandef Manço Demirel",
-      "karar": "Ertelendi",
-      "tarih": "2026-04-15"
-    },
-    {
-      "konu": "Satın alma",
-      "katilimci": "Permun Emiş Çamurcuoğlu Kısakürek",
-      "karar": "Ertelendi",
-      "tarih": "2026-01-13"
+      "gorev": "Tasarım",
+      "sorumlu": "Öğr. Cemiyle Neptün Arsoy",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-15"
     }
   ]
 }

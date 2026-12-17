@@ -3,10 +3,46 @@
   "notlar": [],
   "kayitlar": [
     {
-      "musteri": "Çinerk Yüksel",
-      "kart_no": "5488138585424938",
-      "tutar": "2384.39",
-      "tarih": "2026-08-25"
+      "musteri": "Bilay Gül",
+      "kart_no": "4648 4229 4057 2023",
+      "tutar": "19608.06",
+      "tarih": "2026-05-29"
+    },
+    {
+      "musteri": "Melihcan Tevetoğlu",
+      "kart_no": "5594-7985-1583-2814",
+      "tutar": "5272.53",
+      "tarih": "2026-10-31"
+    },
+    {
+      "musteri": "Arş. Gör. Filit Hayrioğlu",
+      "kart_no": "5486 1533 5554 3983",
+      "tutar": "18443.96",
+      "tarih": "2026-01-24"
+    },
+    {
+      "musteri": "Günşen Ülker",
+      "kart_no": "5501 5739 9305 6166",
+      "tutar": "17752.92",
+      "tarih": "2026-04-09"
+    },
+    {
+      "musteri": "Semat Şefiye Demirel",
+      "kart_no": "5208588770435819",
+      "tutar": "5535.98",
+      "tarih": "2026-05-30"
+    },
+    {
+      "musteri": "Doç. Mishat Ergül",
+      "kart_no": "5480 1336 1386 1209",
+      "tutar": "23540.42",
+      "tarih": "2026-06-07"
+    },
+    {
+      "musteri": "Yunt Huzuri Mansız",
+      "kart_no": "4110 2481 9346 6764",
+      "tutar": "10417.02",
+      "tarih": "2026-06-02"
     }
   ]
 }

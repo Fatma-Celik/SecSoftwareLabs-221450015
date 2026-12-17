@@ -1,21 +1,20 @@
-İade işlemleri
+Proje durum raporu
 
+Stok durumu her hafta güncellenmektedir.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
 Raporun güncel hali ekip klasörüne eklendi.
-Toplantıda haftalık hedefler gözden geçirildi.
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
 
-urun: Dignissimos | tutar: 19105.94 | tarih: 2026-10-28
-urun: Hic | tutar: 3378.60 | aciklama: İade 4172-2240-5076-4877 numaralı karta yapıldı | tarih: 2026-07-17
-urun: Laudantium | tutar: 21093.81 | tarih: 2026-04-19
-urun: Dolorem | tutar: 22692.63 | tarih: 2026-11-01
-urun: Provident | tutar: 10572.33 | tarih: 2026-10-03
-urun: Similique | tutar: 13613.13 | tarih: 2026-03-07
-urun: Quae | tutar: 20441.76 | tarih: 2026-07-13
-urun: Atque | tutar: 6042.33 | tarih: 2026-01-11
-urun: Repellendus | tutar: 1689.49 | tarih: 2026-09-26
-urun: Accusantium | tutar: 11838.81 | tarih: 2026-06-27
-urun: Esse | tutar: 17797.29 | tarih: 2026-09-07
-urun: Earum | tutar: 17640.56 | tarih: 2026-03-23
-urun: Dolores | tutar: 24896.68 | aciklama: İade 5172 5812 2590 9563 numaralı karta yapıldı | tarih: 2026-11-19
-urun: Quidem | tutar: 9282.91 | tarih: 2025-12-05
+gorev: Geliştirme | sorumlu: Yrd. Doç. Naz Müferrih Soylu | bitis: 2026-08-03
+gorev: Geliştirme | sorumlu: Öğr. Merim Özlem Yaman Akçay | bitis: 2026-10-18
+gorev: Analiz | sorumlu: Gilman Jaruthip Bilgin | bitis: 2026-06-22
+gorev: Yayın | sorumlu: Mahter Aysuna Manço Ergül | bitis: 2026-04-05
+gorev: Yayın | sorumlu: Uz. Feryas Zebirce Arslan Akçay | bitis: 2026-02-22
+gorev: Test | sorumlu: Boğatimur Yüksel | bitis: 2026-01-30
+gorev: Test | sorumlu: Güleğen Sevdi Yaman | bitis: 2026-06-05
+gorev: Test | sorumlu: Nirgül Akçay | bitis: 2026-03-05
+gorev: Yayın | sorumlu: Tümkurt Güleğen Ergül | bitis: 2026-02-11
+gorev: Yayın | sorumlu: Seniha Zerafet Aksu Duran | bitis: 2026-04-12
+gorev: Analiz | sorumlu: Akar Kutay İhsanoğlu Soylu | bitis: 2026-10-10
+gorev: Test | sorumlu: Mükramin İhsanoğlu | bitis: 2026-04-19
+gorev: Analiz | sorumlu: Abdulmenaf Korutürk | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2026-07-16

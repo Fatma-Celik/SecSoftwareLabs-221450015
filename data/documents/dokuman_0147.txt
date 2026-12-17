@@ -1,16 +1,23 @@
-İade işlemleri
+Proje durum raporu
 
+Eğitim programı için katılımcı listesi netleşti.
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Stok durumu her hafta güncellenmektedir.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Toplantıda haftalık hedefler gözden geçirildi.
 
-urun: Dignissimos | tutar: 23697.25 | aciklama: İade 4232129833816746 numaralı karta yapıldı | tarih: 2026-07-12
-urun: Repudiandae | tutar: 12427.21 | aciklama: İade 5162 9344 9734 7156 numaralı karta yapıldı | tarih: 2026-07-18
-urun: Consequuntur | tutar: 15474.56 | tarih: 2026-11-28
-urun: Corrupti | tutar: 13900.64 | tarih: 2026-07-10
-urun: Consequuntur | tutar: 20018.94 | tarih: 2026-10-05
-urun: Illo | tutar: 14252.97 | tarih: 2026-11-05
-urun: Quidem | tutar: 5157.61 | tarih: 2026-11-10
+gorev: Analiz | sorumlu: Mertel Törel Yaman | bitis: 2026-03-17
+gorev: Yayın | sorumlu: Kader Miray İhsanoğlu | bitis: 2026-10-23
+gorev: Analiz | sorumlu: Müferrih Hayrioğlu Dumanlı | bitis: 2026-03-31
+gorev: Test | sorumlu: Dr. Derkay Benol Öcalan | bitis: 2026-10-11
+gorev: Yayın | sorumlu: Borahan Baba Aksu Dumanlı | bitis: 2026-06-14
+gorev: Yayın | sorumlu: Rebihat Demir | bitis: 2026-07-12
+gorev: Test | sorumlu: Gülter Serma Hançer Ertaş | bitis: 2026-03-28
+gorev: Analiz | sorumlu: Aybora Boynak Sezgin Tarhan | bitis: 2026-04-13
+gorev: Analiz | sorumlu: Doğanşah İzgü Akdeniz | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2026-04-22
+gorev: Geliştirme | sorumlu: Aydinç Demirel | bitis: 2026-03-22
+gorev: Test | sorumlu: Perinur Uğur Yorulmaz Tarhan | bitis: 2026-04-11
+gorev: Yayın | sorumlu: Gökperi Yıldırım | bitis: 2026-05-22
+gorev: Test | sorumlu: Arş. Gör. Zümre Hurican Sakarya Ertaş | bitis: 2026-01-24
+gorev: Geliştirme | sorumlu: Bayman Yılmaz | bitis: 2026-01-08
+gorev: Test | sorumlu: Uz. Demiriz İlkim Gülen | bitis: 2026-05-09
+gorev: Test | sorumlu: Sidki Zengin | bitis: 2026-03-26
+gorev: Yayın | sorumlu: Ahat Erdoğan | bitis: 2026-03-02
+gorev: Geliştirme | sorumlu: Prof. Elgin Büreyre Akçay Akdeniz | bitis: 2026-11-03

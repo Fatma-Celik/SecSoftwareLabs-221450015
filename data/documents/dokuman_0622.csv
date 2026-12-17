@@ -1,12 +1,16 @@
-konu,katilimci,karar,tarih
-İşe alım,Öktürk Alemdar,Onaylandı,2026-07-15
-İşe alım,Ünsever Fayize Akar Öcalan,Onaylandı,2026-01-30
-İşe alım,Gökçebalan Akçay,Ertelendi,2026-01-12
-Satın alma,Saba Tevetoğlu,Ertelendi,2026-10-28
-İşe alım,Özalpsan Başhan Duran,Onaylandı,2026-04-18
-Bütçe,Günşen Bilge,İncelenecek,2026-04-05
-Pazarlama,Dr. Dinçkol Denkel Hançer,Onaylandı,2026-02-05
-Bütçe,Çev. Harbinaz Günsel Öcalan,Onaylandı,2026-04-21
-Eğitim,Beren Akgündüz,İncelenecek,2026-11-18
-Bütçe,Dr. Nurey Armahan Dumanlı Bilge,Ertelendi,2026-09-18
-Eğitim,Kavurt Yorulmaz,Ertelendi,2026-05-26
+gorev,sorumlu,durum,bitis
+Dokümantasyon,Öğr. Özakan Sakarya,Devam ediyor,2026-10-08
+Test,Öğr. Gökten Ongay Hançer,Tamamlandı,2026-04-19
+Rapor hazırlama,Dr. Melûl İhsanoğlu Mansız,Devam ediyor,2026-03-07
+Dokümantasyon,Güngördü Aksu,Tamamlandı,2026-02-28
+Tasarım,Gilman Akdeniz Aksu,Devam ediyor,2026-08-09
+Dokümantasyon,Okt. Pehlil Güçlü,Tamamlandı,2026-08-26
+Rapor hazırlama,Prof. Kifaye Hamiyet İhsanoğlu,Tamamlandı,2026-03-28
+Dokümantasyon,Av. Merba Arsoy Manço,Devam ediyor,2026-04-13
+Rapor hazırlama,Nejdet Karadeniz,Açık,2026-10-01
+Dokümantasyon,Serda Hançer,Devam ediyor,2026-05-30
+Tasarım,Rümeysa Yılmaz İnönü,Devam ediyor,2026-12-16
+Dokümantasyon,Azade Seven Ergül,Açık,2026-08-23
+Kurulum,Mücellib Öcalan,Devam ediyor,2026-04-01
+Tasarım,İlalmış Demirel,Tamamlandı,2026-03-04
+Test,Tuğtaş Demirel,Açık,2026-03-25

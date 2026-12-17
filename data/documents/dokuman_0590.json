@@ -1,52 +1,48 @@
 {
   "baslik": "Etkinlik takvimi",
-  "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
-  ],
+  "notlar": [],
   "kayitlar": [
     {
       "etkinlik": "Atölye",
-      "sehir": "New Leyli",
-      "kontenjan": "240",
-      "tarih": "2026-02-23"
+      "sehir": "West Borahanton",
+      "kontenjan": "186",
+      "tarih": "2026-02-07"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Ergülport",
-      "kontenjan": "29",
-      "tarih": "2026-02-22"
+      "etkinlik": "Seminer",
+      "sehir": "Şafakfort",
+      "kontenjan": "36",
+      "tarih": "2026-04-22"
     },
     {
       "etkinlik": "Panel",
-      "sehir": "Zeynohaven",
-      "kontenjan": "63",
-      "tarih": "2026-07-06"
+      "sehir": "Evrimville",
+      "kontenjan": "263",
+      "tarih": "2026-03-19"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Cemalettinhaven",
-      "kontenjan": "222",
-      "tarih": "2026-09-30"
+      "etkinlik": "Atölye",
+      "sehir": "Kısakürekfurt",
+      "kontenjan": "280",
+      "tarih": "2026-09-16"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "West Merzuk",
-      "kontenjan": "295",
-      "tarih": "2026-06-03"
+      "etkinlik": "Atölye",
+      "sehir": "Ergülport",
+      "kontenjan": "293",
+      "tarih": "2026-11-06"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Amaçville",
-      "kontenjan": "194",
-      "tarih": "2026-06-22"
+      "etkinlik": "Panel",
+      "sehir": "Gülsevilland",
+      "kontenjan": "188",
+      "tarih": "2026-11-24"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "South Fahrullah",
-      "kontenjan": "156",
-      "tarih": "2026-06-03"
+      "etkinlik": "Panel",
+      "sehir": "East Revza",
+      "kontenjan": "185",
+      "tarih": "2026-11-04"
     }
   ]
 }

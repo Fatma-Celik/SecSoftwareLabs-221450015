@@ -1,34 +1,31 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Gülen Aslan A.Ş. ürün listesi",
   "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
     "Ekip içi geri bildirimler olumlu yönde."
   ],
   "kayitlar": [
     {
-      "konu": "Satın alma",
-      "katilimci": "Beyhatun Harbinaz Bilge",
-      "karar": "Onaylandı",
-      "tarih": "2026-01-12"
+      "urun": "Quibusdam Modeli",
+      "sehir": "East Begim",
+      "stok": "273",
+      "fiyat": "4197.35",
+      "tarih": "2026-05-12"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Laika Ertaş Şener",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-23"
+      "urun": "Fugit Seti",
+      "sehir": "Lake Toy",
+      "stok": "498",
+      "fiyat": "1836.70",
+      "tarih": "2026-11-08"
     },
     {
-      "konu": "Eğitim",
-      "katilimci": "Feyzin Niğmet Ergül Bilir",
-      "karar": "Ertelendi",
-      "tarih": "2026-08-21"
-    },
-    {
-      "konu": "Satın alma",
-      "katilimci": "Benek Tevetoğlu",
-      "karar": "Ertelendi",
-      "tarih": "2026-08-07"
+      "urun": "Aspernatur Paketi",
+      "sehir": "Port Andiç",
+      "stok": "357",
+      "fiyat": "4187.81",
+      "tarih": "2026-10-24"
     }
   ]
 }

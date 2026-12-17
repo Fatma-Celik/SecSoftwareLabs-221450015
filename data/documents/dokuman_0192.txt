@@ -1,9 +1,7 @@
-Cihaz envanteri
+Kurumsal iletişim bilgileri
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Stok durumu her hafta güncellenmektedir.
-Raporun güncel hali ekip klasörüne eklendi.
-Ekip içi geri bildirimler olumlu yönde.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-cihaz: Modem | ip: 192.168.133.173 | surum: v6.13.6 | referans_kodu: 0964 508 33 06 | seri_no: 6447381055
-cihaz: Sunucu | ip: 192.168.173.163 | surum: v1.9.7 | referans_kodu: 0938 686 21 68 | seri_no: 3685585090
+firma: Mapa İnşaat | sehir: Lake Selvi | eposta: destek@petkim.com.tr | santral: 0216 524 61 04
+firma: Baştuğ Metalurji | sehir: Özdeşville | eposta: iletisim@zorlusti.com.tr | santral: 0212 475 33 77

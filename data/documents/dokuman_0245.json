@@ -1,130 +1,83 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Destek talepleri",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
   ],
   "kayitlar": [
     {
-      "urun": "Rem",
-      "tutar": "15920.91",
-      "aciklama": "",
-      "tarih": "2026-09-19"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-26"
     },
     {
-      "urun": "Architecto",
-      "tutar": "8921.72",
-      "aciklama": "",
-      "tarih": "2026-07-04"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-05-22"
     },
     {
-      "urun": "Natus",
-      "tutar": "15093.68",
-      "aciklama": "",
-      "tarih": "2026-03-15"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-11-10"
     },
     {
-      "urun": "Blanditiis",
-      "tutar": "11236.18",
-      "aciklama": "",
-      "tarih": "2026-05-07"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-12-03"
     },
     {
-      "urun": "Provident",
-      "tutar": "8396.77",
-      "aciklama": "",
-      "tarih": "2026-05-21"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-01-12"
     },
     {
-      "urun": "Voluptatem",
-      "tutar": "2410.32",
-      "aciklama": "",
-      "tarih": "2026-01-23"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-01-15"
     },
     {
-      "urun": "Deleniti",
-      "tutar": "4127.48",
-      "aciklama": "",
-      "tarih": "2026-06-08"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-02-16"
     },
     {
-      "urun": "Ratione",
-      "tutar": "8756.06",
-      "aciklama": "İade 5460134778948967 numaralı karta yapıldı",
-      "tarih": "2026-02-18"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için uzsoy.bilgin55@ornekmail.com adresine yazılacak",
+      "tarih": "2026-04-16"
     },
     {
-      "urun": "Placeat",
-      "tutar": "14065.80",
-      "aciklama": "",
-      "tarih": "2026-05-06"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-18"
     },
     {
-      "urun": "Totam",
-      "tutar": "16091.76",
-      "aciklama": "",
-      "tarih": "2026-07-13"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-26"
     },
     {
-      "urun": "Eius",
-      "tutar": "3591.60",
-      "aciklama": "",
-      "tarih": "2026-07-09"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için sidki.demirel@kurum.org.tr adresine yazılacak",
+      "tarih": "2026-03-29"
     },
     {
-      "urun": "Sint",
-      "tutar": "14375.49",
-      "aciklama": "",
-      "tarih": "2026-09-15"
-    },
-    {
-      "urun": "Qui",
-      "tutar": "3192.95",
-      "aciklama": "İade 5212215001418844 numaralı karta yapıldı",
-      "tarih": "2026-03-09"
-    },
-    {
-      "urun": "Exercitationem",
-      "tutar": "22552.54",
-      "aciklama": "",
-      "tarih": "2025-12-31"
-    },
-    {
-      "urun": "Fugiat",
-      "tutar": "6763.05",
-      "aciklama": "",
-      "tarih": "2026-10-01"
-    },
-    {
-      "urun": "Non",
-      "tutar": "21686.72",
-      "aciklama": "",
-      "tarih": "2026-04-08"
-    },
-    {
-      "urun": "Vitae",
-      "tutar": "2012.01",
-      "aciklama": "",
-      "tarih": "2026-11-27"
-    },
-    {
-      "urun": "Repellat",
-      "tutar": "3701.43",
-      "aciklama": "",
-      "tarih": "2026-01-07"
-    },
-    {
-      "urun": "Culpa",
-      "tutar": "20509.92",
-      "aciklama": "",
-      "tarih": "2026-08-21"
-    },
-    {
-      "urun": "Neque",
-      "tutar": "9132.36",
-      "aciklama": "",
-      "tarih": "2026-05-17"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-08"
     }
   ]
 }

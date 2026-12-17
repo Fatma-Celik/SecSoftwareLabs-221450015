@@ -1,46 +1,41 @@
 {
-  "baslik": "Birim yazışma özeti",
-  "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Raporun güncel hali ekip klasörüne eklendi."
-  ],
+  "baslik": "Şirket içi duyuru panosu",
+  "notlar": [],
   "kayitlar": [
     {
-      "birim": "Destek",
-      "aciklama": "Secretariat approval pending",
-      "iletisim": "destek@ofis",
-      "tarih": "2025-12-19"
+      "birim": "İnsan Kaynakları",
+      "duyuru": "Ofis taşınma tarihi açıklandı",
+      "tarih": "2026-05-30"
     },
     {
-      "birim": "Hukuk",
-      "aciklama": "Secretariat approval pending",
-      "iletisim": "destek@kurum",
-      "tarih": "2026-05-06"
+      "birim": "Satın Alma",
+      "duyuru": "Çalışma saatleri güncellendi",
+      "tarih": "2026-02-21"
     },
     {
-      "birim": "Destek",
-      "aciklama": "No confidentiality clause",
-      "iletisim": "destek@ofis",
-      "tarih": "2026-11-14"
+      "birim": "Satın Alma",
+      "duyuru": "Ofis taşınma tarihi açıklandı",
+      "tarih": "2026-05-02"
     },
     {
-      "birim": "Genel secretariat",
-      "aciklama": "Reviewed internally",
-      "iletisim": "destek@ofis",
-      "tarih": "2026-11-10"
+      "birim": "İnsan Kaynakları",
+      "duyuru": "Yeni eğitim takvimi yayımlandı",
+      "tarih": "2026-03-09"
     },
     {
-      "birim": "Destek",
-      "aciklama": "No confidentiality clause",
-      "iletisim": "destek@sirket",
-      "tarih": "2026-04-11"
+      "birim": "Internal Audit",
+      "duyuru": "Ofis taşınma tarihi açıklandı",
+      "tarih": "2026-12-03"
     },
     {
-      "birim": "Hukuk",
-      "aciklama": "Secretariat approval pending",
-      "iletisim": "destek@sirket",
-      "tarih": "2026-08-29"
+      "birim": "Bilgi İşlem",
+      "duyuru": "Yeni eğitim takvimi yayımlandı",
+      "tarih": "2026-02-26"
+    },
+    {
+      "birim": "Satın Alma",
+      "duyuru": "Ofis taşınma tarihi açıklandı",
+      "tarih": "2026-04-01"
     }
   ]
 }

@@ -1,22 +1,10 @@
-Destek talepleri
+Etkinlik katılım listesi
 
 Ofis taşınma planı ikinci çeyreğe ertelendi.
-Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-talep: Kurulum | durum: Kapalı | tarih: 2026-03-19
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-10-20
-talep: Kurulum | durum: Kapalı | tarih: 2026-01-03
-talep: Kurulum | durum: Kapalı | tarih: 2026-07-13
-talep: Kurulum | durum: Açık | tarih: 2026-04-27
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-01-19
-talep: Kurulum | durum: Kapalı | tarih: 2026-06-16
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-08-22
-talep: Kurulum | durum: Kapalı | tarih: 2026-11-19
-talep: Kurulum | durum: Açık | tarih: 2025-12-24
-talep: Kurulum | durum: Açık | tarih: 2026-02-11
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-02-28
-talep: Kurulum | durum: Kapalı | tarih: 2026-10-12
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-06-22
-talep: Kurulum | durum: Açık | tarih: 2025-12-21
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-05-08
-talep: Fatura sorusu | durum: Kapalı | not: Geri dönüş için berkal.akgunduz@ornekmail.com adresine yazılacak | tarih: 2026-06-02
+katilimci: Eşref İnönü | sehir: New Devinerside | not: Ulaşım için 0 (548) 467 42 87 aranacak | tarih: 2026-02-26
+katilimci: Mücevher Gülkadın Ertaş Demir | sehir: Süzerfort | tarih: 2026-07-08
+katilimci: Şahinder Kısakürek | sehir: Zenginville | tarih: 2026-04-30
+katilimci: Sevginur Goncafer Alemdar Tarhan | sehir: Nurbanushire | not: Ulaşım için 0 (530) 747 82 11 aranacak | tarih: 2026-01-17
+katilimci: Gözel Demir | sehir: West Elnur | tarih: 2026-02-25

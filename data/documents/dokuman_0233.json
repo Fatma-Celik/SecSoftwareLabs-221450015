@@ -3,8 +3,28 @@
   "notlar": [],
   "kayitlar": [
     {
-      "ad_soyad": "Dinçkol Aksu",
-      "eposta": "dinckol.aksu@kurum.org.tr"
+      "ad_soyad": "Ummahani İhsanoğlu",
+      "eposta": "ummahani.ihsanoglu@posta.com.tr"
+    },
+    {
+      "ad_soyad": "Kavurt Soylu",
+      "eposta": "kavurt.soylu@ornekmail.com"
+    },
+    {
+      "ad_soyad": "Korugan Yüksel",
+      "eposta": "korugan.yuksel79@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Şirivan Yüksel",
+      "eposta": "sirivan.yuksel@kurum.org.tr"
+    },
+    {
+      "ad_soyad": "Ruhsat Bilir",
+      "eposta": "ruhsat.bilir99@sirket.com.tr"
+    },
+    {
+      "ad_soyad": "Mükramin Akar",
+      "eposta": "mukramin.akar64@posta.com.tr"
     }
   ]
 }

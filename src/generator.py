@@ -27,7 +27,6 @@ SCENARIO_LABELS = {
     "karisik": SENSITIVE,
 }
 
-
 LABEL_COLUMNS = [
     "filename",
     "label",
@@ -38,6 +37,7 @@ LABEL_COLUMNS = [
     "phone_count",
     "card_count",
     "keyword_count",
+    "false_positive",
 ]
 
 EMAIL_DOMAINS = ("ornekmail.com", "posta.com.tr", "sirket.com.tr", "kurum.org.tr")
@@ -70,9 +70,6 @@ class GeneratedDocument:
     card_count: int = 0
     keyword_count: int = 0
 
-
-# Hassas ve benzer değer üreticileri
-# ----------------------
 
 def luhn_check_digit(partial: str) -> int:
     """Luhn kontrol basamağını hesaplar (partial: kontrol basamağı hariç)."""
@@ -124,13 +121,12 @@ def make_phone(rng: random.Random) -> str:
 
 
 def make_phone_like(rng: random.Random) -> str:
-    """Telefona benzeyen ama geçerli alan kodu olmayan numara (6xx-9xx)."""
+    
     return f"0{rng.randint(6, 9)}{rng.randint(10, 99)} {rng.randint(100, 999)} " \
            f"{rng.randint(0, 99):02d} {rng.randint(0, 99):02d}"
 
 
 def make_email(rng: random.Random, first: str, last: str) -> str:
-    
     raw = f"{first}.{last}".translate(TR_ASCII).lower()
     local = "".join(ch for ch in raw if ch.isascii() and (ch.isalnum() or ch == "."))
     if rng.random() < 0.4:
@@ -153,10 +149,6 @@ def _notes(rng: random.Random, low: int = 0, high: int = 4) -> list[str]:
 def _person(fake: Faker) -> tuple[str, str]:
     return fake.first_name(), fake.last_name()
 
-
-
-
-# ---- 1. normal (SAFE)
 
 def t_n01_stok(fake, rng):
     rows = [{"urun": f"{fake.word().capitalize()} {rng.choice(('Seti', 'Paketi', 'Modeli'))}",
@@ -188,8 +180,6 @@ def t_n04_gorev(fake, rng):
             for _ in range(rng.randint(3, 15))]
     return GeneratedDocument("Proje görev listesi", rows, _notes(rng))
 
-
-# ---- 2. tek_tur (SENSITIVE): tek bir hassas veri türü
 
 def t_s01_eposta(fake, rng):
     doc = GeneratedDocument("Bülten abone listesi", [], _notes(rng))
@@ -227,8 +217,6 @@ def t_s04_gizli(fake, rng):
         doc.keyword_count += 1
     return doc
 
-
-# ---- 3. coklu_tur (SENSITIVE): birden fazla hassas veri türü
 
 def t_m01_iletisim(fake, rng):
     doc = GeneratedDocument("Müşteri iletişim listesi", [], _notes(rng))
@@ -279,8 +267,6 @@ def t_m04_tam_kayit(fake, rng):
     return doc
 
 
-# ---- 4. benzer (SAFE): hassas veriye benzeyen ama eşleşmemesi gereken
-
 def t_b01_siparis(fake, rng):
     rows = [{"siparis_no": make_invalid_card_like(rng),
              "kargo_takip": "".join(str(rng.randint(0, 9)) for _ in range(12)),
@@ -298,8 +284,6 @@ def t_b02_fatura(fake, rng):
 
 
 def t_b03_kelime(fake, rng):
-    # 'internally', 'secretariat', 'confidentiality' gizlilik kelimesi değildir;
-    # 'destek@sirket' alan adı uzantısı olmadığı için e-posta değildir.
     rows = [{"birim": rng.choice(("Genel secretariat", "Hukuk", "Destek")),
              "aciklama": rng.choice(("Reviewed internally", "No confidentiality clause",
                                      "Secretariat approval pending")),
@@ -318,7 +302,61 @@ def t_b04_teknik(fake, rng):
     return GeneratedDocument("Cihaz envanteri", rows, _notes(rng))
 
 
-# ---- 5. karisik (SENSITIVE): çoğu satır normal, bir-iki satırda hassas veri
+def _firm_slug(fake) -> str:
+    raw = fake.company().translate(TR_ASCII).lower()
+    slug = "".join(ch for ch in raw if ch.isascii() and ch.isalnum())
+    return slug[:20] or "sirket"
+
+
+def make_landline(rng: random.Random) -> str:
+    area = rng.choice(("212", "216", "312", "232", "242"))
+    return f"0{area} {rng.randint(400, 699)} {rng.randint(0, 99):02d} {rng.randint(0, 99):02d}"
+
+
+PUBLIC_TEST_CARDS = ("4111 1111 1111 1111", "5555 5555 5555 4444", "4012 8888 8888 1881",
+                     "5105 1051 0510 5100")
+
+
+def t_b05_kurumsal(fake, rng):
+    doc = GeneratedDocument("Kurumsal iletişim bilgileri", [], _notes(rng))
+    for _ in range(rng.randint(1, 3)):
+        slug = _firm_slug(fake)
+        doc.rows.append({"firma": fake.company(), "sehir": fake.city(),
+                         "eposta": f"{rng.choice(('info', 'iletisim', 'destek'))}@{slug}.com.tr",
+                         "santral": make_landline(rng)})
+        doc.email_count += 1
+        doc.phone_count += 1
+    return doc
+
+
+def t_b06_duyuru(fake, rng):
+    doc = GeneratedDocument("Şirket içi duyuru panosu", [], _notes(rng))
+    n = rng.randint(2, 8)
+    hit = rng.randrange(n)
+    for i in range(n):
+        birim = "Internal Audit" if i == hit else rng.choice(("İnsan Kaynakları", "Bilgi İşlem",
+                                                              "Satın Alma"))
+        if i == hit:
+            doc.keyword_count += 1
+        doc.rows.append({"birim": birim,
+                         "duyuru": rng.choice(("Çalışma saatleri güncellendi",
+                                               "Yeni eğitim takvimi yayımlandı",
+                                               "Ofis taşınma tarihi açıklandı")),
+                         "tarih": make_date(fake)})
+    return doc
+
+
+def t_b07_test_karti(fake, rng):
+    doc = GeneratedDocument("Ödeme ekranı test senaryoları", [], _notes(rng))
+    for _ in range(rng.randint(1, 3)):
+        doc.rows.append({"senaryo": rng.choice(("Başarılı ödeme", "Yetersiz bakiye",
+                                                "3D doğrulama")),
+                         "test_karti": rng.choice(PUBLIC_TEST_CARDS),
+                         "beklenen_sonuc": rng.choice(("Onay", "Ret", "Yönlendirme")),
+                         "tarih": make_date(fake)})
+        doc.card_count += 1
+    return doc
+
 
 def t_k01_destek(fake, rng):
     doc = GeneratedDocument("Destek talepleri", [], _notes(rng, 2, 6))
@@ -388,15 +426,21 @@ TEMPLATES: dict[str, list[tuple[str, Template]]] = {
     "coklu_tur": [("T09", t_m01_iletisim), ("T10", t_m02_odeme_iletisim), ("T11", t_m03_personel),
                   ("T12", t_m04_tam_kayit)],
     "benzer": [("T13", t_b01_siparis), ("T14", t_b02_fatura), ("T15", t_b03_kelime),
-               ("T16", t_b04_teknik)],
+               ("T16", t_b04_teknik), ("T21", t_b05_kurumsal), ("T22", t_b06_duyuru),
+               ("T23", t_b07_test_karti)],
     "karisik": [("T17", t_k01_destek), ("T18", t_k02_iade), ("T19", t_k03_proje),
                 ("T20", t_k04_etkinlik)],
 }
 
+FALSE_POSITIVE_TEMPLATES = {"T21", "T22", "T23"}
+TEMPLATE_WEIGHTS = {"T21": 0.6, "T22": 0.6, "T23": 0.6}
 
 
-# Dosya biçimleri
-# -------------
+def pick_template(rng: random.Random, scenario: str) -> tuple[str, Template]:
+    options = TEMPLATES[scenario]
+    weights = [TEMPLATE_WEIGHTS.get(tid, 1.0) for tid, _ in options]
+    return rng.choices(options, weights=weights, k=1)[0]
+
 
 def render(doc: GeneratedDocument, file_type: str) -> str:
     if file_type == "txt":
@@ -419,16 +463,8 @@ def render(doc: GeneratedDocument, file_type: str) -> str:
     raise ValueError(f"Bilinmeyen dosya türü: {file_type}")
 
 
-
-# Senaryo dağılımı
-# ---------------
-
 def scenario_plan(count: int) -> list[str]:
-    """Senaryo listesini SAFE/SENSITIVE yarı yarıya olacak şekilde hazırlar.
-
-    SAFE yarısı normal ve benzer arasında, SENSITIVE yarısı tek_tur,
-    coklu_tur ve karisik arasında eşit bölünür.
-    """
+    
     def split(total: int, names: list[str]) -> list[str]:
         base, extra = divmod(total, len(names))
         return [n for i, n in enumerate(names) for _ in range(base + (1 if i < extra else 0))]
@@ -437,30 +473,19 @@ def scenario_plan(count: int) -> list[str]:
     return split(safe, ["normal", "benzer"]) + split(count - safe, ["tek_tur", "coklu_tur", "karisik"])
 
 
-
-# Bozuk örnek dosyalar
-# ----------------------------
-
 CORRUPT_SAMPLES: dict[str, bytes] = {
-    # kapanmayan süslü parantez
     "bozuk_json.json": '{"baslik": "Rapor", "kayitlar": [{"ad": "Ali"}]'.encode("utf-8"),
-    # fazladan virgül
     "fazla_virgul.json": b'{"ad": "Ali", "sehir": "Ankara",}',
-    # UTF-8 ya da cp1254 olarak çözülemeyen baytlar
     "bozuk_kodlama.txt": b"Rapor \x81\x8d\x8e\x8f\x90 sonu",
-    # uzantısı .txt ama içerik PNG resmi
     "uzanti_uyumsuz.txt": b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR",
-    # uzantısı .csv ama içerik JSON
     "json_icerikli.csv": b'{"ad": "Ali", "sehir": "Ankara"}',
-    # satırlarda farklı sütun sayısı
     "sutun_hatali.csv": "ad,sehir,tarih\nAli,Ankara\n".encode("utf-8"),
-    # boş dosya
     "bos.txt": b"",
 }
 
 
 def write_corrupt_samples(directory: Path = DEFAULT_CORRUPT_DIR) -> list[Path]:
-    """Okuyucunun kontrollü reddetmesi gereken bozuk örnek dosyaları yazar."""
+   
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -477,7 +502,7 @@ def generate_dataset(
     output_dir: Path = DEFAULT_OUTPUT_DIR,
     labels_path: Path = DEFAULT_LABELS_PATH,
 ) -> list[dict[str, str | int]]:
-    """count adet doküman üretir, diske yazar ve etiket satırlarını döndürür."""
+  
     if count < 5:
         raise ValueError("count en az 5 olmalı (her senaryodan en az bir doküman)")
 
@@ -487,7 +512,6 @@ def generate_dataset(
         raise NotADirectoryError(f"{output_dir} bir klasör değil, dosya. Silip tekrar çalıştırın.")
     output_dir.mkdir(parents=True, exist_ok=True)
 
-  
     for old in output_dir.iterdir():
         if old.is_file() and old.suffix.lstrip(".") in FILE_TYPES:
             old.unlink()
@@ -502,12 +526,11 @@ def generate_dataset(
 
     labels: list[dict[str, str | int]] = []
     for index, scenario in enumerate(plan):
-        template_id, build = rng.choice(TEMPLATES[scenario])
+        template_id, build = pick_template(rng, scenario)
         file_type = FILE_TYPES[index % len(FILE_TYPES)]
         doc = build(fake, rng)
 
         filename = f"dokuman_{index:04d}.{file_type}"
-       
         (output_dir / filename).write_text(render(doc, file_type), encoding="utf-8", newline="\n")
 
         labels.append({
@@ -520,6 +543,7 @@ def generate_dataset(
             "phone_count": doc.phone_count,
             "card_count": doc.card_count,
             "keyword_count": doc.keyword_count,
+            "false_positive": int(template_id in FALSE_POSITIVE_TEMPLATES),
         })
 
     labels_path.parent.mkdir(parents=True, exist_ok=True)

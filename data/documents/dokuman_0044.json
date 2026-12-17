@@ -1,18 +1,61 @@
 {
-  "baslik": "Müşteri kartı",
+  "baslik": "Müşteri iletişim listesi",
   "notlar": [
+    "Ekip içi geri bildirimler olumlu yönde.",
     "Ofis taşınma planı ikinci çeyreğe ertelendi.",
     "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
     "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Hafıza Türk",
-      "eposta": "hafiza.turk12@sirket.com.tr",
-      "telefon": "0530 398 52 49",
-      "kart_no": "5583982622444720",
-      "siniflandirma": "SECRET"
+      "ad_soyad": "Tanyu Karadeniz",
+      "eposta": "tanyu.karadeniz@kurum.org.tr",
+      "telefon": "+90 511 198 67 19"
+    },
+    {
+      "ad_soyad": "Mefharet Zengin",
+      "eposta": "mefharet.zengin68@sirket.com.tr",
+      "telefon": "0 (524) 914 50 10"
+    },
+    {
+      "ad_soyad": "Aköz İnönü",
+      "eposta": "akoz.inonu@kurum.org.tr",
+      "telefon": "0543 813 28 38"
+    },
+    {
+      "ad_soyad": "Talibe Alemdar",
+      "eposta": "talibe.alemdar@ornekmail.com",
+      "telefon": "0506-488-48-70"
+    },
+    {
+      "ad_soyad": "Sahir Durdu",
+      "eposta": "sahir.durdu2@posta.com.tr",
+      "telefon": "0 (507) 965 55 82"
+    },
+    {
+      "ad_soyad": "Atagün İnönü",
+      "eposta": "atagun.inonu@ornekmail.com",
+      "telefon": "05403352788"
+    },
+    {
+      "ad_soyad": "Hiçsönmez Güçlü",
+      "eposta": "hicsonmez.guclu@ornekmail.com",
+      "telefon": "0504 656 72 84"
+    },
+    {
+      "ad_soyad": "Gülbani Şensoy",
+      "eposta": "gulbani.sensoy41@ornekmail.com",
+      "telefon": "0519-247-96-91"
+    },
+    {
+      "ad_soyad": "Arıpınar Çamurcuoğlu",
+      "eposta": "aripinar.camurcuoglu@sirket.com.tr",
+      "telefon": "05193467249"
+    },
+    {
+      "ad_soyad": "Sayın Akçay",
+      "eposta": "sayin.akcay97@posta.com.tr",
+      "telefon": "0551 612 95 44"
     }
   ]
 }

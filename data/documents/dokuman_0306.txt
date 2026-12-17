@@ -1,9 +1,9 @@
-Sipariş takip listesi
+Cihaz envanteri
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 Raporun güncel hali ekip klasörüne eklendi.
 Stok durumu her hafta güncellenmektedir.
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-siparis_no: 6541134078516999 | kargo_takip: 970890583668 | tutar: 6679.37 | tarih: 2026-08-26
-siparis_no: 8268999626970836 | kargo_takip: 688891787915 | tutar: 1053.47 | tarih: 2026-07-02
+cihaz: Sunucu | ip: 192.168.48.5 | surum: v7.15.2 | referans_kodu: 0853 302 02 63 | seri_no: 2684623187
+cihaz: Modem | ip: 192.168.142.59 | surum: v4.15.9 | referans_kodu: 0965 545 20 62 | seri_no: 5551636322
+cihaz: Yazıcı | ip: 192.168.34.244 | surum: v6.15.9 | referans_kodu: 0828 340 66 63 | seri_no: 4451530412
+cihaz: Kamera | ip: 192.168.251.4 | surum: v5.20.2 | referans_kodu: 0890 418 87 79 | seri_no: 6505706239

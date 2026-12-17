@@ -1,31 +1,28 @@
 {
-  "baslik": "Bülten abone listesi",
+  "baslik": "Ödeme kayıtları",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
     "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "İyiyürek Akgündüz",
-      "eposta": "iyiyurek.akgunduz@sirket.com.tr"
+      "musteri": "Av. Taçnur Durgadin Bilgin Demirel",
+      "kart_no": "5425 0817 7602 9916",
+      "tutar": "794.50",
+      "tarih": "2026-03-04"
     },
     {
-      "ad_soyad": "Burcuhan Demir",
-      "eposta": "burcuhan.demir@ornekmail.com"
+      "musteri": "Üstün Çetin",
+      "kart_no": "5484133373125528",
+      "tutar": "11346.51",
+      "tarih": "2026-03-29"
     },
     {
-      "ad_soyad": "Emiş Mansız",
-      "eposta": "emis.mansiz@ornekmail.com"
-    },
-    {
-      "ad_soyad": "Seblâ Ergül",
-      "eposta": "sebl.ergul@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Ayhan Sezer",
-      "eposta": "ayhan.sezer53@ornekmail.com"
+      "musteri": "Taçnur Nursim Yaman",
+      "kart_no": "4781703211920612",
+      "tutar": "24637.54",
+      "tarih": "2026-06-01"
     }
   ]
 }

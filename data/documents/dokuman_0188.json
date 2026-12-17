@@ -1,41 +1,26 @@
 {
   "baslik": "Ödeme kayıtları",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "musteri": "Canur Akar",
-      "kart_no": "5114477324491341",
-      "tutar": "3194.26",
-      "tarih": "2026-09-11"
+      "musteri": "Öncel Muratcan Ertaş Ülker",
+      "kart_no": "5557-1509-9768-3890",
+      "tutar": "485.29",
+      "tarih": "2026-08-01"
     },
     {
-      "musteri": "Okt. Nesfe Yaman Ülker",
-      "kart_no": "5482 0908 8307 0531",
-      "tutar": "18765.54",
-      "tarih": "2026-08-15"
+      "musteri": "Oliver Yılmaz",
+      "kart_no": "4914363910257434",
+      "tutar": "12362.26",
+      "tarih": "2026-07-09"
     },
     {
-      "musteri": "Dr. Fenni Tayaydın Erdoğan",
-      "kart_no": "5578 2741 1767 4129",
-      "tutar": "24024.85",
-      "tarih": "2026-11-18"
-    },
-    {
-      "musteri": "Gülşahin Soylu",
-      "kart_no": "4513 1528 5478 1508",
-      "tutar": "3341.90",
-      "tarih": "2026-05-28"
-    },
-    {
-      "musteri": "Şüküfe Ülker",
-      "kart_no": "5453800329633477",
-      "tutar": "15926.23",
-      "tarih": "2026-04-01"
+      "musteri": "Saydam Mengüç Karadeniz",
+      "kart_no": "5503975245086404",
+      "tutar": "24064.42",
+      "tarih": "2026-07-31"
     }
   ]
 }

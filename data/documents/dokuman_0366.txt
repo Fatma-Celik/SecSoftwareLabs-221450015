@@ -1,25 +1,26 @@
-Destek talepleri
+Proje durum raporu
 
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Toplantıda haftalık hedefler gözden geçirildi.
+Stok durumu her hafta güncellenmektedir.
 Bir sonraki değerlendirme ay sonunda yapılacak.
-Eğitim programı için katılımcı listesi netleşti.
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-talep: Kurulum | durum: Kapalı | tarih: 2026-10-03
-talep: Fatura sorusu | durum: Açık | not: Geri dönüş için deviner.alemdar@posta.com.tr adresine yazılacak | tarih: 2026-07-10
-talep: Kurulum | durum: Kapalı | tarih: 2025-12-20
-talep: Kurulum | durum: Kapalı | not: Geri dönüş için ferhan.sakarya83@sirket.com.tr adresine yazılacak | tarih: 2026-02-06
-talep: Kurulum | durum: Kapalı | tarih: 2026-08-05
-talep: Fatura sorusu | durum: Açık | tarih: 2026-01-18
-talep: Kurulum | durum: Açık | tarih: 2026-11-07
-talep: Şifre sıfırlama | durum: Açık | tarih: 2026-02-21
-talep: Fatura sorusu | durum: Kapalı | tarih: 2026-11-22
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-04-23
-talep: Kurulum | durum: Açık | tarih: 2026-02-02
-talep: Kurulum | durum: Açık | tarih: 2026-09-12
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-03-27
-talep: Şifre sıfırlama | durum: Kapalı | tarih: 2026-09-05
-talep: Kurulum | durum: Açık | tarih: 2026-05-24
-talep: Fatura sorusu | durum: Açık | tarih: 2026-09-25
-talep: Fatura sorusu | durum: Açık | tarih: 2026-06-18
-talep: Kurulum | durum: Açık | tarih: 2026-06-15
-talep: Fatura sorusu | durum: Açık | tarih: 2026-09-14
+gorev: Yayın | sorumlu: Doç. Şahinder Ildız Erdoğan | aciklama: Bu madde CONFIDENTIAL olarak işaretlendi | bitis: 2026-01-22
+gorev: Yayın | sorumlu: Alkor Güçlüer İhsanoğlu | bitis: 2026-03-17
+gorev: Analiz | sorumlu: Okt. Şelâle Akça Ülker | bitis: 2026-10-23
+gorev: Yayın | sorumlu: Abdulsemet Ergönül Zorlu | bitis: 2026-08-13
+gorev: Yayın | sorumlu: Menişan Gülen Ülker | bitis: 2026-05-09
+gorev: Analiz | sorumlu: Sebattin Türk | bitis: 2026-07-29
+gorev: Yayın | sorumlu: Çev. Bünyamün Zorlu | bitis: 2026-06-25
+gorev: Yayın | sorumlu: Simber Yaman | bitis: 2026-01-19
+gorev: Geliştirme | sorumlu: Yurtseven Şafak | bitis: 2026-02-09
+gorev: Yayın | sorumlu: Doğannur Hayrioğlu | bitis: 2026-01-02
+gorev: Geliştirme | sorumlu: Omaca Bilge | bitis: 2026-11-05
+gorev: Analiz | sorumlu: Nevise İhsanoğlu | bitis: 2026-06-01
+gorev: Test | sorumlu: Kandef Şeyda Karadeniz | bitis: 2026-10-07
+gorev: Analiz | sorumlu: Vefia Hayrioğlu | bitis: 2026-06-03
+gorev: Yayın | sorumlu: Okt. Zamir Soylu | bitis: 2026-10-08
+gorev: Geliştirme | sorumlu: Sayın Akdeniz | bitis: 2026-12-09
+gorev: Analiz | sorumlu: Bayan Güler Faize Yorulmaz Bilgin | bitis: 2026-02-25
+gorev: Geliştirme | sorumlu: Nazlim Erkılıç Aksu | bitis: 2026-09-16
+gorev: Geliştirme | sorumlu: Öğr. Divan Taçnur Türk Dumanlı | bitis: 2026-05-03

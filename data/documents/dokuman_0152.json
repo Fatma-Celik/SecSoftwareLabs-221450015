@@ -1,35 +1,22 @@
 {
-  "baslik": "Personel kayıtları",
+  "baslik": "Abonelik ödemeleri",
   "notlar": [
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Av. Canur Bilge Bilgin",
-      "telefon": "+90 508 830 19 84",
-      "departman": "Finans",
-      "siniflandirma": "SECRET"
+      "musteri": "Gülhisar Yüksel",
+      "eposta": "gulhisar.yuksel@posta.com.tr",
+      "kart_no": "5410 8677 1333 4477",
+      "tutar": "4316.55"
     },
     {
-      "ad_soyad": "Ginyas Korutürk",
-      "telefon": "0 (539) 853 34 06",
-      "departman": "Finans",
-      "siniflandirma": "SECRET"
-    },
-    {
-      "ad_soyad": "Prof. Mujde Kifaye Gül Seven",
-      "telefon": "+90 559 528 90 58",
-      "departman": "BT",
-      "siniflandirma": "SECRET"
-    },
-    {
-      "ad_soyad": "Coşkun Dumanlı",
-      "telefon": "0527-614-36-35",
-      "departman": "Finans",
-      "siniflandirma": "SECRET"
+      "musteri": "Rana Sezgin",
+      "eposta": "rana.sezgin@posta.com.tr",
+      "kart_no": "5236-2620-4439-7355",
+      "tutar": "22472.82"
     }
   ]
 }

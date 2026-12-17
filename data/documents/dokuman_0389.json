@@ -1,69 +1,78 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Toplantı notları",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Stok durumu her hafta güncellenmektedir."
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Seminer",
-      "sehir": "Ergülborough",
-      "kontenjan": "121",
-      "tarih": "2026-07-19"
+      "konu": "Satın alma",
+      "katilimci": "Uz. Çağdan Çağdan Fırat",
+      "karar": "Onaylandı",
+      "tarih": "2026-05-28"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "Aydinçburgh",
-      "kontenjan": "70",
-      "tarih": "2026-09-17"
+      "konu": "Satın alma",
+      "katilimci": "Uz. Öğet Mehmetzahir Seven",
+      "karar": "Ertelendi",
+      "tarih": "2026-12-07"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "West Cebesoyfurt",
-      "kontenjan": "114",
-      "tarih": "2026-09-01"
+      "konu": "Satın alma",
+      "katilimci": "Öğr. Vecide Nevsale Akça",
+      "karar": "Ertelendi",
+      "tarih": "2025-12-27"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Port Fahrullahside",
-      "kontenjan": "174",
-      "tarih": "2026-03-22"
+      "konu": "Eğitim",
+      "katilimci": "Uz. Akmaral Vefia Akça Erdoğan",
+      "karar": "İncelenecek",
+      "tarih": "2026-01-17"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "Bilirhaven",
-      "kontenjan": "288",
+      "konu": "Satın alma",
+      "katilimci": "Miray Gülen",
+      "karar": "Ertelendi",
       "tarih": "2026-10-11"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Türknurmouth",
-      "kontenjan": "77",
-      "tarih": "2026-08-07"
+      "konu": "İşe alım",
+      "katilimci": "Öğr. Altınkaya Gülen",
+      "karar": "İncelenecek",
+      "tarih": "2026-10-06"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Öncelmouth",
-      "kontenjan": "286",
-      "tarih": "2026-03-20"
+      "konu": "Bütçe",
+      "katilimci": "Tuğrulhan Tiğin Manço",
+      "karar": "Onaylandı",
+      "tarih": "2026-12-01"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Lake Toktuğ",
-      "kontenjan": "177",
-      "tarih": "2026-04-15"
+      "konu": "Eğitim",
+      "katilimci": "Telim Yayak Sezgin",
+      "karar": "İncelenecek",
+      "tarih": "2026-08-29"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "South Natalia",
-      "kontenjan": "162",
-      "tarih": "2026-04-10"
+      "konu": "Eğitim",
+      "katilimci": "Sabihe Rafia Akgündüz",
+      "karar": "İncelenecek",
+      "tarih": "2026-09-06"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "Lake Ertuncaytown",
-      "kontenjan": "79",
-      "tarih": "2026-07-28"
+      "konu": "Bütçe",
+      "katilimci": "Minibe Nazende Yılmaz",
+      "karar": "Ertelendi",
+      "tarih": "2026-11-02"
+    },
+    {
+      "konu": "Eğitim",
+      "katilimci": "Yeşil Mansız",
+      "karar": "İncelenecek",
+      "tarih": "2026-12-08"
     }
   ]
 }

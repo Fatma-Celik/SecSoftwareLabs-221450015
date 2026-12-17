@@ -1,12 +1,8 @@
-Bülten abone listesi
+Telefon rehberi
 
 
-ad_soyad: Canfeza Çamurcuoğlu | eposta: canfeza.camurcuoglu@posta.com.tr
-ad_soyad: Tagangül Ergül | eposta: tagangul.ergul95@sirket.com.tr
-ad_soyad: Ferhan Hançer | eposta: ferhan.hancer@sirket.com.tr
-ad_soyad: Hariz Karadeniz | eposta: hariz.karadeniz36@posta.com.tr
-ad_soyad: Sevican Akgündüz | eposta: sevican.akgunduz@ornekmail.com
-ad_soyad: Jaruthip Akçay | eposta: jaruthip.akcay@posta.com.tr
-ad_soyad: Soydaner Sakarya | eposta: soydaner.sakarya@ornekmail.com
-ad_soyad: Binay Yaman | eposta: binay.yaman84@posta.com.tr
-ad_soyad: Pirahmet Gül | eposta: pirahmet.gul58@ornekmail.com
+ad_soyad: Buşra Şensoy | sehir: Akçaystad | telefon: 05565841463
+ad_soyad: Nirgül Akçay Dumanlı | sehir: West Anargülmouth | telefon: 0555 559 89 55
+ad_soyad: Hafıza Karadeniz | sehir: Kumralton | telefon: 0 (514) 843 24 60
+ad_soyad: Çağa Sezer | sehir: North Süheydastad | telefon: 0 (533) 619 28 75
+ad_soyad: Prof. İnsaf Halenur Durmuş | sehir: Port Öngenhaven | telefon: 0547-234-37-92

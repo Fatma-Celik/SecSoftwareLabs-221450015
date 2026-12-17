@@ -1,30 +1,60 @@
 {
-  "baslik": "Müşteri kartı",
+  "baslik": "Müşteri iletişim listesi",
   "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
     "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Öncel Ülker",
-      "eposta": "oncel.ulker@kurum.org.tr",
-      "telefon": "0546-229-27-59",
-      "kart_no": "4088447408378198",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Celilay Gülen",
+      "eposta": "celilay.gulen@sirket.com.tr",
+      "telefon": "05315726452"
     },
     {
-      "ad_soyad": "Cihan Ertaş",
-      "eposta": "cihan.ertas@kurum.org.tr",
-      "telefon": "0529 966 72 16",
-      "kart_no": "5340 0698 3692 3535",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "İsra Karadeniz",
+      "eposta": "isra.karadeniz@ornekmail.com",
+      "telefon": "05023130303"
     },
     {
-      "ad_soyad": "Pürçek Aslan",
-      "eposta": "purcek.aslan@kurum.org.tr",
-      "telefon": "0527 140 64 20",
-      "kart_no": "5198-6546-2202-1231",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Fami Yüksel",
+      "eposta": "fami.yuksel54@ornekmail.com",
+      "telefon": "0542 957 76 67"
+    },
+    {
+      "ad_soyad": "Eba Durdu",
+      "eposta": "eba.durdu49@sirket.com.tr",
+      "telefon": "05373709336"
+    },
+    {
+      "ad_soyad": "Şeyda Zorlu",
+      "eposta": "seyda.zorlu93@kurum.org.tr",
+      "telefon": "0 (509) 796 27 50"
+    },
+    {
+      "ad_soyad": "Eral Fırat",
+      "eposta": "eral.firat@sirket.com.tr",
+      "telefon": "0510 178 39 77"
+    },
+    {
+      "ad_soyad": "Solma Karadeniz",
+      "eposta": "solma.karadeniz@sirket.com.tr",
+      "telefon": "0508-399-28-29"
+    },
+    {
+      "ad_soyad": "Merim Akça",
+      "eposta": "merim.akca@sirket.com.tr",
+      "telefon": "+90 509 242 96 52"
+    },
+    {
+      "ad_soyad": "Gülgüzel Eraslan",
+      "eposta": "gulguzel.eraslan93@posta.com.tr",
+      "telefon": "0519 716 64 18"
+    },
+    {
+      "ad_soyad": "Erem Akgündüz",
+      "eposta": "erem.akgunduz36@sirket.com.tr",
+      "telefon": "0526 178 11 32"
     }
   ]
 }

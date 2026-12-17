@@ -1,91 +1,94 @@
 {
-  "baslik": "Proje durum raporu",
+  "baslik": "Destek talepleri",
   "notlar": [
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
-      "gorev": "Yayın",
-      "sorumlu": "Dr. Ceyhun Azize Durmuş",
-      "aciklama": "",
-      "bitis": "2025-12-24"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-10-24"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Nurser Rafia Sakarya",
-      "aciklama": "",
-      "bitis": "2026-07-31"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-10-01"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Öğr. Şahıgül Akmaral Ertaş",
-      "aciklama": "",
-      "bitis": "2026-05-02"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-29"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Prof. Samahat Cevale Şama Şensoy",
-      "aciklama": "",
-      "bitis": "2026-12-03"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-23"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Mutluhan Fırat",
-      "aciklama": "",
-      "bitis": "2026-04-10"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-09-19"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Bahittin Sakarya",
-      "aciklama": "",
-      "bitis": "2025-12-08"
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-28"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Sunel Çetin",
-      "aciklama": "",
-      "bitis": "2026-10-26"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-12-15"
     },
     {
-      "gorev": "Yayın",
-      "sorumlu": "Serol Yaman",
-      "aciklama": "",
-      "bitis": "2026-08-08"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-16"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Neptün Seven",
-      "aciklama": "",
-      "bitis": "2026-06-08"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-08-31"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Uz. Henife Ergül Sezgin Türk",
-      "aciklama": "",
-      "bitis": "2025-12-27"
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-07-11"
     },
     {
-      "gorev": "Test",
-      "sorumlu": "Görklü Zengin",
-      "aciklama": "",
-      "bitis": "2026-05-22"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-11-08"
     },
     {
-      "gorev": "Geliştirme",
-      "sorumlu": "Mezide İlkbahar Akgündüz Duran",
-      "aciklama": "Bu madde SECRET olarak işaretlendi",
-      "bitis": "2026-10-01"
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-08-04"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Bilender Güçlü",
-      "aciklama": "",
-      "bitis": "2026-04-02"
+      "talep": "Kurulum",
+      "durum": "Açık",
+      "not": "Geri dönüş için nas.ergul@ornekmail.com adresine yazılacak",
+      "tarih": "2026-04-11"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-04-05"
     }
   ]
 }

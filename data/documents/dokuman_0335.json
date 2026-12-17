@@ -1,19 +1,16 @@
 {
   "baslik": "Müşteri iletişim listesi",
-  "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Stok durumu her hafta güncellenmektedir."
-  ],
+  "notlar": [],
   "kayitlar": [
     {
-      "ad_soyad": "Mürit Şener",
-      "eposta": "murit.sener@posta.com.tr",
-      "telefon": "0 (558) 925 50 01"
+      "ad_soyad": "Muhyettin Yıldırım",
+      "eposta": "muhyettin.yildirim33@kurum.org.tr",
+      "telefon": "0 (517) 574 84 50"
     },
     {
-      "ad_soyad": "Eryıldız Yıldırım",
-      "eposta": "eryildiz.yildirim@ornekmail.com",
-      "telefon": "0502 508 17 58"
+      "ad_soyad": "Abdulsemet Manço",
+      "eposta": "abdulsemet.manco@sirket.com.tr",
+      "telefon": "05567744096"
     }
   ]
 }

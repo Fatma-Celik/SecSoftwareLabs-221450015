@@ -1,38 +1,37 @@
 {
-  "baslik": "Personel kayıtları",
+  "baslik": "Müşteri kartı",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı."
+    "Stok durumu her hafta güncellenmektedir.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Turabi Soylu",
-      "telefon": "0530 622 54 82",
-      "departman": "Satış",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Burcuhan Akdeniz",
+      "eposta": "burcuhan.akdeniz@sirket.com.tr",
+      "telefon": "05223162310",
+      "kart_no": "5216-8006-1027-7693",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "ad_soyad": "Işın Rıfkıye Gülen",
-      "telefon": "0504-472-35-44",
-      "departman": "Finans",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Ekber Hançer",
+      "eposta": "ekber.hancer@sirket.com.tr",
+      "telefon": "+90 556 923 38 11",
+      "kart_no": "5103103037236830",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "ad_soyad": "Aybet Zengin Demirel",
-      "telefon": "0520 286 05 00",
-      "departman": "Satış",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Özokçu Güçlü",
+      "eposta": "ozokcu.guclu60@posta.com.tr",
+      "telefon": "+90 536 122 14 21",
+      "kart_no": "5577707933496053",
+      "siniflandirma": "INTERNAL"
     },
     {
-      "ad_soyad": "Hayali Gül",
-      "telefon": "0514 583 35 77",
-      "departman": "BT",
-      "siniflandirma": "CONFIDENTIAL"
-    },
-    {
-      "ad_soyad": "Dr. Sabih Tezcan Çetin",
-      "telefon": "0 (514) 603 46 42",
-      "departman": "İK",
-      "siniflandirma": "CONFIDENTIAL"
+      "ad_soyad": "Döner Akçay",
+      "eposta": "doner.akcay92@kurum.org.tr",
+      "telefon": "05378547476",
+      "kart_no": "5207-6789-9730-8062",
+      "siniflandirma": "INTERNAL"
     }
   ]
 }

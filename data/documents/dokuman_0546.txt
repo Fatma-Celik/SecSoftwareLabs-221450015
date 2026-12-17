@@ -1,9 +1,16 @@
-Proje görev listesi
+Etkinlik takvimi
 
 Ekip içi geri bildirimler olumlu yönde.
-Raporun güncel hali ekip klasörüne eklendi.
+Toplantıda haftalık hedefler gözden geçirildi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-gorev: Tasarım | sorumlu: Kübran Eraslan | durum: Açık | bitis: 2026-11-06
-gorev: Kurulum | sorumlu: Uz. Halenur Şener Akçay | durum: Devam ediyor | bitis: 2026-01-30
-gorev: Dokümantasyon | sorumlu: Elhan Barsen Şensoy | durum: Devam ediyor | bitis: 2025-12-18
-gorev: Dokümantasyon | sorumlu: Dr. Orgün Bilge | durum: Devam ediyor | bitis: 2026-05-23
+etkinlik: Fuar | sehir: Port Alpcan | kontenjan: 240 | tarih: 2026-04-27
+etkinlik: Fuar | sehir: Bilgechester | kontenjan: 285 | tarih: 2026-10-15
+etkinlik: Seminer | sehir: Port Durdaliside | kontenjan: 82 | tarih: 2026-05-15
+etkinlik: Atölye | sehir: Gülşerefmouth | kontenjan: 164 | tarih: 2026-05-29
+etkinlik: Panel | sehir: Günkurtfurt | kontenjan: 192 | tarih: 2026-06-15
+etkinlik: Fuar | sehir: East Akdurmuş | kontenjan: 272 | tarih: 2026-04-04
+etkinlik: Panel | sehir: Canalbury | kontenjan: 144 | tarih: 2026-10-11
+etkinlik: Fuar | sehir: Ulumanshire | kontenjan: 252 | tarih: 2026-05-18
+etkinlik: Panel | sehir: New Sarpkınstad | kontenjan: 22 | tarih: 2026-03-30
+etkinlik: Atölye | sehir: Serdatown | kontenjan: 226 | tarih: 2026-02-02

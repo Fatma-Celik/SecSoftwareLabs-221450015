@@ -1,77 +1,47 @@
 {
-  "baslik": "Proje görev listesi",
+  "baslik": "Etkinlik takvimi",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "gorev": "Tasarım",
-      "sorumlu": "Dr. Zaliha Seçgül Sakarya Çorlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-12"
+      "etkinlik": "Atölye",
+      "sehir": "East Laikafort",
+      "kontenjan": "72",
+      "tarih": "2026-01-22"
     },
     {
-      "gorev": "Rapor hazırlama",
-      "sorumlu": "Koray Öge Şafak Akar",
-      "durum": "Tamamlandı",
-      "bitis": "2026-05-08"
+      "etkinlik": "Atölye",
+      "sehir": "East Tatuside",
+      "kontenjan": "147",
+      "tarih": "2026-11-17"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Basriye Hayrioğlu",
-      "durum": "Tamamlandı",
-      "bitis": "2026-04-15"
+      "etkinlik": "Panel",
+      "sehir": "South Coşkunmouth",
+      "kontenjan": "56",
+      "tarih": "2026-04-16"
     },
     {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Öğr. Sultane Demir Aslan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-29"
+      "etkinlik": "Atölye",
+      "sehir": "West Güneri",
+      "kontenjan": "39",
+      "tarih": "2026-01-11"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Sancak Borahan Akça",
-      "durum": "Devam ediyor",
-      "bitis": "2026-06-04"
+      "etkinlik": "Fuar",
+      "sehir": "Mehrigülstad",
+      "kontenjan": "180",
+      "tarih": "2026-05-02"
     },
     {
-      "gorev": "Kurulum",
-      "sorumlu": "Timurtaş Bilir",
-      "durum": "Devam ediyor",
-      "bitis": "2026-04-07"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Sıla Öngen Kısakürek",
-      "durum": "Devam ediyor",
-      "bitis": "2025-12-28"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Sanur Sonnur Bilir Yorulmaz",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-24"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Çelikyürek Tarhan",
-      "durum": "Devam ediyor",
-      "bitis": "2026-05-17"
-    },
-    {
-      "gorev": "Dokümantasyon",
-      "sorumlu": "Hümeyra Şener",
-      "durum": "Tamamlandı",
-      "bitis": "2026-02-10"
-    },
-    {
-      "gorev": "Tasarım",
-      "sorumlu": "Besin Erdoğan",
-      "durum": "Açık",
-      "bitis": "2026-03-20"
+      "etkinlik": "Fuar",
+      "sehir": "North Hıfzullahmouth",
+      "kontenjan": "170",
+      "tarih": "2026-03-26"
     }
   ]
 }

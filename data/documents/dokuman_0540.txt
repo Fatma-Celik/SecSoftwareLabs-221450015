@@ -1,6 +1,15 @@
-Etkinlik takvimi
+Toplantı notları
 
-Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
 
-etkinlik: Panel | sehir: Güçlüville | kontenjan: 187 | tarih: 2026-08-15
-etkinlik: Panel | sehir: North Onatside | kontenjan: 290 | tarih: 2026-02-21
+konu: Eğitim | katilimci: Velitdin Muktedir Kısakürek Yaman | karar: Ertelendi | tarih: 2026-08-20
+konu: Pazarlama | katilimci: Delil Eraslan | karar: İncelenecek | tarih: 2026-06-24
+konu: Pazarlama | katilimci: Dr. Macide Hadrey Akar Korutürk | karar: Onaylandı | tarih: 2026-02-16
+konu: Pazarlama | katilimci: Av. Yosma Gülfeza Çorlu | karar: Onaylandı | tarih: 2026-07-30
+konu: Satın alma | katilimci: Tekiner Ülker | karar: Ertelendi | tarih: 2026-01-22
+konu: Pazarlama | katilimci: Akkerman Sezgin | karar: İncelenecek | tarih: 2026-02-08
+konu: Satın alma | katilimci: Ilgı Öcalan | karar: İncelenecek | tarih: 2026-05-23
+konu: İşe alım | katilimci: Hariz Akçay | karar: Onaylandı | tarih: 2026-09-07
+konu: Bütçe | katilimci: Öğr. Gülter Durdu Alemdar | karar: İncelenecek | tarih: 2026-06-17
+konu: Satın alma | katilimci: Nesfe Öncel Akdeniz Yaman | karar: İncelenecek | tarih: 2026-10-23

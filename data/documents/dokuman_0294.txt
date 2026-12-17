@@ -1,6 +1,9 @@
 Sipariş takip listesi
 
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Raporun güncel hali ekip klasörüne eklendi.
+Stok durumu her hafta güncellenmektedir.
+Eğitim programı için katılımcı listesi netleşti.
 
-siparis_no: 1661220190725875 | kargo_takip: 393049366538 | tutar: 489.84 | tarih: 2026-08-23
-siparis_no: 2748124211408681 | kargo_takip: 509522946209 | tutar: 6395.89 | tarih: 2026-11-17
-siparis_no: 5561039952970131 | kargo_takip: 124365858564 | tutar: 4320.27 | tarih: 2026-04-09
+siparis_no: 7918158998868341 | kargo_takip: 273466661707 | tutar: 3468.41 | tarih: 2026-08-10
+siparis_no: 8796474080314997 | kargo_takip: 250800463580 | tutar: 22468.55 | tarih: 2026-12-07
