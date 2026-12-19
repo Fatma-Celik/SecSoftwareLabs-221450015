@@ -89,11 +89,13 @@ del data\documents\yuklenen_*
 
 ## Risk Kararları
 
+## Risk Kararları
+
 | Risk puanı | Seviye | Karar |
 | :-- | :-- | :-- |
-| <!-- Tahir --> | LOW | ALLOW |
-| <!-- Tahir --> | MEDIUM | REVIEW |
-| <!-- Tahir --> | HIGH | QUARANTINE |
+| 0–29 | LOW | ALLOW |
+| 30–69 | MEDIUM | REVIEW |
+| 70–100 | HIGH | QUARANTINE |
 
 Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](docs/model_karsilastirma_raporu.md)
 
@@ -194,6 +196,6 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 
 | Ekip üyesi | Ne için | Nasıl doğrulandı |
 | :-- | :-- | :-- |
-| Tahir | <!-- --> | <!-- --> |
+| Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak için kullanıldı. | Öneriler incelenerek örnek belgeler üzerinde denendi . |
 | Fatma | Modülleri adım adım öğrenerek yazmak, hataları anlamak, test senaryoları | Her fonksiyon önce elle denendi, ardından pytest ile doğrulandı |
 | Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz kodlarını yazmak; test senaryoları; Git adımları | Her modül kendi bilgisayarımda çalıştırılıp pytest ile doğrulandı; etiketlerin kurallarla uyuşması testle kontrol edildi|
