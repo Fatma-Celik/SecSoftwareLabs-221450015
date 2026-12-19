@@ -1,0 +1,73 @@
+{
+  "name": "DLP Bildirim",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "dlp-alert",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3,
+      "position": [
+        -224,
+        0
+      ],
+      "id": "f7a068ae-0e06-49dd-b2aa-fda4834d6fc7",
+      "name": "Webhook",
+      "webhookId": "f5c1d182-727b-44ed-9620-39aee52833fe"
+    },
+    {
+      "parameters": {
+        "chatId": "CHAT_ID_BURAYA",
+        "text": "=<b>🚨 DLP Uyarısı</b>\n\nDosya: {{ $json.body.filename }}\nRisk skoru: {{ $json.body.risk_score }}/100\nKarar: {{ $json.body.decision }}\nZaman: {{ DateTime.fromISO($json.body.scanned_at, { zone: 'Europe/Istanbul' }).setLocale('tr').toFormat('d MMMM cccc HH.mm') }}\n\n<a href=\"http://127.0.0.1:8501/?file={{ encodeURIComponent($json.body.filename) }}\">🔍 Dosyayı incele</a>",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "fc915274-783d-4fee-9f53-0bf0de7c6607",
+      "name": "Send a text message",
+      "webhookId": "d5f2d697-aed8-4bcf-850a-e58eac347941",
+      "credentials": {
+        "telegramApi": {
+          "id": "l58WGLrt8tLfmKgO",
+          "name": "Telegram account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "ad2cac79-1054-46c4-ba12-9e05d62acc66",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "6c7d70e2850ed2ea1ceaf28ccd8e7b8d866eb699f7c6d599aa066a8ff1cf8884"
+  },
+  "nodeGroups": [],
+  "id": "kpA8qNuohLISBjF6",
+  "tags": []
+}

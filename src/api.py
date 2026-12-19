@@ -10,6 +10,7 @@ from src.pipeline import scan_file
 from fastapi import FastAPI, HTTPException, UploadFile
 from src import security
 from src.security import ALLOWED_EXTENSIONS, SecurityError, save_upload
+from fastapi.responses import RedirectResponse
 
 app = FastAPI(title="DLP Doküman Risk Analizörü")
 
@@ -21,7 +22,10 @@ class ScanRequest(BaseModel):
 
     filename: str
 
-
+@app.get("/", include_in_schema=False)
+def ana_sayfa():
+    """Ana adrese gelenleri API test sayfasına yönlendirir."""
+    return RedirectResponse(url="/docs")
 @app.get("/api/health")
 def health():
     """API'nin çalıştığını kontrol etmek için."""
@@ -89,3 +93,11 @@ def documents():
         for p in security.BASE_DIR.iterdir()
         if p.is_file() and p.suffix.lower() in ALLOWED_EXTENSIONS
     )
+
+@app.get("/api/results/{filename}")
+def result(filename: str):
+    """Bu oturumda taranmış bir dosyanın son tarama sonucunu döndürür."""
+    for sonuc in reversed(SCAN_RESULTS):
+        if sonuc.filename == filename:
+            return asdict(sonuc)
+    raise HTTPException(status_code=404, detail="Bu dosya için tarama sonucu bulunamadı")

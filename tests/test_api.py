@@ -73,3 +73,14 @@ def test_dosya_listesi_sadece_izinli_turleri_gosterir(ortam):
     (ortam / "a.txt").write_text("x")
     (ortam / "b.exe").write_text("x")
     assert client.get("/api/documents").json() == ["a.txt"]
+
+def test_tarama_sonucu_dosya_adiyla_alinir(ortam):
+    (ortam / "riskli.txt").write_text(HASSAS_METIN, encoding="utf-8")
+    client.post("/api/scan", json={"filename": "riskli.txt"})
+    cevap = client.get("/api/results/riskli.txt")
+    assert cevap.status_code == 200
+    assert len(cevap.json()["findings"]) > 0
+
+
+def test_taranmamis_dosyanin_sonucu_404():
+    assert client.get("/api/results/yok.txt").status_code == 404
