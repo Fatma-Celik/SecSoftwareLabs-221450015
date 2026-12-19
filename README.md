@@ -89,11 +89,13 @@ del data\documents\yuklenen_*
 
 ## Risk Kararları
 
+## Risk Kararları
+
 | Risk puanı | Seviye | Karar |
 | :-- | :-- | :-- |
-| <!-- Tahir --> | LOW | ALLOW |
-| <!-- Tahir --> | MEDIUM | REVIEW |
-| <!-- Tahir --> | HIGH | QUARANTINE |
+| 0–29 | LOW | ALLOW |
+| 30–69 | MEDIUM | REVIEW |
+| 70–100 | HIGH | QUARANTINE |
 
 Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](docs/model_karsilastirma_raporu.md)
 
