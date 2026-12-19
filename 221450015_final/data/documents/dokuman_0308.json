@@ -1,58 +1,62 @@
 {
-  "baslik": "Toplantı notları",
+  "baslik": "Proje görev listesi",
   "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Bir sonraki değerlendirme ay sonunda yapılacak."
+    "Eğitim programı için katılımcı listesi netleşti."
   ],
   "kayitlar": [
     {
-      "konu": "Bütçe",
-      "katilimci": "Ahat Bilge",
-      "karar": "Onaylandı",
-      "tarih": "2026-10-11"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Canseven Sevgen Mansız",
+      "durum": "Açık",
+      "bitis": "2026-02-20"
     },
     {
-      "konu": "Pazarlama",
-      "katilimci": "Av. Rahmet Tolonbay Şama",
-      "karar": "Onaylandı",
-      "tarih": "2026-05-12"
+      "gorev": "Kurulum",
+      "sorumlu": "İkiz Alemdar",
+      "durum": "Tamamlandı",
+      "bitis": "2026-01-26"
     },
     {
-      "konu": "Pazarlama",
-      "katilimci": "Müferrih Soylu",
-      "karar": "Onaylandı",
-      "tarih": "2026-07-22"
+      "gorev": "Tasarım",
+      "sorumlu": "Oldağ Sökmen Sezgin Mansız",
+      "durum": "Devam ediyor",
+      "bitis": "2026-03-11"
     },
     {
-      "konu": "İşe alım",
-      "katilimci": "Öğr. Merim Özlem Yaman Akçay",
-      "karar": "Ertelendi",
-      "tarih": "2026-10-06"
+      "gorev": "Test",
+      "sorumlu": "Ülfet Akar",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-30"
     },
     {
-      "konu": "Satın alma",
-      "katilimci": "Gilman Jaruthip Bilgin",
-      "karar": "Ertelendi",
-      "tarih": "2026-06-10"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Rafia Hayrioğlu",
+      "durum": "Açık",
+      "bitis": "2026-01-31"
     },
     {
-      "konu": "Eğitim",
-      "katilimci": "Mahter Aysuna Manço Ergül",
-      "karar": "İncelenecek",
-      "tarih": "2026-03-24"
+      "gorev": "Tasarım",
+      "sorumlu": "Gündüzalp Karadeniz",
+      "durum": "Devam ediyor",
+      "bitis": "2026-10-20"
     },
     {
-      "konu": "Satın alma",
-      "katilimci": "Uz. Feryas Zebirce Arslan Akçay",
-      "karar": "Ertelendi",
-      "tarih": "2026-02-10"
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Çopur Türk",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-03"
     },
     {
-      "konu": "Bütçe",
-      "katilimci": "Boğatimur Yüksel",
-      "karar": "Ertelendi",
-      "tarih": "2026-01-18"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Okt. Amaç Demir",
+      "durum": "Tamamlandı",
+      "bitis": "2026-04-01"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Çelikkan Seven",
+      "durum": "Tamamlandı",
+      "bitis": "2026-02-19"
     }
   ]
 }

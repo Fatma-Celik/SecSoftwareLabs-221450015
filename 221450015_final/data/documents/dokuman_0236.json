@@ -1,39 +1,60 @@
 {
   "baslik": "Cihaz envanteri",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
+      "cihaz": "Modem",
+      "ip": "192.168.208.230",
+      "surum": "v6.15.4",
+      "referans_kodu": "0630 477 05 37",
+      "seri_no": "4995644660"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.54.156",
+      "surum": "v4.10.8",
+      "referans_kodu": "0837 487 74 04",
+      "seri_no": "5939533165"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.39.246",
+      "surum": "v4.18.8",
+      "referans_kodu": "0978 850 15 67",
+      "seri_no": "4428266738"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.225.82",
+      "surum": "v5.6.9",
+      "referans_kodu": "0841 436 31 98",
+      "seri_no": "9493189409"
+    },
+    {
       "cihaz": "Sunucu",
-      "ip": "192.168.131.86",
-      "surum": "v4.10.4",
-      "referans_kodu": "0925 766 36 57",
-      "seri_no": "5418737410"
+      "ip": "192.168.233.81",
+      "surum": "v2.7.7",
+      "referans_kodu": "0956 181 45 71",
+      "seri_no": "3171722069"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.104.48",
-      "surum": "v2.1.6",
-      "referans_kodu": "0636 304 97 72",
-      "seri_no": "6597934134"
+      "cihaz": "Modem",
+      "ip": "192.168.247.155",
+      "surum": "v4.14.6",
+      "referans_kodu": "0782 947 16 68",
+      "seri_no": "9200233904"
     },
     {
-      "cihaz": "Kamera",
-      "ip": "192.168.27.166",
-      "surum": "v4.18.4",
-      "referans_kodu": "0775 124 39 01",
-      "seri_no": "2434227096"
-    },
-    {
-      "cihaz": "Kamera",
-      "ip": "192.168.198.185",
-      "surum": "v6.14.6",
-      "referans_kodu": "0772 591 71 76",
-      "seri_no": "2067378614"
+      "cihaz": "Sunucu",
+      "ip": "192.168.133.204",
+      "surum": "v5.10.5",
+      "referans_kodu": "0620 518 53 64",
+      "seri_no": "5223016951"
     }
   ]
 }

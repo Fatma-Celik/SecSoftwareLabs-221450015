@@ -1,10 +1,15 @@
-Toplantı notları
+Proje görev listesi
 
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Toplantıda haftalık hedefler gözden geçirildi.
 Eğitim programı için katılımcı listesi netleşti.
 
-konu: Satın alma | katilimci: Öğr. İlgi Manço | karar: İncelenecek | tarih: 2026-04-05
-konu: Satın alma | katilimci: Öğr. Armahan Şehreban Yüksel | karar: İncelenecek | tarih: 2026-01-03
-konu: İşe alım | katilimci: Edaviye Duran | karar: Ertelendi | tarih: 2026-01-15
-konu: İşe alım | katilimci: Dr. Mümtaze Bitül Arsoy | karar: Ertelendi | tarih: 2026-11-22
-konu: Eğitim | katilimci: Kutgün Manço | karar: İncelenecek | tarih: 2026-11-06
+gorev: Rapor hazırlama | sorumlu: Dr. Vezrife Karadeniz Zengin | durum: Tamamlandı | bitis: 2026-07-13
+gorev: Dokümantasyon | sorumlu: Çağdan Çağdan Bilir Ülker | durum: Devam ediyor | bitis: 2026-11-29
+gorev: Test | sorumlu: Cemalettin Sümeyye Sezer Akçay | durum: Açık | bitis: 2025-12-18
+gorev: Tasarım | sorumlu: Prof. Minibe Dürrüşehvar Türk Yaman | durum: Devam ediyor | bitis: 2026-07-27
+gorev: Tasarım | sorumlu: Tunguç Aksu | durum: Açık | bitis: 2026-01-19
+gorev: Dokümantasyon | sorumlu: Ayasun Çorlu | durum: Devam ediyor | bitis: 2026-02-02
+gorev: Dokümantasyon | sorumlu: Nezengül Zinnure Aksu | durum: Açık | bitis: 2026-05-29
+gorev: Kurulum | sorumlu: Erdursun Hançer | durum: Tamamlandı | bitis: 2026-01-02
+gorev: Tasarım | sorumlu: Zahfer Selçuk Yaman | durum: Devam ediyor | bitis: 2026-07-28

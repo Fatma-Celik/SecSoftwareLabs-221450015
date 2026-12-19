@@ -1,48 +1,124 @@
 {
   "baslik": "Proje durum raporu",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
   ],
   "kayitlar": [
     {
       "gorev": "Analiz",
-      "sorumlu": "Tangül Manço Durdu",
-      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
-      "bitis": "2026-08-06"
-    },
-    {
-      "gorev": "Geliştirme",
-      "sorumlu": "Ruhide Kısakürek",
+      "sorumlu": "Av. Yücelen Sevindik Hayrioğlu",
       "aciklama": "",
-      "bitis": "2026-05-28"
+      "bitis": "2026-07-28"
     },
     {
       "gorev": "Yayın",
-      "sorumlu": "Temizkal Çetin",
+      "sorumlu": "Havali Hançer",
       "aciklama": "",
-      "bitis": "2026-11-10"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Koşukhan Zorlu",
-      "aciklama": "",
-      "bitis": "2026-09-21"
+      "bitis": "2026-11-21"
     },
     {
       "gorev": "Geliştirme",
-      "sorumlu": "Nili Ertaş",
+      "sorumlu": "Tuğrulhan Fırat",
       "aciklama": "",
-      "bitis": "2026-06-11"
+      "bitis": "2026-03-11"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Çev. Kâzime Bahtinur Durmuş",
+      "aciklama": "",
+      "bitis": "2026-08-02"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Dr. Umutcan Şafak",
+      "aciklama": "",
+      "bitis": "2026-07-19"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Bayan Nazende Akça Şensoy",
+      "aciklama": "",
+      "bitis": "2026-09-02"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Yaşar Hayrioğlu Sezer",
+      "aciklama": "",
+      "bitis": "2026-05-26"
     },
     {
       "gorev": "Test",
-      "sorumlu": "İklim Yılmaz",
+      "sorumlu": "Uz. Melûl Nurgil Akçay",
       "aciklama": "",
-      "bitis": "2026-11-06"
+      "bitis": "2026-10-04"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Hadrey Hançer Akdeniz",
+      "aciklama": "",
+      "bitis": "2026-09-16"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Ümmet Ertaş",
+      "aciklama": "",
+      "bitis": "2026-12-06"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Selaheddin Kırat Seven",
+      "aciklama": "",
+      "bitis": "2026-07-20"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Kerman Yüksel",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-03-25"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Gürsal Şensoy",
+      "aciklama": "",
+      "bitis": "2026-01-15"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Av. Niğmet Büreyre Duran Gül",
+      "aciklama": "",
+      "bitis": "2026-11-03"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Aliseydi Aslan",
+      "aciklama": "",
+      "bitis": "2026-05-11"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Artan Coşkun Sezgin",
+      "aciklama": "",
+      "bitis": "2026-10-07"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Nihai Bilir",
+      "aciklama": "",
+      "bitis": "2026-11-18"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Merba Çamurcuoğlu",
+      "aciklama": "",
+      "bitis": "2025-12-21"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Cüneyit Korutürk",
+      "aciklama": "",
+      "bitis": "2026-01-30"
     }
   ]
 }

@@ -1,23 +1,51 @@
 {
-  "baslik": "Fatura listesi",
+  "baslik": "Cihaz envanteri",
   "notlar": [
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "fatura_no": "1647286174685904",
-      "firma": "Unilever",
-      "dahili_hat": "7347",
-      "vade": "2026-05-28",
-      "tarih_kodu": "20260225"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.62.67",
+      "surum": "v8.18.0",
+      "referans_kodu": "0839 415 56 16",
+      "seri_no": "3408592975"
     },
     {
-      "fatura_no": "2976116628660341",
-      "firma": "Mansız Eraslan Şti.",
-      "dahili_hat": "3088",
-      "vade": "2026-05-23",
-      "tarih_kodu": "20260118"
+      "cihaz": "Modem",
+      "ip": "192.168.47.246",
+      "surum": "v7.15.3",
+      "referans_kodu": "0682 439 93 28",
+      "seri_no": "8430953655"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.4.207",
+      "surum": "v9.8.8",
+      "referans_kodu": "0990 641 95 98",
+      "seri_no": "8729545019"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.76.152",
+      "surum": "v3.11.8",
+      "referans_kodu": "0730 638 21 91",
+      "seri_no": "4281104738"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.78.63",
+      "surum": "v6.6.0",
+      "referans_kodu": "0975 626 43 54",
+      "seri_no": "7109184272"
+    },
+    {
+      "cihaz": "Kamera",
+      "ip": "192.168.253.129",
+      "surum": "v1.19.6",
+      "referans_kodu": "0851 920 70 28",
+      "seri_no": "7763892579"
     }
   ]
 }

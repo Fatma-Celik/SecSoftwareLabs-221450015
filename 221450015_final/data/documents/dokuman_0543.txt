@@ -1,12 +1,17 @@
-Etkinlik takvimi
+Proje görev listesi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Eğitim programı için katılımcı listesi netleşti.
-Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Stok durumu her hafta güncellenmektedir.
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Raporun güncel hali ekip klasörüne eklendi.
 
-etkinlik: Seminer | sehir: North Tansığshire | kontenjan: 269 | tarih: 2026-08-17
-etkinlik: Seminer | sehir: Risaletburgh | kontenjan: 298 | tarih: 2026-05-25
-etkinlik: Atölye | sehir: Yıldırımmouth | kontenjan: 300 | tarih: 2025-12-07
-etkinlik: Fuar | sehir: Türkstad | kontenjan: 215 | tarih: 2026-06-08
-etkinlik: Fuar | sehir: South Basım | kontenjan: 131 | tarih: 2026-07-17
+gorev: Dokümantasyon | sorumlu: Oktüremiş Demirel | durum: Devam ediyor | bitis: 2026-09-27
+gorev: Tasarım | sorumlu: Gürten Selvi Demirel Hançer | durum: Açık | bitis: 2026-12-16
+gorev: Kurulum | sorumlu: Âlemşah Maşide Bilge Şensoy | durum: Devam ediyor | bitis: 2026-03-20
+gorev: Kurulum | sorumlu: Mufide Sezer | durum: Devam ediyor | bitis: 2026-07-14
+gorev: Tasarım | sorumlu: Alparslan Hekmet Akçay Seven | durum: Açık | bitis: 2026-09-15
+gorev: Dokümantasyon | sorumlu: Çev. Beste Bilir Çamurcuoğlu | durum: Tamamlandı | bitis: 2026-02-07
+gorev: Rapor hazırlama | sorumlu: Çev. Ziyaettin Saydam Bilir | durum: Tamamlandı | bitis: 2026-02-01
+gorev: Dokümantasyon | sorumlu: Esna Aybet Yüksel Sezer | durum: Tamamlandı | bitis: 2026-06-04
+gorev: Rapor hazırlama | sorumlu: Dr. Alışık Teybet Karadeniz Türk | durum: Devam ediyor | bitis: 2026-03-30
+gorev: Test | sorumlu: İncifir Kısakürek | durum: Devam ediyor | bitis: 2026-04-11

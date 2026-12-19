@@ -8,6 +8,7 @@ from src.parser import parse_file
 from src.quarantine import quarantine_file
 from src.scoring import assess_document
 from src.security import validate_path
+from src.notifier import notify
 
 logger = logging.getLogger("pipeline")
 _model = None
@@ -38,5 +39,6 @@ def scan_file(filename: str) -> ScanResult:
         hedef = quarantine_file(yol, sonuc.risk_score, sonuc.decision_reason)
         if hedef is None:
             sonuc.decision_reason += " Dosya karantinaya taşınamadı."
-
+    
+    notify(sonuc)
     return sonuc

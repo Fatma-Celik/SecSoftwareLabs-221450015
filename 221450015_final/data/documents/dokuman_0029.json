@@ -1,38 +1,53 @@
 {
-  "baslik": "Bülten abone listesi",
+  "baslik": "Telefon rehberi",
   "notlar": [
-    "Raporun güncel hali ekip klasörüne eklendi.",
-    "Ekip içi geri bildirimler olumlu yönde.",
     "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Neriban Tevetoğlu",
-      "eposta": "neriban.tevetoglu52@ornekmail.com"
+      "ad_soyad": "Av. Zülbiye Semat Akçay",
+      "sehir": "Lake Büşranur",
+      "telefon": "05213562581"
     },
     {
-      "ad_soyad": "Nurseda Bilgin",
-      "eposta": "nurseda.bilgin@posta.com.tr"
+      "ad_soyad": "Çev. Hoşkadem Kısmet Öcalan Öcalan",
+      "sehir": "Şenerbury",
+      "telefon": "05227403878"
     },
     {
-      "ad_soyad": "Güler Kısakürek",
-      "eposta": "guler.kisakurek37@ornekmail.com"
+      "ad_soyad": "Sejda Erdoğan",
+      "sehir": "Nayilview",
+      "telefon": "05087562175"
     },
     {
-      "ad_soyad": "Aynımah Çamurcuoğlu",
-      "eposta": "aynimah.camurcuoglu58@sirket.com.tr"
+      "ad_soyad": "Muhiye Akçay",
+      "sehir": "East Gizbury",
+      "telefon": "05127747992"
     },
     {
-      "ad_soyad": "Asiman Hançer",
-      "eposta": "asiman.hancer@ornekmail.com"
+      "ad_soyad": "Fayize Demirel Bilir",
+      "sehir": "South Ğanimmouth",
+      "telefon": "0529 142 03 10"
     },
     {
-      "ad_soyad": "Mujde Şafak",
-      "eposta": "mujde.safak13@kurum.org.tr"
+      "ad_soyad": "Öğr. Balca Gülsü Karadeniz Seven",
+      "sehir": "Akçayshire",
+      "telefon": "05593718326"
     },
     {
-      "ad_soyad": "Tanhan Durdu",
-      "eposta": "tanhan.durdu44@sirket.com.tr"
+      "ad_soyad": "Çoğay Durdu",
+      "sehir": "Güçlütown",
+      "telefon": "05397540363"
+    },
+    {
+      "ad_soyad": "Meleknur Orçin Akdeniz Akçay",
+      "sehir": "Duranside",
+      "telefon": "0524-594-31-87"
+    },
+    {
+      "ad_soyad": "Öğr. Durmuşali Esentürk Şafak",
+      "sehir": "Yıldırımfurt",
+      "telefon": "+90 527 174 88 07"
     }
   ]
 }

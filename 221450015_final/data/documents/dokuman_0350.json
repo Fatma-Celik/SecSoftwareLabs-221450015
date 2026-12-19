@@ -1,12 +1,54 @@
 {
-  "baslik": "Ödeme kayıtları",
-  "notlar": [],
+  "baslik": "Telefon rehberi",
+  "notlar": [
+    "Bir sonraki değerlendirme ay sonunda yapılacak.",
+    "Stok durumu her hafta güncellenmektedir."
+  ],
   "kayitlar": [
     {
-      "musteri": "Mahnaz Korutürk",
-      "kart_no": "4732-5900-7397-1308",
-      "tutar": "14843.21",
-      "tarih": "2026-06-13"
+      "ad_soyad": "Yrd. Doç. Geray Arsoy",
+      "sehir": "Akarfort",
+      "telefon": "05282535148"
+    },
+    {
+      "ad_soyad": "Şahinbey Akdeniz",
+      "sehir": "West Ruhsat",
+      "telefon": "05035221934"
+    },
+    {
+      "ad_soyad": "Gencaslan Server Gülen",
+      "sehir": "New Cevheri",
+      "telefon": "0 (515) 478 84 06"
+    },
+    {
+      "ad_soyad": "Sulhi Halidun Aslan Erdoğan",
+      "sehir": "Şafakborough",
+      "telefon": "0522 903 73 48"
+    },
+    {
+      "ad_soyad": "Berrin Menişan Zorlu Sezgin",
+      "sehir": "Akiseside",
+      "telefon": "0540-740-60-06"
+    },
+    {
+      "ad_soyad": "Gülnaziye Seven",
+      "sehir": "Eraslanhaven",
+      "telefon": "05135207778"
+    },
+    {
+      "ad_soyad": "Dr. Züheyla Gülay Akgündüz Yıldırım",
+      "sehir": "New Esna",
+      "telefon": "05394630298"
+    },
+    {
+      "ad_soyad": "Tuğrulhan Alemdar",
+      "sehir": "Aslanside",
+      "telefon": "0558 289 16 08"
+    },
+    {
+      "ad_soyad": "Yrd. Doç. Badegül Yalın Akar",
+      "sehir": "Behizaberg",
+      "telefon": "05202255032"
     }
   ]
 }

@@ -1,53 +1,123 @@
 {
-  "baslik": "Etkinlik takvimi",
+  "baslik": "Gül Şti. ürün listesi",
   "notlar": [
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bir sonraki değerlendirme ay sonunda yapılacak."
   ],
   "kayitlar": [
     {
-      "etkinlik": "Seminer",
-      "sehir": "Çamurcuoğluland",
-      "kontenjan": "276",
-      "tarih": "2026-11-03"
+      "urun": "Dolor Seti",
+      "sehir": "Şensoyville",
+      "stok": "232",
+      "fiyat": "20113.77",
+      "tarih": "2026-11-04"
     },
     {
-      "etkinlik": "Panel",
-      "sehir": "Mehdiyechester",
-      "kontenjan": "80",
-      "tarih": "2026-07-14"
+      "urun": "Porro Seti",
+      "sehir": "Akçaview",
+      "stok": "158",
+      "fiyat": "21876.94",
+      "tarih": "2025-12-28"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Demirelchester",
-      "kontenjan": "63",
-      "tarih": "2026-03-26"
+      "urun": "Voluptas Modeli",
+      "sehir": "Merdimouth",
+      "stok": "379",
+      "fiyat": "5805.15",
+      "tarih": "2026-06-06"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "South Aközmouth",
-      "kontenjan": "154",
-      "tarih": "2026-02-08"
+      "urun": "Ex Seti",
+      "sehir": "Demirokstad",
+      "stok": "362",
+      "fiyat": "4546.89",
+      "tarih": "2026-07-15"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Karadenizstad",
-      "kontenjan": "64",
-      "tarih": "2026-01-07"
+      "urun": "Tenetur Seti",
+      "sehir": "Baymanfurt",
+      "stok": "83",
+      "fiyat": "16316.44",
+      "tarih": "2026-04-02"
     },
     {
-      "etkinlik": "Fuar",
-      "sehir": "Akdenizville",
-      "kontenjan": "111",
-      "tarih": "2026-03-08"
+      "urun": "Eaque Modeli",
+      "sehir": "Port Ayşeanaland",
+      "stok": "264",
+      "fiyat": "23668.33",
+      "tarih": "2026-08-30"
     },
     {
-      "etkinlik": "Atölye",
-      "sehir": "Zenginfurt",
-      "kontenjan": "144",
-      "tarih": "2026-06-25"
+      "urun": "Error Seti",
+      "sehir": "North Türkalpbury",
+      "stok": "190",
+      "fiyat": "4209.95",
+      "tarih": "2026-02-02"
+    },
+    {
+      "urun": "Recusandae Paketi",
+      "sehir": "North Hümeyra",
+      "stok": "375",
+      "fiyat": "3918.98",
+      "tarih": "2026-03-06"
+    },
+    {
+      "urun": "Repudiandae Seti",
+      "sehir": "Port Nakip",
+      "stok": "171",
+      "fiyat": "14118.34",
+      "tarih": "2026-04-22"
+    },
+    {
+      "urun": "Dignissimos Modeli",
+      "sehir": "West Ferziberg",
+      "stok": "32",
+      "fiyat": "8666.91",
+      "tarih": "2026-07-13"
+    },
+    {
+      "urun": "Explicabo Modeli",
+      "sehir": "North Seçgül",
+      "stok": "321",
+      "fiyat": "2575.63",
+      "tarih": "2026-11-17"
+    },
+    {
+      "urun": "Alias Paketi",
+      "sehir": "North Yağızkurt",
+      "stok": "261",
+      "fiyat": "11850.07",
+      "tarih": "2026-10-18"
+    },
+    {
+      "urun": "Ex Paketi",
+      "sehir": "Akgölburgh",
+      "stok": "439",
+      "fiyat": "18625.21",
+      "tarih": "2026-03-29"
+    },
+    {
+      "urun": "Asperiores Paketi",
+      "sehir": "Lake Şali",
+      "stok": "80",
+      "fiyat": "8409.98",
+      "tarih": "2026-07-08"
+    },
+    {
+      "urun": "Cum Seti",
+      "sehir": "South Ayhanstad",
+      "stok": "457",
+      "fiyat": "18855.86",
+      "tarih": "2026-07-03"
+    },
+    {
+      "urun": "Rerum Modeli",
+      "sehir": "South Fatinurbury",
+      "stok": "59",
+      "fiyat": "7534.94",
+      "tarih": "2026-08-11"
     }
   ]
 }

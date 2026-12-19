@@ -1,15 +1,13 @@
-Birim yazışma özeti
+Şirket içi duyuru panosu
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
+Eğitim programı için katılımcı listesi netleşti.
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@sirket | tarih: 2026-03-12
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@kurum | tarih: 2026-07-09
-birim: Hukuk | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-07-02
-birim: Destek | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-08-10
-birim: Genel secretariat | aciklama: Reviewed internally | iletisim: destek@kurum | tarih: 2026-08-17
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@ofis | tarih: 2026-02-20
-birim: Genel secretariat | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-01-03
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-07-22
-birim: Destek | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-02-01
-birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-01-12
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-04-01
+birim: Internal Audit | duyuru: Çalışma saatleri güncellendi | tarih: 2026-06-12
+birim: Bilgi İşlem | duyuru: Çalışma saatleri güncellendi | tarih: 2026-03-04
+birim: Satın Alma | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-01-23
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-03-28
+birim: Satın Alma | duyuru: Çalışma saatleri güncellendi | tarih: 2026-08-27
+birim: Bilgi İşlem | duyuru: Çalışma saatleri güncellendi | tarih: 2026-07-27

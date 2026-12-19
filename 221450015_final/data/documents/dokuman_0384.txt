@@ -1,7 +1,11 @@
-Erdoğan Güçlü A.Ş. iç yazışma
+Bülten abone listesi
 
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
+Stok durumu her hafta güncellenmektedir.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-konu: Tedarikçi sözleşmesi | sorumlu: Dr. Hasgül Altınbike Aslan | siniflandirma: INTERNAL | tarih: 2026-07-07
-konu: Yol haritası | sorumlu: Erdibay Çokan Durmuş Şensoy | siniflandirma: SECRET | tarih: 2026-10-04
+ad_soyad: Şamiha Arslan | eposta: samiha.arslan@posta.com.tr
+ad_soyad: Örfiye Dumanlı | eposta: orfiye.dumanli@sirket.com.tr
+ad_soyad: Ferahdiba Soylu | eposta: ferahdiba.soylu@ornekmail.com
+ad_soyad: Şennur Bilge | eposta: sennur.bilge33@kurum.org.tr
+ad_soyad: Demirok Manço | eposta: demirok.manco@ornekmail.com

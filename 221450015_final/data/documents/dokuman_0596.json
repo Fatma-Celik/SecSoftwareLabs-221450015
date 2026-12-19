@@ -1,20 +1,66 @@
 {
-  "baslik": "Etkinlik takvimi",
-  "notlar": [
-    "Stok durumu her hafta güncellenmektedir."
-  ],
+  "baslik": "Proje görev listesi",
+  "notlar": [],
   "kayitlar": [
     {
-      "etkinlik": "Atölye",
-      "sehir": "Sezerborough",
-      "kontenjan": "55",
-      "tarih": "2026-11-23"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Yrd. Doç. Yetişal Akça",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-07"
     },
     {
-      "etkinlik": "Seminer",
-      "sehir": "Ülkerfurt",
-      "kontenjan": "195",
-      "tarih": "2026-10-22"
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Tümer Gülen",
+      "durum": "Devam ediyor",
+      "bitis": "2026-05-26"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Annak Danış Alemdar",
+      "durum": "Devam ediyor",
+      "bitis": "2026-10-07"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Yurtgüven Aslan",
+      "durum": "Devam ediyor",
+      "bitis": "2026-01-17"
+    },
+    {
+      "gorev": "Rapor hazırlama",
+      "sorumlu": "Öğr. Alaeddin Aslan",
+      "durum": "Tamamlandı",
+      "bitis": "2026-08-09"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Uçbeyi Zorlu",
+      "durum": "Tamamlandı",
+      "bitis": "2026-05-23"
+    },
+    {
+      "gorev": "Tasarım",
+      "sorumlu": "Dr. Çakar Karadeniz",
+      "durum": "Açık",
+      "bitis": "2026-11-06"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Görgünay Aslan",
+      "durum": "Açık",
+      "bitis": "2026-07-21"
+    },
+    {
+      "gorev": "Kurulum",
+      "sorumlu": "Duha Nasiba Ertaş Durdu",
+      "durum": "Açık",
+      "bitis": "2026-11-05"
+    },
+    {
+      "gorev": "Dokümantasyon",
+      "sorumlu": "Selâtin İhsanoğlu",
+      "durum": "Devam ediyor",
+      "bitis": "2026-06-13"
     }
   ]
 }

@@ -1,11 +1,17 @@
-Toplantı notları
+Tarhan Tic. ürün listesi
 
-Ofis taşınma planı ikinci çeyreğe ertelendi.
-Eğitim programı için katılımcı listesi netleşti.
 Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Bir sonraki değerlendirme ay sonunda yapılacak.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 
-konu: Eğitim | katilimci: Erginel Nezihi Demir | karar: İncelenecek | tarih: 2026-10-19
-konu: Eğitim | katilimci: Koçak Soylu | karar: Ertelendi | tarih: 2026-01-01
-konu: Pazarlama | katilimci: Binışık Bilgütay Sezgin | karar: Ertelendi | tarih: 2026-07-10
-konu: Bütçe | katilimci: Binay Huban Demir | karar: Onaylandı | tarih: 2026-07-08
+urun: Quaerat Paketi | sehir: South Mehrigülborough | stok: 356 | fiyat: 4597.97 | tarih: 2026-03-24
+urun: Aperiam Modeli | sehir: Yılmazhaven | stok: 240 | fiyat: 14749.78 | tarih: 2026-12-10
+urun: Quidem Seti | sehir: West Ahter | stok: 463 | fiyat: 2646.02 | tarih: 2026-01-12
+urun: Vel Paketi | sehir: Orçinmouth | stok: 110 | fiyat: 4949.70 | tarih: 2026-08-30
+urun: Cupiditate Modeli | sehir: Ferhanport | stok: 311 | fiyat: 17344.54 | tarih: 2026-08-31
+urun: Nemo Seti | sehir: Ülküdeşport | stok: 397 | fiyat: 9490.30 | tarih: 2026-07-19
+urun: Debitis Paketi | sehir: South Sonnur | stok: 62 | fiyat: 1614.30 | tarih: 2026-12-16
+urun: Modi Paketi | sehir: New Lezize | stok: 327 | fiyat: 20458.58 | tarih: 2026-04-11
+urun: Necessitatibus Seti | sehir: West Serverborough | stok: 56 | fiyat: 16428.76 | tarih: 2026-05-31
+urun: Repellendus Modeli | sehir: Beraymouth | stok: 8 | fiyat: 20757.65 | tarih: 2026-06-05
+urun: Veniam Modeli | sehir: New Burcuhan | stok: 123 | fiyat: 23595.18 | tarih: 2026-10-20
+urun: Dolores Paketi | sehir: West Gökperimouth | stok: 219 | fiyat: 101.78 | tarih: 2026-01-21

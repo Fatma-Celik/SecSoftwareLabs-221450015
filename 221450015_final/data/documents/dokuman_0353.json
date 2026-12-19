@@ -1,93 +1,96 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "Destek talepleri",
   "notlar": [
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Ekip içi geri bildirimler olumlu yönde."
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ekip içi geri bildirimler olumlu yönde.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "katilimci": "Aypar Durmuş",
-      "sehir": "North Tümkurtbury",
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-06-04"
+      "tarih": "2026-09-08"
     },
     {
-      "katilimci": "Şelâle Şahnuray Demirel Korutürk",
-      "sehir": "North Ortakhaven",
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-08-01"
+      "tarih": "2026-08-06"
     },
     {
-      "katilimci": "Menişan Gülen Ülker",
-      "sehir": "Erseçside",
-      "not": "",
-      "tarih": "2025-12-19"
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "Geri dönüş için necdat.gulen93@kurum.org.tr adresine yazılacak",
+      "tarih": "2026-03-18"
     },
     {
-      "katilimci": "Çev. Bünyamün Zorlu",
-      "sehir": "İhsanoğlumouth",
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
       "not": "",
-      "tarih": "2026-11-09"
+      "tarih": "2026-01-29"
     },
     {
-      "katilimci": "Uz. Bitül Miyesser Demirel Fırat",
-      "sehir": "Mançoview",
-      "not": "",
-      "tarih": "2026-01-18"
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "Geri dönüş için ginyas.akar6@kurum.org.tr adresine yazılacak",
+      "tarih": "2025-12-26"
     },
     {
-      "katilimci": "Aynımah Yaman",
-      "sehir": "Bilgeview",
+      "talep": "Şifre sıfırlama",
+      "durum": "Kapalı",
       "not": "",
-      "tarih": "2026-09-20"
+      "tarih": "2026-03-21"
     },
     {
-      "katilimci": "Sanur Limon Akçay Akgündüz",
-      "sehir": "Nirgülview",
-      "not": "Ulaşım için 0 (502) 944 28 97 aranacak",
+      "talep": "Fatura sorusu",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-10-21"
+    },
+    {
+      "talep": "Şifre sıfırlama",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-11-02"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
+      "tarih": "2026-04-15"
+    },
+    {
+      "talep": "Kurulum",
+      "durum": "Kapalı",
+      "not": "",
+      "tarih": "2026-06-14"
+    },
+    {
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
+      "not": "",
       "tarih": "2026-06-22"
     },
     {
-      "katilimci": "Seblâ Akçay",
-      "sehir": "West Egenur",
+      "talep": "Fatura sorusu",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-09-26"
+      "tarih": "2026-07-21"
     },
     {
-      "katilimci": "Sayın Akdeniz",
-      "sehir": "Yorulmazborough",
+      "talep": "Kurulum",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-01-30"
+      "tarih": "2026-06-03"
     },
     {
-      "katilimci": "Efser Cercis Türk",
-      "sehir": "Eraslanburgh",
+      "talep": "Kurulum",
+      "durum": "Açık",
       "not": "",
-      "tarih": "2026-09-04"
-    },
-    {
-      "katilimci": "Öğr. Divan Taçnur Türk Dumanlı",
-      "sehir": "Özayside",
-      "not": "",
-      "tarih": "2026-06-10"
-    },
-    {
-      "katilimci": "Öğr. Dilhuş Fadıla Demir Ergül",
-      "sehir": "East Sencarburgh",
-      "not": "",
-      "tarih": "2026-10-24"
-    },
-    {
-      "katilimci": "Doç. Oruç Alemdar",
-      "sehir": "Kitanshire",
-      "not": "",
-      "tarih": "2026-02-24"
-    },
-    {
-      "katilimci": "Remazan Öcalan",
-      "sehir": "South Birsen",
-      "not": "",
-      "tarih": "2026-03-09"
+      "tarih": "2026-05-28"
     }
   ]
 }

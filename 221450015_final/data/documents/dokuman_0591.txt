@@ -1,21 +1,15 @@
-Proje durum raporu
+İade işlemleri
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 Toplantıda haftalık hedefler gözden geçirildi.
-Ekip içi geri bildirimler olumlu yönde.
+Bir sonraki değerlendirme ay sonunda yapılacak.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 Raporun güncel hali ekip klasörüne eklendi.
-Eğitim programı için katılımcı listesi netleşti.
+Yeni tedarik süreci pilot olarak iki şubede deneniyor.
 
-gorev: Yayın | sorumlu: Nurbanu Durdu | bitis: 2026-04-29
-gorev: Yayın | sorumlu: Güneri Vâlâ Sakarya | bitis: 2026-08-05
-gorev: Geliştirme | sorumlu: Akgüneş Ferinaz Seven Güçlü | bitis: 2026-04-12
-gorev: Geliştirme | sorumlu: Cemiyle Akçay | bitis: 2026-11-23
-gorev: Geliştirme | sorumlu: Meryeme Feyzin Ertaş Duran | bitis: 2026-02-14
-gorev: Geliştirme | sorumlu: Mevlüt Sezgin | bitis: 2026-07-31
-gorev: Analiz | sorumlu: Yrd. Doç. Ünal Sebigül Gül Gülen | bitis: 2026-06-05
-gorev: Geliştirme | sorumlu: Çev. Yigit Karaer Tevetoğlu | bitis: 2026-04-14
-gorev: Test | sorumlu: Dr. Rabbiye Hançer Türk | bitis: 2026-11-29
-gorev: Test | sorumlu: Prof. Ortak Bahittin Seven | bitis: 2026-05-18
-gorev: Test | sorumlu: Ürper Gülen | bitis: 2026-07-22
-gorev: Yayın | sorumlu: Bulunç Zorlu | aciklama: Bu madde INTERNAL olarak işaretlendi | bitis: 2026-02-06
-gorev: Yayın | sorumlu: Şahinder Yazgül Akar | bitis: 2026-07-12
+urun: Hic | tutar: 11322.45 | tarih: 2026-09-18
+urun: Dicta | tutar: 10295.96 | tarih: 2026-11-07
+urun: Nostrum | tutar: 8247.49 | aciklama: İade 5537 0627 2816 7330 numaralı karta yapıldı | tarih: 2026-07-21
+urun: Numquam | tutar: 3178.17 | tarih: 2026-06-24
+urun: Voluptate | tutar: 2896.85 | tarih: 2026-10-18
+urun: Explicabo | tutar: 16799.83 | aciklama: İade 5275626412608480 numaralı karta yapıldı | tarih: 2026-09-08
+urun: Cumque | tutar: 14535.50 | tarih: 2026-07-20

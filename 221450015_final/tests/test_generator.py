@@ -8,6 +8,7 @@ import pytest
 
 from src.generator import (
     CORRUPT_SAMPLES,
+    FALSE_POSITIVE_TEMPLATES,
     FILE_TYPES,
     LABEL_COLUMNS,
     SCENARIO_LABELS,
@@ -71,7 +72,6 @@ def test_template_id_tek_senaryoya_ait(dataset):
     owner = {}
     for row in labels:
         assert owner.setdefault(row["template_id"], row["scenario_type"]) == row["scenario_type"]
-    # Her senaryodan birden fazla şablon kullanılmış olmalı (GroupShuffleSplit için).
     per_scenario = Counter(owner.values())
     assert all(n >= 2 for n in per_scenario.values())
 
@@ -101,21 +101,34 @@ def test_kurallar_uretilen_sayimlarla_ayni(dataset):
 def test_safe_dokumanlarda_bulgu_yok(dataset):
     docs_dir, _, labels = dataset
     for row in labels:
-        if row["label"] == "SAFE":
+        if row["label"] == "SAFE" and not row["false_positive"]:
             assert _scan(docs_dir, row) == {}, row["filename"]
+
+
+def test_yanlis_pozitif_dokumanlar_kurallarca_yakalanir(dataset):
+    docs_dir, _, labels = dataset
+    fp = [r for r in labels if r["false_positive"]]
+    assert fp, "veri setinde yanlış pozitif doküman yok"
+    for row in fp:
+        assert row["label"] == "SAFE"
+        assert row["scenario_type"] == "benzer"
+        assert row["template_id"] in FALSE_POSITIVE_TEMPLATES
+        assert _scan(docs_dir, row) != {}, row["filename"]
 
 
 def test_senaryo_icerikleri_tanima_uyar(dataset):
     _, _, labels = dataset
     for row in labels:
         types = sum(row[k] > 0 for k in ("email_count", "phone_count", "card_count", "keyword_count"))
-        if row["scenario_type"] in ("normal", "benzer"):
+        if row["false_positive"]:
+            assert types >= 1, row["filename"]
+        elif row["scenario_type"] in ("normal", "benzer"):
             assert types == 0, row["filename"]
         elif row["scenario_type"] == "tek_tur":
             assert types == 1, row["filename"]
         elif row["scenario_type"] == "coklu_tur":
             assert types >= 2, row["filename"]
-        else:  # karisik
+        else:
             assert types >= 1, row["filename"]
 
 
@@ -160,10 +173,8 @@ def test_cikti_yolu_dosya_ise_hata(tmp_path):
 
 
 def test_sablon_sayisi():
-    assert sum(len(v) for v in TEMPLATES.values()) == 20
+    assert sum(len(v) for v in TEMPLATES.values()) == 23
 
-
-# ---------- repodaki gerçek veri
 
 @pytest.mark.skipif(
     not (DATA_DIR / "labels.csv").exists(),

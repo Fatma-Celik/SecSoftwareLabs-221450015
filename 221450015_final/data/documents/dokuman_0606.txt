@@ -1,9 +1,6 @@
-Müşteri iletişim listesi
+Müşteri kartı
 
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
-Bir sonraki değerlendirme ay sonunda yapılacak.
-Stok durumu her hafta güncellenmektedir.
 
-ad_soyad: Altınışın Bilir | eposta: altinisin.bilir@ornekmail.com | telefon: 0506-222-09-38
-ad_soyad: Meleknur Ertaş | eposta: meleknur.ertas49@ornekmail.com | telefon: 0509 976 64 30
+ad_soyad: Dürrüşehvar Ertaş | eposta: durrusehvar.ertas42@sirket.com.tr | telefon: 05079283408 | kart_no: 5525814762123601 | siniflandirma: INTERNAL
+ad_soyad: Yıldır Yorulmaz | eposta: yildir.yorulmaz@kurum.org.tr | telefon: 0 (519) 712 33 45 | kart_no: 4384-5315-6309-3071 | siniflandirma: INTERNAL

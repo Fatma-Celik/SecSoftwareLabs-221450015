@@ -1,10 +1,11 @@
-Petkim iç yazışma
+Bülten abone listesi
 
+Eğitim programı için katılımcı listesi netleşti.
+Toplantıda haftalık hedefler gözden geçirildi.
 Yeni tedarik süreci pilot olarak iki şubede deneniyor.
-Ekip içi geri bildirimler olumlu yönde.
-Ofis taşınma planı ikinci çeyreğe ertelendi.
 
-konu: Bütçe planı | sorumlu: Güngördü Bilgin | siniflandirma: CONFIDENTIAL | tarih: 2026-05-24
-konu: Yol haritası | sorumlu: Erdemer Sarpkın Manço | siniflandirma: INTERNAL | tarih: 2026-08-20
-konu: Birleşme görüşmesi | sorumlu: Armahan Soylu | siniflandirma: CONFIDENTIAL | tarih: 2026-03-01
-konu: Tedarikçi sözleşmesi | sorumlu: Öğr. Ecemiş Meşhur Şensoy | siniflandirma: CONFIDENTIAL | tarih: 2026-10-15
+ad_soyad: Bedri Şafak | eposta: bedri.safak43@posta.com.tr
+ad_soyad: Semrin Hançer | eposta: semrin.hancer32@kurum.org.tr
+ad_soyad: Mükramin Sezer | eposta: mukramin.sezer@sirket.com.tr
+ad_soyad: Büget Şensoy | eposta: buget.sensoy@kurum.org.tr
+ad_soyad: Sarya Sezgin | eposta: sarya.sezgin@posta.com.tr

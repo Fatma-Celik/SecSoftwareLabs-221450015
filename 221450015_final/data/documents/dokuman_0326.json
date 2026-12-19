@@ -1,20 +1,79 @@
 {
   "baslik": "Fatura listesi",
-  "notlar": [],
+  "notlar": [
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
+    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+  ],
   "kayitlar": [
     {
-      "fatura_no": "3346771167507624",
-      "firma": "Selçuk Ecza",
-      "dahili_hat": "6691",
-      "vade": "2026-07-20",
-      "tarih_kodu": "20261118"
+      "fatura_no": "7688687859964869",
+      "firma": "Dumanlı Mansız Tic.",
+      "dahili_hat": "9243",
+      "vade": "2026-10-22",
+      "tarih_kodu": "20260903"
     },
     {
-      "fatura_no": "5302453012398473",
-      "firma": "Akçay Tic.",
-      "dahili_hat": "4850",
-      "vade": "2025-12-15",
-      "tarih_kodu": "20260108"
+      "fatura_no": "7203195419666457",
+      "firma": "Ereğli Demir Çelik",
+      "dahili_hat": "6153",
+      "vade": "2026-02-27",
+      "tarih_kodu": "20261127"
+    },
+    {
+      "fatura_no": "7303627924632034",
+      "firma": "Çorlu Çorlu San.",
+      "dahili_hat": "5143",
+      "vade": "2026-11-29",
+      "tarih_kodu": "20260223"
+    },
+    {
+      "fatura_no": "7677537260321459",
+      "firma": "Erdoğan Sakarya Ltd.",
+      "dahili_hat": "6743",
+      "vade": "2026-04-02",
+      "tarih_kodu": "20260128"
+    },
+    {
+      "fatura_no": "7661945887071558",
+      "firma": "LC Waikiki Mağazacılık",
+      "dahili_hat": "6084",
+      "vade": "2026-06-26",
+      "tarih_kodu": "20260212"
+    },
+    {
+      "fatura_no": "8201284008385079",
+      "firma": "Fırat A.Ş.",
+      "dahili_hat": "6472",
+      "vade": "2026-04-08",
+      "tarih_kodu": "20260526"
+    },
+    {
+      "fatura_no": "9759545089177686",
+      "firma": "TGS Dış Ticaret",
+      "dahili_hat": "9978",
+      "vade": "2026-12-12",
+      "tarih_kodu": "20260205"
+    },
+    {
+      "fatura_no": "9812657422319643",
+      "firma": "Ergül Seven San.",
+      "dahili_hat": "4608",
+      "vade": "2026-09-28",
+      "tarih_kodu": "20260823"
+    },
+    {
+      "fatura_no": "0040236936268941",
+      "firma": "Arslan Ltd.",
+      "dahili_hat": "1009",
+      "vade": "2026-01-09",
+      "tarih_kodu": "20251224"
+    },
+    {
+      "fatura_no": "1204713727117596",
+      "firma": "Karadeniz Şti.",
+      "dahili_hat": "8682",
+      "vade": "2026-08-23",
+      "tarih_kodu": "20260425"
     }
   ]
 }

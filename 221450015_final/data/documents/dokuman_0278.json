@@ -1,115 +1,118 @@
 {
   "baslik": "Proje durum raporu",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Toplantıda haftalık hedefler gözden geçirildi."
   ],
   "kayitlar": [
     {
       "gorev": "Geliştirme",
-      "sorumlu": "Revza İhsanoğlu",
+      "sorumlu": "Özbilek Çavuldur Hançer Demirel",
       "aciklama": "",
-      "bitis": "2026-07-04"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Avunç Aydar Durdu Güçlü",
-      "aciklama": "",
-      "bitis": "2026-09-03"
-    },
-    {
-      "gorev": "Test",
-      "sorumlu": "Dilhuş İhsan Güçlü Sezer",
-      "aciklama": "",
-      "bitis": "2026-01-04"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Yurttaş Gül",
-      "aciklama": "",
-      "bitis": "2026-06-26"
-    },
-    {
-      "gorev": "Geliştirme",
-      "sorumlu": "Seçgül Fırat",
-      "aciklama": "Bu madde SECRET olarak işaretlendi",
-      "bitis": "2026-01-03"
+      "bitis": "2026-11-14"
     },
     {
       "gorev": "Yayın",
-      "sorumlu": "Erdemer Güçlü",
+      "sorumlu": "Atanur Aslan",
       "aciklama": "",
-      "bitis": "2026-08-05"
+      "bitis": "2026-05-25"
     },
     {
       "gorev": "Geliştirme",
-      "sorumlu": "Utkucan Şener",
+      "sorumlu": "Olca Akgündüz",
       "aciklama": "",
-      "bitis": "2026-07-01"
+      "bitis": "2026-03-18"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Serma Menişan Bilir Fırat",
+      "aciklama": "",
+      "bitis": "2026-04-12"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Dr. Karakucak Çetin",
+      "aciklama": "Bu madde CONFIDENTIAL olarak işaretlendi",
+      "bitis": "2025-12-30"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Aydınbey Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-06-30"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Öztürk Güçlü",
+      "aciklama": "",
+      "bitis": "2026-12-02"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Cüneyit Şama",
+      "aciklama": "",
+      "bitis": "2026-12-09"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Doç. Yazgül Hançer Öcalan",
+      "aciklama": "",
+      "bitis": "2026-04-22"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Ökkaş Bilge",
+      "aciklama": "",
+      "bitis": "2026-01-23"
     },
     {
       "gorev": "Analiz",
-      "sorumlu": "Şeyda Ayşeana Akçay",
+      "sorumlu": "Diken Gül",
+      "aciklama": "",
+      "bitis": "2025-12-30"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Öğr. Yalın Divan Yılmaz Hançer",
+      "aciklama": "",
+      "bitis": "2026-12-13"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Uzsoy Şemsettin Tevetoğlu",
+      "aciklama": "",
+      "bitis": "2026-11-19"
+    },
+    {
+      "gorev": "Geliştirme",
+      "sorumlu": "Güçyeter Ertaş",
+      "aciklama": "",
+      "bitis": "2026-11-26"
+    },
+    {
+      "gorev": "Yayın",
+      "sorumlu": "Ağakişi Ramadan Öcalan",
+      "aciklama": "",
+      "bitis": "2026-08-28"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Anargül Ürper İnönü",
       "aciklama": "",
       "bitis": "2026-04-16"
     },
     {
-      "gorev": "Analiz",
-      "sorumlu": "Nayil Ertaş",
+      "gorev": "Geliştirme",
+      "sorumlu": "Günden Akar",
       "aciklama": "",
-      "bitis": "2026-06-21"
-    },
-    {
-      "gorev": "Yayın",
-      "sorumlu": "Yrd. Doç. Müret Seven Ergül",
-      "aciklama": "",
-      "bitis": "2026-10-09"
-    },
-    {
-      "gorev": "Yayın",
-      "sorumlu": "Maksüde Fügen Türk",
-      "aciklama": "",
-      "bitis": "2026-08-30"
-    },
-    {
-      "gorev": "Yayın",
-      "sorumlu": "Özdeş Jaruthip Yorulmaz",
-      "aciklama": "",
-      "bitis": "2026-08-05"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Yrd. Doç. Ganiye Durdu Yorulmaz",
-      "aciklama": "",
-      "bitis": "2026-08-15"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Arziye Mahigül Soylu",
-      "aciklama": "",
-      "bitis": "2026-01-05"
-    },
-    {
-      "gorev": "Analiz",
-      "sorumlu": "Oranlı Erdoğan",
-      "aciklama": "",
-      "bitis": "2026-10-30"
-    },
-    {
-      "gorev": "Yayın",
-      "sorumlu": "Hümeyra Yaman",
-      "aciklama": "",
-      "bitis": "2026-07-31"
+      "bitis": "2026-02-28"
     },
     {
       "gorev": "Geliştirme",
-      "sorumlu": "Kâzime Akdeniz",
+      "sorumlu": "Kısmet Yıldız Hayrioğlu",
       "aciklama": "",
-      "bitis": "2026-03-13"
+      "bitis": "2026-10-12"
     }
   ]
 }

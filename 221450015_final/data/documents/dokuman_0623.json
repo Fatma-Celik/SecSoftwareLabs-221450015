@@ -1,53 +1,83 @@
 {
   "baslik": "Cihaz envanteri",
-  "notlar": [
-    "Toplantıda haftalık hedefler gözden geçirildi.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Stok durumu her hafta güncellenmektedir."
-  ],
+  "notlar": [],
   "kayitlar": [
     {
       "cihaz": "Yazıcı",
-      "ip": "192.168.198.103",
-      "surum": "v2.2.2",
-      "referans_kodu": "0926 838 04 83",
-      "seri_no": "5610355508"
+      "ip": "192.168.21.188",
+      "surum": "v1.6.8",
+      "referans_kodu": "0643 986 49 24",
+      "seri_no": "2112893510"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.159.235",
+      "surum": "v3.3.9",
+      "referans_kodu": "0883 574 95 30",
+      "seri_no": "4637801564"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.88.17",
+      "surum": "v9.10.2",
+      "referans_kodu": "0934 402 11 11",
+      "seri_no": "2724761829"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.127.22",
+      "surum": "v6.20.5",
+      "referans_kodu": "0835 969 06 08",
+      "seri_no": "2377515312"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.97.16",
+      "surum": "v5.9.0",
+      "referans_kodu": "0966 645 11 85",
+      "seri_no": "4058918847"
+    },
+    {
+      "cihaz": "Yazıcı",
+      "ip": "192.168.208.93",
+      "surum": "v9.9.5",
+      "referans_kodu": "0868 516 94 90",
+      "seri_no": "2856108397"
     },
     {
       "cihaz": "Modem",
-      "ip": "192.168.251.173",
-      "surum": "v2.5.1",
-      "referans_kodu": "0680 541 06 82",
-      "seri_no": "9862546416"
+      "ip": "192.168.166.253",
+      "surum": "v5.3.8",
+      "referans_kodu": "0786 705 12 18",
+      "seri_no": "6441296979"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.62.171",
-      "surum": "v3.20.3",
-      "referans_kodu": "0735 160 23 41",
-      "seri_no": "1582646853"
+      "cihaz": "Sunucu",
+      "ip": "192.168.28.107",
+      "surum": "v5.2.9",
+      "referans_kodu": "0612 529 13 88",
+      "seri_no": "8508517877"
     },
     {
       "cihaz": "Kamera",
-      "ip": "192.168.77.57",
-      "surum": "v2.9.5",
-      "referans_kodu": "0981 773 88 64",
-      "seri_no": "4502367223"
+      "ip": "192.168.47.5",
+      "surum": "v1.16.2",
+      "referans_kodu": "0795 356 17 94",
+      "seri_no": "5825386725"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.198.163",
-      "surum": "v2.18.6",
-      "referans_kodu": "0646 467 03 44",
-      "seri_no": "1701270704"
+      "cihaz": "Sunucu",
+      "ip": "192.168.213.212",
+      "surum": "v9.4.2",
+      "referans_kodu": "0691 930 63 45",
+      "seri_no": "2727042601"
     },
     {
-      "cihaz": "Yazıcı",
-      "ip": "192.168.72.194",
-      "surum": "v1.6.6",
-      "referans_kodu": "0676 225 51 35",
-      "seri_no": "4332783211"
+      "cihaz": "Kamera",
+      "ip": "192.168.195.245",
+      "surum": "v3.0.8",
+      "referans_kodu": "0790 377 63 73",
+      "seri_no": "4042625360"
     }
   ]
 }

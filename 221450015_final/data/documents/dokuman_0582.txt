@@ -1,10 +1,12 @@
-Birim yazışma özeti
+Şirket içi duyuru panosu
 
-Toplantıda haftalık hedefler gözden geçirildi.
+Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
+Ofis taşınma planı ikinci çeyreğe ertelendi.
+Eğitim programı için katılımcı listesi netleşti.
 
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@sirket | tarih: 2026-05-23
-birim: Hukuk | aciklama: Secretariat approval pending | iletisim: destek@ofis | tarih: 2026-05-18
-birim: Hukuk | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-08-19
-birim: Genel secretariat | aciklama: No confidentiality clause | iletisim: destek@kurum | tarih: 2026-06-05
-birim: Destek | aciklama: No confidentiality clause | iletisim: destek@sirket | tarih: 2026-04-10
-birim: Destek | aciklama: Reviewed internally | iletisim: destek@ofis | tarih: 2026-03-31
+birim: İnsan Kaynakları | duyuru: Çalışma saatleri güncellendi | tarih: 2026-02-12
+birim: Internal Audit | duyuru: Çalışma saatleri güncellendi | tarih: 2025-12-30
+birim: İnsan Kaynakları | duyuru: Ofis taşınma tarihi açıklandı | tarih: 2026-04-19
+birim: Bilgi İşlem | duyuru: Çalışma saatleri güncellendi | tarih: 2026-09-09
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-07-23
+birim: İnsan Kaynakları | duyuru: Yeni eğitim takvimi yayımlandı | tarih: 2026-08-05

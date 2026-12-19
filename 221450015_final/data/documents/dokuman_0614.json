@@ -1,65 +1,73 @@
 {
-  "baslik": "Etkinlik katılım listesi",
+  "baslik": "İade işlemleri",
   "notlar": [
-    "Stok durumu her hafta güncellenmektedir.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Ekip içi geri bildirimler olumlu yönde.",
-    "Raporun güncel hali ekip klasörüne eklendi."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı.",
+    "Eğitim programı için katılımcı listesi netleşti.",
+    "Raporun güncel hali ekip klasörüne eklendi.",
+    "Stok durumu her hafta güncellenmektedir."
   ],
   "kayitlar": [
     {
-      "katilimci": "Ezgütekin Tevetoğlu",
-      "sehir": "Lake Koldanstad",
-      "not": "",
-      "tarih": "2026-06-15"
+      "urun": "Minus",
+      "tutar": "5836.49",
+      "aciklama": "",
+      "tarih": "2026-08-08"
     },
     {
-      "katilimci": "Yrd. Doç. Akyıldız Yazgül Akçay Bilgin",
-      "sehir": "West Solma",
-      "not": "",
-      "tarih": "2025-12-16"
+      "urun": "Cupiditate",
+      "tutar": "20373.17",
+      "aciklama": "",
+      "tarih": "2026-01-22"
     },
     {
-      "katilimci": "Cedide Akça Şama",
-      "sehir": "West Hurşideside",
-      "not": "",
-      "tarih": "2026-10-28"
-    },
-    {
-      "katilimci": "Öztek Yorulmaz",
-      "sehir": "Durduhaven",
-      "not": "",
+      "urun": "Nam",
+      "tutar": "18219.42",
+      "aciklama": "",
       "tarih": "2026-03-10"
     },
     {
-      "katilimci": "Çev. Özsözlü Zeynelabidin Akçay",
-      "sehir": "East Yasemen",
-      "not": "",
-      "tarih": "2026-09-08"
+      "urun": "Error",
+      "tutar": "8962.61",
+      "aciklama": "İade 5207-4350-9528-8955 numaralı karta yapıldı",
+      "tarih": "2026-01-27"
     },
     {
-      "katilimci": "Uz. Ayhan Şennur Aslan Durmuş",
-      "sehir": "Cercisborough",
-      "not": "Ulaşım için 05389102859 aranacak",
-      "tarih": "2026-09-14"
+      "urun": "Rem",
+      "tutar": "20744.01",
+      "aciklama": "",
+      "tarih": "2026-04-07"
     },
     {
-      "katilimci": "Bekbay Fırat",
-      "sehir": "Baymanborough",
-      "not": "",
-      "tarih": "2026-03-02"
+      "urun": "Dolorum",
+      "tutar": "8200.72",
+      "aciklama": "",
+      "tarih": "2026-11-16"
     },
     {
-      "katilimci": "Yrd. Doç. Çeviköz Seçme Güçlü",
-      "sehir": "Sakaryaside",
-      "not": "",
-      "tarih": "2026-11-11"
+      "urun": "Dolore",
+      "tutar": "14039.77",
+      "aciklama": "",
+      "tarih": "2026-10-09"
     },
     {
-      "katilimci": "Gümüştekin Özger Şener",
-      "sehir": "East Cemiyleville",
-      "not": "",
-      "tarih": "2026-05-24"
+      "urun": "Natus",
+      "tutar": "13876.36",
+      "aciklama": "",
+      "tarih": "2026-07-17"
+    },
+    {
+      "urun": "Nemo",
+      "tutar": "198.04",
+      "aciklama": "İade 5235917650471882 numaralı karta yapıldı",
+      "tarih": "2026-05-01"
+    },
+    {
+      "urun": "Esse",
+      "tutar": "19445.75",
+      "aciklama": "",
+      "tarih": "2026-05-27"
     }
   ]
 }

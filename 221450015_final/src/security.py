@@ -34,3 +34,26 @@ def validate_path(filename: str) -> Path:
         raise SecurityError("Dosya boyutu sınırı aşıyor")
 
     return yol
+
+UPLOAD_PREFIX = "yuklenen_"
+
+
+def save_upload(dosya_adi: str, icerik: bytes) -> str:
+    """Yüklenen dosyayı güvenli bir adla tarama klasörüne kaydeder, yeni adını döndürür."""
+    temiz_ad = Path(dosya_adi).name
+    if not temiz_ad or temiz_ad.startswith("."):
+        raise SecurityError("Geçersiz dosya adı")
+    if Path(temiz_ad).suffix.lower() not in ALLOWED_EXTENSIONS:
+        raise SecurityError("Bu dosya türü desteklenmiyor")
+    if len(icerik) > MAX_FILE_SIZE:
+        raise SecurityError("Dosya boyutu sınırı aşıyor")
+
+    kok, uzanti = Path(temiz_ad).stem, Path(temiz_ad).suffix
+    hedef = BASE_DIR / f"{UPLOAD_PREFIX}{temiz_ad}"
+    sayac = 1
+    while hedef.exists():
+        hedef = BASE_DIR / f"{UPLOAD_PREFIX}{kok}_{sayac}{uzanti}"
+        sayac += 1
+
+    hedef.write_bytes(icerik)
+    return hedef.name

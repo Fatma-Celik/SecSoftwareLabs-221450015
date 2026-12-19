@@ -1,9 +1,9 @@
-Personel kayıtları
+Müşteri kartı
 
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
+Eğitim programı için katılımcı listesi netleşti.
+Stok durumu her hafta güncellenmektedir.
 Raporun güncel hali ekip klasörüne eklendi.
 
-ad_soyad: Cannur Ledün Akgündüz | telefon: 05521899348 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Bay İşcan Gülen | telefon: 0 (533) 686 19 54 | departman: Satış | siniflandirma: CONFIDENTIAL
-ad_soyad: Uz. Maksüde Akgündüz Türk | telefon: +90 538 234 26 83 | departman: Finans | siniflandirma: CONFIDENTIAL
-ad_soyad: Gençay Durdu | telefon: +90 514 805 90 67 | departman: BT | siniflandirma: CONFIDENTIAL
-ad_soyad: Hakikat Fenni Ertaş Şensoy | telefon: 05192614008 | departman: İK | siniflandirma: CONFIDENTIAL
+ad_soyad: Avşin Ergül | eposta: avsin.ergul@sirket.com.tr | telefon: 0 (549) 714 60 91 | kart_no: 5571130554885106 | siniflandirma: SECRET
+ad_soyad: Hatin Şama | eposta: hatin.sama@kurum.org.tr | telefon: 0504 725 25 24 | kart_no: 5337351609177985 | siniflandirma: SECRET

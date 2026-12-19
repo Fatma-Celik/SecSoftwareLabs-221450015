@@ -1,47 +1,55 @@
 {
-  "baslik": "Sipariş takip listesi",
-  "notlar": [
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Toplantıda haftalık hedefler gözden geçirildi."
-  ],
+  "baslik": "Cihaz envanteri",
+  "notlar": [],
   "kayitlar": [
     {
-      "siparis_no": "6152654610339934",
-      "kargo_takip": "886140578617",
-      "tutar": "997.52",
-      "tarih": "2026-06-27"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.61.71",
+      "surum": "v3.13.2",
+      "referans_kodu": "0880 268 56 31",
+      "seri_no": "1174800445"
     },
     {
-      "siparis_no": "3048913824967182",
-      "kargo_takip": "258238687007",
-      "tutar": "20390.37",
-      "tarih": "2026-03-06"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.192.200",
+      "surum": "v3.0.7",
+      "referans_kodu": "0610 107 22 11",
+      "seri_no": "6513585010"
     },
     {
-      "siparis_no": "2007494653984024",
-      "kargo_takip": "914161284639",
-      "tutar": "16591.40",
-      "tarih": "2026-05-16"
+      "cihaz": "Kamera",
+      "ip": "192.168.64.53",
+      "surum": "v3.20.4",
+      "referans_kodu": "0962 344 22 78",
+      "seri_no": "3970715367"
     },
     {
-      "siparis_no": "5474355379502091",
-      "kargo_takip": "002687681180",
-      "tutar": "22057.56",
-      "tarih": "2026-06-13"
+      "cihaz": "Sunucu",
+      "ip": "192.168.255.157",
+      "surum": "v2.20.4",
+      "referans_kodu": "0863 104 71 30",
+      "seri_no": "1824216542"
     },
     {
-      "siparis_no": "1569562017537037",
-      "kargo_takip": "453194337504",
-      "tutar": "16199.90",
-      "tarih": "2025-12-27"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.185.221",
+      "surum": "v9.16.3",
+      "referans_kodu": "0990 775 26 35",
+      "seri_no": "1227929714"
     },
     {
-      "siparis_no": "9303614987283997",
-      "kargo_takip": "192124938430",
-      "tutar": "22757.86",
-      "tarih": "2026-01-28"
+      "cihaz": "Yazıcı",
+      "ip": "192.168.76.176",
+      "surum": "v8.15.2",
+      "referans_kodu": "0795 144 06 82",
+      "seri_no": "6859164627"
+    },
+    {
+      "cihaz": "Sunucu",
+      "ip": "192.168.222.65",
+      "surum": "v6.19.7",
+      "referans_kodu": "0623 858 06 68",
+      "seri_no": "1755431522"
     }
   ]
 }

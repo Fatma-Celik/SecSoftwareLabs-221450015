@@ -1,8 +1,11 @@
 Abonelik ödemeleri
 
-Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
-Toplantıda haftalık hedefler gözden geçirildi.
-Raporun güncel hali ekip klasörüne eklendi.
+Bir sonraki değerlendirme ay sonunda yapılacak.
 
-musteri: Ganiye Akgündüz | eposta: ganiye.akgunduz@kurum.org.tr | kart_no: 5107100219467239 | tutar: 21015.34
-musteri: Eriş Ertaş | eposta: eris.ertas@kurum.org.tr | kart_no: 5129092791456082 | tutar: 6338.15
+musteri: Nurdeniz Seven | eposta: nurdeniz.seven@kurum.org.tr | kart_no: 5233 4722 8200 5577 | tutar: 17763.34
+musteri: Olca Bilge | eposta: olca.bilge@posta.com.tr | kart_no: 5582997968845786 | tutar: 2984.56
+musteri: Günaydin Alemdar | eposta: gunaydin.alemdar53@sirket.com.tr | kart_no: 5140082547807741 | tutar: 14154.37
+musteri: Tunçkılıç İhsanoğlu | eposta: tunckilic.ihsanoglu@ornekmail.com | kart_no: 5453 6866 3266 3412 | tutar: 20540.30
+musteri: Melikkan Gül | eposta: melikkan.gul@sirket.com.tr | kart_no: 5284-6312-2417-9745 | tutar: 20456.62
+musteri: Teber Akar | eposta: teber.akar3@posta.com.tr | kart_no: 4802144270312075 | tutar: 11253.53
+musteri: Gümüştekin Soylu | eposta: gumustekin.soylu64@sirket.com.tr | kart_no: 5305 1204 6187 2340 | tutar: 463.15

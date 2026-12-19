@@ -1,7 +1,15 @@
-Bülten abone listesi
+Ödeme kayıtları
 
-Yeni tedarik süreci pilot olarak iki şubede deneniyor.
+Stok durumu her hafta güncellenmektedir.
+Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.
 Bütçe kalemleri bir önceki dönemle karşılaştırıldı.
 Eğitim programı için katılımcı listesi netleşti.
 
-ad_soyad: Enginiz Dumanlı | eposta: enginiz.dumanli@sirket.com.tr
+musteri: Binışık Akçay | kart_no: 5573 4985 2973 5617 | tutar: 22606.22 | tarih: 2025-12-19
+musteri: Servinaz Nurmelek Hayrioğlu Dumanlı | kart_no: 5365-5914-7625-3808 | tutar: 13699.53 | tarih: 2026-02-22
+musteri: Canseven Bilgin | kart_no: 5214 7533 6952 4744 | tutar: 14281.92 | tarih: 2026-04-10
+musteri: Okt. Ayten Durdu Fırat | kart_no: 5235389629853246 | tutar: 23219.96 | tarih: 2026-11-29
+musteri: Çev. Musaffa Nurveren Hayrioğlu | kart_no: 5379241571276387 | tutar: 10666.34 | tarih: 2026-10-06
+musteri: Uz. Aköz Alemdar | kart_no: 5146858639061683 | tutar: 9750.72 | tarih: 2026-09-27
+musteri: Melihcan Fırat | kart_no: 5393 9981 6153 8110 | tutar: 16934.83 | tarih: 2026-04-03
+musteri: Cedide Ergül | kart_no: 5171030737260728 | tutar: 3176.35 | tarih: 2026-04-05

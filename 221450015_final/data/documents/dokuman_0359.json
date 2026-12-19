@@ -1,51 +1,39 @@
 {
-  "baslik": "Bülten abone listesi",
+  "baslik": "Hyundai Assan Otomotiv iç yazışma",
   "notlar": [
-    "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Stok durumu her hafta güncellenmektedir.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi."
+    "Toplantıda haftalık hedefler gözden geçirildi.",
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "ad_soyad": "Banü Sezer",
-      "eposta": "banu.sezer@sirket.com.tr"
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Öğr. Akgüneş Pekkan İhsanoğlu Çamurcuoğlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-03-25"
     },
     {
-      "ad_soyad": "Ünübol Bilge",
-      "eposta": "unubol.bilge@sirket.com.tr"
+      "konu": "Bütçe planı",
+      "sorumlu": "Burcuhan Hatin Hançer",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-03-07"
     },
     {
-      "ad_soyad": "Sevim Korutürk",
-      "eposta": "sevim.koruturk@sirket.com.tr"
+      "konu": "Tedarikçi sözleşmesi",
+      "sorumlu": "Öğr. Telim Hayrioğlu",
+      "siniflandirma": "CONFIDENTIAL",
+      "tarih": "2026-11-22"
     },
     {
-      "ad_soyad": "Nazlihan Gül",
-      "eposta": "nazlihan.gul3@posta.com.tr"
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Prof. Avunç Kutun Bilge",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-01-16"
     },
     {
-      "ad_soyad": "Doğannur Hançer",
-      "eposta": "dogannur.hancer@ornekmail.com"
-    },
-    {
-      "ad_soyad": "Nurseda Alemdar",
-      "eposta": "nurseda.alemdar27@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Nurhayet Arsoy",
-      "eposta": "nurhayet.arsoy@sirket.com.tr"
-    },
-    {
-      "ad_soyad": "Yaşar Tarhan",
-      "eposta": "yasar.tarhan@ornekmail.com"
-    },
-    {
-      "ad_soyad": "Yazgül Tarhan",
-      "eposta": "yazgul.tarhan@kurum.org.tr"
-    },
-    {
-      "ad_soyad": "Özger Sezgin",
-      "eposta": "ozger.sezgin@sirket.com.tr"
+      "konu": "Birleşme görüşmesi",
+      "sorumlu": "Öğr. Risalet İhsanoğlu Karadeniz",
+      "siniflandirma": "INTERNAL",
+      "tarih": "2026-04-24"
     }
   ]
 }

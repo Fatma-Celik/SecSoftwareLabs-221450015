@@ -1,43 +1,52 @@
 {
-  "baslik": "İade işlemleri",
+  "baslik": "Proje durum raporu",
   "notlar": [
-    "Ekip içi geri bildirimler olumlu yönde.",
-    "Ofis taşınma planı ikinci çeyreğe ertelendi.",
-    "Eğitim programı için katılımcı listesi netleşti.",
-    "Süreçte gecikme yaşanmadı, planlanan adımlar tamamlandı.",
+    "Yeni tedarik süreci pilot olarak iki şubede deneniyor.",
     "Bir sonraki değerlendirme ay sonunda yapılacak.",
-    "Yeni tedarik süreci pilot olarak iki şubede deneniyor."
+    "Bütçe kalemleri bir önceki dönemle karşılaştırıldı."
   ],
   "kayitlar": [
     {
-      "urun": "Iure",
-      "tutar": "2940.70",
-      "aciklama": "İade 5576-1239-6121-9055 numaralı karta yapıldı",
-      "tarih": "2026-04-16"
+      "gorev": "Test",
+      "sorumlu": "Çev. İklim Gülen Şener",
+      "aciklama": "",
+      "bitis": "2026-12-08"
     },
     {
-      "urun": "Exercitationem",
-      "tutar": "17968.12",
+      "gorev": "Yayın",
+      "sorumlu": "Dincer Durmuşali Akçay",
       "aciklama": "",
-      "tarih": "2026-02-21"
+      "bitis": "2026-03-04"
     },
     {
-      "urun": "Quis",
-      "tutar": "5118.72",
+      "gorev": "Analiz",
+      "sorumlu": "Av. Hasret Perinur Bilir Hançer",
       "aciklama": "",
-      "tarih": "2025-12-25"
+      "bitis": "2026-05-30"
     },
     {
-      "urun": "Vel",
-      "tutar": "21252.69",
-      "aciklama": "",
-      "tarih": "2026-03-10"
+      "gorev": "Geliştirme",
+      "sorumlu": "Ülküm Aksu İhsanoğlu",
+      "aciklama": "Bu madde SECRET olarak işaretlendi",
+      "bitis": "2026-11-08"
     },
     {
-      "urun": "Vitae",
-      "tutar": "17187.82",
+      "gorev": "Analiz",
+      "sorumlu": "Hürüyet Zümre Çorlu Yaman",
       "aciklama": "",
-      "tarih": "2026-08-31"
+      "bitis": "2026-10-03"
+    },
+    {
+      "gorev": "Analiz",
+      "sorumlu": "Galip Dumanlı",
+      "aciklama": "",
+      "bitis": "2026-07-05"
+    },
+    {
+      "gorev": "Test",
+      "sorumlu": "Hanbiken İlkbahar Türk Ertaş",
+      "aciklama": "",
+      "bitis": "2026-07-02"
     }
   ]
 }
