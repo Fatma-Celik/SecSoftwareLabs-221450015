@@ -16,6 +16,7 @@ from src.scoring import assess_document
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DOCUMENTS_DIR = PROJECT_ROOT / "data" / "documents"
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "output"
+UPLOAD_PREFIX = "yuklenen_"
 
 RISK_LEVELS = ["LOW", "MEDIUM", "HIGH"]
 DECISIONS = ["ALLOW", "REVIEW", "QUARANTINE"]
@@ -34,10 +35,11 @@ def scan_directory(documents_dir: Path = DEFAULT_DOCUMENTS_DIR,
                    assess: AssessFn = assess_document) -> list[ScanResult]:
     """Klasördeki dokümanları okur ve Tahir'in skorlamasından geçirir.
 
-    Okunamayan (bozuk) dosyalar atlanır; analiz yalnızca okunabilen
-    dokümanlar üzerinde yapılır.
+    Okunamayan (bozuk) dosyalar ve API'den yüklenen (yuklenen_ ile başlayan)
+    dosyalar atlanır; analiz yalnızca veri setindeki dokümanlarla yapılır.
     """
     documents, _errors = parse_directory(documents_dir)
+    documents = [d for d in documents if not d.filename.startswith(UPLOAD_PREFIX)]
     return [assess(doc) for doc in documents]
 
 
