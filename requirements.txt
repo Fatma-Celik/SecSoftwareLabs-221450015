@@ -8,3 +8,5 @@ pytest
 httpx2
 python-dotenv
 python-multipart
+streamlit
+requests
