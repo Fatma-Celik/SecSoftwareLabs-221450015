@@ -180,6 +180,6 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 
 | Ekip üyesi | Ne için | Nasıl doğrulandı |
 | :-- | :-- | :-- |
-| Tahir | <!-- --> | <!-- --> |
+| Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak için kullanıldı. | Öneriler incelenerek örnek belgeler üzerinde denendi . |
 | Fatma | Modülleri adım adım öğrenerek yazmak, hataları anlamak, test senaryoları | Her fonksiyon önce elle denendi, ardından pytest ile doğrulandı |
 | Zuhal | <!-- --> | <!-- --> |
