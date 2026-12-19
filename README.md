@@ -158,15 +158,26 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 <summary><b>Zuhal Güler → zuhalBranch</b></summary>
 <br>
 
-- **Sentetik veri:** 650 doküman (325 SAFE, 325 SENSITIVE), 23 şablon, 5 senaryo: normal, tek tür, çoklu tür, yanıltıcı, karışık. Etiketler üretim sırasında yazıldı (`data/labels.csv`)
-- **Doküman okuyucu:** TXT, CSV, JSON; bozuk dosyalar kontrollü reddedilir
-- **Veri analizi:** risk dağılımı, veri türleri, dosya türleri, en sık tetiklenen kurallar
-- **Web arayüzü** (Tahir ile)
-
-<!-- Görseller: docs/images/zuhal/
-![Risk dağılımı](docs/images/zuhal/risk_dagilimi.png)
-![Arayüz](docs/images/zuhal/arayuz.png)
--->
+- **Sentetik veri:** 650 doküman (325 SAFE, 325 SENSITIVE), TXT / CSV / JSON. Faker (`tr_TR`), seed 42. 23 şablon, 5 senaryo:
+ 
+  | Senaryo | İçerik | Etiket | Doküman |
+  | :-- | :-- | :-: | :-: |
+  | `normal` | Hassas veri yok | SAFE | 163 |
+  | `tek_tur` | Tek bir hassas veri türü | SENSITIVE | 109 |
+  | `coklu_tur` | Birden fazla hassas veri türü | SENSITIVE | 108 |
+  | `benzer` | Hassas veriye benzeyen ama hassas olmayan değerler | SAFE | 162 |
+  | `karisik` | Çoğu normal, arada hassas değer | SENSITIVE | 108 |
+ 
+- **Etiketleme:** etiketler üretim sırasında şablona göre yazıldı, kuralların çıktısından türetilmedi (`data/labels.csv`: `filename`, `label`, `template_id`, `scenario_type`, `false_positive`)
+- **Yanlış pozitif örnekleri:** `benzer` senaryosunda 50 doküman hassas değil ama kurallar yakalıyor: firmanın `info@` adresi ve santral numarası, "Internal Audit" birim adı, `4111 1111 1111 1111` gibi test kartları (`false_positive=1`)
+- **Doküman okuyucu:** TXT, CSV, JSON ortak `Document` biçimine çevrilir; bozuk dosyalar kontrollü reddedilir (`INVALID_JSON`, `INVALID_CSV`, `ENCODING_ERROR`, `CONTENT_MISMATCH`, `EMPTY_FILE`, `UNSUPPORTED_TYPE`). Örnekler: `data/bozuk/`
+- **Veri analizi:** risk dağılımı, veri türleri, dosya türleri, en sık tetiklenen kurallar (`output/`). 650 dokümanda LOW %57,1, MEDIUM %18,2, HIGH %24,8; en sık tetiklenen kural e-posta (155 doküman)
+- **Web arayüzü** (Tahir ile): Streamlit, yalnızca API'yi çağırır; dosya seçme veya yükleme, sonuç, istatistik grafikleri, olaylar tablosu, `?file=` ile doğrudan sonuç
+ 
+![Risk dağılımı](docs/images/zuhal/1_risk_seviyesi_dagilimi.png)
+![Veri türü dağılımı](docs/images/zuhal/2_hassas_veri_turu_dagilimi.png)
+![Dosya türüne göre risk](docs/images/zuhal/3_dosya_turune_gore_risk.png)
+![En sık tetiklenen kurallar](docs/images/zuhal/4_en_sik_tetiklenen_kurallar.png)
 
 </details>
 
@@ -177,6 +188,9 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 - Sonuçlar sentetik veriye dayanır; gerçek dünya başarısını göstermez.
 - Luhn kontrolü bir numaranın gerçek kart olduğunu kanıtlamaz.
 - Tarama geçmişi bellekte tutulur; API yeniden başlayınca sıfırlanır.
+- Kurallar bağlamı bilmez: herkese açık kurumsal adresler, çağrı merkezi numaraları ve test   kartları da hassas sayılır.
+- Gizlilik kuralı yalnızca İngilizce kelimeleri tanır; Türkçe "GİZLİ" yakalanmaz.
+- Gizlenmiş biçimler yakalanmaz (ör.`ali [at] posta.com`).
 
 ## LLM / AI Kullanımı
 
@@ -184,4 +198,4 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 | :-- | :-- | :-- |
 | Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak için kullanıldı. | Öneriler incelenerek örnek belgeler üzerinde denendi . |
 | Fatma | Modülleri adım adım öğrenerek yazmak, hataları anlamak, test senaryoları | Her fonksiyon önce elle denendi, ardından pytest ile doğrulandı |
-| Zuhal | <!-- --> | <!-- --> |
+| Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz kodlarını yazmak; test senaryoları; Git adımları | Her modül kendi bilgisayarımda çalıştırılıp pytest ile doğrulandı; etiketlerin kurallarla uyuşması testle kontrol edildi|

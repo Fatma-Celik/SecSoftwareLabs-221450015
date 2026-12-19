@@ -133,3 +133,12 @@ def test_safe_dokumanlar_dusuk_risk(tmp_path):
         if row["label"] == "SAFE" and not row["false_positive"]:
             assert df.loc[row["filename"], "risk_level"] == "LOW", row["filename"]
             assert df.loc[row["filename"], "decision"] == "ALLOW", row["filename"]
+
+
+def test_yuklenen_dosyalar_analize_girmez(tmp_path):
+    docs = tmp_path / "documents"
+    generate_dataset(10, seed=6, output_dir=docs, labels_path=tmp_path / "l.csv")
+    (docs / "yuklenen_deneme.txt").write_text("iletisim: ali.veli@ornekmail.com", encoding="utf-8")
+    names = [r.filename for r in scan_directory(docs)]
+    assert len(names) == 10
+    assert not any(n.startswith("yuklenen_") for n in names)
