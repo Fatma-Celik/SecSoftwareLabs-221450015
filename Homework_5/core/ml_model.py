@@ -1,7 +1,7 @@
 """CyberGuard Hafta 4: Veri sızıntısı önlenmiş ikili saldırı sınıflandırması (Decision Tree & Random Forest)."""
 import pandas as pd
 from sklearn.compose import ColumnTransformer
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier 
 from sklearn.impute import SimpleImputer
 from sklearn.metrics import (
     accuracy_score,
