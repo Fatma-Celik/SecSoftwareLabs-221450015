@@ -198,4 +198,4 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 | :-- | :-- | :-- |
 | Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak için kullanıldı. | Öneriler incelenerek örnek belgeler üzerinde denendi . |
 | Fatma | Modülleri adım adım öğrenerek yazmak, hataları anlamak, test senaryoları | Her fonksiyon önce elle denendi, ardından pytest ile doğrulandı |
-| Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz kodlarını yazmak; test senaryoları; Git adımları | Her modül kendi bilgisayarımda çalıştırılıp pytest ile doğrulandı; etiketlerin kurallarla uyuşması testle kontrol edildi|
+| Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz modüllerini adım adım öğrenerek yazmak;  hataların sebeplerini anlamak| Her modül kendi bilgisayarımda denendi, pytest ile doğrulandı; etiketlerin kurallarla uyuştuğu testle kontrol edildi |
