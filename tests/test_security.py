@@ -23,8 +23,10 @@ def test_path_traversal_engellenir(test_klasoru):
 
 
 def test_mutlak_yol_engellenir(test_klasoru):
+    disaridaki = test_klasoru.parent / "klasor_disi.txt"
+    disaridaki.write_text("x")
     with pytest.raises(SecurityError):
-        validate_path("C:/Windows/win.ini")
+        validate_path(str(disaridaki))
 
 
 def test_olmayan_dosya(test_klasoru):
