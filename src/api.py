@@ -1,16 +1,24 @@
 """DLP analizörünün REST API'si."""
+
 from collections import Counter
-from pathlib import Path
 from dataclasses import asdict
-from src.parser import ParseError
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
-from src.models import ScanResult
-from src.pipeline import scan_file
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException, UploadFile
-from src import security
-from src.security import ALLOWED_EXTENSIONS, SecurityError, save_upload
 from fastapi.responses import RedirectResponse
+from pydantic import BaseModel
+
+from src import security
+from src.models import ScanResult
+from src.parser import ParseError
+from src.pipeline import scan_file
+from src.security import (
+    ALLOWED_EXTENSIONS,
+    FileTooLargeError,
+    SecurityError,
+    UnsupportedFileTypeError,
+    save_upload,
+)
 
 app = FastAPI(title="DLP Doküman Risk Analizörü")
 
@@ -22,10 +30,22 @@ class ScanRequest(BaseModel):
 
     filename: str
 
+
+def guvenlik_hatasi(hata: SecurityError) -> HTTPException:
+    """Güvenlik hatasını türüne uygun HTTP koduna çevirir."""
+    if isinstance(hata, UnsupportedFileTypeError):
+        return HTTPException(status_code=415, detail=str(hata))
+    if isinstance(hata, FileTooLargeError):
+        return HTTPException(status_code=413, detail=str(hata))
+    return HTTPException(status_code=403, detail=str(hata))
+
+
 @app.get("/", include_in_schema=False)
 def ana_sayfa():
     """Ana adrese gelenleri API test sayfasına yönlendirir."""
     return RedirectResponse(url="/docs")
+
+
 @app.get("/api/health")
 def health():
     """API'nin çalıştığını kontrol etmek için."""
@@ -38,7 +58,7 @@ def scan(istek: ScanRequest):
     try:
         sonuc = scan_file(istek.filename)
     except SecurityError as hata:
-        raise HTTPException(status_code=403, detail=str(hata))
+        raise guvenlik_hatasi(hata)
     except FileNotFoundError as hata:
         raise HTTPException(status_code=404, detail=str(hata))
     except ParseError as hata:
@@ -46,6 +66,37 @@ def scan(istek: ScanRequest):
 
     SCAN_RESULTS.append(sonuc)
     return asdict(sonuc)
+
+
+@app.post("/api/upload")
+def upload(dosya: UploadFile):
+    """Yüklenen dosyayı kaydeder ve hemen tarar."""
+    icerik = dosya.file.read(security.MAX_FILE_SIZE + 1)
+    try:
+        yeni_ad = save_upload(dosya.filename or "", icerik)
+    except SecurityError as hata:
+        raise guvenlik_hatasi(hata)
+    return scan(ScanRequest(filename=yeni_ad))
+
+
+@app.get("/api/documents")
+def documents():
+    """Tarama klasöründeki dosyaların adlarını listeler."""
+    return sorted(
+        p.name
+        for p in security.BASE_DIR.iterdir()
+        if p.is_file() and p.suffix.lower() in ALLOWED_EXTENSIONS
+    )
+
+
+@app.get("/api/results/{filename}")
+def result(filename: str):
+    """Bu oturumda taranmış bir dosyanın son tarama sonucunu döndürür."""
+    for sonuc in reversed(SCAN_RESULTS):
+        if sonuc.filename == filename:
+            return asdict(sonuc)
+    raise HTTPException(status_code=404, detail="Bu dosya için tarama sonucu bulunamadı")
+
 
 @app.get("/api/incidents")
 def incidents():
@@ -73,31 +124,3 @@ def stats():
         "finding_types": dict(Counter(f.finding_type for s in SCAN_RESULTS for f in s.findings)),
         "file_types": dict(Counter(Path(s.filename).suffix.lstrip(".") for s in SCAN_RESULTS)),
     }
-
-@app.post("/api/upload")
-def upload(dosya: UploadFile):
-    """Yüklenen dosyayı kaydeder ve hemen tarar."""
-    icerik = dosya.file.read(security.MAX_FILE_SIZE + 1)
-    try:
-        yeni_ad = save_upload(dosya.filename or "", icerik)
-    except SecurityError as hata:
-        raise HTTPException(status_code=403, detail=str(hata))
-    return scan(ScanRequest(filename=yeni_ad))
-
-
-@app.get("/api/documents")
-def documents():
-    """Tarama klasöründeki dosyaların adlarını listeler."""
-    return sorted(
-        p.name
-        for p in security.BASE_DIR.iterdir()
-        if p.is_file() and p.suffix.lower() in ALLOWED_EXTENSIONS
-    )
-
-@app.get("/api/results/{filename}")
-def result(filename: str):
-    """Bu oturumda taranmış bir dosyanın son tarama sonucunu döndürür."""
-    for sonuc in reversed(SCAN_RESULTS):
-        if sonuc.filename == filename:
-            return asdict(sonuc)
-    raise HTTPException(status_code=404, detail="Bu dosya için tarama sonucu bulunamadı")
