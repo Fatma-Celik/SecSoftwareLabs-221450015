@@ -70,6 +70,8 @@ Her program ayrı bir terminalde çalışır. Her yeni terminalde önce `venv\Sc
 
 **Telegram bildirimi (isteğe bağlı):** n8n'de `n8n/dlp_bildirim_workflow.json` dosyasını içe aktarın, Telegram düğümüne kendi bot token'ınızı ve chat ID'nizi girip akışı aktif edin. Ardından `.env.example` dosyasını `.env` olarak kopyalayıp API'yi yeniden başlatın. `.env` yoksa sistem bildirimsiz çalışır.
 
+> n8n `SQLite package has not been found installed` hatası verirse (npm 12 kurulum betiklerini engeller): `cd $env:LOCALAPPDATA\npm-cache\_npx\<klasör>` → `npm install-scripts approve sqlite3` → `npm rebuild sqlite3`
+
 **Diğer komutlar:**
 
 | Komut | Ne yapar |
@@ -87,9 +89,32 @@ git restore data/documents
 del data\documents\yuklenen_*
 ```
 
-## Risk Kararları
+## Veri Seti
 
-## Risk Kararları
+- **650** sentetik doküman (`data/documents/`): **325 SAFE**, **325 SENSITIVE**; TXT, CSV ve JSON biçimlerinde, farklı uzunluklarda.
+- **Üretim:** Python Faker (`tr_TR`) ve 23 şablon (`src/generator.py`). **Seed 42**; aynı seed ile aynı veri seti yeniden üretilir.
+- **Etiketleme:** Etiketler üretim sırasında şablona göre yazıldı, kuralların çıktısından türetilmedi. `data/labels.csv` sütunları: `filename`, `label`, `template_id`, `scenario_type`, `false_positive`.
+
+| Senaryo | İçerik | Etiket | Doküman |
+| :-- | :-- | :-: | :-: |
+| `normal` | Hassas veri yok | SAFE | 163 |
+| `tek_tur` | Tek bir hassas veri türü | SENSITIVE | 109 |
+| `coklu_tur` | Birden fazla hassas veri türü | SENSITIVE | 108 |
+| `benzer` | Hassas veriye benzeyen ama hassas olmayan değerler | SAFE | 162 |
+| `karisik` | Çoğu normal, arada hassas değer | SENSITIVE | 108 |
+
+**Yanlış pozitif örnekleri:** `benzer` senaryosunda 50 doküman hassas değil ama kurallar yakalıyor: firmanın `info@` adresi ve santral numarası, "Internal Audit" birim adı, `4111 1111 1111 1111` gibi test kartları (`false_positive=1`).
+
+## Risk Skoru ve Kararlar
+
+**Puanlama:** Her veri türü için bulgu başına puan verilir; aynı türden en fazla 3 bulgu puana katılır. Birden fazla veri türü varsa +15 eklenir. Skor 100 ile sınırlıdır.
+
+| Veri türü | Bulgu başına puan |
+| :-- | :-: |
+| E-posta | 10 |
+| Telefon | 15 |
+| Gizlilik kelimesi | 20 |
+| Kart benzeri numara | 35 |
 
 | Risk puanı | Seviye | Karar |
 | :-- | :-- | :-- |
@@ -97,7 +122,37 @@ del data\documents\yuklenen_*
 | 30–69 | MEDIUM | REVIEW |
 | 70–100 | HIGH | QUARANTINE |
 
-Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](docs/model_karsilastirma_raporu.md)
+**Eşiklerin gerekçesi:**
+- **Tek bir zayıf sinyal ALLOW kalır.** Bir e-posta (10) ya da yalnızca bir gizlilik kelimesi (20) inceleme gerektirmez. Proje tanımı da normal bir metinde e-posta geçmesinin veya yalnızca CONFIDENTIAL kelimesinin otomatik yüksek risk sayılmaması gerektiğini söyler.
+- **Tek bir güçlü sinyal ya da iki zayıf sinyal REVIEW'a düşer.** Tek bir kart benzeri numara (35) ya da e-posta ile telefon birlikte (10 + 15 + 15 = 40) bir insanın bakması gereken durumlardır.
+- **Güçlü sinyallerin birlikte bulunması QUARANTINE'e götürür.** Kart benzeri numara ile gizlilik kelimesi birlikte (35 + 20 + 15 = 70) ya da birden fazla kart numarası (2 × 35 = 70) yüksek risktir.
+- Kart benzeri numara, sızması doğrudan maddi zarara yol açabileceği için en yüksek ağırlığı alır. E-posta, iş belgelerinde sık geçtiği için en düşük ağırlığı alır.
+- Aynı türden en fazla 3 bulgunun sayılması, tek bir türün çok tekrar etmesinin skoru tek başına şişirmesini önler.
+
+**Kural tabanlı sistemde SENSITIVE:** ALLOW kararı SAFE, REVIEW ve QUARANTINE kararları SENSITIVE olarak kabul edilir.
+
+Ayrıntılar: [Risk Politikası](docs/risk_politikasi.md) · [Model Karşılaştırma Raporu](docs/model_karsilastirma_raporu.md)
+
+## Testler
+
+```bash
+python -m pytest
+```
+
+| Proje tanımındaki test senaryosu | Testler |
+| :-- | :-- |
+| Normal dokümanın doğru analizi | `test_api.py`, `test_parser.py` |
+| E-posta, telefon, kart ve gizlilik kuralları | `test_rules.py` |
+| Birden fazla veri türünde skor hesaplama | `test_scoring.py` |
+| LOW / MEDIUM / HIGH için doğru karar | `test_scoring.py` |
+| QUARANTINE dosyasının karantinaya taşınması | `test_quarantine.py` |
+| Path traversal ve mutlak yol engeli | `test_security.py`, `test_api.py` |
+| İzinsiz uzantı (415), boyut aşımı (413), bozuk içerik (422) | `test_security.py`, `test_api.py`, `test_parser.py` |
+| Yanlış pozitiflerin değerlendirilmesi | `test_rules.py` |
+| Kural ve ML'in farklı sonuç verdiği durum | `test_compare.py` |
+| API sonuçlarının incidents ve stats'ta görünmesi | `test_api.py` |
+
+Testler yalnızca sentetik ve geçici dosyalarla çalışır; gerçek veri setini değiştirmez ve Telegram'a bildirim göndermez.
 
 ---
 
@@ -134,7 +189,7 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 
 - **Proje ortamı:** klasör yapısı, ortak veri modelleri
 - **Dosya güvenliği:** path traversal, symlink, izinli uzantılar (`.txt`, `.csv`, `.json`), 2 MB sınırı
-- **Karantina:** riskli dosyalar üzerine yazılmadan `data/quarantine/` klasörüne taşınır ve loglanır
+- **Karantina:** riskli dosyalar üzerine yazılmadan `data/quarantine/` klasörüne taşınır; kural kimlikleri ve skor loglanır
 - **REST API:**
 
   | Uç nokta | İş |
@@ -145,6 +200,8 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
   | `GET /api/results/{dosya}` | Bir dosyanın son sonucu |
   | `GET /api/incidents` | REVIEW ve QUARANTINE kayıtları |
   | `GET /api/stats` | İstatistikler |
+
+  Hata kodları: klasör dışı / symlink **403**, dosya yok **404**, boyut aşımı **413**, izinsiz uzantı **415**, bozuk içerik **422**.
 
 - **n8n bildirimi:** REVIEW ve QUARANTINE kararlarında Telegram'a uyarı; uyarıdaki link arayüzde dosyanın sonucunu açar
 
@@ -158,22 +215,11 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 <summary><b>Zuhal Güler → zuhalBranch</b></summary>
 <br>
 
-- **Sentetik veri:** 650 doküman (325 SAFE, 325 SENSITIVE), TXT / CSV / JSON. Faker (`tr_TR`), seed 42. 23 şablon, 5 senaryo:
- 
-  | Senaryo | İçerik | Etiket | Doküman |
-  | :-- | :-- | :-: | :-: |
-  | `normal` | Hassas veri yok | SAFE | 163 |
-  | `tek_tur` | Tek bir hassas veri türü | SENSITIVE | 109 |
-  | `coklu_tur` | Birden fazla hassas veri türü | SENSITIVE | 108 |
-  | `benzer` | Hassas veriye benzeyen ama hassas olmayan değerler | SAFE | 162 |
-  | `karisik` | Çoğu normal, arada hassas değer | SENSITIVE | 108 |
- 
-- **Etiketleme:** etiketler üretim sırasında şablona göre yazıldı, kuralların çıktısından türetilmedi (`data/labels.csv`: `filename`, `label`, `template_id`, `scenario_type`, `false_positive`)
-- **Yanlış pozitif örnekleri:** `benzer` senaryosunda 50 doküman hassas değil ama kurallar yakalıyor: firmanın `info@` adresi ve santral numarası, "Internal Audit" birim adı, `4111 1111 1111 1111` gibi test kartları (`false_positive=1`)
+- **Sentetik veri:** 650 doküman, 23 şablon, 5 senaryo (ayrıntılar: [Veri Seti](#veri-seti))
 - **Doküman okuyucu:** TXT, CSV, JSON ortak `Document` biçimine çevrilir; bozuk dosyalar kontrollü reddedilir (`INVALID_JSON`, `INVALID_CSV`, `ENCODING_ERROR`, `CONTENT_MISMATCH`, `EMPTY_FILE`, `UNSUPPORTED_TYPE`). Örnekler: `data/bozuk/`
 - **Veri analizi:** risk dağılımı, veri türleri, dosya türleri, en sık tetiklenen kurallar (`output/`). 650 dokümanda LOW %57,1, MEDIUM %18,2, HIGH %24,8; en sık tetiklenen kural e-posta (155 doküman)
 - **Web arayüzü** (Tahir ile): Streamlit, yalnızca API'yi çağırır; dosya seçme veya yükleme, sonuç, istatistik grafikleri, olaylar tablosu, `?file=` ile doğrudan sonuç
- 
+
 ![Risk dağılımı](docs/images/zuhal/1_risk_seviyesi_dagilimi.png)
 ![Veri türü dağılımı](docs/images/zuhal/2_hassas_veri_turu_dagilimi.png)
 ![Dosya türüne göre risk](docs/images/zuhal/3_dosya_turune_gore_risk.png)
@@ -187,15 +233,16 @@ Eşiklerin gerekçesi ve model sonuçları: [Model Karşılaştırma Raporu](doc
 
 - Sonuçlar sentetik veriye dayanır; gerçek dünya başarısını göstermez.
 - Luhn kontrolü bir numaranın gerçek kart olduğunu kanıtlamaz.
-- Tarama geçmişi bellekte tutulur; API yeniden başlayınca sıfırlanır.
-- Kurallar bağlamı bilmez: herkese açık kurumsal adresler, çağrı merkezi numaraları ve test   kartları da hassas sayılır.
+- Kurallar bağlamı bilmez: herkese açık kurumsal adresler, çağrı merkezi numaraları ve test kartları da hassas sayılır.
 - Gizlilik kuralı yalnızca İngilizce kelimeleri tanır; Türkçe "GİZLİ" yakalanmaz.
-- Gizlenmiş biçimler yakalanmaz (ör.`ali [at] posta.com`).
+- Gizlenmiş biçimler yakalanmaz (ör. `ali [at] posta.com`).
+- Tarama geçmişi bellekte tutulur; API yeniden başlayınca sıfırlanır.
+- Model scikit-learn 1.8.0 ile kaydedildi; farklı sürümde uyarı verebilir.
 
 ## LLM / AI Kullanımı
 
 | Ekip üyesi | Ne için | Nasıl doğrulandı |
 | :-- | :-- | :-- |
-| Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak için kullanıldı. | Öneriler incelenerek örnek belgeler üzerinde denendi . |
+| Tahir | Hassas veri tespit kurallarını, risk puanlama sistemini ve makine öğrenmesi modelini geliştirirken öneriler almak | Öneriler incelenerek örnek belgeler üzerinde denendi |
 | Fatma | Modülleri adım adım öğrenerek yazmak, hataları anlamak, test senaryoları | Her fonksiyon önce elle denendi, ardından pytest ile doğrulandı |
-| Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz modüllerini adım adım öğrenerek yazmak;  hataların sebeplerini anlamak| Her modül kendi bilgisayarımda denendi, pytest ile doğrulandı; etiketlerin kurallarla uyuştuğu testle kontrol edildi |
+| Zuhal | Veri üreticisi, okuyucu, analiz ve arayüz modüllerini adım adım öğrenerek yazmak; hataların sebeplerini anlamak | Her modül kendi bilgisayarında denendi, pytest ile doğrulandı; etiketlerin kurallarla uyuştuğu testle kontrol edildi |
