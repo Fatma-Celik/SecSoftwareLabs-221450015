@@ -36,7 +36,9 @@ def scan_file(filename: str) -> ScanResult:
         sonuc.ml_prediction = predict_document(model, belge)
 
     if sonuc.decision == "QUARANTINE":
-        hedef = quarantine_file(yol, sonuc.risk_score, sonuc.decision_reason)
+        kurallar = ", ".join(f.rule_id for f in sonuc.findings)
+        gerekce = f"Kurallar: {kurallar} | {sonuc.decision_reason}"
+        hedef = quarantine_file(yol, sonuc.risk_score, gerekce)
         if hedef is None:
             sonuc.decision_reason += " Dosya karantinaya taşınamadı."
     

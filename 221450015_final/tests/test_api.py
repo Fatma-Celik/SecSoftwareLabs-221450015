@@ -66,7 +66,7 @@ def test_yuklenen_dosya_taranir():
 def test_izinsiz_uzanti_yuklenemez():
     dosya = {"dosya": ("zararli.exe", b"x", "application/octet-stream")}
     cevap = client.post("/api/upload", files=dosya)
-    assert cevap.status_code == 403
+    assert cevap.status_code == 415
 
 
 def test_dosya_listesi_sadece_izinli_turleri_gosterir(ortam):
@@ -84,3 +84,9 @@ def test_tarama_sonucu_dosya_adiyla_alinir(ortam):
 
 def test_taranmamis_dosyanin_sonucu_404():
     assert client.get("/api/results/yok.txt").status_code == 404
+
+def test_buyuk_dosya_yuklenemez():
+    from src import security
+    dosya = {"dosya": ("buyuk.txt", b"a" * (security.MAX_FILE_SIZE + 1), "text/plain")}
+    cevap = client.post("/api/upload", files=dosya)
+    assert cevap.status_code == 413
